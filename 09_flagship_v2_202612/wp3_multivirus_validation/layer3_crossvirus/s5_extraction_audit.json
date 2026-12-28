@@ -1,0 +1,3106 @@
+{
+  "generated": "S5 extraction audit (Schoggins 2011 Tables 2-10 / 2014 Tables 1-2)",
+  "method": {
+    "engine": "PyMuPDF page.get_text('words') -> (x0,y0,x1,y1,token)",
+    "row_clustering": "y-centre consecutive-gap <= 3.5 pt",
+    "table_body_cutoff": "words with y0 < 750.0 pt (excludes page footers at y~760)",
+    "header_detection": "row with the most 'Gene' tokens (>=2); column groups built from each 'Gene' token left edge; value columns from header labels ('Rep'/'Infected' + 'Z' or 'Z score')",
+    "token_assignment": "numeric tokens (^-?\\d+(\\.\\d+)?$) -> nearest value-column centre; gene-like tokens (^[A-Za-z][A-Za-z0-9.\\-/]{0,19}$ minus header labels) -> nearest 'Gene' left edge",
+    "rank_definition": "document order within a screen: 2011 = (page, column group, y); 2014 = (page, y) within one virus column. Publisher states tables are ranked with the strongest inhibitors first, so lower rank = stronger inhibition of virus replication",
+    "no_ocr": true,
+    "manual_transcription": false
+  },
+  "independent_verification": {
+    "method": "every extracted (gene, replication, z) triple looked up as 3 consecutive tokens in the independent page.get_text('text') reading-order stream of the same page",
+    "triples_checked": 8195,
+    "triples_verified": 8195,
+    "triples_failed": 0,
+    "verified_fraction": 1.0,
+    "failures": []
+  },
+  "completeness_check": {
+    "method": "count of numeric tokens below the header row on each screen page vs 2 x extracted records (+1 when a cell is blank)",
+    "result": "exact match on every screen-table page (differences only on non-screen pages: figures and GO tables)"
+  },
+  "stated_library_size": "2011 SI Figure 2 legend prints 'n=391' for the ISG library; per-screen row counts are lower (see per_screen) because individual screens did not report every library member. 2014 SI states no library size.",
+  "library_size_NOTE": "observed per-screen row counts (331-373) are the background denominators actually used in S5 statistics; no imputation of missing library members.",
+  "source_sha256": {
+    "schoggins2011_SI_MOESM229.pdf": "0e5d0c9da28b83112ecf533b41bf3a240f54fd75bcfb6184899d59439ab8f748",
+    "schoggins2014_SI_MOESM15.pdf": "351c14674d2e6942277c472684c184cc8830d2adb938ad8dbc6309698c95b3c3"
+  },
+  "screens": {
+    "S2011_T10_CHIKV_STAT1-/-_fibroblasts": {
+      "paper": "Schoggins2011",
+      "table_id": "Table 10",
+      "virus": "CHIKV",
+      "cell_line": "STAT1-/- fibroblasts",
+      "timepoint": "10 h",
+      "n_rows": 367,
+      "n_unique_gene_symbols": 362,
+      "rank_min": 1,
+      "rank_max": 367,
+      "rank_contiguous_1_to_n": true,
+      "n_missing_gene": 0,
+      "n_missing_replication": 0,
+      "n_missing_z": 0,
+      "n_rows_with_multiple_gene_tokens": 0,
+      "duplicate_gene_symbols": {
+        "IFITM3": 2,
+        "IFI6": 2,
+        "Fluc": 2,
+        "MX1": 2,
+        "PPM1K": 2
+      },
+      "duplicate_rows": [
+        {
+          "gene": "Fluc",
+          "ranks": [
+            173,
+            227
+          ],
+          "replication": [
+            "96.9",
+            "102.9"
+          ]
+        },
+        {
+          "gene": "IFI6",
+          "ranks": [
+            111,
+            156
+          ],
+          "replication": [
+            "88.6",
+            "94.8"
+          ]
+        },
+        {
+          "gene": "IFITM3",
+          "ranks": [
+            13,
+            29
+          ],
+          "replication": [
+            "52.0",
+            "64.6"
+          ]
+        },
+        {
+          "gene": "MX1",
+          "ranks": [
+            192,
+            230
+          ],
+          "replication": [
+            "98.6",
+            "103.1"
+          ]
+        },
+        {
+          "gene": "PPM1K",
+          "ranks": [
+            193,
+            274
+          ],
+          "replication": [
+            "98.8",
+            "108.5"
+          ]
+        }
+      ],
+      "control_constructs": [
+        "Fluc",
+        "Gluc",
+        "Fluc11/17",
+        "Fluc"
+      ],
+      "replication_monotonic_non_decreasing": true,
+      "n_monotonicity_violations": 0,
+      "monotonicity_violations_first5": [],
+      "rep_min": 3.8,
+      "rep_max": 157.3,
+      "first3_rows": [
+        [
+          1,
+          "IRF1",
+          "3.8",
+          "-4.20"
+        ],
+        [
+          2,
+          "UNC93B1",
+          "13.6",
+          "-3.75"
+        ],
+        [
+          3,
+          "C6orf150",
+          "21.5",
+          "-3.40"
+        ]
+      ],
+      "last3_rows": [
+        [
+          365,
+          "DDX60",
+          "140.6",
+          "2.03"
+        ],
+        [
+          366,
+          "IDO1",
+          "147.3",
+          "2.34"
+        ],
+        [
+          367,
+          "ADAR",
+          "157.3",
+          "2.79"
+        ]
+      ]
+    },
+    "S2011_T2_HCV_Huh-7.5_cells": {
+      "paper": "Schoggins2011",
+      "table_id": "Table 2",
+      "virus": "HCV",
+      "cell_line": "Huh-7.5 cells",
+      "timepoint": "48 h",
+      "n_rows": 354,
+      "n_unique_gene_symbols": 350,
+      "rank_min": 1,
+      "rank_max": 354,
+      "rank_contiguous_1_to_n": true,
+      "n_missing_gene": 0,
+      "n_missing_replication": 0,
+      "n_missing_z": 0,
+      "n_rows_with_multiple_gene_tokens": 0,
+      "duplicate_gene_symbols": {
+        "IFITM3": 2,
+        "MX1": 2,
+        "IFI6": 2,
+        "PPM1K": 2
+      },
+      "duplicate_rows": [
+        {
+          "gene": "IFI6",
+          "ranks": [
+            246,
+            264
+          ],
+          "replication": [
+            "85.8",
+            "87.6"
+          ]
+        },
+        {
+          "gene": "IFITM3",
+          "ranks": [
+            172,
+            332
+          ],
+          "replication": [
+            "79.3",
+            "98.7"
+          ]
+        },
+        {
+          "gene": "MX1",
+          "ranks": [
+            222,
+            308
+          ],
+          "replication": [
+            "83.1",
+            "93.7"
+          ]
+        },
+        {
+          "gene": "PPM1K",
+          "ranks": [
+            272,
+            315
+          ],
+          "replication": [
+            "88.8",
+            "95.1"
+          ]
+        }
+      ],
+      "control_constructs": [
+        "Gluc",
+        "Fluc"
+      ],
+      "replication_monotonic_non_decreasing": true,
+      "n_monotonicity_violations": 0,
+      "monotonicity_violations_first5": [],
+      "rep_min": 22.8,
+      "rep_max": 109.6,
+      "first3_rows": [
+        [
+          1,
+          "IFIH1",
+          "22.8",
+          "-4.36"
+        ],
+        [
+          2,
+          "DDX58",
+          "24.2",
+          "-4.25"
+        ],
+        [
+          3,
+          "IRF1",
+          "30.9",
+          "-3.74"
+        ]
+      ],
+      "last3_rows": [
+        [
+          352,
+          "CD163",
+          "106.4",
+          "2.08"
+        ],
+        [
+          353,
+          "LEPR",
+          "108.2",
+          "2.22"
+        ],
+        [
+          354,
+          "B4GALT5",
+          "109.6",
+          "2.32"
+        ]
+      ]
+    },
+    "S2011_T3_HCV_Huh-7.5_cells": {
+      "paper": "Schoggins2011",
+      "table_id": "Table 3",
+      "virus": "HCV",
+      "cell_line": "Huh-7.5 cells",
+      "timepoint": "72 h",
+      "n_rows": 355,
+      "n_unique_gene_symbols": 351,
+      "rank_min": 1,
+      "rank_max": 355,
+      "rank_contiguous_1_to_n": true,
+      "n_missing_gene": 0,
+      "n_missing_replication": 0,
+      "n_missing_z": 0,
+      "n_rows_with_multiple_gene_tokens": 0,
+      "duplicate_gene_symbols": {
+        "IFITM3": 2,
+        "MX1": 2,
+        "PPM1K": 2,
+        "IFI6": 2
+      },
+      "duplicate_rows": [
+        {
+          "gene": "IFI6",
+          "ranks": [
+            162,
+            296
+          ],
+          "replication": [
+            "93.3",
+            "100.9"
+          ]
+        },
+        {
+          "gene": "IFITM3",
+          "ranks": [
+            92,
+            336
+          ],
+          "replication": [
+            "88.7",
+            "104.2"
+          ]
+        },
+        {
+          "gene": "MX1",
+          "ranks": [
+            101,
+            344
+          ],
+          "replication": [
+            "89.3",
+            "104.8"
+          ]
+        },
+        {
+          "gene": "PPM1K",
+          "ranks": [
+            115,
+            185
+          ],
+          "replication": [
+            "90.0",
+            "94.9"
+          ]
+        }
+      ],
+      "control_constructs": [
+        "Gluc",
+        "Fluc"
+      ],
+      "replication_monotonic_non_decreasing": true,
+      "n_monotonicity_violations": 0,
+      "monotonicity_violations_first5": [],
+      "rep_min": 27.8,
+      "rep_max": 108.9,
+      "first3_rows": [
+        [
+          1,
+          "IRF1",
+          "27.8",
+          "-7.08"
+        ],
+        [
+          2,
+          "IFIH1",
+          "42.1",
+          "-5.53"
+        ],
+        [
+          3,
+          "DDX58",
+          "43.1",
+          "-5.43"
+        ]
+      ],
+      "last3_rows": [
+        [
+          353,
+          "RTP4",
+          "108.0",
+          "1.61"
+        ],
+        [
+          354,
+          "IDO1",
+          "108.1",
+          "1.62"
+        ],
+        [
+          355,
+          "BST2",
+          "108.9",
+          "1.71"
+        ]
+      ]
+    },
+    "S2011_T4_HCV_Huh-7_cells": {
+      "paper": "Schoggins2011",
+      "table_id": "Table 4",
+      "virus": "HCV",
+      "cell_line": "Huh-7 cells",
+      "timepoint": "48 h",
+      "n_rows": 360,
+      "n_unique_gene_symbols": 356,
+      "rank_min": 1,
+      "rank_max": 360,
+      "rank_contiguous_1_to_n": true,
+      "n_missing_gene": 0,
+      "n_missing_replication": 0,
+      "n_missing_z": 0,
+      "n_rows_with_multiple_gene_tokens": 0,
+      "duplicate_gene_symbols": {
+        "PPM1K": 2,
+        "IFI6": 2,
+        "MX1": 2,
+        "IFITM3": 2
+      },
+      "duplicate_rows": [
+        {
+          "gene": "IFI6",
+          "ranks": [
+            119,
+            163
+          ],
+          "replication": [
+            "83.5",
+            "88.6"
+          ]
+        },
+        {
+          "gene": "IFITM3",
+          "ranks": [
+            146,
+            195
+          ],
+          "replication": [
+            "86.6",
+            "92.5"
+          ]
+        },
+        {
+          "gene": "MX1",
+          "ranks": [
+            131,
+            267
+          ],
+          "replication": [
+            "85.0",
+            "100.8"
+          ]
+        },
+        {
+          "gene": "PPM1K",
+          "ranks": [
+            18,
+            79
+          ],
+          "replication": [
+            "68.1",
+            "78.7"
+          ]
+        }
+      ],
+      "control_constructs": [
+        "Gluc",
+        "Fluc"
+      ],
+      "replication_monotonic_non_decreasing": true,
+      "n_monotonicity_violations": 0,
+      "monotonicity_violations_first5": [],
+      "rep_min": 36.1,
+      "rep_max": 137.8,
+      "first3_rows": [
+        [
+          1,
+          "IRF1",
+          "36.1",
+          "-3.24"
+        ],
+        [
+          2,
+          "IRF2",
+          "39.4",
+          "-3.05"
+        ],
+        [
+          3,
+          "SLC1A1",
+          "44.5",
+          "-2.75"
+        ]
+      ],
+      "last3_rows": [
+        [
+          358,
+          "FFAR2",
+          "135.0",
+          "2.55"
+        ],
+        [
+          359,
+          "SAMD4A",
+          "135.4",
+          "2.57"
+        ],
+        [
+          360,
+          "SPSB1",
+          "137.8",
+          "2.71"
+        ]
+      ]
+    },
+    "S2011_T5_YFV_STAT1_-/-_fibroblasts": {
+      "paper": "Schoggins2011",
+      "table_id": "Table 5",
+      "virus": "YFV",
+      "cell_line": "STAT1 -/- fibroblasts",
+      "timepoint": "24 h",
+      "n_rows": 342,
+      "n_unique_gene_symbols": 338,
+      "rank_min": 1,
+      "rank_max": 342,
+      "rank_contiguous_1_to_n": true,
+      "n_missing_gene": 0,
+      "n_missing_replication": 0,
+      "n_missing_z": 0,
+      "n_rows_with_multiple_gene_tokens": 0,
+      "duplicate_gene_symbols": {
+        "IFI6": 2,
+        "IFITM3": 2,
+        "PPM1K": 2,
+        "MX1": 2
+      },
+      "duplicate_rows": [
+        {
+          "gene": "IFI6",
+          "ranks": [
+            2,
+            4
+          ],
+          "replication": [
+            "25.2",
+            "28.5"
+          ]
+        },
+        {
+          "gene": "IFITM3",
+          "ranks": [
+            8,
+            10
+          ],
+          "replication": [
+            "51.0",
+            "54.9"
+          ]
+        },
+        {
+          "gene": "MX1",
+          "ranks": [
+            105,
+            285
+          ],
+          "replication": [
+            "83.9",
+            "106.0"
+          ]
+        },
+        {
+          "gene": "PPM1K",
+          "ranks": [
+            48,
+            65
+          ],
+          "replication": [
+            "75.4",
+            "79.8"
+          ]
+        }
+      ],
+      "control_constructs": [
+        "Gluc"
+      ],
+      "replication_monotonic_non_decreasing": true,
+      "n_monotonicity_violations": 0,
+      "monotonicity_violations_first5": [],
+      "rep_min": 12.3,
+      "rep_max": 179.8,
+      "first3_rows": [
+        [
+          1,
+          "HPSE",
+          "12.3",
+          "-4.56"
+        ],
+        [
+          2,
+          "IFI6",
+          "25.2",
+          "-3.81"
+        ],
+        [
+          3,
+          "TNFRSF10A",
+          "26.4",
+          "-3.74"
+        ]
+      ],
+      "last3_rows": [
+        [
+          340,
+          "FNDC3B",
+          "132.9",
+          "2.41"
+        ],
+        [
+          341,
+          "MCOLN2",
+          "137.8",
+          "2.69"
+        ],
+        [
+          342,
+          "LY6E",
+          "179.8",
+          "5.11"
+        ]
+      ]
+    },
+    "S2011_T6_YFV_Huh-7_cells": {
+      "paper": "Schoggins2011",
+      "table_id": "Table 6",
+      "virus": "YFV",
+      "cell_line": "Huh-7 cells",
+      "timepoint": "24 h",
+      "n_rows": 360,
+      "n_unique_gene_symbols": 356,
+      "rank_min": 1,
+      "rank_max": 360,
+      "rank_contiguous_1_to_n": true,
+      "n_missing_gene": 0,
+      "n_missing_replication": 0,
+      "n_missing_z": 0,
+      "n_rows_with_multiple_gene_tokens": 0,
+      "duplicate_gene_symbols": {
+        "IFITM3": 2,
+        "IFI6": 2,
+        "PPM1K": 2,
+        "MX1": 2
+      },
+      "duplicate_rows": [
+        {
+          "gene": "IFI6",
+          "ranks": [
+            10,
+            117
+          ],
+          "replication": [
+            "76.7",
+            "92.0"
+          ]
+        },
+        {
+          "gene": "IFITM3",
+          "ranks": [
+            4,
+            8
+          ],
+          "replication": [
+            "65.7",
+            "76.1"
+          ]
+        },
+        {
+          "gene": "MX1",
+          "ranks": [
+            238,
+            298
+          ],
+          "replication": [
+            "99.5",
+            "103.1"
+          ]
+        },
+        {
+          "gene": "PPM1K",
+          "ranks": [
+            79,
+            122
+          ],
+          "replication": [
+            "88.3",
+            "92.2"
+          ]
+        }
+      ],
+      "control_constructs": [
+        "Fluc",
+        "Gluc"
+      ],
+      "replication_monotonic_non_decreasing": true,
+      "n_monotonicity_violations": 0,
+      "monotonicity_violations_first5": [],
+      "rep_min": 42.5,
+      "rep_max": 111.1,
+      "first3_rows": [
+        [
+          1,
+          "HPSE",
+          "42.5",
+          "-5.08"
+        ],
+        [
+          2,
+          "IRF1",
+          "55.7",
+          "-3.41"
+        ],
+        [
+          3,
+          "IRF2",
+          "62.3",
+          "-2.57"
+        ]
+      ],
+      "last3_rows": [
+        [
+          358,
+          "TXNIP",
+          "110.1",
+          "3.46"
+        ],
+        [
+          359,
+          "STARD5",
+          "110.2",
+          "3.48"
+        ],
+        [
+          360,
+          "TRIM21",
+          "111.1",
+          "3.59"
+        ]
+      ]
+    },
+    "S2011_T7_HIV_T_cells": {
+      "paper": "Schoggins2011",
+      "table_id": "Table 7",
+      "virus": "HIV",
+      "cell_line": "T cells",
+      "timepoint": "48 h",
+      "n_rows": 331,
+      "n_unique_gene_symbols": 330,
+      "rank_min": 1,
+      "rank_max": 331,
+      "rank_contiguous_1_to_n": true,
+      "n_missing_gene": 0,
+      "n_missing_replication": 0,
+      "n_missing_z": 0,
+      "n_rows_with_multiple_gene_tokens": 0,
+      "duplicate_gene_symbols": {
+        "PPM1K": 2
+      },
+      "duplicate_rows": [
+        {
+          "gene": "PPM1K",
+          "ranks": [
+            156,
+            257
+          ],
+          "replication": [
+            "101.4",
+            "111.3"
+          ]
+        }
+      ],
+      "control_constructs": [
+        "Fluc"
+      ],
+      "replication_monotonic_non_decreasing": true,
+      "n_monotonicity_violations": 0,
+      "monotonicity_violations_first5": [],
+      "rep_min": 20.5,
+      "rep_max": 162.9,
+      "first3_rows": [
+        [
+          1,
+          "TNFRSF10A",
+          "20.5",
+          "-5.01"
+        ],
+        [
+          2,
+          "IFITM3",
+          "21.5",
+          "-4.94"
+        ],
+        [
+          3,
+          "IRF1",
+          "45.3",
+          "-3.49"
+        ]
+      ],
+      "last3_rows": [
+        [
+          329,
+          "CD163",
+          "148.6",
+          "2.83"
+        ],
+        [
+          330,
+          "LEPR",
+          "156.3",
+          "3.31"
+        ],
+        [
+          331,
+          "ADAR",
+          "162.9",
+          "3.71"
+        ]
+      ]
+    },
+    "S2011_T8_WNV_STAT1-/-_fibroblasts": {
+      "paper": "Schoggins2011",
+      "table_id": "Table 8",
+      "virus": "WNV",
+      "cell_line": "STAT1-/- fibroblasts",
+      "timepoint": "6 h",
+      "n_rows": 372,
+      "n_unique_gene_symbols": 366,
+      "rank_min": 1,
+      "rank_max": 372,
+      "rank_contiguous_1_to_n": true,
+      "n_missing_gene": 0,
+      "n_missing_replication": 0,
+      "n_missing_z": 0,
+      "n_rows_with_multiple_gene_tokens": 0,
+      "duplicate_gene_symbols": {
+        "IFITM3": 2,
+        "IFI6": 2,
+        "Fluc": 3,
+        "MX1": 2,
+        "PPM1K": 2
+      },
+      "duplicate_rows": [
+        {
+          "gene": "Fluc",
+          "ranks": [
+            175,
+            186,
+            244
+          ],
+          "replication": [
+            "97.0",
+            "98.4",
+            "104.6"
+          ]
+        },
+        {
+          "gene": "IFI6",
+          "ranks": [
+            162,
+            253
+          ],
+          "replication": [
+            "95.0",
+            "105.6"
+          ]
+        },
+        {
+          "gene": "IFITM3",
+          "ranks": [
+            26,
+            33
+          ],
+          "replication": [
+            "72.3",
+            "75.4"
+          ]
+        },
+        {
+          "gene": "MX1",
+          "ranks": [
+            179,
+            270
+          ],
+          "replication": [
+            "97.4",
+            "107.7"
+          ]
+        },
+        {
+          "gene": "PPM1K",
+          "ranks": [
+            279,
+            359
+          ],
+          "replication": [
+            "109.0",
+            "125.5"
+          ]
+        }
+      ],
+      "control_constructs": [
+        "Fluc",
+        "Fluc",
+        "Gluc",
+        "Fluc"
+      ],
+      "replication_monotonic_non_decreasing": true,
+      "n_monotonicity_violations": 0,
+      "monotonicity_violations_first5": [],
+      "rep_min": 15.1,
+      "rep_max": 144.7,
+      "first3_rows": [
+        [
+          1,
+          "IRF1",
+          "15.1",
+          "-4.60"
+        ],
+        [
+          2,
+          "HPSE",
+          "20.3",
+          "-4.31"
+        ],
+        [
+          3,
+          "UNC93B1",
+          "30.0",
+          "-3.76"
+        ]
+      ],
+      "last3_rows": [
+        [
+          370,
+          "TAGAP",
+          "139.5",
+          "2.36"
+        ],
+        [
+          371,
+          "APOBEC3A",
+          "143.3",
+          "2.57"
+        ],
+        [
+          372,
+          "IDO1",
+          "144.7",
+          "2.65"
+        ]
+      ]
+    },
+    "S2011_T9_VEEV_STAT1-/-_fibroblasts": {
+      "paper": "Schoggins2011",
+      "table_id": "Table 9",
+      "virus": "VEEV",
+      "cell_line": "STAT1-/- fibroblasts",
+      "timepoint": "5.5 h",
+      "n_rows": 372,
+      "n_unique_gene_symbols": 366,
+      "rank_min": 1,
+      "rank_max": 372,
+      "rank_contiguous_1_to_n": true,
+      "n_missing_gene": 0,
+      "n_missing_replication": 0,
+      "n_missing_z": 0,
+      "n_rows_with_multiple_gene_tokens": 0,
+      "duplicate_gene_symbols": {
+        "IFITM3": 2,
+        "MX1": 2,
+        "Fluc": 3,
+        "IFI6": 2,
+        "PPM1K": 2
+      },
+      "duplicate_rows": [
+        {
+          "gene": "Fluc",
+          "ranks": [
+            226,
+            230,
+            346
+          ],
+          "replication": [
+            "92.7",
+            "93.3",
+            "114.0"
+          ]
+        },
+        {
+          "gene": "IFI6",
+          "ranks": [
+            242,
+            336
+          ],
+          "replication": [
+            "94.1",
+            "109.9"
+          ]
+        },
+        {
+          "gene": "IFITM3",
+          "ranks": [
+            99,
+            101
+          ],
+          "replication": [
+            "74.8",
+            "75.3"
+          ]
+        },
+        {
+          "gene": "MX1",
+          "ranks": [
+            223,
+            300
+          ],
+          "replication": [
+            "92.5",
+            "102.8"
+          ]
+        },
+        {
+          "gene": "PPM1K",
+          "ranks": [
+            358,
+            363
+          ],
+          "replication": [
+            "116.7",
+            "119.1"
+          ]
+        }
+      ],
+      "control_constructs": [
+        "Fluc",
+        "Fluc",
+        "Gluc",
+        "Fluc"
+      ],
+      "replication_monotonic_non_decreasing": true,
+      "n_monotonicity_violations": 0,
+      "monotonicity_violations_first5": [],
+      "rep_min": 10.0,
+      "rep_max": 138.2,
+      "first3_rows": [
+        [
+          1,
+          "IRF1",
+          "10.0",
+          "-4.23"
+        ],
+        [
+          2,
+          "UNC93B1",
+          "18.9",
+          "-3.74"
+        ],
+        [
+          3,
+          "C6orf150",
+          "31.8",
+          "-3.03"
+        ]
+      ],
+      "last3_rows": [
+        [
+          370,
+          "CCNA1",
+          "125.7",
+          "2.11"
+        ],
+        [
+          371,
+          "DDX60",
+          "129.5",
+          "2.32"
+        ],
+        [
+          372,
+          "APOBEC3A",
+          "138.2",
+          "2.80"
+        ]
+      ]
+    },
+    "S2014_T1_CVB": {
+      "paper": "Schoggins2014",
+      "table_id": "Table 1",
+      "virus": "CVB",
+      "cell_line": "not_stated_in_SI_PDF",
+      "timepoint": "not_stated_in_SI_PDF",
+      "n_rows": 337,
+      "n_unique_gene_symbols": 333,
+      "rank_min": 1,
+      "rank_max": 337,
+      "rank_contiguous_1_to_n": true,
+      "n_missing_gene": 0,
+      "n_missing_replication": 0,
+      "n_missing_z": 0,
+      "n_rows_with_multiple_gene_tokens": 0,
+      "duplicate_gene_symbols": {
+        "MX1": 2,
+        "IFI6": 2,
+        "IFITM3": 2,
+        "PPM1K": 2
+      },
+      "duplicate_rows": [
+        {
+          "gene": "IFI6",
+          "ranks": [
+            14,
+            119
+          ],
+          "replication": [
+            "82.0",
+            "97.9"
+          ]
+        },
+        {
+          "gene": "IFITM3",
+          "ranks": [
+            46,
+            209
+          ],
+          "replication": [
+            "90.3",
+            "105.4"
+          ]
+        },
+        {
+          "gene": "MX1",
+          "ranks": [
+            11,
+            122
+          ],
+          "replication": [
+            "78.3",
+            "98.3"
+          ]
+        },
+        {
+          "gene": "PPM1K",
+          "ranks": [
+            63,
+            278
+          ],
+          "replication": [
+            "93.0",
+            "107.5"
+          ]
+        }
+      ],
+      "control_constructs": [],
+      "replication_monotonic_non_decreasing": true,
+      "n_monotonicity_violations": 0,
+      "monotonicity_violations_first5": [],
+      "rep_min": 28.8,
+      "rep_max": 126.4,
+      "first3_rows": [
+        [
+          1,
+          "ZBP1",
+          "28.8",
+          "-7.09"
+        ],
+        [
+          2,
+          "TRIM25",
+          "56.9",
+          "-4.30"
+        ],
+        [
+          3,
+          "IRF1",
+          "63.5",
+          "-3.64"
+        ]
+      ],
+      "last3_rows": [
+        [
+          335,
+          "FNDC3B",
+          "122.0",
+          "2.16"
+        ],
+        [
+          336,
+          "PIM3",
+          "125.5",
+          "2.50"
+        ],
+        [
+          337,
+          "MAP3K5",
+          "126.4",
+          "2.59"
+        ]
+      ]
+    },
+    "S2014_T1_EAV": {
+      "paper": "Schoggins2014",
+      "table_id": "Table 1",
+      "virus": "EAV",
+      "cell_line": "not_stated_in_SI_PDF",
+      "timepoint": "not_stated_in_SI_PDF",
+      "n_rows": 367,
+      "n_unique_gene_symbols": 363,
+      "rank_min": 1,
+      "rank_max": 367,
+      "rank_contiguous_1_to_n": true,
+      "n_missing_gene": 0,
+      "n_missing_replication": 0,
+      "n_missing_z": 0,
+      "n_rows_with_multiple_gene_tokens": 0,
+      "duplicate_gene_symbols": {
+        "PPM1K": 2,
+        "IFI6": 2,
+        "MX1": 2,
+        "IFITM3": 2
+      },
+      "duplicate_rows": [
+        {
+          "gene": "IFI6",
+          "ranks": [
+            45,
+            66
+          ],
+          "replication": [
+            "79.1",
+            "83.5"
+          ]
+        },
+        {
+          "gene": "IFITM3",
+          "ranks": [
+            214,
+            318
+          ],
+          "replication": [
+            "104.6",
+            "119.8"
+          ]
+        },
+        {
+          "gene": "MX1",
+          "ranks": [
+            104,
+            327
+          ],
+          "replication": [
+            "90.6",
+            "120.9"
+          ]
+        },
+        {
+          "gene": "PPM1K",
+          "ranks": [
+            44,
+            132
+          ],
+          "replication": [
+            "78.7",
+            "95.4"
+          ]
+        }
+      ],
+      "control_constructs": [],
+      "replication_monotonic_non_decreasing": true,
+      "n_monotonicity_violations": 0,
+      "monotonicity_violations_first5": [],
+      "rep_min": 17.4,
+      "rep_max": 180.7,
+      "first3_rows": [
+        [
+          1,
+          "OAS1",
+          "17.4",
+          "-4.10"
+        ],
+        [
+          2,
+          "IRF1",
+          "27.9",
+          "-3.58"
+        ],
+        [
+          3,
+          "OAS2",
+          "33.2",
+          "-3.32"
+        ]
+      ],
+      "last3_rows": [
+        [
+          365,
+          "DUSP5",
+          "151.2",
+          "2.54"
+        ],
+        [
+          366,
+          "MCOLN2",
+          "173.4",
+          "3.64"
+        ],
+        [
+          367,
+          "ANKFY1",
+          "180.7",
+          "4.00"
+        ]
+      ]
+    },
+    "S2014_T1_ONNV": {
+      "paper": "Schoggins2014",
+      "table_id": "Table 1",
+      "virus": "ONNV",
+      "cell_line": "not_stated_in_SI_PDF",
+      "timepoint": "not_stated_in_SI_PDF",
+      "n_rows": 351,
+      "n_unique_gene_symbols": 347,
+      "rank_min": 1,
+      "rank_max": 351,
+      "rank_contiguous_1_to_n": true,
+      "n_missing_gene": 0,
+      "n_missing_replication": 0,
+      "n_missing_z": 0,
+      "n_rows_with_multiple_gene_tokens": 0,
+      "duplicate_gene_symbols": {
+        "IFITM3": 2,
+        "PPM1K": 2,
+        "MX1": 2,
+        "IFI6": 2
+      },
+      "duplicate_rows": [
+        {
+          "gene": "IFI6",
+          "ranks": [
+            63,
+            174
+          ],
+          "replication": [
+            "80.1",
+            "105.9"
+          ]
+        },
+        {
+          "gene": "IFITM3",
+          "ranks": [
+            6,
+            62
+          ],
+          "replication": [
+            "30.6",
+            "79.2"
+          ]
+        },
+        {
+          "gene": "MX1",
+          "ranks": [
+            56,
+            287
+          ],
+          "replication": [
+            "77.6",
+            "119.8"
+          ]
+        },
+        {
+          "gene": "PPM1K",
+          "ranks": [
+            22,
+            47
+          ],
+          "replication": [
+            "56.7",
+            "72.1"
+          ]
+        }
+      ],
+      "control_constructs": [],
+      "replication_monotonic_non_decreasing": true,
+      "n_monotonicity_violations": 0,
+      "monotonicity_violations_first5": [],
+      "rep_min": 8.3,
+      "rep_max": 136.8,
+      "first3_rows": [
+        [
+          1,
+          "UNC93B1",
+          "8.3",
+          "-3.82"
+        ],
+        [
+          2,
+          "SAMD4A",
+          "9.1",
+          "-3.79"
+        ],
+        [
+          3,
+          "IRF1",
+          "11.3",
+          "-3.69"
+        ]
+      ],
+      "last3_rows": [
+        [
+          349,
+          "ANKFY1",
+          "133.5",
+          "1.39"
+        ],
+        [
+          350,
+          "SCARB2",
+          "134.5",
+          "1.44"
+        ],
+        [
+          351,
+          "LY6E",
+          "136.8",
+          "1.53"
+        ]
+      ]
+    },
+    "S2014_T1_PV": {
+      "paper": "Schoggins2014",
+      "table_id": "Table 1",
+      "virus": "PV",
+      "cell_line": "not_stated_in_SI_PDF",
+      "timepoint": "not_stated_in_SI_PDF",
+      "n_rows": 341,
+      "n_unique_gene_symbols": 337,
+      "rank_min": 1,
+      "rank_max": 341,
+      "rank_contiguous_1_to_n": true,
+      "n_missing_gene": 0,
+      "n_missing_replication": 0,
+      "n_missing_z": 0,
+      "n_rows_with_multiple_gene_tokens": 0,
+      "duplicate_gene_symbols": {
+        "MX1": 2,
+        "IFI6": 2,
+        "IFITM3": 2,
+        "PPM1K": 2
+      },
+      "duplicate_rows": [
+        {
+          "gene": "IFI6",
+          "ranks": [
+            30,
+            72
+          ],
+          "replication": [
+            "84.7",
+            "96.8"
+          ]
+        },
+        {
+          "gene": "IFITM3",
+          "ranks": [
+            89,
+            108
+          ],
+          "replication": [
+            "98.1",
+            "99.7"
+          ]
+        },
+        {
+          "gene": "MX1",
+          "ranks": [
+            27,
+            42
+          ],
+          "replication": [
+            "83.3",
+            "89.8"
+          ]
+        },
+        {
+          "gene": "PPM1K",
+          "ranks": [
+            106,
+            132
+          ],
+          "replication": [
+            "99.6",
+            "101.0"
+          ]
+        }
+      ],
+      "control_constructs": [],
+      "replication_monotonic_non_decreasing": true,
+      "n_monotonicity_violations": 0,
+      "monotonicity_violations_first5": [],
+      "rep_min": 6.7,
+      "rep_max": 162.8,
+      "first3_rows": [
+        [
+          1,
+          "IRF1",
+          "6.7",
+          "-6.22"
+        ],
+        [
+          2,
+          "APOL6",
+          "22.8",
+          "-5.15"
+        ],
+        [
+          3,
+          "TRIM25",
+          "27.7",
+          "-4.82"
+        ]
+      ],
+      "last3_rows": [
+        [
+          339,
+          "PARP12",
+          "134.1",
+          "2.27"
+        ],
+        [
+          340,
+          "MARCKS",
+          "138.2",
+          "2.54"
+        ],
+        [
+          341,
+          "MAP3K5",
+          "162.8",
+          "4.18"
+        ]
+      ]
+    },
+    "S2014_T1_SINV-A": {
+      "paper": "Schoggins2014",
+      "table_id": "Table 1",
+      "virus": "SINV-A",
+      "cell_line": "not_stated_in_SI_PDF",
+      "timepoint": "not_stated_in_SI_PDF",
+      "n_rows": 372,
+      "n_unique_gene_symbols": 368,
+      "rank_min": 1,
+      "rank_max": 372,
+      "rank_contiguous_1_to_n": true,
+      "n_missing_gene": 0,
+      "n_missing_replication": 0,
+      "n_missing_z": 0,
+      "n_rows_with_multiple_gene_tokens": 0,
+      "duplicate_gene_symbols": {
+        "IFITM3": 2,
+        "IFI6": 2,
+        "PPM1K": 2,
+        "MX1": 2
+      },
+      "duplicate_rows": [
+        {
+          "gene": "IFI6",
+          "ranks": [
+            90,
+            270
+          ],
+          "replication": [
+            "93.3",
+            "108.8"
+          ]
+        },
+        {
+          "gene": "IFITM3",
+          "ranks": [
+            34,
+            93
+          ],
+          "replication": [
+            "80.1",
+            "93.5"
+          ]
+        },
+        {
+          "gene": "MX1",
+          "ranks": [
+            309,
+            315
+          ],
+          "replication": [
+            "112.8",
+            "114.0"
+          ]
+        },
+        {
+          "gene": "PPM1K",
+          "ranks": [
+            161,
+            322
+          ],
+          "replication": [
+            "99.7",
+            "114.6"
+          ]
+        }
+      ],
+      "control_constructs": [],
+      "replication_monotonic_non_decreasing": true,
+      "n_monotonicity_violations": 0,
+      "monotonicity_violations_first5": [],
+      "rep_min": 9.4,
+      "rep_max": 148.8,
+      "first3_rows": [
+        [
+          1,
+          "IRF1",
+          "9.4",
+          "-5.10"
+        ],
+        [
+          2,
+          "UNC93B1",
+          "12.3",
+          "-4.94"
+        ],
+        [
+          3,
+          "cGAS",
+          "30.6",
+          "-3.91"
+        ]
+      ],
+      "last3_rows": [
+        [
+          370,
+          "TLR7",
+          "140.7",
+          "2.29"
+        ],
+        [
+          371,
+          "N4BP1",
+          "142.7",
+          "2.40"
+        ],
+        [
+          372,
+          "ADAR",
+          "148.8",
+          "2.75"
+        ]
+      ]
+    },
+    "S2014_T1_SINV-G": {
+      "paper": "Schoggins2014",
+      "table_id": "Table 1",
+      "virus": "SINV-G",
+      "cell_line": "not_stated_in_SI_PDF",
+      "timepoint": "not_stated_in_SI_PDF",
+      "n_rows": 373,
+      "n_unique_gene_symbols": 369,
+      "rank_min": 1,
+      "rank_max": 373,
+      "rank_contiguous_1_to_n": true,
+      "n_missing_gene": 0,
+      "n_missing_replication": 0,
+      "n_missing_z": 0,
+      "n_rows_with_multiple_gene_tokens": 0,
+      "duplicate_gene_symbols": {
+        "IFITM3": 2,
+        "MX1": 2,
+        "IFI6": 2,
+        "PPM1K": 2
+      },
+      "duplicate_rows": [
+        {
+          "gene": "IFI6",
+          "ranks": [
+            141,
+            145
+          ],
+          "replication": [
+            "97.2",
+            "97.7"
+          ]
+        },
+        {
+          "gene": "IFITM3",
+          "ranks": [
+            18,
+            23
+          ],
+          "replication": [
+            "57.4",
+            "67.6"
+          ]
+        },
+        {
+          "gene": "MX1",
+          "ranks": [
+            120,
+            142
+          ],
+          "replication": [
+            "94.5",
+            "97.4"
+          ]
+        },
+        {
+          "gene": "PPM1K",
+          "ranks": [
+            308,
+            335
+          ],
+          "replication": [
+            "115.2",
+            "121.5"
+          ]
+        }
+      ],
+      "control_constructs": [],
+      "replication_monotonic_non_decreasing": true,
+      "n_monotonicity_violations": 0,
+      "monotonicity_violations_first5": [],
+      "rep_min": 12.3,
+      "rep_max": 168.7,
+      "first3_rows": [
+        [
+          1,
+          "IRF1",
+          "12.3",
+          "-4.30"
+        ],
+        [
+          2,
+          "UNC93B1",
+          "28.5",
+          "-3.50"
+        ],
+        [
+          3,
+          "cGAS",
+          "28.8",
+          "-3.49"
+        ]
+      ],
+      "last3_rows": [
+        [
+          371,
+          "MAFB",
+          "153.2",
+          "2.60"
+        ],
+        [
+          372,
+          "INDO",
+          "161.9",
+          "3.03"
+        ],
+        [
+          373,
+          "ADAR",
+          "168.7",
+          "3.36"
+        ]
+      ]
+    },
+    "S2014_T1_VV": {
+      "paper": "Schoggins2014",
+      "table_id": "Table 1",
+      "virus": "VV",
+      "cell_line": "not_stated_in_SI_PDF",
+      "timepoint": "not_stated_in_SI_PDF",
+      "n_rows": 340,
+      "n_unique_gene_symbols": 336,
+      "rank_min": 1,
+      "rank_max": 340,
+      "rank_contiguous_1_to_n": true,
+      "n_missing_gene": 0,
+      "n_missing_replication": 0,
+      "n_missing_z": 0,
+      "n_rows_with_multiple_gene_tokens": 0,
+      "duplicate_gene_symbols": {
+        "IFITM3": 2,
+        "PPM1K": 2,
+        "MX1": 2,
+        "IFI6": 2
+      },
+      "duplicate_rows": [
+        {
+          "gene": "IFI6",
+          "ranks": [
+            237,
+            333
+          ],
+          "replication": [
+            "103.1",
+            "113.8"
+          ]
+        },
+        {
+          "gene": "IFITM3",
+          "ranks": [
+            93,
+            221
+          ],
+          "replication": [
+            "98.8",
+            "102.5"
+          ]
+        },
+        {
+          "gene": "MX1",
+          "ranks": [
+            199,
+            297
+          ],
+          "replication": [
+            "101.9",
+            "106.2"
+          ]
+        },
+        {
+          "gene": "PPM1K",
+          "ranks": [
+            104,
+            121
+          ],
+          "replication": [
+            "99.1",
+            "99.5"
+          ]
+        }
+      ],
+      "control_constructs": [],
+      "replication_monotonic_non_decreasing": true,
+      "n_monotonicity_violations": 0,
+      "monotonicity_violations_first5": [],
+      "rep_min": 56.0,
+      "rep_max": 127.8,
+      "first3_rows": [
+        [
+          1,
+          "ZBP1",
+          "56.0",
+          "-5.80"
+        ],
+        [
+          2,
+          "EXT1",
+          "62.2",
+          "-4.99"
+        ],
+        [
+          3,
+          "EHD4",
+          "63.8",
+          "-4.79"
+        ]
+      ],
+      "last3_rows": [
+        [
+          338,
+          "ARHGEF3",
+          "118.6",
+          "2.37"
+        ],
+        [
+          339,
+          "TRIM25",
+          "125.1",
+          "3.23"
+        ],
+        [
+          340,
+          "PIM3",
+          "127.8",
+          "3.57"
+        ]
+      ]
+    },
+    "S2014_T2_BUNV": {
+      "paper": "Schoggins2014",
+      "table_id": "Table 2",
+      "virus": "BUNV",
+      "cell_line": "not_stated_in_SI_PDF",
+      "timepoint": "not_stated_in_SI_PDF",
+      "n_rows": 331,
+      "n_unique_gene_symbols": 325,
+      "rank_min": 1,
+      "rank_max": 331,
+      "rank_contiguous_1_to_n": true,
+      "n_missing_gene": 0,
+      "n_missing_replication": 0,
+      "n_missing_z": 0,
+      "n_rows_with_multiple_gene_tokens": 0,
+      "duplicate_gene_symbols": {
+        "IFITM3": 2,
+        "IRF1": 2,
+        "MX1": 2,
+        "PPM1K": 2,
+        "PFKFB3": 2,
+        "IFI6": 2
+      },
+      "duplicate_rows": [
+        {
+          "gene": "IFI6",
+          "ranks": [
+            119,
+            330
+          ],
+          "replication": [
+            "97.0",
+            "118.3"
+          ]
+        },
+        {
+          "gene": "IFITM3",
+          "ranks": [
+            1,
+            5
+          ],
+          "replication": [
+            "68.2",
+            "77.3"
+          ]
+        },
+        {
+          "gene": "IRF1",
+          "ranks": [
+            2,
+            3
+          ],
+          "replication": [
+            "72.2",
+            "74.1"
+          ]
+        },
+        {
+          "gene": "MX1",
+          "ranks": [
+            38,
+            52
+          ],
+          "replication": [
+            "90.3",
+            "92.0"
+          ]
+        },
+        {
+          "gene": "PFKFB3",
+          "ranks": [
+            118,
+            274
+          ],
+          "replication": [
+            "97.0",
+            "107.7"
+          ]
+        },
+        {
+          "gene": "PPM1K",
+          "ranks": [
+            93,
+            209
+          ],
+          "replication": [
+            "95.6",
+            "102.9"
+          ]
+        }
+      ],
+      "control_constructs": [],
+      "replication_monotonic_non_decreasing": true,
+      "n_monotonicity_violations": 0,
+      "monotonicity_violations_first5": [],
+      "rep_min": 68.2,
+      "rep_max": 119.4,
+      "first3_rows": [
+        [
+          1,
+          "IFITM3",
+          "68.2",
+          "-3.75"
+        ],
+        [
+          2,
+          "IRF1",
+          "72.2",
+          "-3.28"
+        ],
+        [
+          3,
+          "IRF1",
+          "74.1",
+          "-3.05"
+        ]
+      ],
+      "last3_rows": [
+        [
+          329,
+          "CCDC75",
+          "118.0",
+          "2.12"
+        ],
+        [
+          330,
+          "IFI6",
+          "118.3",
+          "2.16"
+        ],
+        [
+          331,
+          "STEAP4",
+          "119.4",
+          "2.29"
+        ]
+      ]
+    },
+    "S2014_T2_FLUAV": {
+      "paper": "Schoggins2014",
+      "table_id": "Table 2",
+      "virus": "FLUAV",
+      "cell_line": "not_stated_in_SI_PDF",
+      "timepoint": "not_stated_in_SI_PDF",
+      "n_rows": 360,
+      "n_unique_gene_symbols": 359,
+      "rank_min": 1,
+      "rank_max": 360,
+      "rank_contiguous_1_to_n": true,
+      "n_missing_gene": 0,
+      "n_missing_replication": 0,
+      "n_missing_z": 0,
+      "n_rows_with_multiple_gene_tokens": 0,
+      "duplicate_gene_symbols": {
+        "PPM1K": 2
+      },
+      "duplicate_rows": [
+        {
+          "gene": "PPM1K",
+          "ranks": [
+            71,
+            216
+          ],
+          "replication": [
+            "84.8",
+            "106.8"
+          ]
+        }
+      ],
+      "control_constructs": [],
+      "replication_monotonic_non_decreasing": true,
+      "n_monotonicity_violations": 0,
+      "monotonicity_violations_first5": [],
+      "rep_min": 23.3,
+      "rep_max": 145.5,
+      "first3_rows": [
+        [
+          1,
+          "IFITM3",
+          "23.3",
+          "-4.02"
+        ],
+        [
+          2,
+          "IRF1",
+          "32.4",
+          "-3.55"
+        ],
+        [
+          3,
+          "IFITM2",
+          "37.7",
+          "-3.27"
+        ]
+      ],
+      "last3_rows": [
+        [
+          358,
+          "LY6E",
+          "143.0",
+          "2.20"
+        ],
+        [
+          359,
+          "TFEC",
+          "144.0",
+          "2.25"
+        ],
+        [
+          360,
+          "MCOLN2",
+          "145.5",
+          "2.33"
+        ]
+      ]
+    },
+    "S2014_T2_HMPV": {
+      "paper": "Schoggins2014",
+      "table_id": "Table 2",
+      "virus": "HMPV",
+      "cell_line": "not_stated_in_SI_PDF",
+      "timepoint": "not_stated_in_SI_PDF",
+      "n_rows": 370,
+      "n_unique_gene_symbols": 366,
+      "rank_min": 1,
+      "rank_max": 370,
+      "rank_contiguous_1_to_n": true,
+      "n_missing_gene": 0,
+      "n_missing_replication": 0,
+      "n_missing_z": 0,
+      "n_rows_with_multiple_gene_tokens": 0,
+      "duplicate_gene_symbols": {
+        "IFITM3": 2,
+        "IFI6": 2,
+        "MX1": 2,
+        "PPM1K": 2
+      },
+      "duplicate_rows": [
+        {
+          "gene": "IFI6",
+          "ranks": [
+            11,
+            206
+          ],
+          "replication": [
+            "68.4",
+            "102.1"
+          ]
+        },
+        {
+          "gene": "IFITM3",
+          "ranks": [
+            9,
+            51
+          ],
+          "replication": [
+            "65.6",
+            "80.4"
+          ]
+        },
+        {
+          "gene": "MX1",
+          "ranks": [
+            105,
+            203
+          ],
+          "replication": [
+            "88.8",
+            "101.7"
+          ]
+        },
+        {
+          "gene": "PPM1K",
+          "ranks": [
+            170,
+            207
+          ],
+          "replication": [
+            "98.3",
+            "102.3"
+          ]
+        }
+      ],
+      "control_constructs": [],
+      "replication_monotonic_non_decreasing": true,
+      "n_monotonicity_violations": 0,
+      "monotonicity_violations_first5": [],
+      "rep_min": 41.3,
+      "rep_max": 143.9,
+      "first3_rows": [
+        [
+          1,
+          "HPSE",
+          "41.3",
+          "-3.36"
+        ],
+        [
+          2,
+          "P2RY6",
+          "53.8",
+          "-2.65"
+        ],
+        [
+          3,
+          "PSMB9",
+          "58.0",
+          "-2.41"
+        ]
+      ],
+      "last3_rows": [
+        [
+          368,
+          "GCA",
+          "136.5",
+          "2.09"
+        ],
+        [
+          369,
+          "IFIT5",
+          "137.5",
+          "2.15"
+        ],
+        [
+          370,
+          "C22orf28",
+          "143.9",
+          "2.51"
+        ]
+      ]
+    },
+    "S2014_T2_MV": {
+      "paper": "Schoggins2014",
+      "table_id": "Table 2",
+      "virus": "MV",
+      "cell_line": "not_stated_in_SI_PDF",
+      "timepoint": "not_stated_in_SI_PDF",
+      "n_rows": 363,
+      "n_unique_gene_symbols": 357,
+      "rank_min": 1,
+      "rank_max": 363,
+      "rank_contiguous_1_to_n": true,
+      "n_missing_gene": 1,
+      "n_missing_replication": 0,
+      "n_missing_z": 0,
+      "n_rows_with_multiple_gene_tokens": 1,
+      "duplicate_gene_symbols": {
+        "IRF1": 2,
+        "PPM1K": 2,
+        "IFITM3": 2,
+        "MX1": 2,
+        "IFI6": 2
+      },
+      "duplicate_rows": [
+        {
+          "gene": "IFI6",
+          "ranks": [
+            99,
+            291
+          ],
+          "replication": [
+            "93.9",
+            "111.4"
+          ]
+        },
+        {
+          "gene": "IFITM3",
+          "ranks": [
+            37,
+            41
+          ],
+          "replication": [
+            "83.0",
+            "83.7"
+          ]
+        },
+        {
+          "gene": "IRF1",
+          "ranks": [
+            1,
+            182
+          ],
+          "replication": [
+            "59.1",
+            "101.7"
+          ]
+        },
+        {
+          "gene": "MX1",
+          "ranks": [
+            76,
+            121
+          ],
+          "replication": [
+            "90.3",
+            "95.8"
+          ]
+        },
+        {
+          "gene": "PPM1K",
+          "ranks": [
+            31,
+            207
+          ],
+          "replication": [
+            "80.9",
+            "103.3"
+          ]
+        }
+      ],
+      "control_constructs": [],
+      "replication_monotonic_non_decreasing": true,
+      "n_monotonicity_violations": 0,
+      "monotonicity_violations_first5": [],
+      "rep_min": 59.1,
+      "rep_max": 139.8,
+      "first3_rows": [
+        [
+          1,
+          "IRF1",
+          "59.1",
+          "-3.21"
+        ],
+        [
+          2,
+          "C5orf39",
+          "64.3",
+          "-2.80"
+        ],
+        [
+          3,
+          "TRIM25",
+          "64.6",
+          "-2.78"
+        ]
+      ],
+      "last3_rows": [
+        [
+          361,
+          "TLK2",
+          "125.3",
+          "1.99"
+        ],
+        [
+          362,
+          "IFIH1",
+          "131.7",
+          "2.49"
+        ],
+        [
+          363,
+          "DDX58",
+          "139.8",
+          "3.12"
+        ]
+      ]
+    },
+    "S2014_T2_NDV": {
+      "paper": "Schoggins2014",
+      "table_id": "Table 2",
+      "virus": "NDV",
+      "cell_line": "not_stated_in_SI_PDF",
+      "timepoint": "not_stated_in_SI_PDF",
+      "n_rows": 357,
+      "n_unique_gene_symbols": 354,
+      "rank_min": 1,
+      "rank_max": 357,
+      "rank_contiguous_1_to_n": true,
+      "n_missing_gene": 0,
+      "n_missing_replication": 0,
+      "n_missing_z": 0,
+      "n_rows_with_multiple_gene_tokens": 0,
+      "duplicate_gene_symbols": {
+        "MX1": 2,
+        "IFITM3": 2,
+        "IFI6": 2
+      },
+      "duplicate_rows": [
+        {
+          "gene": "IFI6",
+          "ranks": [
+            102,
+            303
+          ],
+          "replication": [
+            "89.0",
+            "117.8"
+          ]
+        },
+        {
+          "gene": "IFITM3",
+          "ranks": [
+            30,
+            82
+          ],
+          "replication": [
+            "73.9",
+            "87.6"
+          ]
+        },
+        {
+          "gene": "MX1",
+          "ranks": [
+            4,
+            10
+          ],
+          "replication": [
+            "55.5",
+            "63.7"
+          ]
+        }
+      ],
+      "control_constructs": [],
+      "replication_monotonic_non_decreasing": true,
+      "n_monotonicity_violations": 0,
+      "monotonicity_violations_first5": [],
+      "rep_min": 46.5,
+      "rep_max": 149.3,
+      "first3_rows": [
+        [
+          1,
+          "ANKRD22",
+          "46.5",
+          "-2.93"
+        ],
+        [
+          2,
+          "EXT1",
+          "50.2",
+          "-2.72"
+        ],
+        [
+          3,
+          "IRF1",
+          "51.6",
+          "-2.65"
+        ]
+      ],
+      "last3_rows": [
+        [
+          355,
+          "IRF9",
+          "141.8",
+          "2.30"
+        ],
+        [
+          356,
+          "NCF1",
+          "143.3",
+          "2.38"
+        ],
+        [
+          357,
+          "TAGAP",
+          "149.3",
+          "2.71"
+        ]
+      ]
+    },
+    "S2014_T2_PIV3": {
+      "paper": "Schoggins2014",
+      "table_id": "Table 2",
+      "virus": "PIV3",
+      "cell_line": "not_stated_in_SI_PDF",
+      "timepoint": "not_stated_in_SI_PDF",
+      "n_rows": 358,
+      "n_unique_gene_symbols": 357,
+      "rank_min": 1,
+      "rank_max": 358,
+      "rank_contiguous_1_to_n": true,
+      "n_missing_gene": 0,
+      "n_missing_replication": 0,
+      "n_missing_z": 0,
+      "n_rows_with_multiple_gene_tokens": 0,
+      "duplicate_gene_symbols": {
+        "PPM1K": 2
+      },
+      "duplicate_rows": [
+        {
+          "gene": "PPM1K",
+          "ranks": [
+            305,
+            331
+          ],
+          "replication": [
+            "132.1",
+            "145.2"
+          ]
+        }
+      ],
+      "control_constructs": [],
+      "replication_monotonic_non_decreasing": true,
+      "n_monotonicity_violations": 0,
+      "monotonicity_violations_first5": [],
+      "rep_min": 27.2,
+      "rep_max": 196.1,
+      "first3_rows": [
+        [
+          1,
+          "MAP3K14",
+          "27.2",
+          "-2.46"
+        ],
+        [
+          2,
+          "IRF2",
+          "30.1",
+          "-2.36"
+        ],
+        [
+          3,
+          "TMEM51",
+          "31.9",
+          "-2.30"
+        ]
+      ],
+      "last3_rows": [
+        [
+          356,
+          "CREB3L3",
+          "176.8",
+          "2.58"
+        ],
+        [
+          357,
+          "DDIT4",
+          "181.1",
+          "2.73"
+        ],
+        [
+          358,
+          "MKX",
+          "196.1",
+          "3.23"
+        ]
+      ]
+    },
+    "S2014_T2_RSV": {
+      "paper": "Schoggins2014",
+      "table_id": "Table 2",
+      "virus": "RSV",
+      "cell_line": "not_stated_in_SI_PDF",
+      "timepoint": "not_stated_in_SI_PDF",
+      "n_rows": 363,
+      "n_unique_gene_symbols": 359,
+      "rank_min": 1,
+      "rank_max": 363,
+      "rank_contiguous_1_to_n": true,
+      "n_missing_gene": 0,
+      "n_missing_replication": 0,
+      "n_missing_z": 0,
+      "n_rows_with_multiple_gene_tokens": 0,
+      "duplicate_gene_symbols": {
+        "IFI6": 2,
+        "PPM1K": 2,
+        "MX1": 2,
+        "IFITM3": 2
+      },
+      "duplicate_rows": [
+        {
+          "gene": "IFI6",
+          "ranks": [
+            81,
+            272
+          ],
+          "replication": [
+            "86.8",
+            "111.3"
+          ]
+        },
+        {
+          "gene": "IFITM3",
+          "ranks": [
+            194,
+            214
+          ],
+          "replication": [
+            "101.3",
+            "103.8"
+          ]
+        },
+        {
+          "gene": "MX1",
+          "ranks": [
+            128,
+            317
+          ],
+          "replication": [
+            "93.5",
+            "119.7"
+          ]
+        },
+        {
+          "gene": "PPM1K",
+          "ranks": [
+            92,
+            149
+          ],
+          "replication": [
+            "88.4",
+            "96.2"
+          ]
+        }
+      ],
+      "control_constructs": [],
+      "replication_monotonic_non_decreasing": true,
+      "n_monotonicity_violations": 0,
+      "monotonicity_violations_first5": [],
+      "rep_min": 30.4,
+      "rep_max": 150.2,
+      "first3_rows": [
+        [
+          1,
+          "HPSE",
+          "30.4",
+          "-4.19"
+        ],
+        [
+          2,
+          "THBD",
+          "59.9",
+          "-2.41"
+        ],
+        [
+          3,
+          "MAP3K14",
+          "60.1",
+          "-2.40"
+        ]
+      ],
+      "last3_rows": [
+        [
+          361,
+          "APOL6",
+          "139.1",
+          "2.36"
+        ],
+        [
+          362,
+          "APOL2",
+          "139.4",
+          "2.38"
+        ],
+        [
+          363,
+          "MAFB",
+          "150.2",
+          "3.03"
+        ]
+      ]
+    }
+  },
+  "tables_2011_meta": {
+    "2": {
+      "table": 2,
+      "screen_key": "S2011_T2_HCV_Huh-7.5_cells",
+      "virus": "HCV",
+      "cell_line": "Huh-7.5 cells",
+      "timepoint": "48 h",
+      "title_text": "HCV in Huh-7.5 cells at 48 h",
+      "pages": [
+        16,
+        17
+      ],
+      "records_per_page": {
+        "16": 204,
+        "17": 150
+      },
+      "warns": []
+    },
+    "3": {
+      "table": 3,
+      "screen_key": "S2011_T3_HCV_Huh-7.5_cells",
+      "virus": "HCV",
+      "cell_line": "Huh-7.5 cells",
+      "timepoint": "72 h",
+      "title_text": "HCV in Huh-7.5 cells at 72 h",
+      "pages": [
+        18,
+        19
+      ],
+      "records_per_page": {
+        "18": 204,
+        "19": 151
+      },
+      "warns": []
+    },
+    "4": {
+      "table": 4,
+      "screen_key": "S2011_T4_HCV_Huh-7_cells",
+      "virus": "HCV",
+      "cell_line": "Huh-7 cells",
+      "timepoint": "48 h",
+      "title_text": "HCV in Huh-7 cells at 48 h",
+      "pages": [
+        20,
+        21
+      ],
+      "records_per_page": {
+        "20": 204,
+        "21": 156
+      },
+      "warns": []
+    },
+    "5": {
+      "table": 5,
+      "screen_key": "S2011_T5_YFV_STAT1_-/-_fibroblasts",
+      "virus": "YFV",
+      "cell_line": "STAT1 -/- fibroblasts",
+      "timepoint": "24 h",
+      "title_text": "YFV in STAT1 -/- fibroblasts at 24 h",
+      "pages": [
+        22,
+        23
+      ],
+      "records_per_page": {
+        "22": 204,
+        "23": 138
+      },
+      "warns": []
+    },
+    "6": {
+      "table": 6,
+      "screen_key": "S2011_T6_YFV_Huh-7_cells",
+      "virus": "YFV",
+      "cell_line": "Huh-7 cells",
+      "timepoint": "24 h",
+      "title_text": "YFV in Huh-7 cells at 24 h",
+      "pages": [
+        24,
+        25
+      ],
+      "records_per_page": {
+        "24": 204,
+        "25": 156
+      },
+      "warns": []
+    },
+    "7": {
+      "table": 7,
+      "screen_key": "S2011_T7_HIV_T_cells",
+      "virus": "HIV",
+      "cell_line": "T cells",
+      "timepoint": "48 h",
+      "title_text": "HIV in T cells at 48 h",
+      "pages": [
+        26,
+        27
+      ],
+      "records_per_page": {
+        "26": 204,
+        "27": 127
+      },
+      "warns": []
+    },
+    "8": {
+      "table": 8,
+      "screen_key": "S2011_T8_WNV_STAT1-/-_fibroblasts",
+      "virus": "WNV",
+      "cell_line": "STAT1-/- fibroblasts",
+      "timepoint": "6 h",
+      "title_text": "WNV in STAT1-/- fibroblasts at 6 h",
+      "pages": [
+        28,
+        29
+      ],
+      "records_per_page": {
+        "28": 204,
+        "29": 168
+      },
+      "warns": []
+    },
+    "9": {
+      "table": 9,
+      "screen_key": "S2011_T9_VEEV_STAT1-/-_fibroblasts",
+      "virus": "VEEV",
+      "cell_line": "STAT1-/- fibroblasts",
+      "timepoint": "5.5 h",
+      "title_text": "VEEV in STAT1-/- fibroblasts at 5.5 h",
+      "pages": [
+        30,
+        31
+      ],
+      "records_per_page": {
+        "30": 204,
+        "31": 168
+      },
+      "warns": []
+    },
+    "10": {
+      "table": 10,
+      "screen_key": "S2011_T10_CHIKV_STAT1-/-_fibroblasts",
+      "virus": "CHIKV",
+      "cell_line": "STAT1-/- fibroblasts",
+      "timepoint": "10 h",
+      "title_text": "CHIKV in STAT1-/- fibroblasts at 10 h",
+      "pages": [
+        32,
+        33
+      ],
+      "records_per_page": {
+        "32": 204,
+        "33": 163
+      },
+      "warns": []
+    }
+  },
+  "tables_2014_meta": {
+    "S2014_T1_VV": {
+      "table": 1,
+      "virus": "VV",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "records_per_page": {
+        "1": 567,
+        "2": 581,
+        "3": 581,
+        "4": 581,
+        "5": 171
+      },
+      "n_rows": 340
+    },
+    "S2014_T1_PV": {
+      "table": 1,
+      "virus": "PV",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "records_per_page": {
+        "1": 567,
+        "2": 581,
+        "3": 581,
+        "4": 581,
+        "5": 171
+      },
+      "n_rows": 341
+    },
+    "S2014_T1_CVB": {
+      "table": 1,
+      "virus": "CVB",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "records_per_page": {
+        "1": 567,
+        "2": 581,
+        "3": 581,
+        "4": 581,
+        "5": 171
+      },
+      "n_rows": 337
+    },
+    "S2014_T1_EAV": {
+      "table": 1,
+      "virus": "EAV",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "records_per_page": {
+        "1": 567,
+        "2": 581,
+        "3": 581,
+        "4": 581,
+        "5": 171
+      },
+      "n_rows": 367
+    },
+    "S2014_T1_SINV-G": {
+      "table": 1,
+      "virus": "SINV-G",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "records_per_page": {
+        "1": 567,
+        "2": 581,
+        "3": 581,
+        "4": 581,
+        "5": 171
+      },
+      "n_rows": 373
+    },
+    "S2014_T1_SINV-A": {
+      "table": 1,
+      "virus": "SINV-A",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "records_per_page": {
+        "1": 567,
+        "2": 581,
+        "3": 581,
+        "4": 581,
+        "5": 171
+      },
+      "n_rows": 372
+    },
+    "S2014_T1_ONNV": {
+      "table": 1,
+      "virus": "ONNV",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "records_per_page": {
+        "1": 567,
+        "2": 581,
+        "3": 581,
+        "4": 581,
+        "5": 171
+      },
+      "n_rows": 351
+    },
+    "S2014_T2_FLUAV": {
+      "table": 2,
+      "virus": "FLUAV",
+      "pages": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "records_per_page": {
+        "6": 567,
+        "7": 581,
+        "8": 581,
+        "9": 581,
+        "10": 192
+      },
+      "n_rows": 360
+    },
+    "S2014_T2_PIV3": {
+      "table": 2,
+      "virus": "PIV3",
+      "pages": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "records_per_page": {
+        "6": 567,
+        "7": 581,
+        "8": 581,
+        "9": 581,
+        "10": 192
+      },
+      "n_rows": 358
+    },
+    "S2014_T2_NDV": {
+      "table": 2,
+      "virus": "NDV",
+      "pages": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "records_per_page": {
+        "6": 567,
+        "7": 581,
+        "8": 581,
+        "9": 581,
+        "10": 192
+      },
+      "n_rows": 357
+    },
+    "S2014_T2_HMPV": {
+      "table": 2,
+      "virus": "HMPV",
+      "pages": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "records_per_page": {
+        "6": 567,
+        "7": 581,
+        "8": 581,
+        "9": 581,
+        "10": 192
+      },
+      "n_rows": 370
+    },
+    "S2014_T2_RSV": {
+      "table": 2,
+      "virus": "RSV",
+      "pages": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "records_per_page": {
+        "6": 567,
+        "7": 581,
+        "8": 581,
+        "9": 581,
+        "10": 192
+      },
+      "n_rows": 363
+    },
+    "S2014_T2_MV": {
+      "table": 2,
+      "virus": "MV",
+      "pages": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "records_per_page": {
+        "6": 567,
+        "7": 581,
+        "8": 581,
+        "9": 581,
+        "10": 192
+      },
+      "n_rows": 363
+    },
+    "S2014_T2_BUNV": {
+      "table": 2,
+      "virus": "BUNV",
+      "pages": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "records_per_page": {
+        "6": 567,
+        "7": 581,
+        "8": 581,
+        "9": 581,
+        "10": 192
+      },
+      "n_rows": 331
+    }
+  },
+  "go_tables": {
+    "schoggins2011_Table11": {
+      "status": "extracted_programmatic",
+      "layout": "TRANSPOSED table: one column per gene (x pitch ~7 pt), one attribute band per row, rotated text read bottom-up",
+      "bands_y0": {
+        "chromosome": "<110",
+        "panther_biological_process": "110-440",
+        "panther_molecular_function": "440-505",
+        "gene_name": "505-650",
+        "gene_symbol": "650-685",
+        "gene_id": ">=685"
+      },
+      "n_genes": 28,
+      "gene_symbols_alphabetical_in_x_order": true,
+      "all_gene_ids_numeric": true,
+      "output": "s5_go_2011_table11.tsv",
+      "note": "annotation table (PANTHER MF/BP + chromosome) of the validated antiviral ISGs; not a screening data set"
+    },
+    "schoggins2014_Table3": {
+      "status": "extracted_programmatic",
+      "layout": "GO id + Term at x<170, then 11 virus blocks of ('# genes','p value') at 32 pt pitch",
+      "viruses": [
+        "EAV",
+        "YFV",
+        "WNV",
+        "CHIKV",
+        "SINV-A",
+        "SINV-G",
+        "PIV3",
+        "NDV",
+        "MVvac",
+        "HMPV",
+        "FLUAV"
+      ],
+      "n_go_terms": 90,
+      "n_long_cells": 313,
+      "output": "s5_go_2014_table3.tsv",
+      "cell_assignment": "nearest of the two column centres inside each virus block; empty cells left empty (no imputation)",
+      "note": "caption says 'top 30 inhibitory genes from 12 screens' while the table prints 11 virus columns; reported as printed"
+    }
+  }
+}

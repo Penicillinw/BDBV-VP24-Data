@@ -1,0 +1,516 @@
+{
+  "n_folds": 26,
+  "all_converged": true,
+  "n_pairs_total": 213,
+  "all_folds": {
+    "label": "All expanded LOAO folds",
+    "n_pairs": 213,
+    "n_atlases": 26,
+    "n_unique_pools": 188,
+    "selection_shift": {
+      "s_obs_mean": 0.01550468261652175,
+      "theta_pred_mean": 0.16780614914090783,
+      "delta_pred_mean": 0.44359258326258916
+    },
+    "theta": {
+      "coverage_count": 187,
+      "coverage_fraction": 0.8779342723004695,
+      "spearman_rho": 0.5782522322496673,
+      "spearman_p": 2.108040940401644e-20,
+      "pearson_r": 0.6339223984417938,
+      "pearson_p": 2.438639702743332e-25,
+      "raw_rmse": 0.9988971062956159,
+      "raw_mae": 0.7580026360092806,
+      "raw_mean_resid": -0.1523014665243861,
+      "ols": {
+        "n": 213,
+        "slope": 0.8319659078118656,
+        "intercept": -0.12410431258990685,
+        "r2": 0.40185760724619635,
+        "rmse_ols": 0.9739619937718401
+      },
+      "dedup_coverage_count": 162,
+      "dedup_coverage_fraction": 0.8617021276595744,
+      "dedup_spearman_rho": 0.5831730500065919
+    },
+    "delta": {
+      "cov_fixed_count": 170,
+      "cov_fixed_fraction": 0.7981220657276995,
+      "cov_same_width_count": 176,
+      "cov_same_width_fraction": 0.8262910798122066,
+      "spearman_rho": 0.5192122683874957,
+      "spearman_p": 4.2209236277334937e-16,
+      "pearson_r": 0.5616267017324019,
+      "pearson_p": 4.1924400230726975e-19,
+      "raw_rmse": 1.179933084783612,
+      "raw_mae": 0.8882976066871361,
+      "raw_mean_resid": -0.4280879006460675,
+      "ols": {
+        "n": 213,
+        "slope": 0.6682337353317848,
+        "intercept": -0.28091884626251407,
+        "r2": 0.31542455209881615,
+        "rmse_ols": 1.0419583943185644
+      },
+      "dedup_cov_fixed_count": 152,
+      "dedup_cov_fixed_fraction": 0.8085106382978723,
+      "dedup_spearman_rho": 0.5522237519383452
+    }
+  },
+  "b5_18_folds": {
+    "label": "B5 18 atlas folds",
+    "n_pairs": 140,
+    "n_atlases": 18,
+    "n_unique_pools": 122,
+    "selection_shift": {
+      "s_obs_mean": -0.08968096875249858,
+      "theta_pred_mean": 0.2850289309645237,
+      "delta_pred_mean": 0.5852210600130532
+    },
+    "theta": {
+      "coverage_count": 126,
+      "coverage_fraction": 0.9,
+      "spearman_rho": 0.5322380664969827,
+      "spearman_p": 1.308604508500074e-11,
+      "pearson_r": 0.6433647799609856,
+      "pearson_p": 1.017617367453642e-17,
+      "raw_rmse": 1.0158191444667612,
+      "raw_mae": 0.7480956285416887,
+      "raw_mean_resid": -0.37470989971702223,
+      "ols": {
+        "n": 140,
+        "slope": 0.8458764330269144,
+        "intercept": -0.3307802241862446,
+        "r2": 0.4139182400942475,
+        "rmse_ols": 0.933304693186935
+      },
+      "dedup_coverage_count": 108,
+      "dedup_coverage_fraction": 0.8852459016393442,
+      "dedup_spearman_rho": 0.565258194242964
+    },
+    "delta": {
+      "cov_fixed_count": 111,
+      "cov_fixed_fraction": 0.7928571428571428,
+      "cov_same_width_count": 112,
+      "cov_same_width_fraction": 0.8,
+      "spearman_rho": 0.4540746740768679,
+      "spearman_p": 1.752012764446975e-08,
+      "pearson_r": 0.5697479506850892,
+      "pearson_p": 2.0344427029346152e-13,
+      "raw_rmse": 1.2577737985774318,
+      "raw_mae": 0.9311277893892004,
+      "raw_mean_resid": -0.6749020287655517,
+      "ols": {
+        "n": 140,
+        "slope": 0.6647440540184718,
+        "intercept": -0.47870318868256273,
+        "r2": 0.3246127273098589,
+        "rmse_ols": 1.0018917101006681
+      },
+      "dedup_cov_fixed_count": 99,
+      "dedup_cov_fixed_fraction": 0.8114754098360656,
+      "dedup_spearman_rho": 0.50327627763314
+    }
+  },
+  "new_atlas_folds": {
+    "label": "New WP2.2 atlas folds (H2 + HBCA choroid)",
+    "n_pairs": 73,
+    "n_atlases": 8,
+    "n_unique_pools": 66,
+    "selection_shift": {
+      "s_obs_mean": 0.2172305893516292,
+      "theta_pred_mean": -0.057004665315341686,
+      "delta_pred_mean": 0.1719763264808774
+    },
+    "theta": {
+      "coverage_count": 61,
+      "coverage_fraction": 0.8356164383561644,
+      "spearman_rho": 0.6920804385247857,
+      "spearman_p": 1.1935519865798986e-11,
+      "pearson_r": 0.7083931595045345,
+      "pearson_p": 2.3766801177608424e-12,
+      "raw_rmse": 0.9656145149101731,
+      "raw_mae": 0.7770023763580873,
+      "raw_mean_resid": 0.2742352546669709,
+      "ols": {
+        "n": 73,
+        "slope": 0.9464908060386884,
+        "intercept": 0.27118498097391275,
+        "r2": 0.5018208684328171,
+        "rmse_ols": 0.9243676242496125
+      },
+      "dedup_coverage_count": 54,
+      "dedup_coverage_fraction": 0.8181818181818182,
+      "dedup_spearman_rho": 0.6596179939463522
+    },
+    "delta": {
+      "cov_fixed_count": 59,
+      "cov_fixed_fraction": 0.8082191780821918,
+      "cov_same_width_count": 64,
+      "cov_same_width_fraction": 0.8767123287671232,
+      "spearman_rho": 0.6663993844723007,
+      "spearman_p": 1.234802678400668e-10,
+      "pearson_r": 0.6486876802310044,
+      "pearson_p": 5.437879694724532e-10,
+      "raw_rmse": 1.0140673158497777,
+      "raw_mae": 0.806157530272218,
+      "raw_mean_resid": 0.04525426287075182,
+      "ols": {
+        "n": 73,
+        "slope": 0.8241506538139819,
+        "intercept": 0.07549618744188719,
+        "r2": 0.42079570648348197,
+        "rmse_ols": 0.9967077763646359
+      },
+      "dedup_cov_fixed_count": 53,
+      "dedup_cov_fixed_fraction": 0.803030303030303,
+      "dedup_spearman_rho": 0.6646395096174459
+    }
+  },
+  "new_no_hcl": {
+    "label": "New folds excl. 2adb1f8a",
+    "n_pairs": 49,
+    "n_atlases": 7,
+    "n_unique_pools": 44,
+    "selection_shift": {
+      "s_obs_mean": 0.1610300132210848,
+      "theta_pred_mean": 0.008757704847715172,
+      "delta_pred_mean": 0.16395926794327684
+    },
+    "theta": {
+      "coverage_count": 41,
+      "coverage_fraction": 0.8367346938775511,
+      "spearman_rho": 0.6978441184476389,
+      "spearman_p": 2.505829261088915e-08,
+      "pearson_r": 0.7013229677190945,
+      "pearson_p": 1.9936984562194385e-08,
+      "raw_rmse": 0.9811457516970399,
+      "raw_mae": 0.7841423563707555,
+      "raw_mean_resid": 0.1522723083733696,
+      "ols": {
+        "n": 49,
+        "slope": 0.9485035442172782,
+        "intercept": 0.15272329913381794,
+        "r2": 0.4918539050503181,
+        "rmse_ols": 0.9678777491441324
+      },
+      "dedup_coverage_count": 36,
+      "dedup_coverage_fraction": 0.8181818181818182,
+      "dedup_spearman_rho": 0.6639887244538407
+    },
+    "delta": {
+      "cov_fixed_count": 39,
+      "cov_fixed_fraction": 0.7959183673469388,
+      "cov_same_width_count": 42,
+      "cov_same_width_fraction": 0.8571428571428571,
+      "spearman_rho": 0.6530136068764769,
+      "spearman_p": 3.666677401848074e-07,
+      "pearson_r": 0.618577662751869,
+      "pearson_p": 2.1704589331025484e-06,
+      "raw_rmse": 1.0744782494487544,
+      "raw_mae": 0.8448029987722664,
+      "raw_mean_resid": -0.002929254722192072,
+      "ols": {
+        "n": 49,
+        "slope": 0.8678218282870107,
+        "intercept": 0.01874258154995036,
+        "r2": 0.38263832485556515,
+        "rmse_ols": 1.0668320206971464
+      },
+      "dedup_cov_fixed_count": 34,
+      "dedup_cov_fixed_fraction": 0.7727272727272727,
+      "dedup_spearman_rho": 0.6399345308927203
+    }
+  },
+  "new_hbca_choroid_folds": {
+    "label": "New HBCA choroid folds only",
+    "n_pairs": 29,
+    "n_atlases": 4,
+    "n_unique_pools": 25,
+    "selection_shift": {
+      "s_obs_mean": 0.4915687385031509,
+      "theta_pred_mean": 0.25175667043987837,
+      "delta_pred_mean": 0.5291218174500427
+    },
+    "theta": {
+      "coverage_count": 27,
+      "coverage_fraction": 0.9310344827586207,
+      "spearman_rho": 0.8787581155986067,
+      "spearman_p": 3.6359535521970393e-10,
+      "pearson_r": 0.8836321797898693,
+      "pearson_p": 2.152999508695269e-10,
+      "raw_rmse": 0.8942601998586971,
+      "raw_mae": 0.718520995670425,
+      "raw_mean_resid": 0.23981206806327246,
+      "ols": {
+        "n": 29,
+        "slope": 1.5954931965914991,
+        "intercept": 0.08989268361979712,
+        "r2": 0.780805829160196,
+        "rmse_ols": 0.7043032249819671
+      },
+      "dedup_coverage_count": 23,
+      "dedup_coverage_fraction": 0.92,
+      "dedup_spearman_rho": 0.8730769230769231
+    },
+    "delta": {
+      "cov_fixed_count": 25,
+      "cov_fixed_fraction": 0.8620689655172413,
+      "cov_same_width_count": 26,
+      "cov_same_width_fraction": 0.896551724137931,
+      "spearman_rho": 0.8324598717707397,
+      "spearman_p": 2.1479762826816016e-08,
+      "pearson_r": 0.8313660928449017,
+      "pearson_p": 2.329155307128485e-08,
+      "raw_rmse": 1.0335825964591034,
+      "raw_mae": 0.8021450032426194,
+      "raw_mean_resid": -0.037553078946891735,
+      "ols": {
+        "n": 29,
+        "slope": 1.941911343376151,
+        "intercept": -0.5359389208308923,
+        "r2": 0.6911695803321979,
+        "rmse_ols": 0.8359979501472606
+      },
+      "dedup_cov_fixed_count": 21,
+      "dedup_cov_fixed_fraction": 0.84,
+      "dedup_spearman_rho": 0.8796117299829515
+    }
+  },
+  "folds": [
+    {
+      "fold_id": 1,
+      "atlas": "090da8ea_HBCA_choroid.h5ad",
+      "source_tag": "WP2_2_HBCA_choroid",
+      "n_pairs": 9,
+      "n_iter": 4203,
+      "converged": true,
+      "dtheta_last": 9.999378480785026e-08
+    },
+    {
+      "fold_id": 2,
+      "atlas": "0ee5ae70_HBCA_choroid.h5ad",
+      "source_tag": "WP2_2_HBCA_choroid",
+      "n_pairs": 8,
+      "n_iter": 3952,
+      "converged": true,
+      "dtheta_last": 9.998948735656654e-08
+    },
+    {
+      "fold_id": 3,
+      "atlas": "2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad",
+      "source_tag": "H2_local",
+      "n_pairs": 24,
+      "n_iter": 8133,
+      "converged": true,
+      "dtheta_last": 9.998697725333017e-08
+    },
+    {
+      "fold_id": 4,
+      "atlas": "3e524d45_Human_adult_ureter.h5ad",
+      "source_tag": "H2_local",
+      "n_pairs": 7,
+      "n_iter": 3463,
+      "converged": true,
+      "dtheta_last": 9.99997938344599e-08
+    },
+    {
+      "fold_id": 5,
+      "atlas": "43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad",
+      "source_tag": "H2_local",
+      "n_pairs": 4,
+      "n_iter": 3699,
+      "converged": true,
+      "dtheta_last": 9.995813232688278e-08
+    },
+    {
+      "fold_id": 6,
+      "atlas": "77044335_HBCA_choroid.h5ad",
+      "source_tag": "WP2_2_HBCA_choroid",
+      "n_pairs": 6,
+      "n_iter": 3906,
+      "converged": true,
+      "dtheta_last": 9.996120403643616e-08
+    },
+    {
+      "fold_id": 7,
+      "atlas": "HBCA_microglia.h5ad",
+      "source_tag": "B5_18",
+      "n_pairs": 1,
+      "n_iter": 3637,
+      "converged": true,
+      "dtheta_last": 9.996467648099028e-08
+    },
+    {
+      "fold_id": 8,
+      "atlas": "HBCA_vascular.h5ad",
+      "source_tag": "B5_18",
+      "n_pairs": 3,
+      "n_iter": 3713,
+      "converged": true,
+      "dtheta_last": 9.996239119791639e-08
+    },
+    {
+      "fold_id": 9,
+      "atlas": "HLiCA_cholangiocyte.h5ad",
+      "source_tag": "B5_18",
+      "n_pairs": 1,
+      "n_iter": 3720,
+      "converged": true,
+      "dtheta_last": 9.998048133841309e-08
+    },
+    {
+      "fold_id": 10,
+      "atlas": "HLiCA_endothelial.h5ad",
+      "source_tag": "B5_18",
+      "n_pairs": 2,
+      "n_iter": 3524,
+      "converged": true,
+      "dtheta_last": 9.996302774428756e-08
+    },
+    {
+      "fold_id": 11,
+      "atlas": "HLiCA_hepatocyte.h5ad",
+      "source_tag": "B5_18",
+      "n_pairs": 1,
+      "n_iter": 3767,
+      "converged": true,
+      "dtheta_last": 9.995839950205365e-08
+    },
+    {
+      "fold_id": 12,
+      "atlas": "HLiCA_myeloid.h5ad",
+      "source_tag": "B5_18",
+      "n_pairs": 4,
+      "n_iter": 4002,
+      "converged": true,
+      "dtheta_last": 9.999579458908059e-08
+    },
+    {
+      "fold_id": 13,
+      "atlas": "Krasnow_lung_10X.h5ad",
+      "source_tag": "B5_18",
+      "n_pairs": 18,
+      "n_iter": 2960,
+      "converged": true,
+      "dtheta_last": 9.99516515387544e-08
+    },
+    {
+      "fold_id": 14,
+      "atlas": "TS_Vasculature_cellxgene_source.h5ad",
+      "source_tag": "B5_18",
+      "n_pairs": 15,
+      "n_iter": 4110,
+      "converged": true,
+      "dtheta_last": 9.996274474843858e-08
+    },
+    {
+      "fold_id": 15,
+      "atlas": "TS_bone_marrow.h5ad",
+      "source_tag": "B5_18",
+      "n_pairs": 13,
+      "n_iter": 3643,
+      "converged": true,
+      "dtheta_last": 9.995634919768293e-08
+    },
+    {
+      "fold_id": 16,
+      "atlas": "TS_kidney.h5ad",
+      "source_tag": "B5_18",
+      "n_pairs": 6,
+      "n_iter": 3591,
+      "converged": true,
+      "dtheta_last": 9.99601758033819e-08
+    },
+    {
+      "fold_id": 17,
+      "atlas": "TS_large_intestine.h5ad",
+      "source_tag": "B5_18",
+      "n_pairs": 11,
+      "n_iter": 4541,
+      "converged": true,
+      "dtheta_last": 9.999381000991292e-08
+    },
+    {
+      "fold_id": 18,
+      "atlas": "TS_muscle.h5ad",
+      "source_tag": "B5_18",
+      "n_pairs": 13,
+      "n_iter": 4241,
+      "converged": true,
+      "dtheta_last": 9.999736244603596e-08
+    },
+    {
+      "fold_id": 19,
+      "atlas": "TS_prostate.h5ad",
+      "source_tag": "B5_18",
+      "n_pairs": 8,
+      "n_iter": 3793,
+      "converged": true,
+      "dtheta_last": 9.99934529621882e-08
+    },
+    {
+      "fold_id": 20,
+      "atlas": "TS_skin.h5ad",
+      "source_tag": "B5_18",
+      "n_pairs": 12,
+      "n_iter": 4248,
+      "converged": true,
+      "dtheta_last": 9.999977979013863e-08
+    },
+    {
+      "fold_id": 21,
+      "atlas": "TS_small_intestine.h5ad",
+      "source_tag": "B5_18",
+      "n_pairs": 15,
+      "n_iter": 3283,
+      "converged": true,
+      "dtheta_last": 9.997790123561501e-08
+    },
+    {
+      "fold_id": 22,
+      "atlas": "TS_testis.h5ad",
+      "source_tag": "B5_18",
+      "n_pairs": 4,
+      "n_iter": 3620,
+      "converged": true,
+      "dtheta_last": 9.997131472649912e-08
+    },
+    {
+      "fold_id": 23,
+      "atlas": "TS_uterus.h5ad",
+      "source_tag": "B5_18",
+      "n_pairs": 11,
+      "n_iter": 4292,
+      "converged": true,
+      "dtheta_last": 9.997665045835546e-08
+    },
+    {
+      "fold_id": 24,
+      "atlas": "b8681124_HBCA_choroid.h5ad",
+      "source_tag": "WP2_2_HBCA_choroid",
+      "n_pairs": 6,
+      "n_iter": 3806,
+      "converged": true,
+      "dtheta_last": 9.997422339980133e-08
+    },
+    {
+      "fold_id": 25,
+      "atlas": "e6dad530_All_cell_types_of_human_eye.h5ad",
+      "source_tag": "H2_local",
+      "n_pairs": 9,
+      "n_iter": 4396,
+      "converged": true,
+      "dtheta_last": 9.999298383744915e-08
+    },
+    {
+      "fold_id": 26,
+      "atlas": "synovium_RA.h5ad",
+      "source_tag": "B5_18",
+      "n_pairs": 2,
+      "n_iter": 3958,
+      "converged": true,
+      "dtheta_last": 9.996087740882231e-08
+    }
+  ]
+}

@@ -1,0 +1,577 @@
+{
+  "wp": "WP4.1b_LAPIS_LIVE_REFRESH_20261227",
+  "queried_utc": "2026-12-27T00:47:52.249348+00:00",
+  "lapis_info": {
+    "dataVersion": "1798103657",
+    "requestId": "142a220f-c0c4-4967-a07e-c42fe209a417",
+    "requestInfo": "Ebola Bundibugyo on lapis.pathoplexus.org at 2026-12-27T00:47:52.345200553",
+    "reportTo": "Please report to https://github.com/GenSpectrum/LAPIS/issues in case you encounter any unexpected issues. Please include the request ID and the requestInfo in your report.",
+    "lapisVersion": "0.9.3",
+    "rhydbVersion": "0.17.6"
+  },
+  "data_use_compliance": {
+    "restricted_terms_url": "https://pathoplexus.org/about/terms-of-use/restricted-data",
+    "restricted_sequences_downloaded": false,
+    "restricted_accessions_exported": false,
+    "open_sequences_aligned_downloaded": 112
+  },
+  "counts_by_terms_and_revocation": [
+    {
+      "count": 121,
+      "dataUseTerms": "OPEN",
+      "isRevocation": false
+    },
+    {
+      "count": 2105,
+      "dataUseTerms": "RESTRICTED",
+      "isRevocation": false
+    },
+    {
+      "count": 54,
+      "dataUseTerms": "RESTRICTED",
+      "isRevocation": true
+    }
+  ],
+  "counts_by_outbreak": [
+    {
+      "count": 27,
+      "outbreak": "Bdbv-2007",
+      "dataUseTerms": "OPEN",
+      "isRevocation": false
+    },
+    {
+      "count": 27,
+      "outbreak": "Bdbv-2012",
+      "dataUseTerms": "OPEN",
+      "isRevocation": false
+    },
+    {
+      "count": 66,
+      "outbreak": "Bdbv-2026",
+      "dataUseTerms": "OPEN",
+      "isRevocation": false
+    },
+    {
+      "count": 2105,
+      "outbreak": "Bdbv-2026",
+      "dataUseTerms": "RESTRICTED",
+      "isRevocation": false
+    },
+    {
+      "count": 1,
+      "outbreak": "unassigned",
+      "dataUseTerms": "OPEN",
+      "isRevocation": false
+    },
+    {
+      "count": 54,
+      "outbreak": null,
+      "dataUseTerms": "RESTRICTED",
+      "isRevocation": true
+    }
+  ],
+  "counts_by_country": [
+    {
+      "count": 68,
+      "geoLocCountry": "Democratic Republic of the Congo",
+      "dataUseTerms": "OPEN",
+      "isRevocation": false
+    },
+    {
+      "count": 2093,
+      "geoLocCountry": "Democratic Republic of the Congo",
+      "dataUseTerms": "RESTRICTED",
+      "isRevocation": false
+    },
+    {
+      "count": 1,
+      "geoLocCountry": "France",
+      "dataUseTerms": "RESTRICTED",
+      "isRevocation": false
+    },
+    {
+      "count": 3,
+      "geoLocCountry": "Germany",
+      "dataUseTerms": "OPEN",
+      "isRevocation": false
+    },
+    {
+      "count": 11,
+      "geoLocCountry": "Kenya",
+      "dataUseTerms": "RESTRICTED",
+      "isRevocation": false
+    },
+    {
+      "count": 2,
+      "geoLocCountry": "Nigeria",
+      "dataUseTerms": "OPEN",
+      "isRevocation": false
+    },
+    {
+      "count": 36,
+      "geoLocCountry": "Uganda",
+      "dataUseTerms": "OPEN",
+      "isRevocation": false
+    },
+    {
+      "count": 1,
+      "geoLocCountry": "missing",
+      "dataUseTerms": "OPEN",
+      "isRevocation": false
+    },
+    {
+      "count": 11,
+      "geoLocCountry": null,
+      "dataUseTerms": "OPEN",
+      "isRevocation": false
+    },
+    {
+      "count": 54,
+      "geoLocCountry": null,
+      "dataUseTerms": "RESTRICTED",
+      "isRevocation": true
+    }
+  ],
+  "counts_by_collection_year_nonrev": {
+    "2007": 16,
+    "2012": 27,
+    "2025": 1,
+    "2026": 2170,
+    "missing": 12
+  },
+  "all_nonrev_vp24_coverage_summary": {
+    "min_coverage_at_mut_sites": 2157,
+    "median_coverage_at_mut_sites": 2167,
+    "max_coverage_at_mut_sites": 2212
+  },
+  "all_nonrev_focal_sites": {
+    "83": {
+      "ref_aa": "S",
+      "n_variant_alleles": 1,
+      "variants": [
+        {
+          "mutation": "VP24:S83L",
+          "count": 1,
+          "coverage": 2167,
+          "proportion": 0.00046146746654360867,
+          "sequenceName": "VP24",
+          "mutationFrom": "S",
+          "mutationTo": "L",
+          "position": 83
+        }
+      ]
+    },
+    "135": {
+      "ref_aa": "Q",
+      "n_variant_alleles": 0,
+      "variants": []
+    },
+    "140": {
+      "ref_aa": "H",
+      "n_variant_alleles": 0,
+      "variants": []
+    },
+    "141": {
+      "ref_aa": "A",
+      "n_variant_alleles": 1,
+      "variants": [
+        {
+          "mutation": "VP24:A141V",
+          "count": 1,
+          "coverage": 2186,
+          "proportion": 0.0004574565416285453,
+          "sequenceName": "VP24",
+          "mutationFrom": "A",
+          "mutationTo": "V",
+          "position": 141
+        }
+      ]
+    },
+    "184": {
+      "ref_aa": "R",
+      "n_variant_alleles": 0,
+      "variants": []
+    },
+    "217": {
+      "ref_aa": "V",
+      "n_variant_alleles": 0,
+      "variants": []
+    }
+  },
+  "all_nonrev_vp24_mutations": [
+    {
+      "mutation": "VP24:V11A",
+      "count": 3,
+      "coverage": 2160,
+      "proportion": 0.001388888888888889,
+      "sequenceName": "VP24",
+      "mutationFrom": "V",
+      "mutationTo": "A",
+      "position": 11
+    },
+    {
+      "mutation": "VP24:L17F",
+      "count": 2,
+      "coverage": 2160,
+      "proportion": 0.000925925925925926,
+      "sequenceName": "VP24",
+      "mutationFrom": "L",
+      "mutationTo": "F",
+      "position": 17
+    },
+    {
+      "mutation": "VP24:R19K",
+      "count": 3,
+      "coverage": 2158,
+      "proportion": 0.0013901760889712697,
+      "sequenceName": "VP24",
+      "mutationFrom": "R",
+      "mutationTo": "K",
+      "position": 19
+    },
+    {
+      "mutation": "VP24:L23W",
+      "count": 1,
+      "coverage": 2160,
+      "proportion": 0.000462962962962963,
+      "sequenceName": "VP24",
+      "mutationFrom": "L",
+      "mutationTo": "W",
+      "position": 23
+    },
+    {
+      "mutation": "VP24:S24N",
+      "count": 2139,
+      "coverage": 2159,
+      "proportion": 0.9907364520611394,
+      "sequenceName": "VP24",
+      "mutationFrom": "S",
+      "mutationTo": "N",
+      "position": 24
+    },
+    {
+      "mutation": "VP24:T28M",
+      "count": 1,
+      "coverage": 2164,
+      "proportion": 0.0004621072088724584,
+      "sequenceName": "VP24",
+      "mutationFrom": "T",
+      "mutationTo": "M",
+      "position": 28
+    },
+    {
+      "mutation": "VP24:L30S",
+      "count": 1,
+      "coverage": 2163,
+      "proportion": 0.0004623208506703652,
+      "sequenceName": "VP24",
+      "mutationFrom": "L",
+      "mutationTo": "S",
+      "position": 30
+    },
+    {
+      "mutation": "VP24:D32A",
+      "count": 11,
+      "coverage": 2162,
+      "proportion": 0.005087881591119334,
+      "sequenceName": "VP24",
+      "mutationFrom": "D",
+      "mutationTo": "A",
+      "position": 32
+    },
+    {
+      "mutation": "VP24:V43I",
+      "count": 5,
+      "coverage": 2157,
+      "proportion": 0.0023180343069077423,
+      "sequenceName": "VP24",
+      "mutationFrom": "V",
+      "mutationTo": "I",
+      "position": 43
+    },
+    {
+      "mutation": "VP24:V43A",
+      "count": 2,
+      "coverage": 2157,
+      "proportion": 0.0009272137227630969,
+      "sequenceName": "VP24",
+      "mutationFrom": "V",
+      "mutationTo": "A",
+      "position": 43
+    },
+    {
+      "mutation": "VP24:F65S",
+      "count": 3,
+      "coverage": 2163,
+      "proportion": 0.0013869625520110957,
+      "sequenceName": "VP24",
+      "mutationFrom": "F",
+      "mutationTo": "S",
+      "position": 65
+    },
+    {
+      "mutation": "VP24:S83L",
+      "count": 1,
+      "coverage": 2167,
+      "proportion": 0.00046146746654360867,
+      "sequenceName": "VP24",
+      "mutationFrom": "S",
+      "mutationTo": "L",
+      "position": 83
+    },
+    {
+      "mutation": "VP24:T138A",
+      "count": 1,
+      "coverage": 2185,
+      "proportion": 0.0004576659038901602,
+      "sequenceName": "VP24",
+      "mutationFrom": "T",
+      "mutationTo": "A",
+      "position": 138
+    },
+    {
+      "mutation": "VP24:A141V",
+      "count": 1,
+      "coverage": 2186,
+      "proportion": 0.0004574565416285453,
+      "sequenceName": "VP24",
+      "mutationFrom": "A",
+      "mutationTo": "V",
+      "position": 141
+    },
+    {
+      "mutation": "VP24:I157V",
+      "count": 1,
+      "coverage": 2189,
+      "proportion": 0.00045682960255824577,
+      "sequenceName": "VP24",
+      "mutationFrom": "I",
+      "mutationTo": "V",
+      "position": 157
+    },
+    {
+      "mutation": "VP24:H186R",
+      "count": 2,
+      "coverage": 2212,
+      "proportion": 0.0009041591320072332,
+      "sequenceName": "VP24",
+      "mutationFrom": "H",
+      "mutationTo": "R",
+      "position": 186
+    },
+    {
+      "mutation": "VP24:N210S",
+      "count": 4,
+      "coverage": 2210,
+      "proportion": 0.0018099547511312218,
+      "sequenceName": "VP24",
+      "mutationFrom": "N",
+      "mutationTo": "S",
+      "position": 210
+    },
+    {
+      "mutation": "VP24:K218R",
+      "count": 2,
+      "coverage": 2206,
+      "proportion": 0.0009066183136899365,
+      "sequenceName": "VP24",
+      "mutationFrom": "K",
+      "mutationTo": "R",
+      "position": 218
+    },
+    {
+      "mutation": "VP24:H223Q",
+      "count": 5,
+      "coverage": 2191,
+      "proportion": 0.0022820629849383844,
+      "sequenceName": "VP24",
+      "mutationFrom": "H",
+      "mutationTo": "Q",
+      "position": 223
+    },
+    {
+      "mutation": "VP24:K233R",
+      "count": 1,
+      "coverage": 2206,
+      "proportion": 0.00045330915684496827,
+      "sequenceName": "VP24",
+      "mutationFrom": "K",
+      "mutationTo": "R",
+      "position": 233
+    },
+    {
+      "mutation": "VP24:A235T",
+      "count": 1,
+      "coverage": 2209,
+      "proportion": 0.0004526935264825713,
+      "sequenceName": "VP24",
+      "mutationFrom": "A",
+      "mutationTo": "T",
+      "position": 235
+    },
+    {
+      "mutation": "VP24:I242V",
+      "count": 1,
+      "coverage": 2207,
+      "proportion": 0.00045310376076121433,
+      "sequenceName": "VP24",
+      "mutationFrom": "I",
+      "mutationTo": "V",
+      "position": 242
+    }
+  ],
+  "all_nonrev_genome_total_muts": 738,
+  "open_nonrev_vp24_total_seqs": 112,
+  "open_nonrev_vp24_focal_site_stats": {
+    "83": {
+      "ref_aa": "S",
+      "callable_n": 111,
+      "ref_n": 111,
+      "counts": {
+        "S": 111,
+        "X": 1
+      }
+    },
+    "135": {
+      "ref_aa": "Q",
+      "callable_n": 111,
+      "ref_n": 111,
+      "counts": {
+        "Q": 111,
+        "X": 1
+      }
+    },
+    "140": {
+      "ref_aa": "H",
+      "callable_n": 111,
+      "ref_n": 111,
+      "counts": {
+        "H": 111,
+        "X": 1
+      }
+    },
+    "141": {
+      "ref_aa": "A",
+      "callable_n": 111,
+      "ref_n": 111,
+      "counts": {
+        "A": 111,
+        "X": 1
+      }
+    },
+    "184": {
+      "ref_aa": "R",
+      "callable_n": 110,
+      "ref_n": 110,
+      "counts": {
+        "R": 110,
+        "X": 2
+      }
+    },
+    "217": {
+      "ref_aa": "V",
+      "callable_n": 107,
+      "ref_n": 107,
+      "counts": {
+        "V": 107,
+        "X": 5
+      }
+    }
+  },
+  "open_nonrev_vp24_extended_site_stats": {
+    "24": {
+      "ref_aa": "S",
+      "callable_n": 111,
+      "ref_n": 18,
+      "counts": {
+        "S": 18,
+        "N": 93,
+        "X": 1
+      }
+    },
+    "83": {
+      "ref_aa": "S",
+      "callable_n": 111,
+      "ref_n": 111,
+      "counts": {
+        "S": 111,
+        "X": 1
+      }
+    },
+    "135": {
+      "ref_aa": "Q",
+      "callable_n": 111,
+      "ref_n": 111,
+      "counts": {
+        "Q": 111,
+        "X": 1
+      }
+    },
+    "140": {
+      "ref_aa": "H",
+      "callable_n": 111,
+      "ref_n": 111,
+      "counts": {
+        "H": 111,
+        "X": 1
+      }
+    },
+    "141": {
+      "ref_aa": "A",
+      "callable_n": 111,
+      "ref_n": 111,
+      "counts": {
+        "A": 111,
+        "X": 1
+      }
+    },
+    "184": {
+      "ref_aa": "R",
+      "callable_n": 110,
+      "ref_n": 110,
+      "counts": {
+        "R": 110,
+        "X": 2
+      }
+    },
+    "186": {
+      "ref_aa": "H",
+      "callable_n": 110,
+      "ref_n": 109,
+      "counts": {
+        "H": 109,
+        "X": 2,
+        "R": 1
+      }
+    },
+    "217": {
+      "ref_aa": "V",
+      "callable_n": 107,
+      "ref_n": 107,
+      "counts": {
+        "V": 107,
+        "X": 5
+      }
+    }
+  },
+  "open_nonrev_vp24_focal_haplotypes_83_135_140_141_184_217": {
+    "SQHARV": 107,
+    "XQHAXX": 1,
+    "SXXXXX": 1,
+    "SQHARX": 3
+  },
+  "cohort_vp24_mut_counts": {
+    "all_nonrev": 22,
+    "open_nonrev": 2,
+    "bdbv_2007_open": 1,
+    "bdbv_2012_open": 1,
+    "bdbv_2026_all_nonrev": 22,
+    "bdbv_2026_open": 1
+  },
+  "comparison_vs_oct2026_baseline": {
+    "oct2026_denominator_note": "858/860 Pathoplexus BDBV (Oct 2026 frozen baseline)",
+    "dec2026_nonrevoked_total": 2226,
+    "dec2026_revoked_excluded": 54,
+    "dec2026_all_records_incl_revoked": 2280
+  }
+}

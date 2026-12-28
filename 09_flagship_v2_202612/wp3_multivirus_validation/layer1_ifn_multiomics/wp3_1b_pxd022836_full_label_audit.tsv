@@ -1,0 +1,9 @@
+line	n_runs_A	n_runs_B	n_runs_K	M_A_log2fc_A_vs_K	M_B_log2fc_B_vs_K	M_AB_log2fc_A_vs_B	ISG17_level_A	ISG17_level_B	ISG17_level_K	L_K_minus_L_B	lowest_ISG_condition	control_is_lowest_ISG	phenotype_verdict	flag_normal_IFN_response	flag_control_not_lowest_ISG	pride_metadata_n_files_mapped	pride_metadata_cond_agrees_n	pride_metadata_cond_disagrees_n	pride_metadata_line_disagrees_n	pride_sample_ids
+3821	4	4	4	2.1106	-6.0199	8.4782	9.031	5.2087	7.8313	2.6226	B	False	K_B_swap_metadata_supported	False	True	12	4	8	0	
+4114	7	7	7	6.6335	3.3352	2.9124	7.6436	6.7724	3.825	-2.9474	K	True	normal_IFN_response	True	False	21	21	0	0	
+4466	4	4	4	7.7148	6.8882	0.6355	8.0552	7.7362	1.1995	-6.5367	K	True	normal_IFN_response	True	False	12	12	0	12	
+5222	7	7	8	6.4107	3.1038	2.3951	6.9146	5.3553	4.1872	-1.1681	K	True	normal_IFN_response	True	False	22	22	0	0	
+5410	4	4	4	7.6641	5.1591	0.1498	8.2431	7.804	6.2018	-1.6022	K	True	normal_IFN_response	True	False	12	12	0	0	
+5522	5	5	7	-1.2287	-3.2685	2.2805	6.3159	3.7439	8.8837	5.1398	B	False	control_not_lowest_metadata_agrees_anomaly	False	True	17	17	0	0	
+6062	4	4	4	7.7864	6.8101	0.5082	8.4993	8.3253	4.7395	-3.5858	K	True	normal_IFN_response	True	False	12	12	0	12	
+6138	4	4	4	8.761	8.4287	-0.2061	9.2209	9.1008	7.8011	-1.2997	K	True	normal_IFN_response	True	False	12	12	0	0	

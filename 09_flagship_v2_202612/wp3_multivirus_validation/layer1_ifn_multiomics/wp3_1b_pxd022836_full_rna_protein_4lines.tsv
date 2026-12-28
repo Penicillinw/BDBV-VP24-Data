@@ -1,0 +1,5 @@
+protein_line	rna_line	n_genes_det_ge2	protein_arm_closest_to_rna_mock	rho_rna_mock_versus_prot_A	rho_rna_mock_versus_prot_B	rho_rna_mock_versus_prot_K	rho_rna_fc_versus_A_vs_K	rho_rna_fc_versus_B_vs_K	rho_rna_fc_versus_K_vs_B	rho_rna_fc_versus_A_vs_B	spearman_rna_gt1_A_vs_K	spearman_rna_gt1_B_vs_K	same_sign_pct_both_gt1_A_vs_K	same_sign_pct_both_gt1_B_vs_K	isg17_frozen_mean_prot_fc_A_vs_K	isg17_frozen_mean_prot_fc_B_vs_K	isg17_frozen_mean_prot_fc_K_vs_B	isg17_frozen_mean_rna_fc
+3821	3821	5103	K	0.4921	0.4216	0.5163	0.1269	-0.0716	0.0716	0.1393	0.3801	-0.2757	96.34	14.52	3.376	-4.442	4.442	2.47
+4114	4114	4463	A	0.4608	0.4487	0.4492	-0.0726	-0.0028	0.0028	-0.0612	0.6071	0.6307	100.0	100.0	6.393	2.883	-2.883	0.832
+4466	4446	4789	K	0.472	0.4794	0.4839	0.0449	0.0494	-0.0494	0.0179	0.554	0.5496	100.0	100.0	6.262	5.73	-5.73	3.221
+5522	5522	4391	B	0.4985	0.5195	0.3974	0.0376	-0.0154	0.0154	0.1247	0.0881	-0.0691	29.79	14.0	-0.801	-3.395	3.395	4.476

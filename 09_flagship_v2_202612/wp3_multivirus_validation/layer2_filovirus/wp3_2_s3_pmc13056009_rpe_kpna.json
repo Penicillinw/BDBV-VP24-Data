@@ -1,0 +1,134 @@
+{
+  "schema": "wp3_2_s3_pmc13056009_rpe_kpna@1",
+  "generated_utc": "2026-12-20T03:55:53.132432+00:00",
+  "role": "EXPLORATORY_S3_LOW_DELTA_RPE_REFERENCE_NOT_IN_M9",
+  "paper": {
+    "title": "Molecular responses of human retinal pigment epithelial cells to ebolavirus VP24",
+    "authors": "Ashander LM et al.",
+    "journal": "Molecular Vision 2026;32:34-48",
+    "pmcid": "PMC13056009",
+    "pmid": "41953650",
+    "vp24_construct": "pCAGGS-FLAG-VP24, EBOV Yambuku-Mayinga (GenBank MK114118.1), NOT BDBV VP24",
+    "reference_genes": [
+      "GAPDH",
+      "PPIA"
+    ],
+    "n_isolates": 4,
+    "n_replicates_per_isolate": 4,
+    "stats_reported": "Individual isolates: unpaired two-tailed Student t-test (Welch if unequal var); All isolates: paired two-tailed Student t-test; threshold p < 0.05 (no multiple-testing correction reported)."
+  },
+  "pdf_provenance": {
+    "local_path": "analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\PMC13056009\\PMC13056009_mv-v32-34-app-1.pdf",
+    "bytes": 354103,
+    "sha256": "aa0264a549c80b5cd6466955222141f744d87ae5e5f94bf83d86966146ebaa25",
+    "n_pages": 1,
+    "embedded_images_page1": 1,
+    "app1_equals_app2_byte_identical": true,
+    "note": "Molecular Vision linked both Appendix 1 and Appendix 2 to identical 1-page PDF files bundling Supplementary Table 1 and Supplementary Figure 1."
+  },
+  "supplementary_table_1_primers": [
+    {
+      "gene": "KPNA1",
+      "ref": "[1] Kim et al. PLoS One 2015;10:e0127707",
+      "forward_5_to_3": "GTGATCTCCTCACGGTCATG",
+      "reverse_5_to_3": "CATAGGAGCCTCACACTG",
+      "size_bp": 314,
+      "ncbi_accession": "NM_002264.4",
+      "designed_in_house": false
+    },
+    {
+      "gene": "KPNA5",
+      "ref": "in-house (amplicon confirmed by sequencing)",
+      "forward_5_to_3": "TGACTCACTGGGTGTGGTCT",
+      "reverse_5_to_3": "GTTTCGCAAGCAGCCAGTAG",
+      "size_bp": 352,
+      "ncbi_accession": "NM_001366306.2",
+      "designed_in_house": true
+    },
+    {
+      "gene": "KPNA6",
+      "ref": "[2] Yu et al. Microbiol Spectr 2022;10:e0207321",
+      "forward_5_to_3": "ACTGTTCAGCCCTACCTTGC",
+      "reverse_5_to_3": "CCTCCTGATGTGGCATTGGT",
+      "size_bp": 226,
+      "ncbi_accession": "NM_012316.5",
+      "designed_in_house": false
+    }
+  ],
+  "supplementary_figure_1_visual_audit": {
+    "KPNA1": {
+      "All_isolates_n4": {
+        "4h_polyIC": "ns",
+        "24h_polyIC": "ns"
+      },
+      "Isolate_1": {
+        "4h_polyIC": "ns",
+        "24h_polyIC": "ns"
+      },
+      "Isolate_2": {
+        "4h_polyIC": "ns",
+        "24h_polyIC": "ns"
+      },
+      "Isolate_3": {
+        "4h_polyIC": "ns",
+        "24h_polyIC": "* (p<0.05, VP24 > NI)"
+      },
+      "Isolate_4": {
+        "4h_polyIC": "ns",
+        "24h_polyIC": "ns"
+      }
+    },
+    "KPNA5": {
+      "All_isolates_n4": {
+        "4h_polyIC": "ns",
+        "24h_polyIC": "ns"
+      },
+      "Isolate_1": {
+        "4h_polyIC": "ns",
+        "24h_polyIC": "ns"
+      },
+      "Isolate_2": {
+        "4h_polyIC": "ns",
+        "24h_polyIC": "ns"
+      },
+      "Isolate_3": {
+        "4h_polyIC": "ns",
+        "24h_polyIC": "ns"
+      },
+      "Isolate_4": {
+        "4h_polyIC": "ns",
+        "24h_polyIC": "ns"
+      }
+    },
+    "KPNA6": {
+      "All_isolates_n4": {
+        "4h_polyIC": "* (p<0.05, VP24 slightly > NI) [PROSE DISCREPANCY!]",
+        "24h_polyIC": "ns"
+      },
+      "Isolate_1": {
+        "4h_polyIC": "ns",
+        "24h_polyIC": "ns"
+      },
+      "Isolate_2": {
+        "4h_polyIC": "ns",
+        "24h_polyIC": "ns"
+      },
+      "Isolate_3": {
+        "4h_polyIC": "ns",
+        "24h_polyIC": "* (p<0.05, VP24 > NI)"
+      },
+      "Isolate_4": {
+        "4h_polyIC": "ns",
+        "24h_polyIC": "* (p<0.05, VP24 > NI)"
+      }
+    }
+  },
+  "prose_vs_figure_discrepancy": {
+    "paper_results_quote": "There were no significant expression differences at 4 h, but at 24 h, KPNA1 transcript increased in one isolate, and KPNA6 transcript increased in two isolates in the presence of VP24 (Appendix 2), suggesting the possibility of a feedback effect.",
+    "figure_observation": "At 4 hrs + poly I:C, the `All isolates` (n = 4 donors, paired) KPNA6 graph clearly displays a significance bracket labeled `*` (p < 0.05, VP24 slightly above NI), while all four individual isolate bars at 4 hrs + poly I:C are labeled `ns`.",
+    "interpretation": "Possible author prose omission or figure labeling error; raw Ct / normalized expression values are NOT released, so this cannot be recomputed independently."
+  },
+  "raw_data_available": false,
+  "text_layer_excerpt_chars": 2214,
+  "raw_text_layer": "Supplementary Table 1. Sequences and amplicon sizes of primer pairs used in quantitative \npolymerase chain reactions. \nGene transcript \n[Reference] \nPrimer Sequences (5’-3’) \nSize \n(bp) \nNCBI Accession \nNumber \nKPNA1 [1] \nF: GTGATCTCCTCACGGTCATG \nR: CATAGGAGCCTCACACTG  \n314 \nNM_002264.4 \nKPNA5! \nF: TGACTCACTGGGTGTGGTCT \nR: GTTTCGCAAGCAGCCAGTAG \n352 \nNM_001366306.2 \nKPNA6 [2] \nF: ACTGTTCAGCCCTACCTTGC \nR: CCTCCTGATGTGGCATTGGT \n226 \nNM_012316.5 \nAbbreviations: KPNA1=karyopherin subunit alpha 1, KPNA5=karyopherin subunit alpha 5, KPNA6=karyopherin \nsubunit alpha 6. !Primers designed in-house and amplicon confirmed by sequencing. \n \nReferences \n1.  Kim NH, Yoshimaru T, Chen YA, Matsuo T, Komatsu M, Miyoshi Y, Tanaka E, Sasa M, Mizuguchi K, Katagiri T. \nBIG3 inhibits the estrogen-dependent nuclear translocation of PHB2 via multiple karyopherin-alpha proteins in \nbreast cancer cells. PLoS One 2015; 10:e0127707.  \n2.  Yu M, Sun L, Zhang Z, Zhang Y, Zhang H, Na L, Wang X. KPNA6 is a cofactor of ANP32A/B in supporting \ninfluenza virus polymerase activity. Microbiol Spectr 2022; 10:e0207321.  \n \n \nSupplementary Figure 1. Expression of importin gene transcripts in human retinal pigment epithelial \ncells. After transfection with Zaire ebolavirus viral protein 24 (VP24) or no-insert control (NI) \nexpression plasmid for 48 h followed by polyinosinic-polycytidylic acid (poly I:C) for an additional 4 \nor 24 h (hrs), cellular levels of three importin gene transcripts were measured by quantitative \npolymerase chain reaction and normalized to two stable reference genes (GAPDH=glyceraldehyde 3-\nphosphate dehydrogenase; PPIA=peptidylprolyl isomerase A). An additional control replacing poly \nI:C with water was included for the 4-h condition. In All Isolate graphs, circles represent mean \nexpression in individual isolates, crossbars indicate mean, and error bars indicate standard deviation \n(n = 4 isolates/condition). In Isolate 1-4 graphs, bars indicate mean normalized expression, and error \nbars indicate standard deviation (n = 4 replicates/condition). KPNA1, karyopherin subunit alpha 1; \nKPNA5, karyopherin subunit alpha 5; KPNA6, karyopherin subunit alpha 6; ns, not significant. *p < \n0.05. \n \n \n"
+}

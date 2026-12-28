@@ -1,0 +1,217 @@
+{
+  "wp": "WP3.2",
+  "generated_utc": "2026-12-19T19:12:40.852972+00:00",
+  "seed": 20261220,
+  "gencode_v47_metadata_sha256": "1303debd0f3ea2c0bb8cacbebe0c95c1b23e4d93919b43ef28d67dcbb6480fbb",
+  "gse312754_qc": {
+    "n_files": 36,
+    "n_tx_kept": 248243,
+    "n_tx_mapped": 211723,
+    "n_genes_unique": 40093,
+    "read_map_frac_range": [
+      0.9801742713174193,
+      0.9853294570587384
+    ]
+  },
+  "gse312753_qc": {
+    "n_files": 46,
+    "n_tx_kept": 248243,
+    "n_tx_mapped": 211723,
+    "n_genes_unique": 40093,
+    "read_map_frac_range": [
+      0.9855538618437797,
+      0.9881463468965227
+    ]
+  },
+  "red_line_note": "EBOV/VP35m measures VP35 IID antagonism loss, NOT BDBV VP24!",
+  "H4": {
+    "hypothesis_id": "H4_L2_vp35m_mddc_312754",
+    "dataset": "GSE312754",
+    "24hpi": {
+      "n_donors": 3,
+      "per_donor_Mock": {
+        "Donor1": 3.9795683490994165,
+        "Donor2": 4.293278626888479,
+        "Donor3": 4.082691636002634
+      },
+      "per_donor_WT": {
+        "Donor1": 5.822553044212791,
+        "Donor2": 5.110050848240702,
+        "Donor3": 6.852400124235412
+      },
+      "per_donor_VP35m": {
+        "Donor1": 10.513457227332301,
+        "Donor2": 8.964720176227637,
+        "Donor3": 10.582673947150194
+      },
+      "per_donor_VP35m_minus_WT": {
+        "Donor1": 4.69090418311951,
+        "Donor2": 3.854669327986935,
+        "Donor3": 3.730273822914783
+      },
+      "mean_Mock": 4.11851287066351,
+      "mean_WT": 5.928334672229635,
+      "mean_VP35m": 10.020283783570045,
+      "mean_delta_VP35m_minus_WT": 4.091949111340409,
+      "sd_delta": 0.5224260176598884,
+      "ci95_t": [
+        2.794170939271937,
+        5.389727283408882
+      ],
+      "t_paired": 13.566444861561264,
+      "df": 2,
+      "p_two_paired_t": 0.005389467869871344,
+      "mean_VP35m_minus_Mock": 5.901770912906535,
+      "mean_WT_minus_Mock": 1.809821801566125,
+      "mean_DELTA6_Mock": 5.057892058104698,
+      "mean_KPNA3_Mock": 4.607832394521021
+    },
+    "8hpi": {
+      "n_donors": 3,
+      "per_donor_Mock": {
+        "Donor1": 3.9911922273039844,
+        "Donor2": 4.57090605270813,
+        "Donor3": 5.222795307892163
+      },
+      "per_donor_WT": {
+        "Donor1": 5.740079266346202,
+        "Donor2": 5.512473297104282,
+        "Donor3": 6.221816888222197
+      },
+      "per_donor_VP35m": {
+        "Donor1": 5.659532876887037,
+        "Donor2": 5.399443406649957,
+        "Donor3": 6.725698617061338
+      },
+      "per_donor_VP35m_minus_WT": {
+        "Donor1": -0.08054638945916448,
+        "Donor2": -0.11302989045432454,
+        "Donor3": 0.5038817288391417
+      },
+      "mean_Mock": 4.594964529301426,
+      "mean_WT": 5.824789817224226,
+      "mean_VP35m": 5.928224966866111,
+      "mean_delta_VP35m_minus_WT": 0.10343514964188423,
+      "sd_delta": 0.3471770320057401,
+      "ci95_t": [
+        -0.7590004082171262,
+        0.9658707075008948
+      ],
+      "t_paired": 0.5160333718887001,
+      "df": 2,
+      "p_two_paired_t": 0.657216424190415,
+      "mean_VP35m_minus_Mock": 1.333260437564685,
+      "mean_WT_minus_Mock": 1.2298252879228009,
+      "mean_DELTA6_Mock": 5.310060450761303,
+      "mean_KPNA3_Mock": 4.69976767153695
+    }
+  },
+  "H5": {
+    "hypothesis_id": "H5_L2_vp35m_a549_vs_mddc",
+    "dataset": "GSE312754 (MDDC) vs GSE312753 (A549 WT)",
+    "MDDC_24hpi_Mock_DELTA6_raw": 5.057892058104698,
+    "A549_24hpi_Mock_DELTA6_raw": 3.0940641573473173,
+    "MDDC_24hpi_Mock_KPNA3_raw": 4.607832394521021,
+    "A549_24hpi_Mock_KPNA3_raw": 5.0125747726051575,
+    "MDDC_24hpi_Mock_ISG17_raw": 4.11851287066351,
+    "A549_24hpi_Mock_ISG17_raw": 1.6237550856009757,
+    "MDDC_24hpi_VP35m_minus_WT": 4.091949111340409,
+    "A549_24hpi_WT_Mock": 1.6237550856009757,
+    "A549_24hpi_WT_EBOV": 1.6935512362493579,
+    "A549_24hpi_WT_VP35m": 8.483935200954717,
+    "A549_24hpi_VP35m_minus_WT": 6.7903839647053585,
+    "DID_VP35m_minus_WT": -2.698434853364949,
+    "se_DID": 0.3179640295931384,
+    "df_DID": 2.454731972091894,
+    "t_DID": -8.486604150846315,
+    "p_two_DID": 0.0070594667069623016,
+    "ci95_welch_DID": [
+      -3.850184100203607,
+      -1.5466856065262913
+    ],
+    "ci95_boot_DID": [
+      -3.1184779555891313,
+      -2.130838555376502
+    ],
+    "DID_z_standardized": -0.5583095154007511,
+    "DID_VP35m_minus_Mock_sensitivity": -0.9584092024472053,
+    "batch_shift_Mock_ISG17_MDDC_minus_A549": 2.4947577850625344
+  },
+  "S4_exploratory_crispr_ko": [
+    {
+      "genotype": "WT",
+      "n_Mock": 4,
+      "n_VP35m": 3,
+      "Mock_ISG17": 1.6237550856009757,
+      "VP35m_ISG17": 8.483935200954717,
+      "delta_VP35m_minus_Mock": 6.8601801153537405,
+      "diff_vs_WT_delta": 0.0,
+      "Mock_DELTA6": 3.0940641573473173
+    },
+    {
+      "genotype": "AXL",
+      "n_Mock": 3,
+      "n_VP35m": 3,
+      "Mock_ISG17": 2.3123679309466683,
+      "VP35m_ISG17": 9.225707191836715,
+      "delta_VP35m_minus_Mock": 6.913339260890047,
+      "diff_vs_WT_delta": 0.05315914553630652,
+      "Mock_DELTA6": 3.44928859260062
+    },
+    {
+      "genotype": "CXCL11",
+      "n_Mock": 3,
+      "n_VP35m": 3,
+      "Mock_ISG17": 2.0412943803224084,
+      "VP35m_ISG17": 9.017363691461746,
+      "delta_VP35m_minus_Mock": 6.976069311139337,
+      "diff_vs_WT_delta": 0.11588919578559675,
+      "Mock_DELTA6": 3.171241038479875
+    },
+    {
+      "genotype": "IDO1",
+      "n_Mock": 3,
+      "n_VP35m": 3,
+      "Mock_ISG17": 2.392097275448197,
+      "VP35m_ISG17": 8.971714164341497,
+      "delta_VP35m_minus_Mock": 6.5796168888933,
+      "diff_vs_WT_delta": -0.2805632264604405,
+      "Mock_DELTA6": 3.4210902433005845
+    },
+    {
+      "genotype": "IL-27",
+      "n_Mock": 3,
+      "n_VP35m": 3,
+      "Mock_ISG17": 1.7779428929166194,
+      "VP35m_ISG17": 8.50543388196022,
+      "delta_VP35m_minus_Mock": 6.727490989043601,
+      "diff_vs_WT_delta": -0.1326891263101393,
+      "Mock_DELTA6": 3.0997529503077743
+    },
+    {
+      "genotype": "LRRC25",
+      "n_Mock": 3,
+      "n_VP35m": 3,
+      "Mock_ISG17": 1.709173578259186,
+      "VP35m_ISG17": 8.297777137289073,
+      "delta_VP35m_minus_Mock": 6.588603559029886,
+      "diff_vs_WT_delta": -0.27157655632385413,
+      "Mock_DELTA6": 3.0679568608446885
+    },
+    {
+      "genotype": "TRAC",
+      "n_Mock": 3,
+      "n_VP35m": 3,
+      "Mock_ISG17": 1.6425964985141304,
+      "VP35m_ISG17": 8.744626708858048,
+      "delta_VP35m_minus_Mock": 7.1020302103439175,
+      "diff_vs_WT_delta": 0.24185009499017696,
+      "Mock_DELTA6": 3.0933868981624095
+    }
+  ],
+  "non_blind_references": {
+    "PMC13056009": "PARTIAL (Ashander 2026 primary RPE VP24, RT-qPCR/ELISA only, no RNA-seq)",
+    "GSE100839": "NON-NAIVE (VJ v2 Ref. 22, ARPE-19 EBOV, excluded from m=9)",
+    "GSE300073_GSE298600": "NON-NAIVE SRA FASTQ side-track registered separately (3.16 + 17.13 GB, excluded from m=9)"
+  }
+}

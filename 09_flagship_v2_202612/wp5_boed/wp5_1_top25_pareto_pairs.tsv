@@ -1,0 +1,26 @@
+cell_1	cell_2	q1	q2	d_theta	d_kpna	eig_bits_seedA	eig_bits_seedB	eig_bits_mean	dual_seed_rel_diff	p_bf3_opt	p_bf10_opt	eig_bits_conservative	p_bf3_con	p_bf10_con
+pdcs	erythrocyte progenitors	High_θ_High_KPNA	Low_θ_High_KPNA	4.25066	0.13666	1.57886	1.57838	1.57862	0.00031	0.99783	0.99479	1.54934	0.98350	0.96933
+vascular endothelial cells	erythrocyte progenitors	High_θ_High_KPNA	Low_θ_High_KPNA	3.83634	0.01949	1.57822	1.57916	1.57869	0.00059	0.99733	0.99462	1.54439	0.98125	0.96617
+extravillous trophoblasts	retinal pigment epithelial cells	High_θ_Low_KPNA	Low_θ_High_KPNA	4.91316	-0.71350	1.57639	1.57715	1.57677	0.00049	0.99592	0.99308	1.55654	0.98808	0.97483
+extravillous trophoblasts	megakaryocyte-erythroid progenitors	High_θ_Low_KPNA	Low_θ_Low_KPNA	4.70163	-0.65828	1.57682	1.57632	1.57657	0.00031	0.99579	0.99308	1.55431	0.98700	0.97508
+esophageal apical cells	erythrocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	5.43912	1.46615	1.57586	1.57708	1.57647	0.00077	0.99604	0.99300	1.55398	0.98567	0.97375
+extravillous trophoblasts	erythrocyte progenitors	High_θ_Low_KPNA	Low_θ_High_KPNA	4.83645	-0.82626	1.57598	1.57737	1.57667	0.00088	0.99662	0.99329	1.55354	0.98442	0.97400
+pdcs	megakaryocyte-erythroid progenitors	High_θ_High_KPNA	Low_θ_Low_KPNA	4.11584	0.30464	1.57412	1.57454	1.57433	0.00027	0.99525	0.99158	1.53585	0.97700	0.95950
+pdcs	cone photoreceptor cells	High_θ_High_KPNA	Low_θ_High_KPNA	4.37709	-0.46420	1.57534	1.57599	1.57567	0.00041	0.99588	0.99296	1.54243	0.97917	0.96342
+pdcs	retinal pigment epithelial cells	High_θ_High_KPNA	Low_θ_High_KPNA	4.32737	0.24941	1.57726	1.57692	1.57709	0.00021	0.99658	0.99371	1.54678	0.98167	0.96858
+vascular endothelial cells	megakaryocyte-erythroid progenitors	High_θ_High_KPNA	Low_θ_Low_KPNA	3.70152	0.18747	1.57606	1.57618	1.57612	0.00008	0.99612	0.99296	1.53077	0.97483	0.95392
+extravillous trophoblasts	erythrocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	6.31240	2.46003	1.57435	1.57355	1.57395	0.00051	0.99550	0.99138	1.54561	0.98117	0.96417
+b-cells	oocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	2.30511	6.05142	1.57071	1.57084	1.57077	0.00008	0.99333	0.98833	1.53039	0.97467	0.95308
+vascular endothelial cells	retinal pigment epithelial cells	High_θ_High_KPNA	Low_θ_High_KPNA	3.91305	0.13225	1.57722	1.57753	1.57738	0.00020	0.99675	0.99400	1.54096	0.98150	0.96392
+vascular endothelial cells	cone photoreceptor cells	High_θ_High_KPNA	Low_θ_High_KPNA	3.96277	-0.58137	1.57126	1.57234	1.57180	0.00069	0.99413	0.98892	1.52551	0.97225	0.94775
+extravillous trophoblasts	differentiating spermatogonia	High_θ_Low_KPNA	Low_θ_Low_KPNA	4.43984	-0.13171	1.57405	1.57344	1.57374	0.00039	0.99500	0.99121	1.54148	0.98058	0.96183
+neutrophils	oocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	1.97132	6.24337	1.56947	1.56741	1.56844	0.00131	0.99212	0.98613	1.52929	0.97542	0.95350
+pdcs	cardiomyocytes	High_θ_High_KPNA	Low_θ_High_KPNA	4.09918	-0.45545	1.56765	1.56691	1.56728	0.00047	0.99196	0.98533	1.52520	0.97217	0.94800
+macrophages	erythrocyte progenitors	High_θ_High_KPNA	Low_θ_High_KPNA	3.37097	0.08881	1.56635	1.56468	1.56551	0.00106	0.99054	0.98379	1.49416	0.95842	0.92325
+vascular endothelial cells	cardiomyocytes	High_θ_High_KPNA	Low_θ_High_KPNA	3.68486	-0.57262	1.56247	1.56171	1.56209	0.00048	0.98913	0.98025	1.49894	0.96000	0.92342
+macrophages	retinal pigment epithelial cells	High_θ_High_KPNA	Low_θ_High_KPNA	3.44768	0.20157	1.56134	1.56126	1.56130	0.00005	0.98925	0.98079	1.48914	0.95242	0.91383
+pdcs	oligodendrocytes	High_θ_High_KPNA	Low_θ_High_KPNA	3.71565	-0.51745	1.55805	1.55920	1.55862	0.00074	0.98821	0.97804	1.49487	0.95617	0.91967
+extravillous trophoblasts	cone photoreceptor cells	High_θ_Low_KPNA	Low_θ_High_KPNA	4.96289	-1.42712	1.55790	1.55950	1.55870	0.00103	0.98742	0.97762	1.52061	0.96908	0.94350
+pdcs	rod photoreceptor cells	High_θ_High_KPNA	Low_θ_High_KPNA	4.21877	-0.88264	1.55900	1.55796	1.55848	0.00067	0.98825	0.97800	1.50855	0.96342	0.93125
+microglia	oocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	2.68439	5.92760	1.55373	1.55341	1.55357	0.00020	0.98517	0.97400	1.50193	0.96158	0.92625
+monocytes	erythrocyte progenitors	High_θ_High_KPNA	Low_θ_High_KPNA	3.27509	0.24010	1.55266	1.55211	1.55239	0.00035	0.98538	0.97296	1.46957	0.94358	0.89850

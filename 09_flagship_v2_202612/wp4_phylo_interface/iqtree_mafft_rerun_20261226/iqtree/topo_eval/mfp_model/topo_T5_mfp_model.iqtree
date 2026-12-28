@@ -1,0 +1,101 @@
+IQ-TREE 2.4.0 built Feb  7 2025
+
+Input file name: G:\本迪布焦研究\analysis\flagship_v2_20261219\wp4_phylo_interface\iqtree_mafft_rerun_20261226\mafft\wp4_1_6sp_mafft_aligned.fasta
+User tree file name: G:\本迪布焦研究\analysis\flagship_v2_20261219\wp4_phylo_interface\iqtree_mafft_rerun_20261226\iqtree\topo_eval\mfp_model\T5.nwk
+Type of analysis: tree reconstruction
+Random seed number: 20261220
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 6 sequences with 251 amino-acid sites
+Number of constant sites: 148 (= 58.9641% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 148 (= 58.9641% of all sites)
+Number of parsimony informative sites: 42
+Number of distinct site patterns: 118
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: Q.plant+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.5243
+
+ Category  Relative_rate  Proportion
+  1         0.0380         0.2500
+  2         0.2675         0.2500
+  3         0.8372         0.2500
+  4         2.8574         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+USER TREE
+---------
+
+Log-likelihood of the tree: -1618.3445 (s.e. 70.0925)
+Unconstrained log-likelihood (without tree): -1054.0501
+Number of free parameters (#branches + #model parameters): 10
+Akaike information criterion (AIC) score: 3256.6891
+Corrected Akaike information criterion (AICc) score: 3257.6057
+Bayesian information criterion (BIC) score: 3291.9436
+
+Total tree length (sum of branch lengths): 0.9378
+Sum of internal branch lengths: 0.1398 (14.9100% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0040) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'BDBV|VP24|251aa' is drawn at root
+
++------------------BDBV|VP24|251aa
+|
+|  +-------------TAFV|VP24|251aa
++**|
+|  +------EBOV|VP24|251aa
+|
+|                    +-------------------------------------SUDV|VP24|251aa
+|          +---------|
+|          |         +---------------RESTV|VP24|251aa
++----------|
+           +------------------------BOMV|VP24|251aa
+
+Tree in newick format:
+
+(BDBV|VP24|251aa:0.1273143839,(TAFV|VP24|251aa:0.0967048508,EBOV|VP24|251aa:0.0483288297):0.0000024966,((SUDV|VP24|251aa:0.2505606260,RESTV|VP24|251aa:0.1087250075):0.0679157762,BOMV|VP24|251aa:0.1663130394):0.0719026139);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t topo_T5_mfp_model.treefile -m "Q.plant+G4{0.524266}" --length 251
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s G:\本迪布焦研究\analysis\flagship_v2_20261219\wp4_phylo_interface\iqtree_mafft_rerun_20261226\mafft\wp4_1_6sp_mafft_aligned.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s G:\本迪布焦研究\analysis\flagship_v2_20261219\wp4_phylo_interface\iqtree_mafft_rerun_20261226\mafft\wp4_1_6sp_mafft_aligned.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sun Dec 27 00:07:55 2026
+Total CPU time used: 0.015625 seconds (0h:0m:0s)
+Total wall-clock time used: 0.0188463 seconds (0h:0m:0s)
+

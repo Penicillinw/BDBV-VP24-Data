@@ -1,0 +1,24 @@
+screen_key	paper	table_id	virus	cell_line	timepoint	n_rows	n_unique_gene_symbols	rank_min	rank_max
+S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	367	362	1	367
+S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	354	350	1	354
+S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	355	351	1	355
+S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	360	356	1	360
+S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	342	338	1	342
+S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	360	356	1	360
+S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	331	330	1	331
+S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	372	366	1	372
+S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	372	366	1	372
+S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	337	333	1	337
+S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	367	363	1	367
+S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	351	347	1	351
+S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	341	337	1	341
+S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	372	368	1	372
+S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	373	369	1	373
+S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	340	336	1	340
+S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	331	325	1	331
+S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	360	359	1	360
+S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	370	366	1	370
+S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	363	357	1	363
+S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	357	354	1	357
+S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	358	357	1	358
+S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	363	359	1	363

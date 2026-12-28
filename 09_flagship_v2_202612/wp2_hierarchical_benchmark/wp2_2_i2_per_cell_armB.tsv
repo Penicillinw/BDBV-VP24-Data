@@ -1,0 +1,57 @@
+cell	k_atlases	s_mean	s_var	Q	df	I2	atlas_list
+alveolar cells type 1	1	1.3355575	0.39990004		0		Krasnow_lung_10X.h5ad
+alveolar cells type 2	2	-1.193284	0.18793143	12.910468	1	0.92254348	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad;Krasnow_lung_10X.h5ad
+astrocytes	6	-0.3468498	0.067741949	8.5853338	5	0.41761146	090da8ea_HBCA_choroid.h5ad;0ee5ae70_HBCA_choroid.h5ad;2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad;77044335_HBCA_choroid.h5ad;b8681124_HBCA_choroid.h5ad;e6dad530_All_cell_types_of_human_eye.h5ad
+b-cells	10	0.35385872	0.045728344	32.251107	9	0.72093981	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad;3e524d45_Human_adult_ureter.h5ad;Krasnow_lung_10X.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_bone_marrow.h5ad;TS_kidney.h5ad;TS_large_intestine.h5ad;TS_prostate.h5ad;TS_small_intestine.h5ad;TS_uterus.h5ad
+cardiomyocytes	1	-1.7755496	0.3797606		0		2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad
+cdc	1	-0.57733942	0.37260623		0		HLiCA_myeloid.h5ad
+cholangiocytes	1	-0.18288116	0.37508909		0		HLiCA_cholangiocyte.h5ad
+choroid plexus epithelial cells	1	-1.4728733	0.45443749		0		0ee5ae70_HBCA_choroid.h5ad
+cone photoreceptor cells	1	-1.5608682	0.38643244		0		e6dad530_All_cell_types_of_human_eye.h5ad
+differentiating spermatogonia	1	-0.92388878	0.80878414		0		TS_testis.h5ad
+enterocytes	3	0.041952494	0.1275096	1.4320059	2	0	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad;TS_large_intestine.h5ad;TS_small_intestine.h5ad
+ependymal cells	3	-0.20780645	0.16224171	0.25595783	2	0	090da8ea_HBCA_choroid.h5ad;0ee5ae70_HBCA_choroid.h5ad;77044335_HBCA_choroid.h5ad
+erythrocyte progenitors	2	-1.8289568	0.19286709	0.090854965	1	0	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad;TS_bone_marrow.h5ad
+erythrocytes	4	-3.2000646	0.14037421	3.2105794	3	0.065589219	TS_Vasculature_cellxgene_source.h5ad;TS_bone_marrow.h5ad;TS_muscle.h5ad;TS_prostate.h5ad
+fibroblasts	13	0.21346254	0.03346926	14.396369	12	0.16645648	090da8ea_HBCA_choroid.h5ad;0ee5ae70_HBCA_choroid.h5ad;2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad;3e524d45_Human_adult_ureter.h5ad;Krasnow_lung_10X.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_large_intestine.h5ad;TS_muscle.h5ad;TS_prostate.h5ad;TS_skin.h5ad;TS_small_intestine.h5ad;TS_uterus.h5ad;b8681124_HBCA_choroid.h5ad
+gastric chief cells	1	-1.1347024	0.37594365		0		2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad
+goblet cells	4	0.7243804	0.10343538	2.7061079	3	0	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad;Krasnow_lung_10X.h5ad;TS_large_intestine.h5ad;TS_small_intestine.h5ad
+hematopoietic stem cells	2	-0.0717534	0.19463049	0.21930596	1	0	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad;TS_bone_marrow.h5ad
+hepatocytes	1	-0.18554926	0.37022441		0		HLiCA_hepatocyte.h5ad
+innate lymphoid cells	9	0.16021871	0.055958345	4.3783351	8	0	Krasnow_lung_10X.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_bone_marrow.h5ad;TS_kidney.h5ad;TS_muscle.h5ad;TS_skin.h5ad;TS_small_intestine.h5ad;TS_uterus.h5ad;synovium_RA.h5ad
+kupffer cells	1	1.4532594	0.37242977		0		HLiCA_myeloid.h5ad
+lymphatic endothelial cells	5	-0.23772222	0.10212721	13.887033	4	0.71196151	HLiCA_endothelial.h5ad;Krasnow_lung_10X.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_muscle.h5ad;TS_small_intestine.h5ad
+macrophages	16	1.2221277	0.026065755	14.224847	15	0	090da8ea_HBCA_choroid.h5ad;0ee5ae70_HBCA_choroid.h5ad;2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad;77044335_HBCA_choroid.h5ad;HLiCA_myeloid.h5ad;Krasnow_lung_10X.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_bone_marrow.h5ad;TS_kidney.h5ad;TS_large_intestine.h5ad;TS_muscle.h5ad;TS_prostate.h5ad;TS_skin.h5ad;TS_small_intestine.h5ad;TS_uterus.h5ad;b8681124_HBCA_choroid.h5ad
+mast cells	8	-1.0313115	0.062959411	14.550415	7	0.51891405	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad;3e524d45_Human_adult_ureter.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_large_intestine.h5ad;TS_muscle.h5ad;TS_skin.h5ad;TS_small_intestine.h5ad;TS_uterus.h5ad
+megakaryocyte-erythroid progenitors	2	-1.8289568	0.19286709	0.090854965	1	0	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad;TS_bone_marrow.h5ad
+melanocytes	1	-0.73939697	0.63720717		0		TS_skin.h5ad
+mesothelial cells	2	0.59818341	0.18801108	1.2473587	1	0.19830601	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad;43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad
+microglia	5	0.72793855	0.088301933	14.546369	4	0.72501729	090da8ea_HBCA_choroid.h5ad;0ee5ae70_HBCA_choroid.h5ad;77044335_HBCA_choroid.h5ad;HBCA_microglia.h5ad;b8681124_HBCA_choroid.h5ad
+monocytes	8	1.0978569	0.061513884	10.950724	7	0.36077287	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad;HLiCA_myeloid.h5ad;Krasnow_lung_10X.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_bone_marrow.h5ad;TS_kidney.h5ad;TS_large_intestine.h5ad;TS_small_intestine.h5ad
+müller glia	1	0.32651484	0.37578259		0		e6dad530_All_cell_types_of_human_eye.h5ad
+neutrophil progenitors	8	-0.12344993	0.059073186	3.0924328	7	0	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_bone_marrow.h5ad;TS_muscle.h5ad;TS_prostate.h5ad;TS_skin.h5ad;TS_small_intestine.h5ad;TS_uterus.h5ad
+neutrophils	8	-0.12344993	0.059073186	3.0924328	7	0	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_bone_marrow.h5ad;TS_muscle.h5ad;TS_prostate.h5ad;TS_skin.h5ad;TS_small_intestine.h5ad;TS_uterus.h5ad
+nk-cells	9	0.16021871	0.055958345	4.3783351	8	0	Krasnow_lung_10X.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_bone_marrow.h5ad;TS_kidney.h5ad;TS_muscle.h5ad;TS_skin.h5ad;TS_small_intestine.h5ad;TS_uterus.h5ad;synovium_RA.h5ad
+oligodendrocytes	5	-1.4232804	0.075097639	3.1797621	4	0	090da8ea_HBCA_choroid.h5ad;0ee5ae70_HBCA_choroid.h5ad;2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad;77044335_HBCA_choroid.h5ad;b8681124_HBCA_choroid.h5ad
+paneth cells	1	0.036883141	0.50195731		0		TS_large_intestine.h5ad
+pdcs	1	2.2096031	0.57760732		0		Krasnow_lung_10X.h5ad
+pericytes	7	-0.15683044	0.064808126	12.229173	6	0.50936994	090da8ea_HBCA_choroid.h5ad;HBCA_vascular.h5ad;Krasnow_lung_10X.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_muscle.h5ad;TS_uterus.h5ad;b8681124_HBCA_choroid.h5ad
+peritubular myoid cells	1	0.54652255	0.78946424		0		TS_testis.h5ad
+plasma cells	7	0.15966718	0.066730383	2.5296755	6	0	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad;Krasnow_lung_10X.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_bone_marrow.h5ad;TS_large_intestine.h5ad;TS_skin.h5ad;TS_small_intestine.h5ad
+proximal tubule cells	1	-2.0790495	0.38445048		0		2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad
+respiratory basal cells	1	-0.60609334	0.41881629		0		Krasnow_lung_10X.h5ad
+respiratory ciliated cells	1	1.0105987	0.39205223		0		Krasnow_lung_10X.h5ad
+retinal amacrine cells	1	-0.2558421	0.37470053		0		e6dad530_All_cell_types_of_human_eye.h5ad
+retinal bipolar cells	1	-1.2302899	0.37183927		0		e6dad530_All_cell_types_of_human_eye.h5ad
+retinal ganglion cells	1	-0.0083047928	0.38203621		0		e6dad530_All_cell_types_of_human_eye.h5ad
+retinal horizontal cells	1	-0.29134015	0.38527386		0		e6dad530_All_cell_types_of_human_eye.h5ad
+retinal pigment epithelial cells	1	-1.9197205	0.38713041		0		e6dad530_All_cell_types_of_human_eye.h5ad
+rod photoreceptor cells	1	-1.8899249	0.37056181		0		e6dad530_All_cell_types_of_human_eye.h5ad
+sertoli cells	2	-0.27084639	0.19208001	0.82063375	1	0	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad;43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad
+smooth muscle cells	8	-0.52244932	0.054359713	7.8929626	7	0.11313402	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad;3e524d45_Human_adult_ureter.h5ad;43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad;Krasnow_lung_10X.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_muscle.h5ad;TS_prostate.h5ad;TS_skin.h5ad
+t-cells	6	0.64842045	0.076659149	4.4933727	5	0	090da8ea_HBCA_choroid.h5ad;2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad;3e524d45_Human_adult_ureter.h5ad;TS_bone_marrow.h5ad;TS_muscle.h5ad;TS_skin.h5ad
+tuft cells	2	-0.61261845	0.23883228	15.058042	1	0.9335903	TS_large_intestine.h5ad;TS_small_intestine.h5ad
+undifferentiated spermatogonia	1	-0.92388878	0.80878414		0		TS_testis.h5ad
+urothelial cells	1	0.099557002	0.37205601		0		3e524d45_Human_adult_ureter.h5ad
+vascular endothelial cells	18	1.664347	0.025704891	22.81369	17	0.2548334	090da8ea_HBCA_choroid.h5ad;0ee5ae70_HBCA_choroid.h5ad;2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad;3e524d45_Human_adult_ureter.h5ad;43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad;77044335_HBCA_choroid.h5ad;HBCA_vascular.h5ad;HLiCA_endothelial.h5ad;Krasnow_lung_10X.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_kidney.h5ad;TS_large_intestine.h5ad;TS_muscle.h5ad;TS_prostate.h5ad;TS_skin.h5ad;TS_small_intestine.h5ad;TS_testis.h5ad;TS_uterus.h5ad
+vascular smooth muscle cells	3	-0.8280986	0.13369685	2.024248	2	0.011978746	HBCA_vascular.h5ad;Krasnow_lung_10X.h5ad;TS_uterus.h5ad

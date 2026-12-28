@@ -1,0 +1,39 @@
+{
+  "paper_keyword_hits": {
+    "PXD022836": 2,
+    "PXD022906": 2,
+    "3821": 10,
+    "4114": 8,
+    "4446": 3,
+    "5522": 9,
+    "5222": 3,
+    "5410": 3,
+    "IFN-β": 0,
+    "IFN-α": 0
+  },
+  "rna_cols": [
+    "3821a1",
+    "3821a2",
+    "3821a3",
+    "3821k1",
+    "3821k2",
+    "3821k3"
+  ],
+  "line_3821_as_deposited": {
+    "n_all_det_ge2": 4787,
+    "n_rna_abs_fc_gt1": 77,
+    "n_isg17_det": 13,
+    "n_both_abs_fc_gt1": 57,
+    "spearman_all_det": -0.0685,
+    "p_all_det": 2.128278872916081e-06,
+    "spearman_rna_gt1": -0.5205,
+    "p_rna_gt1": 1.2218910841432796e-06,
+    "spearman_isg17": -0.3956,
+    "p_isg17": 0.18088916310494077,
+    "same_sign_pct_both_gt1": 14.04,
+    "baseline_rna_k_vs_prot_k_dep": 0.5191,
+    "baseline_rna_k_vs_prot_b_dep": 0.4182,
+    "isg17_mean_dep_B_minus_K": -6.071,
+    "isg17_mean_swapped_K_minus_B": 6.071
+  }
+}

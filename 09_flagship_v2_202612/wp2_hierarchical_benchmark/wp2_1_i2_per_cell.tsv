@@ -1,0 +1,39 @@
+cell	k_atlases	s_mean	s_var	I2	Q	df	atlas_list
+alveolar cells type 1	1	1.4289281	0.43564365			0	;
+alveolar cells type 2	1	-2.9827425	0.4141883			0	;
+b-cells	8	0.16215537	0.063850778	0.716004	24.648234	7	Krasnow_lung_10X.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_bone_marrow.h5ad;TS_kidney.h5ad;TS_large_intestine.h5ad;TS_prostate.h5ad;TS_small_intestine.h5ad;TS_uterus.h5ad
+cdc	1	-1.0939536	0.40922956			0	;
+cholangiocytes	1	-0.27245235	0.41163863			0	;
+differentiating spermatogonia	1	-0.73064765	0.8203818			0	;
+enterocytes	2	-0.1709128	0.21239242	0.49215477	1.9691038	1	TS_large_intestine.h5ad;TS_small_intestine.h5ad
+erythrocyte progenitors	1	-1.8890446	0.43567314			0	;
+erythrocytes	4	-3.5162895	0.14771463	0.19187573	3.7123004	3	TS_Vasculature_cellxgene_source.h5ad;TS_bone_marrow.h5ad;TS_muscle.h5ad;TS_prostate.h5ad
+fibroblasts	8	0.22577151	0.054030509	0	5.6678858	7	Krasnow_lung_10X.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_large_intestine.h5ad;TS_muscle.h5ad;TS_prostate.h5ad;TS_skin.h5ad;TS_small_intestine.h5ad;TS_uterus.h5ad
+goblet cells	3	0.36569127	0.15476736	0	1.2645113	2	Krasnow_lung_10X.h5ad;TS_large_intestine.h5ad;TS_small_intestine.h5ad
+hematopoietic stem cells	1	0.010752539	0.44214167			0	;
+hepatocytes	1	-0.31081369	0.40691731			0	;
+innate lymphoid cells	9	0.14224522	0.059690053	0	4.5884768	8	Krasnow_lung_10X.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_bone_marrow.h5ad;TS_kidney.h5ad;TS_muscle.h5ad;TS_skin.h5ad;TS_small_intestine.h5ad;TS_uterus.h5ad;synovium_RA.h5ad
+kupffer cells	1	1.2283141	0.40905829			0	;
+lymphatic endothelial cells	5	-0.37620973	0.10859442	0.70194441	13.420315	4	HLiCA_endothelial.h5ad;Krasnow_lung_10X.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_muscle.h5ad;TS_small_intestine.h5ad
+macrophages	11	1.0817572	0.0402232	0	9.9577924	10	HLiCA_myeloid.h5ad;Krasnow_lung_10X.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_bone_marrow.h5ad;TS_kidney.h5ad;TS_large_intestine.h5ad;TS_muscle.h5ad;TS_prostate.h5ad;TS_skin.h5ad;TS_small_intestine.h5ad;TS_uterus.h5ad
+mast cells	6	-1.2917946	0.094337059	0.55306477	11.187303	5	TS_Vasculature_cellxgene_source.h5ad;TS_large_intestine.h5ad;TS_muscle.h5ad;TS_skin.h5ad;TS_small_intestine.h5ad;TS_uterus.h5ad
+megakaryocyte-erythroid progenitors	1	-1.8890446	0.43567314			0	;
+melanocytes	1	-1.2141624	0.66071487			0	;
+microglia	1	-1.5639479	0.40711227			0	;
+monocytes	7	0.99725727	0.078627789	0.21670199	7.6599199	6	HLiCA_myeloid.h5ad;Krasnow_lung_10X.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_bone_marrow.h5ad;TS_kidney.h5ad;TS_large_intestine.h5ad;TS_small_intestine.h5ad
+neutrophil progenitors	7	0.19157499	0.075030894	0	3.3870923	6	TS_Vasculature_cellxgene_source.h5ad;TS_bone_marrow.h5ad;TS_muscle.h5ad;TS_prostate.h5ad;TS_skin.h5ad;TS_small_intestine.h5ad;TS_uterus.h5ad
+neutrophils	7	0.19157499	0.075030894	0	3.3870923	6	TS_Vasculature_cellxgene_source.h5ad;TS_bone_marrow.h5ad;TS_muscle.h5ad;TS_prostate.h5ad;TS_skin.h5ad;TS_small_intestine.h5ad;TS_uterus.h5ad
+nk-cells	9	0.14224522	0.059690053	0	4.5884768	8	Krasnow_lung_10X.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_bone_marrow.h5ad;TS_kidney.h5ad;TS_muscle.h5ad;TS_skin.h5ad;TS_small_intestine.h5ad;TS_uterus.h5ad;synovium_RA.h5ad
+paneth cells	1	-0.27891859	0.53328273			0	;
+pdcs	1	1.8887441	0.60477819			0	;
+pericytes	5	-0.44024479	0.084537046	0.51633714	8.2702236	4	HBCA_vascular.h5ad;Krasnow_lung_10X.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_muscle.h5ad;TS_uterus.h5ad
+peritubular myoid cells	1	0.48453381	0.80248339			0	;
+plasma cells	6	-0.011968302	0.087116956	0	1.6285774	5	Krasnow_lung_10X.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_bone_marrow.h5ad;TS_large_intestine.h5ad;TS_skin.h5ad;TS_small_intestine.h5ad
+respiratory basal cells	1	-0.7277816	0.45386694			0	;
+respiratory ciliated cells	1	0.99276085	0.42806387			0	;
+smooth muscle cells	5	-0.63524171	0.092029137	0.041348254	4.1725267	4	Krasnow_lung_10X.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_muscle.h5ad;TS_prostate.h5ad;TS_skin.h5ad
+t-cells	3	-0.18735949	0.18558827	0	0.092561343	2	TS_bone_marrow.h5ad;TS_muscle.h5ad;TS_skin.h5ad
+tuft cells	2	-1.049183	0.25525705	0.92100389	12.658851	1	TS_large_intestine.h5ad;TS_small_intestine.h5ad
+undifferentiated spermatogonia	1	-0.73064765	0.8203818			0	;
+vascular endothelial cells	12	1.3483129	0.039897633	0	8.0306814	11	HBCA_vascular.h5ad;HLiCA_endothelial.h5ad;Krasnow_lung_10X.h5ad;TS_Vasculature_cellxgene_source.h5ad;TS_kidney.h5ad;TS_large_intestine.h5ad;TS_muscle.h5ad;TS_prostate.h5ad;TS_skin.h5ad;TS_small_intestine.h5ad;TS_testis.h5ad;TS_uterus.h5ad
+vascular smooth muscle cells	3	-1.046543	0.14562597	0	1.8944035	2	HBCA_vascular.h5ad;Krasnow_lung_10X.h5ad;TS_uterus.h5ad

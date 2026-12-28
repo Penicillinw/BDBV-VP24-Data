@@ -1,0 +1,85 @@
+{
+  "generated_utc": "2026-12-19T18:51:57.046360+00:00",
+  "items": {
+    "GSE163949_RAW.tar": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE163nnn/GSE163949/suppl/GSE163949_RAW.tar",
+      "path": "G:\\\u672c\u8fea\u5e03\u7126\u7814\u7a76\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer1_ifn_multiomics\\downloads\\GSE163949_RAW.tar",
+      "bytes": 5980160,
+      "sha256": "da9e6fd00aa734a6e76053ebb32325041b1094be3d5f5ba4a03174b9e53fe85f",
+      "status": "downloaded",
+      "attempts": 1
+    },
+    "GSE163949_extracted_count_files": 24,
+    "PMC12136899_hrefs": [
+      "mmc7.xlsx",
+      "mmc8.xlsx",
+      "mmc9.xlsx",
+      "mmc10.xlsx",
+      "mmc11.xlsx",
+      "mmc12.xlsx"
+    ],
+    "PMC12136899_files": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/12136899/bin/mmc7.xlsx",
+        "path": "G:\\\u672c\u8fea\u5e03\u7126\u7814\u7a76\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer1_ifn_multiomics\\downloads\\PMC12136899_mmc7.xlsx",
+        "bytes": 1817,
+        "sha256": "f6019f370f895186a389aed4083e216718a0466cef486c19c62b96c6473c7c8f",
+        "status": "downloaded",
+        "attempts": 1
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/12136899/bin/mmc8.xlsx",
+        "path": "G:\\\u672c\u8fea\u5e03\u7126\u7814\u7a76\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer1_ifn_multiomics\\downloads\\PMC12136899_mmc8.xlsx",
+        "bytes": 21508,
+        "sha256": "02028f1948639390c0468cc8400057669afa3570e788ed1354025463c0028e97",
+        "status": "downloaded",
+        "attempts": 1
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/12136899/bin/mmc9.xlsx",
+        "path": "G:\\\u672c\u8fea\u5e03\u7126\u7814\u7a76\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer1_ifn_multiomics\\downloads\\PMC12136899_mmc9.xlsx",
+        "bytes": 21528,
+        "sha256": "2abaab00a81149ad2e877a42d3c520f578af6923c1bf4da53ab7a7df8de84e91",
+        "status": "downloaded",
+        "attempts": 1
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/12136899/bin/mmc10.xlsx",
+        "path": "G:\\\u672c\u8fea\u5e03\u7126\u7814\u7a76\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer1_ifn_multiomics\\downloads\\PMC12136899_mmc10.xlsx",
+        "bytes": 21511,
+        "sha256": "137e1432e25b7820ea2f55f4b8a32816d971aa4c584fe2e14954c333347ba696",
+        "status": "downloaded",
+        "attempts": 1
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/12136899/bin/mmc11.xlsx",
+        "path": "G:\\\u672c\u8fea\u5e03\u7126\u7814\u7a76\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer1_ifn_multiomics\\downloads\\PMC12136899_mmc11.xlsx",
+        "bytes": 1817,
+        "sha256": "9b59b7500d7bfaadfbeadf96fe96fc1f915f8bb41290fc591b1c8748e530c89a",
+        "status": "downloaded",
+        "attempts": 1
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/12136899/bin/mmc12.xlsx",
+        "path": "G:\\\u672c\u8fea\u5e03\u7126\u7814\u7a76\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer1_ifn_multiomics\\downloads\\PMC12136899_mmc12.xlsx",
+        "bytes": 1817,
+        "sha256": "8575881dfe5b48793594d50bc080dad4a9ecf0af89d445e7f2059ea49d936622",
+        "status": "downloaded",
+        "attempts": 1
+      }
+    ],
+    "PMC9102229_hrefs": [
+      "ijms-23-05244-s001.zip"
+    ],
+    "PMC9102229_files": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/9102229/bin/ijms-23-05244-s001.zip",
+        "path": "G:\\\u672c\u8fea\u5e03\u7126\u7814\u7a76\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer1_ifn_multiomics\\downloads\\PMC9102229_ijms-23-05244-s001.zip",
+        "bytes": 1817,
+        "sha256": "4f38446f5b5aa94dfcfe63cd4b832c73d395b0f1c9a47b844c2af915608eda0c",
+        "status": "downloaded",
+        "attempts": 1
+      }
+    ]
+  }
+}

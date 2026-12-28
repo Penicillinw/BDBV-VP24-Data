@@ -1,0 +1,631 @@
+cell_1	cell_2	q1	q2	d_theta	d_kpna	eig_bits_scr	p_bf3_scr	p_bf10_scr
+pdcs	erythrocyte progenitors	High_θ_High_KPNA	Low_θ_High_KPNA	4.25066	0.13666	1.57982	0.99867	0.99733
+vascular endothelial cells	erythrocyte progenitors	High_θ_High_KPNA	Low_θ_High_KPNA	3.83634	0.01949	1.57886	0.99733	0.99467
+extravillous trophoblasts	retinal pigment epithelial cells	High_θ_Low_KPNA	Low_θ_High_KPNA	4.91316	-0.71350	1.57849	0.99667	0.99467
+extravillous trophoblasts	megakaryocyte-erythroid progenitors	High_θ_Low_KPNA	Low_θ_Low_KPNA	4.70163	-0.65828	1.57809	0.99800	0.99533
+esophageal apical cells	erythrocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	5.43912	1.46615	1.57730	0.99667	0.99400
+extravillous trophoblasts	erythrocyte progenitors	High_θ_Low_KPNA	Low_θ_High_KPNA	4.83645	-0.82626	1.57713	0.99533	0.99267
+pdcs	megakaryocyte-erythroid progenitors	High_θ_High_KPNA	Low_θ_Low_KPNA	4.11584	0.30464	1.57698	0.99800	0.99533
+pdcs	cone photoreceptor cells	High_θ_High_KPNA	Low_θ_High_KPNA	4.37709	-0.46420	1.57664	0.99533	0.99400
+pdcs	retinal pigment epithelial cells	High_θ_High_KPNA	Low_θ_High_KPNA	4.32737	0.24941	1.57662	0.99600	0.99400
+vascular endothelial cells	megakaryocyte-erythroid progenitors	High_θ_High_KPNA	Low_θ_Low_KPNA	3.70152	0.18747	1.57529	0.99667	0.99467
+extravillous trophoblasts	erythrocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	6.31240	2.46003	1.57402	0.99067	0.98800
+b-cells	oocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	2.30511	6.05142	1.57396	0.99533	0.99000
+vascular endothelial cells	retinal pigment epithelial cells	High_θ_High_KPNA	Low_θ_High_KPNA	3.91305	0.13225	1.57381	0.99533	0.99067
+vascular endothelial cells	cone photoreceptor cells	High_θ_High_KPNA	Low_θ_High_KPNA	3.96277	-0.58137	1.57242	0.99533	0.98933
+extravillous trophoblasts	differentiating spermatogonia	High_θ_Low_KPNA	Low_θ_Low_KPNA	4.43984	-0.13171	1.57239	0.99400	0.99000
+neutrophils	oocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	1.97132	6.24337	1.57133	0.99333	0.98933
+pdcs	cardiomyocytes	High_θ_High_KPNA	Low_θ_High_KPNA	4.09918	-0.45545	1.56775	0.99133	0.98533
+macrophages	erythrocyte progenitors	High_θ_High_KPNA	Low_θ_High_KPNA	3.37097	0.08881	1.56487	0.98933	0.98333
+vascular endothelial cells	cardiomyocytes	High_θ_High_KPNA	Low_θ_High_KPNA	3.68486	-0.57262	1.56406	0.99067	0.98333
+macrophages	retinal pigment epithelial cells	High_θ_High_KPNA	Low_θ_High_KPNA	3.44768	0.20157	1.56244	0.99200	0.97933
+pdcs	oligodendrocytes	High_θ_High_KPNA	Low_θ_High_KPNA	3.71565	-0.51745	1.56240	0.99333	0.98267
+extravillous trophoblasts	cone photoreceptor cells	High_θ_Low_KPNA	Low_θ_High_KPNA	4.96289	-1.42712	1.56115	0.98667	0.98000
+pdcs	rod photoreceptor cells	High_θ_High_KPNA	Low_θ_High_KPNA	4.21877	-0.88264	1.56055	0.98867	0.98067
+microglia	oocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	2.68439	5.92760	1.55694	0.98667	0.97733
+monocytes	erythrocyte progenitors	High_θ_High_KPNA	Low_θ_High_KPNA	3.27509	0.24010	1.55650	0.98600	0.97667
+macrophages	megakaryocyte-erythroid progenitors	High_θ_High_KPNA	Low_θ_Low_KPNA	3.23615	0.25679	1.55476	0.98667	0.97600
+pdcs	proximal tubule cells	High_θ_High_KPNA	Low_θ_High_KPNA	3.86117	-0.49288	1.55418	0.98667	0.97467
+vascular endothelial cells	oligodendrocytes	High_θ_High_KPNA	Low_θ_High_KPNA	3.30133	-0.63462	1.55372	0.98600	0.97533
+macrophages	cone photoreceptor cells	High_θ_High_KPNA	Low_θ_High_KPNA	3.49741	-0.51205	1.55304	0.98733	0.97267
+hofbauer cells	erythrocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	5.38293	2.09106	1.55048	0.98600	0.96800
+kupffer cells	retinal pigment epithelial cells	High_θ_Low_KPNA	Low_θ_High_KPNA	3.72100	-0.46435	1.54975	0.98067	0.96467
+monocytes	cone photoreceptor cells	High_θ_High_KPNA	Low_θ_High_KPNA	3.40153	-0.36076	1.54885	0.98400	0.96600
+microglia	tuft cells	High_θ_High_KPNA	Low_θ_Low_KPNA	1.63822	4.82137	1.54876	0.98267	0.96600
+monocytes	retinal pigment epithelial cells	High_θ_High_KPNA	Low_θ_High_KPNA	3.35180	0.35285	1.54804	0.98333	0.97000
+t-cells	oocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	2.57829	5.80189	1.54622	0.98533	0.96800
+kupffer cells	erythrocyte progenitors	High_θ_Low_KPNA	Low_θ_High_KPNA	3.64429	-0.57710	1.54564	0.98000	0.96800
+t-cells	tuft cells	High_θ_High_KPNA	Low_θ_Low_KPNA	1.53212	4.69565	1.54529	0.98267	0.96733
+kupffer cells	megakaryocyte-erythroid progenitors	High_θ_Low_KPNA	Low_θ_Low_KPNA	3.50947	-0.40912	1.54526	0.97867	0.96667
+vascular endothelial cells	rod photoreceptor cells	High_θ_High_KPNA	Low_θ_High_KPNA	3.80445	-0.99981	1.54264	0.97667	0.96267
+myonuclei	erythrocytes	Low_θ_High_KPNA	Low_θ_Low_KPNA	1.75164	5.63609	1.53987	0.97667	0.96533
+monocytes	megakaryocyte-erythroid progenitors	High_θ_High_KPNA	Low_θ_Low_KPNA	3.14027	0.40808	1.53781	0.97733	0.95867
+vascular endothelial cells	proximal tubule cells	High_θ_High_KPNA	Low_θ_High_KPNA	3.44685	-0.61005	1.53653	0.97467	0.95600
+extravillous trophoblasts	cardiomyocytes	High_θ_Low_KPNA	Low_θ_High_KPNA	4.68497	-1.41836	1.53557	0.97800	0.95733
+vascular endothelial cells	differentiating spermatogonia	High_θ_High_KPNA	Low_θ_Low_KPNA	3.43972	0.71404	1.53029	0.97133	0.94933
+macrophages	cardiomyocytes	High_θ_High_KPNA	Low_θ_High_KPNA	3.21949	-0.50329	1.52728	0.96933	0.94667
+extravillous trophoblasts	proximal tubule cells	High_θ_Low_KPNA	Low_θ_High_KPNA	4.44696	-1.45580	1.52673	0.97267	0.95067
+pdcs	differentiating spermatogonia	High_θ_High_KPNA	Low_θ_Low_KPNA	3.85404	0.83121	1.52594	0.97267	0.94333
+extravillous trophoblasts	platelets	High_θ_Low_KPNA	Low_θ_Low_KPNA	4.40949	1.38688	1.52293	0.97400	0.94733
+kupffer cells	differentiating spermatogonia	High_θ_Low_KPNA	Low_θ_Low_KPNA	3.24767	0.11745	1.52291	0.97400	0.94733
+extravillous trophoblasts	rod photoreceptor cells	High_θ_Low_KPNA	Low_θ_High_KPNA	4.80457	-1.84556	1.52278	0.96867	0.94133
+monocytes	cardiomyocytes	High_θ_High_KPNA	Low_θ_High_KPNA	3.12361	-0.35201	1.52222	0.96933	0.94200
+b-cells	tuft cells	High_θ_High_KPNA	Low_θ_Low_KPNA	1.25893	4.94518	1.51704	0.96467	0.93733
+paneth cells	erythrocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	3.67555	0.97224	1.51629	0.96600	0.93600
+esophageal apical cells	platelets	High_θ_Low_KPNA	Low_θ_Low_KPNA	3.53622	0.39299	1.51468	0.96800	0.94333
+extravillous trophoblasts	oligodendrocytes	High_θ_Low_KPNA	Low_θ_High_KPNA	4.30144	-1.48037	1.51427	0.96467	0.93533
+monocytes	rod photoreceptor cells	High_θ_High_KPNA	Low_θ_High_KPNA	3.24321	-0.77920	1.51198	0.96800	0.93600
+hofbauer cells	retinal pigment epithelial cells	High_θ_Low_KPNA	Low_θ_High_KPNA	3.98370	-1.08248	1.51183	0.97067	0.93000
+macrophages	proximal tubule cells	High_θ_High_KPNA	Low_θ_High_KPNA	2.98148	-0.54072	1.51137	0.96333	0.93267
+pdcs	late spermatids	High_θ_High_KPNA	Low_θ_High_KPNA	3.82824	-0.94866	1.51134	0.96333	0.93867
+macrophages	oligodendrocytes	High_θ_High_KPNA	Low_θ_High_KPNA	2.83596	-0.56530	1.51041	0.96800	0.93733
+hofbauer cells	megakaryocyte-erythroid progenitors	High_θ_Low_KPNA	Low_θ_Low_KPNA	3.77216	-1.02725	1.50848	0.97267	0.93400
+macrophages	rod photoreceptor cells	High_θ_High_KPNA	Low_θ_High_KPNA	3.33909	-0.93049	1.50715	0.96333	0.93067
+microglia	cone photoreceptor cells	High_θ_High_KPNA	Low_θ_High_KPNA	2.99472	0.38826	1.50605	0.95267	0.92533
+t-cells	cone photoreceptor cells	High_θ_High_KPNA	Low_θ_High_KPNA	2.88861	0.26255	1.50318	0.95933	0.92800
+extravillous trophoblasts	megakaryocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	4.58177	1.65453	1.50311	0.96333	0.92933
+hofbauer cells	differentiating spermatogonia	High_θ_Low_KPNA	Low_θ_Low_KPNA	3.51037	-0.50068	1.50215	0.96267	0.92733
+esophageal apical cells	megakaryocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	3.70850	0.66065	1.50137	0.96400	0.91800
+microglia	rod photoreceptor cells	High_θ_High_KPNA	Low_θ_High_KPNA	2.83640	-0.03017	1.49935	0.95933	0.93067
+kupffer cells	cone photoreceptor cells	High_θ_Low_KPNA	Low_θ_High_KPNA	3.77072	-1.17797	1.49861	0.95400	0.92067
+monocytes	oligodendrocytes	High_θ_High_KPNA	Low_θ_High_KPNA	2.74008	-0.41401	1.49775	0.95667	0.92467
+hofbauer cells	erythrocyte progenitors	High_θ_Low_KPNA	Low_θ_High_KPNA	3.90699	-1.19523	1.49609	0.95533	0.91867
+monocytes	proximal tubule cells	High_θ_High_KPNA	Low_θ_High_KPNA	2.88560	-0.38944	1.49377	0.96067	0.91733
+rod photoreceptor cells	erythrocytes	Low_θ_High_KPNA	Low_θ_Low_KPNA	1.50783	4.30559	1.49346	0.95867	0.91600
+kupffer cells	erythrocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	5.12023	2.70919	1.48593	0.94400	0.91333
+colonocytes	erythrocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	4.16868	1.77322	1.47824	0.95333	0.91267
+t-cells	rod photoreceptor cells	High_θ_High_KPNA	Low_θ_High_KPNA	2.73029	-0.15589	1.47439	0.94467	0.89933
+goblet cells	retinal pigment epithelial cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.91842	-0.57943	1.47407	0.94667	0.90067
+pdcs	erythrocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	5.72660	3.42295	1.46444	0.93400	0.88600
+kupffer cells	cardiomyocytes	High_θ_Low_KPNA	Low_θ_High_KPNA	3.49281	-1.16921	1.46425	0.92933	0.88467
+vascular endothelial cells	erythrocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	5.31228	3.30578	1.46187	0.93200	0.88800
+macrophages	differentiating spermatogonia	High_θ_High_KPNA	Low_θ_Low_KPNA	2.97435	0.78336	1.46131	0.94000	0.88867
+paneth cells	myonuclei	High_θ_Low_KPNA	Low_θ_High_KPNA	1.92391	-4.66385	1.46026	0.93333	0.88600
+b-cells	adrenal medulla cells	High_θ_High_KPNA	Low_θ_Low_KPNA	1.70410	4.20753	1.46005	0.94067	0.88667
+vascular endothelial cells	late spermatids	High_θ_High_KPNA	Low_θ_High_KPNA	3.41391	-1.06583	1.45927	0.93267	0.88533
+enterocytes	erythrocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	4.03081	1.97182	1.45801	0.93400	0.87667
+goblet cells	erythrocyte progenitors	High_θ_Low_KPNA	Low_θ_High_KPNA	2.84171	-0.69219	1.45536	0.93467	0.87667
+microglia	cardiomyocytes	High_θ_High_KPNA	Low_θ_High_KPNA	2.71680	0.39702	1.45294	0.93267	0.87600
+hepatocytes	oocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	1.91657	4.47726	1.45208	0.93400	0.87267
+late spermatids	erythrocytes	Low_θ_High_KPNA	Low_θ_Low_KPNA	1.89836	4.37161	1.44873	0.93667	0.87733
+neutrophils	adrenal medulla cells	High_θ_High_KPNA	Low_θ_Low_KPNA	1.37032	4.39949	1.44851	0.93200	0.87200
+tuft cells	cone photoreceptor cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	1.35650	-4.43310	1.44818	0.93000	0.87067
+esophageal apical cells	differentiating spermatogonia	High_θ_Low_KPNA	Low_θ_Low_KPNA	3.56656	-1.12560	1.44748	0.93200	0.87267
+pdcs	sertoli cells	High_θ_High_KPNA	Low_θ_High_KPNA	2.86120	-0.48660	1.44612	0.93667	0.87333
+t-cells	cardiomyocytes	High_θ_High_KPNA	Low_θ_High_KPNA	2.61070	0.27131	1.44483	0.93600	0.87733
+tuft cells	rod photoreceptor cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	1.19818	-4.85154	1.44480	0.92733	0.87600
+tuft cells	erythrocytes	Low_θ_Low_KPNA	Low_θ_Low_KPNA	2.70600	-0.54595	1.44361	0.93267	0.86667
+hofbauer cells	platelets	High_θ_Low_KPNA	Low_θ_Low_KPNA	3.48002	1.01790	1.44178	0.93600	0.87267
+extravillous trophoblasts	late spermatids	High_θ_Low_KPNA	Low_θ_High_KPNA	4.41403	-1.91158	1.44177	0.92800	0.86933
+esophageal apical cells	retinal pigment epithelial cells	High_θ_Low_KPNA	Low_θ_High_KPNA	4.03989	-1.70739	1.44139	0.92533	0.85867
+goblet cells	megakaryocyte-erythroid progenitors	High_θ_Low_KPNA	Low_θ_Low_KPNA	2.70689	-0.52421	1.44092	0.93133	0.86467
+oligodendrocytes	erythrocytes	Low_θ_High_KPNA	Low_θ_Low_KPNA	2.01095	3.94040	1.44026	0.92400	0.85933
+cardiomyocytes	erythrocytes	Low_θ_High_KPNA	Low_θ_Low_KPNA	1.62742	3.87840	1.44014	0.93267	0.86933
+monocytes	tuft cells	High_θ_High_KPNA	Low_θ_Low_KPNA	2.04503	4.07234	1.43560	0.92533	0.85867
+b-cells	rod photoreceptor cells	High_θ_High_KPNA	Low_θ_High_KPNA	2.45711	0.09364	1.43503	0.92533	0.86467
+b-cells	cone photoreceptor cells	High_θ_High_KPNA	Low_θ_High_KPNA	2.61543	0.51208	1.43142	0.91533	0.85800
+esophageal apical cells	megakaryocyte-erythroid progenitors	High_θ_Low_KPNA	Low_θ_Low_KPNA	3.82836	-1.65216	1.42783	0.92267	0.85667
+cone photoreceptor cells	erythrocytes	Low_θ_High_KPNA	Low_θ_Low_KPNA	1.34951	3.88716	1.42780	0.91467	0.85600
+microglia	oligodendrocytes	High_θ_High_KPNA	Low_θ_High_KPNA	2.33327	0.33502	1.42306	0.92400	0.85867
+neutrophils	tuft cells	High_θ_High_KPNA	Low_θ_Low_KPNA	0.92515	5.13714	1.42243	0.92000	0.84400
+monocytes	oocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	3.09120	5.17857	1.41957	0.91400	0.84467
+tuft cells	erythrocyte progenitors	Low_θ_Low_KPNA	Low_θ_High_KPNA	1.23006	-3.83224	1.41875	0.92000	0.85533
+hofbauer cells	cone photoreceptor cells	High_θ_Low_KPNA	Low_θ_High_KPNA	4.03342	-1.79610	1.41773	0.90533	0.84267
+pdcs	choroid plexus epithelial cells	High_θ_High_KPNA	Low_θ_High_KPNA	3.09133	-0.92828	1.41677	0.91467	0.83333
+kupffer cells	rod photoreceptor cells	High_θ_Low_KPNA	Low_θ_High_KPNA	3.61240	-1.59640	1.41381	0.91200	0.83533
+microglia	proximal tubule cells	High_θ_High_KPNA	Low_θ_High_KPNA	2.47879	0.35959	1.41255	0.91467	0.83733
+kupffer cells	proximal tubule cells	High_θ_Low_KPNA	Low_θ_High_KPNA	3.25480	-1.20664	1.41156	0.90333	0.83333
+hofbauer cells	megakaryocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	3.65230	1.28556	1.41045	0.91133	0.83267
+t-cells	erythrocyte progenitors	High_θ_High_KPNA	Low_θ_High_KPNA	2.76218	0.86341	1.40989	0.90733	0.82667
+esophageal apical cells	erythrocyte progenitors	High_θ_Low_KPNA	Low_θ_High_KPNA	3.96318	-1.82015	1.40937	0.90733	0.83533
+microglia	erythrocyte progenitors	High_θ_High_KPNA	Low_θ_High_KPNA	2.86828	0.98912	1.40935	0.90000	0.83067
+proximal tubule cells	erythrocytes	Low_θ_High_KPNA	Low_θ_Low_KPNA	1.86543	3.91583	1.40807	0.89867	0.83467
+macrophages	tuft cells	High_θ_High_KPNA	Low_θ_Low_KPNA	2.14091	3.92105	1.40130	0.90667	0.82133
+sertoli cells	oocytes	Low_θ_High_KPNA	Low_θ_Low_KPNA	1.20558	5.56173	1.39923	0.90000	0.82200
+extravillous trophoblasts	hepatocytes	High_θ_Low_KPNA	High_θ_Low_KPNA	2.73600	-0.36504	1.39697	0.90733	0.82333
+microglia	retinal pigment epithelial cells	High_θ_High_KPNA	Low_θ_High_KPNA	2.94499	1.10188	1.39676	0.90133	0.81667
+monocytes	differentiating spermatogonia	High_θ_High_KPNA	Low_θ_Low_KPNA	2.87847	0.93465	1.39608	0.88933	0.81800
+tuft cells	cardiomyocytes	Low_θ_Low_KPNA	Low_θ_High_KPNA	1.07858	-4.42435	1.39552	0.89733	0.82133
+vascular endothelial cells	sertoli cells	High_θ_High_KPNA	Low_θ_High_KPNA	2.44687	-0.60377	1.39345	0.89933	0.81867
+monocytes	late spermatids	High_θ_High_KPNA	Low_θ_High_KPNA	2.85267	-0.84522	1.39199	0.89800	0.82000
+t-cells	oligodendrocytes	High_θ_High_KPNA	Low_θ_High_KPNA	2.22717	0.20930	1.39152	0.89933	0.81933
+macrophages	late spermatids	High_θ_High_KPNA	Low_θ_High_KPNA	2.94855	-0.99651	1.39130	0.90000	0.81200
+kupffer cells	oligodendrocytes	High_θ_Low_KPNA	Low_θ_High_KPNA	3.10928	-1.23121	1.39115	0.89600	0.80533
+goblet cells	differentiating spermatogonia	High_θ_Low_KPNA	Low_θ_Low_KPNA	2.44509	0.00236	1.38855	0.90200	0.81867
+t-cells	proximal tubule cells	High_θ_High_KPNA	Low_θ_High_KPNA	2.37269	0.23388	1.38404	0.89067	0.80800
+tuft cells	retinal pigment epithelial cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	1.30677	-3.71949	1.38304	0.89133	0.81333
+goblet cells	erythrocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	4.31765	2.59411	1.38168	0.88667	0.80333
+t-cells	retinal pigment epithelial cells	High_θ_High_KPNA	Low_θ_High_KPNA	2.83889	0.97617	1.38024	0.88667	0.80333
+microglia	adrenal medulla cells	High_θ_High_KPNA	Low_θ_Low_KPNA	2.08339	4.08372	1.37924	0.88200	0.80200
+t-cells	adrenal medulla cells	High_θ_High_KPNA	Low_θ_Low_KPNA	1.97728	3.95800	1.37826	0.89333	0.80267
+tuft cells	megakaryocyte-erythroid progenitors	Low_θ_Low_KPNA	Low_θ_Low_KPNA	1.09524	-3.66426	1.36927	0.89067	0.80133
+extravillous trophoblasts	sertoli cells	High_θ_Low_KPNA	Low_θ_High_KPNA	3.44699	-1.44952	1.36919	0.87467	0.77667
+macrophages	oocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	3.18708	5.02729	1.36375	0.87400	0.76867
+hofbauer cells	cardiomyocytes	High_θ_Low_KPNA	Low_θ_High_KPNA	3.75550	-1.78734	1.36081	0.87733	0.77467
+erythrocyte progenitors	erythrocytes	Low_θ_High_KPNA	Low_θ_Low_KPNA	1.47594	3.28629	1.35911	0.87000	0.78067
+neutrophils	megakaryocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	1.90053	3.78569	1.35607	0.87267	0.76733
+microglia	late spermatids	High_θ_High_KPNA	Low_θ_High_KPNA	2.44586	-0.09620	1.35487	0.88200	0.77133
+b-cells	cardiomyocytes	High_θ_High_KPNA	Low_θ_High_KPNA	2.33751	0.52084	1.35411	0.87000	0.77400
+choroid plexus epithelial cells	erythrocytes	Low_θ_High_KPNA	Low_θ_Low_KPNA	2.63527	4.35123	1.34839	0.86200	0.77000
+vascular endothelial cells	choroid plexus epithelial cells	High_θ_High_KPNA	Low_θ_High_KPNA	2.67701	-1.04545	1.34785	0.87467	0.75600
+t-cells	megakaryocyte-erythroid progenitors	High_θ_High_KPNA	Low_θ_Low_KPNA	2.62736	1.03139	1.33244	0.85333	0.74467
+goblet cells	cone photoreceptor cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.96815	-1.29305	1.33024	0.85067	0.73733
+t-cells	late spermatids	High_θ_High_KPNA	Low_θ_High_KPNA	2.33976	-0.22191	1.33013	0.87067	0.76067
+esophageal apical cells	adrenal medulla cells	High_θ_Low_KPNA	Low_θ_Low_KPNA	3.17829	1.27445	1.32481	0.84667	0.72800
+microglia	megakaryocyte-erythroid progenitors	High_θ_High_KPNA	Low_θ_Low_KPNA	2.73346	1.15711	1.32103	0.84733	0.73267
+macrophages	erythrocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	4.84691	3.37511	1.32089	0.84200	0.72733
+pdcs	myonuclei	High_θ_High_KPNA	Low_θ_High_KPNA	3.97497	-2.21314	1.30989	0.84333	0.70733
+extravillous trophoblasts	choroid plexus epithelial cells	High_θ_Low_KPNA	Low_θ_High_KPNA	3.67713	-1.89120	1.30921	0.84200	0.70933
+neutrophils	platelets	High_θ_High_KPNA	Low_θ_Low_KPNA	1.72825	3.51803	1.30872	0.85333	0.71933
+neutrophils	rod photoreceptor cells	High_θ_High_KPNA	Low_θ_High_KPNA	2.12332	0.28560	1.30383	0.84400	0.72867
+tuft cells	myonuclei	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.95437	-6.18204	1.30336	0.83600	0.70467
+neutrophils	cone photoreceptor cells	High_θ_High_KPNA	Low_θ_High_KPNA	2.28165	0.70403	1.29938	0.83800	0.72000
+esophageal apical cells	cone photoreceptor cells	High_θ_Low_KPNA	Low_θ_High_KPNA	4.08962	-2.42101	1.29588	0.82600	0.68600
+hofbauer cells	proximal tubule cells	High_θ_Low_KPNA	Low_θ_High_KPNA	3.51750	-1.82477	1.29562	0.83467	0.69133
+choroid plexus epithelial cells	oocytes	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.97544	6.00342	1.29525	0.83733	0.69000
+hofbauer cells	rod photoreceptor cells	High_θ_Low_KPNA	Low_θ_High_KPNA	3.87510	-2.21453	1.29194	0.82133	0.69600
+retinal pigment epithelial cells	erythrocytes	Low_θ_High_KPNA	Low_θ_Low_KPNA	1.39923	3.17354	1.29145	0.83333	0.71667
+adrenal medulla cells	erythrocytes	Low_θ_Low_KPNA	Low_θ_Low_KPNA	2.26084	0.19170	1.29039	0.84600	0.70733
+extravillous trophoblasts	adrenal medulla cells	High_θ_Low_KPNA	Low_θ_Low_KPNA	4.05156	2.26833	1.28877	0.82800	0.67467
+tuft cells	proximal tubule cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.84057	-4.46178	1.28410	0.81733	0.68867
+b-cells	proximal tubule cells	High_θ_High_KPNA	Low_θ_High_KPNA	2.09950	0.48340	1.28092	0.81600	0.69933
+goblet cells	oocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	2.65782	4.24629	1.27955	0.80533	0.67800
+b-cells	erythrocyte progenitors	High_θ_High_KPNA	Low_θ_High_KPNA	2.48899	1.11294	1.27954	0.80533	0.66800
+goblet cells	tuft cells	High_θ_Low_KPNA	Low_θ_Low_KPNA	1.61165	3.14005	1.27779	0.81200	0.67067
+b-cells	oligodendrocytes	High_θ_High_KPNA	Low_θ_High_KPNA	1.95398	0.45883	1.27639	0.82333	0.68333
+megakaryocyte-erythroid progenitors	erythrocytes	Low_θ_Low_KPNA	Low_θ_Low_KPNA	1.61076	3.11831	1.27542	0.81400	0.66800
+tuft cells	oligodendrocytes	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.69505	-4.48635	1.27476	0.81933	0.67533
+extravillous trophoblasts	enterocytes	High_θ_Low_KPNA	High_θ_Low_KPNA	2.28158	0.48821	1.27341	0.82933	0.69133
+goblet cells	cardiomyocytes	High_θ_Low_KPNA	Low_θ_High_KPNA	2.69023	-1.28429	1.27235	0.82467	0.66933
+kupffer cells	platelets	High_θ_Low_KPNA	Low_θ_Low_KPNA	3.21732	1.63603	1.27190	0.81867	0.65733
+hepatocytes	retinal pigment epithelial cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.17716	-0.34846	1.27103	0.82333	0.69067
+enterocytes	retinal pigment epithelial cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.63158	-1.20172	1.26107	0.80667	0.65600
+kupffer cells	late spermatids	High_θ_Low_KPNA	Low_θ_High_KPNA	3.22186	-1.66243	1.26000	0.81667	0.65267
+hofbauer cells	oligodendrocytes	High_θ_Low_KPNA	Low_θ_High_KPNA	3.37198	-1.84934	1.25898	0.80200	0.64733
+b-cells	late spermatids	High_θ_High_KPNA	Low_θ_High_KPNA	2.06657	0.02762	1.25860	0.82267	0.68867
+macrophages	sertoli cells	High_θ_High_KPNA	Low_θ_High_KPNA	1.98151	-0.53444	1.25619	0.81133	0.67467
+b-cells	retinal pigment epithelial cells	High_θ_High_KPNA	Low_θ_High_KPNA	2.56570	1.22570	1.24622	0.77733	0.62467
+monocytes	erythrocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	4.75103	3.52639	1.24286	0.78867	0.63267
+vascular endothelial cells	tuft cells	High_θ_High_KPNA	Low_θ_Low_KPNA	2.60627	3.85173	1.24108	0.78533	0.62600
+hepatocytes	erythrocyte progenitors	High_θ_Low_KPNA	Low_θ_High_KPNA	2.10045	-0.46122	1.24028	0.80400	0.64867
+kupffer cells	megakaryocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	3.38961	1.90369	1.23817	0.78600	0.61333
+paneth cells	choroid plexus epithelial cells	High_θ_Low_KPNA	Low_θ_High_KPNA	1.04028	-3.37899	1.23454	0.81000	0.65067
+enterocytes	differentiating spermatogonia	High_θ_Low_KPNA	Low_θ_Low_KPNA	2.15826	-0.61992	1.23451	0.80867	0.63467
+tuft cells	late spermatids	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.80764	-4.91756	1.23182	0.78333	0.60933
+hepatocytes	tuft cells	High_θ_Low_KPNA	Low_θ_Low_KPNA	0.87039	3.37102	1.23170	0.80733	0.65133
+pdcs	platelets	High_θ_High_KPNA	Low_θ_Low_KPNA	3.82370	2.34979	1.23050	0.77800	0.60000
+enterocytes	erythrocyte progenitors	High_θ_Low_KPNA	Low_θ_High_KPNA	2.55487	-1.31447	1.22777	0.78533	0.61467
+esophageal apical cells	cardiomyocytes	High_θ_Low_KPNA	Low_θ_High_KPNA	3.81170	-2.41225	1.22429	0.77667	0.59267
+enterocytes	myonuclei	High_θ_Low_KPNA	Low_θ_High_KPNA	2.27918	-3.66427	1.22062	0.76067	0.59933
+pdcs	megakaryocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	3.99598	2.61745	1.21706	0.77067	0.58067
+monocytes	sertoli cells	High_θ_High_KPNA	Low_θ_High_KPNA	1.88563	-0.38316	1.21532	0.77733	0.62267
+pdcs	hepatocytes	High_θ_High_KPNA	High_θ_Low_KPNA	2.15021	0.59788	1.21467	0.77800	0.61467
+enterocytes	megakaryocyte-erythroid progenitors	High_θ_Low_KPNA	Low_θ_Low_KPNA	2.42005	-1.14649	1.21390	0.76200	0.60200
+paneth cells	late spermatids	High_θ_Low_KPNA	Low_θ_High_KPNA	1.77719	-3.39938	1.21351	0.78133	0.61200
+b-cells	megakaryocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	2.23431	3.59373	1.21271	0.75867	0.59200
+vascular endothelial cells	oocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	3.65245	4.95797	1.21118	0.77000	0.58400
+paneth cells	oligodendrocytes	High_θ_Low_KPNA	Low_θ_High_KPNA	1.66460	-2.96817	1.20842	0.76133	0.59467
+macrophages	choroid plexus epithelial cells	High_θ_High_KPNA	Low_θ_High_KPNA	2.21165	-0.97612	1.20803	0.76133	0.59067
+colonocytes	myonuclei	High_θ_Low_KPNA	Low_θ_High_KPNA	2.41705	-3.86287	1.20523	0.77667	0.56200
+hepatocytes	megakaryocyte-erythroid progenitors	High_θ_Low_KPNA	Low_θ_Low_KPNA	1.96563	-0.29324	1.20396	0.78667	0.62933
+b-cells	platelets	High_θ_High_KPNA	Low_θ_Low_KPNA	2.06203	3.32608	1.20073	0.75133	0.57267
+esophageal apical cells	neutrophils	High_θ_Low_KPNA	High_θ_High_KPNA	1.80797	-3.12504	1.20051	0.75933	0.55933
+neutrophils	cardiomyocytes	High_θ_High_KPNA	Low_θ_High_KPNA	2.00373	0.71279	1.19861	0.76200	0.59000
+extravillous trophoblasts	goblet cells	High_θ_Low_KPNA	High_θ_Low_KPNA	1.99474	-0.13407	1.19566	0.78667	0.63000
+colonocytes	retinal pigment epithelial cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.76945	-1.40032	1.19533	0.75933	0.54867
+sertoli cells	megakaryocytes	Low_θ_High_KPNA	Low_θ_Low_KPNA	1.13478	3.10405	1.18763	0.78733	0.61333
+microglia	myonuclei	High_θ_High_KPNA	Low_θ_High_KPNA	2.59259	-1.36067	1.18597	0.73133	0.54533
+monocytes	choroid plexus epithelial cells	High_θ_High_KPNA	Low_θ_High_KPNA	2.11577	-0.82484	1.18535	0.73267	0.56467
+enterocytes	oocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	2.37099	3.62400	1.18498	0.72800	0.55000
+adrenal medulla cells	cone photoreceptor cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.91133	-3.69545	1.18443	0.75267	0.58200
+extravillous trophoblasts	myonuclei	High_θ_Low_KPNA	Low_θ_High_KPNA	4.56076	-3.17605	1.18360	0.74600	0.52200
+esophageal apical cells	b-cells	High_θ_Low_KPNA	High_θ_High_KPNA	1.47419	-2.93309	1.18177	0.74267	0.56667
+vascular endothelial cells	myonuclei	High_θ_High_KPNA	Low_θ_High_KPNA	3.56064	-2.33031	1.17978	0.71467	0.53933
+colonocytes	megakaryocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	2.43806	0.96772	1.17765	0.75467	0.54400
+colonocytes	differentiating spermatogonia	High_θ_Low_KPNA	Low_θ_Low_KPNA	2.29612	-0.81852	1.17055	0.74800	0.54467
+goblet cells	rod photoreceptor cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.80982	-1.71149	1.17028	0.72200	0.52333
+vascular endothelial cells	platelets	High_θ_High_KPNA	Low_θ_Low_KPNA	3.40937	2.23263	1.16815	0.71333	0.52867
+goblet cells	proximal tubule cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.45222	-1.32172	1.16692	0.71467	0.52200
+colonocytes	platelets	High_θ_Low_KPNA	Low_θ_Low_KPNA	2.26578	0.70006	1.16488	0.74867	0.54667
+colonocytes	erythrocyte progenitors	High_θ_Low_KPNA	Low_θ_High_KPNA	2.69274	-1.51307	1.16372	0.71867	0.50133
+adrenal medulla cells	rod photoreceptor cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.75301	-4.11389	1.16043	0.72467	0.54067
+b-cells	megakaryocyte-erythroid progenitors	High_θ_High_KPNA	Low_θ_Low_KPNA	2.35417	1.28092	1.15933	0.70467	0.51800
+paneth cells	rod photoreceptor cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.16772	-3.33336	1.15511	0.69867	0.50667
+monocytes	paneth cells	High_θ_High_KPNA	High_θ_Low_KPNA	1.07548	2.55415	1.15485	0.74000	0.56867
+sertoli cells	erythrocytes	Low_θ_High_KPNA	Low_θ_Low_KPNA	2.86540	3.90955	1.15171	0.68533	0.52267
+choroid plexus epithelial cells	megakaryocytes	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.90464	3.54573	1.14921	0.73533	0.54533
+colonocytes	megakaryocyte-erythroid progenitors	High_θ_Low_KPNA	Low_θ_Low_KPNA	2.55792	-1.34509	1.14761	0.68533	0.49067
+vascular endothelial cells	megakaryocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	3.58166	2.50028	1.14713	0.69800	0.49533
+microglia	paneth cells	High_θ_High_KPNA	High_θ_Low_KPNA	0.66867	3.30318	1.14579	0.72667	0.52667
+neutrophils	erythrocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	3.63115	4.59119	1.14565	0.68000	0.49400
+esophageal apical cells	microglia	High_θ_Low_KPNA	High_θ_High_KPNA	1.09490	-2.80927	1.14220	0.75200	0.54733
+goblet cells	oligodendrocytes	High_θ_Low_KPNA	Low_θ_High_KPNA	2.30670	-1.34630	1.14207	0.69067	0.49000
+tuft cells	differentiating spermatogonia	Low_θ_Low_KPNA	Low_θ_Low_KPNA	0.83345	-3.13769	1.14207	0.73733	0.55333
+hofbauer cells	adrenal medulla cells	High_θ_Low_KPNA	Low_θ_Low_KPNA	3.12209	1.89936	1.14090	0.69133	0.45467
+hofbauer cells	late spermatids	High_θ_Low_KPNA	Low_θ_High_KPNA	3.48456	-2.28055	1.13783	0.69600	0.45133
+hepatocytes	cone photoreceptor cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.22689	-1.06208	1.13703	0.69267	0.49933
+enterocytes	tuft cells	High_θ_Low_KPNA	Low_θ_Low_KPNA	1.32481	2.51777	1.13451	0.70800	0.51800
+enterocytes	platelets	High_θ_Low_KPNA	Low_θ_Low_KPNA	2.12791	0.89866	1.13157	0.69867	0.49000
+esophageal apical cells	proximal tubule cells	High_θ_Low_KPNA	Low_θ_High_KPNA	3.57369	-2.44968	1.13018	0.67067	0.44867
+enterocytes	megakaryocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	2.30019	1.16632	1.12671	0.67133	0.47400
+extravillous trophoblasts	paneth cells	High_θ_Low_KPNA	High_θ_Low_KPNA	2.63685	1.48780	1.12597	0.67333	0.44933
+paneth cells	proximal tubule cells	High_θ_Low_KPNA	Low_θ_High_KPNA	1.81012	-2.94359	1.12571	0.68800	0.47533
+vascular endothelial cells	hepatocytes	High_θ_High_KPNA	High_θ_Low_KPNA	1.73588	0.48071	1.12546	0.72800	0.51133
+paneth cells	sertoli cells	High_θ_Low_KPNA	Low_θ_High_KPNA	0.81015	-2.93731	1.12298	0.72667	0.52467
+kupffer cells	sertoli cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.25482	-1.20036	1.11857	0.67533	0.46200
+paneth cells	megakaryocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	1.94493	0.16674	1.11435	0.73867	0.51800
+esophageal apical cells	rod photoreceptor cells	High_θ_Low_KPNA	Low_θ_High_KPNA	3.93130	-2.83944	1.11433	0.63800	0.42800
+esophageal apical cells	t-cells	High_θ_Low_KPNA	High_θ_High_KPNA	1.20100	-2.68356	1.11354	0.70800	0.50800
+extravillous trophoblasts	colonocytes	High_θ_Low_KPNA	High_θ_Low_KPNA	2.14371	0.68681	1.10827	0.71733	0.46733
+macrophages	paneth cells	High_θ_High_KPNA	High_θ_Low_KPNA	1.17136	2.40287	1.10822	0.70200	0.48867
+microglia	choroid plexus epithelial cells	High_θ_High_KPNA	Low_θ_High_KPNA	1.70896	-0.07581	1.10586	0.71600	0.51267
+t-cells	myonuclei	High_θ_High_KPNA	Low_θ_High_KPNA	2.48648	-1.48638	1.10324	0.64333	0.43133
+b-cells	myonuclei	High_θ_High_KPNA	Low_θ_High_KPNA	2.21330	-1.23685	1.09424	0.64867	0.43267
+esophageal apical cells	oligodendrocytes	High_θ_Low_KPNA	Low_θ_High_KPNA	3.42817	-2.47425	1.09360	0.61733	0.41533
+t-cells	paneth cells	High_θ_High_KPNA	High_θ_Low_KPNA	0.56257	3.17747	1.09219	0.67133	0.45267
+pdcs	tuft cells	High_θ_High_KPNA	Low_θ_Low_KPNA	3.02060	3.96890	1.09188	0.61467	0.43067
+sertoli cells	platelets	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.96250	2.83639	1.09171	0.70733	0.48667
+pdcs	oocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	4.06677	5.07513	1.09139	0.62667	0.40867
+adrenal medulla cells	erythrocyte progenitors	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.78489	-3.09459	1.08903	0.69067	0.47867
+pdcs	neutrophils	High_θ_High_KPNA	High_θ_High_KPNA	2.09545	-1.16824	1.08878	0.64133	0.43400
+neutrophils	erythrocyte progenitors	High_θ_High_KPNA	Low_θ_High_KPNA	2.15521	1.30490	1.08865	0.62933	0.43467
+choroid plexus epithelial cells	platelets	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.73236	3.27808	1.08497	0.69000	0.45133
+sertoli cells	adrenal medulla cells	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.60457	3.71785	1.07894	0.62467	0.44000
+neutrophils	oligodendrocytes	High_θ_High_KPNA	Low_θ_High_KPNA	1.62020	0.65079	1.07685	0.67333	0.44067
+adrenal medulla cells	cardiomyocytes	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.63341	-3.68670	1.07417	0.64600	0.41867
+neutrophils	proximal tubule cells	High_θ_High_KPNA	Low_θ_High_KPNA	1.76572	0.67536	1.07392	0.64133	0.43933
+kupffer cells	tuft cells	High_θ_Low_KPNA	Low_θ_Low_KPNA	2.41422	3.25514	1.07376	0.59933	0.39800
+kupffer cells	oocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	3.46040	4.36137	1.07246	0.59267	0.41000
+monocytes	myonuclei	High_θ_High_KPNA	Low_θ_High_KPNA	2.99940	-2.10970	1.06746	0.58133	0.39600
+microglia	megakaryocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	2.61360	3.46992	1.06675	0.59267	0.39333
+neutrophils	retinal pigment epithelial cells	High_θ_High_KPNA	Low_θ_High_KPNA	2.23192	1.41765	1.06663	0.59400	0.39267
+goblet cells	platelets	High_θ_Low_KPNA	Low_θ_Low_KPNA	2.41475	1.52095	1.06565	0.59133	0.39600
+colonocytes	oocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	2.50885	3.42540	1.06372	0.56867	0.40867
+macrophages	myonuclei	High_θ_High_KPNA	Low_θ_High_KPNA	3.09528	-2.26098	1.06372	0.57333	0.39733
+hepatocytes	myonuclei	High_θ_Low_KPNA	Low_θ_High_KPNA	1.82476	-2.81101	1.06292	0.60067	0.38667
+kupffer cells	choroid plexus epithelial cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.48496	-1.64204	1.06067	0.57933	0.39533
+adrenal medulla cells	retinal pigment epithelial cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.86160	-2.98184	1.05964	0.68933	0.44933
+monocytes	adrenal medulla cells	High_θ_High_KPNA	Low_θ_Low_KPNA	2.49020	3.33469	1.05928	0.57200	0.39600
+t-cells	differentiating spermatogonia	High_θ_High_KPNA	Low_θ_Low_KPNA	2.36556	1.55796	1.05763	0.58867	0.38333
+t-cells	megakaryocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	2.50750	3.34420	1.05586	0.57267	0.37867
+enterocytes	choroid plexus epithelial cells	High_θ_Low_KPNA	Low_θ_High_KPNA	1.39555	-2.37941	1.05371	0.60667	0.40067
+neutrophils	late spermatids	High_θ_High_KPNA	Low_θ_High_KPNA	1.73279	0.21958	1.05306	0.70333	0.44800
+microglia	differentiating spermatogonia	High_θ_High_KPNA	Low_θ_Low_KPNA	2.47167	1.68367	1.05159	0.56000	0.38000
+paneth cells	cardiomyocytes	High_θ_Low_KPNA	Low_θ_High_KPNA	2.04813	-2.90616	1.05092	0.58667	0.37200
+t-cells	choroid plexus epithelial cells	High_θ_High_KPNA	Low_θ_High_KPNA	1.60285	-0.20153	1.04942	0.67333	0.44600
+enterocytes	cone photoreceptor cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.68131	-1.91533	1.04748	0.56067	0.38200
+adrenal medulla cells	myonuclei	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.50920	-5.44439	1.04382	0.54733	0.37933
+goblet cells	megakaryocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	2.58703	1.78860	1.04228	0.54867	0.37800
+hepatocytes	erythrocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	3.57640	2.82507	1.04128	0.54467	0.37333
+microglia	platelets	High_θ_High_KPNA	Low_θ_Low_KPNA	2.44132	3.20226	1.04068	0.55133	0.37800
+hepatocytes	cardiomyocytes	High_θ_Low_KPNA	Low_θ_High_KPNA	1.94897	-1.05332	1.03883	0.58667	0.38200
+hepatocytes	adrenal medulla cells	High_θ_Low_KPNA	Low_θ_Low_KPNA	1.31556	2.63337	1.03714	0.65267	0.38800
+t-cells	platelets	High_θ_High_KPNA	Low_θ_Low_KPNA	2.33522	3.07655	1.03508	0.52733	0.37333
+paneth cells	platelets	High_θ_Low_KPNA	Low_θ_Low_KPNA	1.77264	-0.10092	1.03026	0.67267	0.42533
+hepatocytes	differentiating spermatogonia	High_θ_Low_KPNA	Low_θ_Low_KPNA	1.70384	0.23333	1.02868	0.68000	0.41600
+colonocytes	cone photoreceptor cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.81918	-2.11394	1.02364	0.43333	0.38533
+esophageal apical cells	tuft cells	High_θ_Low_KPNA	Low_θ_Low_KPNA	2.73312	2.01210	1.02229	0.48200	0.37733
+hofbauer cells	sertoli cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.51752	-1.81849	1.01640	0.48733	0.37333
+vascular endothelial cells	paneth cells	High_θ_High_KPNA	High_θ_Low_KPNA	1.63673	2.33355	1.01615	0.51867	0.35467
+macrophages	platelets	High_θ_High_KPNA	Low_θ_Low_KPNA	2.94401	2.30195	1.01268	0.48733	0.35733
+esophageal apical cells	late spermatids	High_θ_Low_KPNA	Low_θ_High_KPNA	3.54076	-2.90547	1.01139	0.43600	0.38067
+neutrophils	myonuclei	High_θ_High_KPNA	Low_θ_High_KPNA	1.87952	-1.04490	1.01112	0.54600	0.36000
+differentiating spermatogonia	erythrocytes	Low_θ_Low_KPNA	Low_θ_Low_KPNA	1.87256	2.59174	1.01080	0.50200	0.35533
+oligodendrocytes	oocytes	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.35112	5.59259	1.00965	0.47733	0.35000
+pdcs	b-cells	High_θ_High_KPNA	High_θ_High_KPNA	1.76167	-0.97628	1.00940	0.54000	0.35067
+colonocytes	choroid plexus epithelial cells	High_θ_Low_KPNA	Low_θ_High_KPNA	1.53342	-2.57801	1.00910	0.59667	0.33733
+hofbauer cells	neutrophils	High_θ_Low_KPNA	High_θ_High_KPNA	1.75178	-2.50013	1.00859	0.52000	0.35000
+platelets	erythrocytes	Low_θ_Low_KPNA	Low_θ_Low_KPNA	1.90291	1.07316	1.00649	0.56600	0.37733
+hofbauer cells	b-cells	High_θ_Low_KPNA	High_θ_High_KPNA	1.41799	-2.30817	1.00608	0.56400	0.34200
+esophageal apical cells	oocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	3.77929	3.11833	1.00572	0.42533	0.37133
+enterocytes	neutrophils	High_θ_Low_KPNA	High_θ_High_KPNA	0.39966	-2.61937	1.00541	0.59000	0.34600
+adrenal medulla cells	megakaryocyte-erythroid progenitors	Low_θ_Low_KPNA	Low_θ_Low_KPNA	0.65007	-2.92661	1.00362	0.61867	0.36533
+extravillous trophoblasts	tuft cells	High_θ_Low_KPNA	Low_θ_Low_KPNA	3.60639	3.00598	1.00302	0.42400	0.36533
+esophageal apical cells	paneth cells	High_θ_Low_KPNA	High_θ_Low_KPNA	1.76357	0.49391	1.00107	0.62867	0.38400
+goblet cells	neutrophils	High_θ_Low_KPNA	High_θ_High_KPNA	0.68650	-1.99708	1.00094	0.66267	0.39133
+goblet cells	late spermatids	High_θ_Low_KPNA	Low_θ_High_KPNA	2.41929	-1.77751	1.00081	0.44400	0.35400
+microglia	sertoli cells	High_θ_High_KPNA	Low_θ_High_KPNA	1.47882	0.36587	0.99909	0.62467	0.38067
+macrophages	adrenal medulla cells	High_θ_High_KPNA	Low_θ_Low_KPNA	2.58608	3.18341	0.99661	0.45000	0.35067
+paneth cells	cone photoreceptor cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.32604	-2.91492	0.99556	0.42800	0.35733
+hofbauer cells	hepatocytes	High_θ_Low_KPNA	High_θ_Low_KPNA	1.80653	-0.73401	0.99516	0.60667	0.38467
+macrophages	megakaryocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	3.11629	2.56960	0.99418	0.43933	0.35400
+extravillous trophoblasts	oocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	4.65257	4.11222	0.99410	0.42133	0.36933
+neutrophils	megakaryocyte-erythroid progenitors	High_θ_High_KPNA	Low_θ_Low_KPNA	2.02039	1.47288	0.99320	0.46867	0.33533
+choroid plexus epithelial cells	adrenal medulla cells	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.37443	4.15953	0.98599	0.46867	0.33267
+extravillous trophoblasts	neutrophils	High_θ_Low_KPNA	High_θ_High_KPNA	2.68124	-2.13116	0.98370	0.39667	0.34533
+adrenal medulla cells	proximal tubule cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.39540	-3.72413	0.98125	0.48733	0.32467
+megakaryocytes	erythrocytes	Low_θ_Low_KPNA	Low_θ_Low_KPNA	1.73062	0.80550	0.97872	0.56467	0.36333
+sertoli cells	cone photoreceptor cells	Low_θ_High_KPNA	Low_θ_High_KPNA	1.51590	0.02240	0.97861	0.64333	0.35000
+esophageal apical cells	myonuclei	High_θ_Low_KPNA	Low_θ_High_KPNA	3.68749	-4.16994	0.97813	0.39067	0.36467
+enterocytes	cardiomyocytes	High_θ_Low_KPNA	Low_θ_High_KPNA	2.40339	-1.90658	0.97778	0.41467	0.33800
+colonocytes	neutrophils	High_θ_Low_KPNA	High_θ_High_KPNA	0.53753	-2.81797	0.97770	0.57333	0.33000
+oocytes	cone photoreceptor cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.31032	-5.53934	0.97684	0.42133	0.33533
+b-cells	erythrocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	3.96494	4.39923	0.97457	0.39133	0.33600
+hepatocytes	rod photoreceptor cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.06857	-1.48052	0.97406	0.43267	0.34133
+paneth cells	oocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	2.01572	2.62442	0.97306	0.40733	0.34667
+b-cells	paneth cells	High_θ_High_KPNA	High_θ_Low_KPNA	0.28939	3.42700	0.97185	0.44467	0.32733
+hofbauer cells	choroid plexus epithelial cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.74766	-2.26017	0.97178	0.38867	0.34933
+colonocytes	tuft cells	High_θ_Low_KPNA	Low_θ_Low_KPNA	1.46268	2.31917	0.97167	0.53800	0.32133
+kupffer cells	myonuclei	High_θ_Low_KPNA	Low_θ_High_KPNA	3.36859	-2.92690	0.96825	0.38667	0.34800
+goblet cells	myonuclei	High_θ_Low_KPNA	Low_θ_High_KPNA	2.56602	-3.04198	0.96784	0.38867	0.34333
+vascular endothelial cells	neutrophils	High_θ_High_KPNA	High_θ_High_KPNA	1.68113	-1.28541	0.96626	0.38933	0.34600
+kupffer cells	hepatocytes	High_θ_Low_KPNA	High_θ_Low_KPNA	1.54383	-0.11589	0.96473	0.62867	0.36800
+colonocytes	cardiomyocytes	High_θ_Low_KPNA	Low_θ_High_KPNA	2.54126	-2.10518	0.96263	0.38467	0.34600
+enterocytes	sertoli cells	High_θ_Low_KPNA	Low_θ_High_KPNA	1.16541	-1.93773	0.95988	0.53000	0.31267
+extravillous trophoblasts	b-cells	High_θ_Low_KPNA	High_θ_High_KPNA	2.34746	-1.93920	0.95796	0.37667	0.33733
+kupffer cells	adrenal medulla cells	High_θ_Low_KPNA	Low_θ_Low_KPNA	2.85939	2.51749	0.95778	0.38267	0.34800
+oocytes	retinal pigment epithelial cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.26060	-4.82572	0.95744	0.37200	0.33200
+monocytes	platelets	High_θ_High_KPNA	Low_θ_Low_KPNA	2.84813	2.45323	0.95731	0.37000	0.34067
+adrenal medulla cells	late spermatids	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.36247	-4.17991	0.95653	0.41067	0.32200
+t-cells	sertoli cells	High_θ_High_KPNA	Low_θ_High_KPNA	1.37272	0.24015	0.95054	0.60400	0.31667
+hofbauer cells	myonuclei	High_θ_Low_KPNA	Low_θ_High_KPNA	3.63129	-3.54503	0.94925	0.36867	0.34333
+late spermatids	oocytes	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.23853	6.02380	0.94924	0.35200	0.33333
+hofbauer cells	oocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	3.72310	3.74324	0.94887	0.37067	0.34533
+pdcs	paneth cells	High_θ_High_KPNA	High_θ_Low_KPNA	2.05105	2.45071	0.94835	0.37533	0.33200
+extravillous trophoblasts	t-cells	High_θ_Low_KPNA	High_θ_High_KPNA	2.07427	-1.68967	0.94574	0.36800	0.33933
+proximal tubule cells	oocytes	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.20560	5.56801	0.94469	0.34667	0.33333
+pdcs	adrenal medulla cells	High_θ_High_KPNA	Low_θ_Low_KPNA	3.46577	3.23125	0.94466	0.35867	0.33800
+monocytes	megakaryocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	3.02041	2.72089	0.94456	0.36200	0.33533
+adrenal medulla cells	oligodendrocytes	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.24988	-3.74870	0.94456	0.38333	0.32733
+colonocytes	late spermatids	High_θ_Low_KPNA	Low_θ_High_KPNA	2.27032	-2.59839	0.94192	0.37600	0.33733
+hofbauer cells	microglia	High_θ_Low_KPNA	High_θ_High_KPNA	1.03870	-2.18436	0.94129	0.58133	0.28133
+goblet cells	adrenal medulla cells	High_θ_Low_KPNA	Low_θ_Low_KPNA	2.05682	2.40241	0.94113	0.36067	0.33200
+sertoli cells	tuft cells	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.15940	4.45550	0.94086	0.34333	0.33200
+oocytes	erythrocyte progenitors	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.18389	-4.93848	0.94074	0.34067	0.33267
+colonocytes	rod photoreceptor cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.66085	-2.53237	0.93873	0.36067	0.33600
+enterocytes	late spermatids	High_θ_Low_KPNA	Low_θ_High_KPNA	2.13245	-2.39979	0.93393	0.35867	0.33133
+oocytes	rod photoreceptor cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.15200	-5.95778	0.93370	0.33467	0.33333
+platelets	rod photoreceptor cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.39508	-3.23244	0.93263	0.45933	0.29867
+differentiating spermatogonia	oocytes	Low_θ_Low_KPNA	Low_θ_Low_KPNA	0.21273	4.24393	0.93245	0.34000	0.32800
+esophageal apical cells	choroid plexus epithelial cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.80386	-2.88508	0.93208	0.34733	0.33467
+b-cells	differentiating spermatogonia	High_θ_High_KPNA	Low_θ_Low_KPNA	2.09238	1.80749	0.93099	0.34600	0.32933
+hofbauer cells	tuft cells	High_θ_Low_KPNA	Low_θ_Low_KPNA	2.67692	2.63701	0.93086	0.34400	0.33400
+esophageal apical cells	sertoli cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.57372	-2.44340	0.93085	0.35067	0.33200
+kupffer cells	neutrophils	High_θ_Low_KPNA	High_θ_High_KPNA	1.48908	-1.88200	0.93001	0.35533	0.32600
+esophageal apical cells	hepatocytes	High_θ_Low_KPNA	High_θ_Low_KPNA	1.86273	-1.35893	0.92927	0.39133	0.33867
+enterocytes	rod photoreceptor cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.52299	-2.33377	0.92906	0.33600	0.33333
+hepatocytes	proximal tubule cells	High_θ_Low_KPNA	Low_θ_High_KPNA	1.71096	-1.09076	0.92822	0.42800	0.32133
+colonocytes	proximal tubule cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.30325	-2.14261	0.92801	0.34800	0.33667
+enterocytes	proximal tubule cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.16538	-1.94401	0.92610	0.34067	0.33133
+pdcs	t-cells	High_θ_High_KPNA	High_θ_High_KPNA	1.48848	-0.72675	0.92376	0.50200	0.31533
+platelets	myonuclei	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.15127	-4.56293	0.92355	0.33267	0.33067
+vascular endothelial cells	adrenal medulla cells	High_θ_High_KPNA	Low_θ_Low_KPNA	3.05144	3.11408	0.92306	0.33600	0.33333
+myonuclei	oocytes	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.09181	7.28827	0.92288	0.33333	0.33333
+paneth cells	retinal pigment epithelial cells	High_θ_Low_KPNA	Low_θ_High_KPNA	2.27632	-2.20130	0.92271	0.33867	0.33267
+tuft cells	choroid plexus epithelial cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.07074	-4.89718	0.92217	0.33333	0.33333
+t-cells	erythrocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	4.23812	4.14971	0.92136	0.33333	0.33333
+paneth cells	erythrocyte progenitors	High_θ_Low_KPNA	Low_θ_High_KPNA	2.19961	-2.31406	0.92047	0.33400	0.32933
+microglia	erythrocytes	High_θ_High_KPNA	Low_θ_Low_KPNA	4.34422	4.27542	0.92043	0.33333	0.33333
+hofbauer cells	t-cells	High_θ_Low_KPNA	High_θ_High_KPNA	1.14481	-2.05865	0.91885	0.52267	0.26267
+oocytes	cardiomyocytes	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.03241	-5.53058	0.91871	0.33333	0.33333
+oocytes	megakaryocyte-erythroid progenitors	Low_θ_Low_KPNA	Low_θ_Low_KPNA	0.04907	-4.77050	0.91831	0.33267	0.33267
+enterocytes	oligodendrocytes	High_θ_Low_KPNA	Low_θ_High_KPNA	2.01986	-1.96858	0.91799	0.33267	0.33267
+neutrophils	differentiating spermatogonia	High_θ_High_KPNA	Low_θ_Low_KPNA	1.75859	1.99945	0.91687	0.33533	0.32800
+colonocytes	oligodendrocytes	High_θ_Low_KPNA	Low_θ_High_KPNA	2.15773	-2.16718	0.91687	0.33200	0.32933
+colonocytes	sertoli cells	High_θ_Low_KPNA	Low_θ_High_KPNA	1.30328	-2.13633	0.91639	0.48533	0.26533
+megakaryocytes	cone photoreceptor cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.38112	-3.08165	0.91607	0.43467	0.30667
+megakaryocytes	rod photoreceptor cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.22280	-3.50009	0.91526	0.33733	0.31867
+myonuclei	megakaryocytes	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.02101	4.83059	0.91494	0.33267	0.33267
+hepatocytes	oligodendrocytes	High_θ_Low_KPNA	Low_θ_High_KPNA	1.56544	-1.11533	0.91420	0.36933	0.31000
+paneth cells	megakaryocyte-erythroid progenitors	High_θ_Low_KPNA	Low_θ_Low_KPNA	2.06479	-2.14608	0.91409	0.33067	0.33067
+platelets	cone photoreceptor cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.55340	-2.81400	0.91253	0.51800	0.29067
+extravillous trophoblasts	microglia	High_θ_Low_KPNA	High_θ_High_KPNA	1.96817	-1.81538	0.91076	0.33867	0.32533
+paneth cells	neutrophils	High_θ_Low_KPNA	High_θ_High_KPNA	0.04440	-3.61895	0.90882	0.33200	0.32933
+oligodendrocytes	megakaryocytes	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.28033	3.13490	0.90707	0.38200	0.30133
+vascular endothelial cells	b-cells	High_θ_High_KPNA	High_θ_High_KPNA	1.34734	-1.09345	0.90370	0.34733	0.31267
+hofbauer cells	paneth cells	High_θ_Low_KPNA	High_θ_Low_KPNA	1.70738	1.11882	0.90101	0.39800	0.33733
+hepatocytes	megakaryocytes	High_θ_Low_KPNA	Low_θ_Low_KPNA	1.84577	2.01957	0.90069	0.34467	0.31867
+pdcs	enterocytes	High_θ_High_KPNA	High_θ_Low_KPNA	1.69579	1.45113	0.89884	0.33800	0.32267
+sertoli cells	erythrocyte progenitors	Low_θ_High_KPNA	Low_θ_High_KPNA	1.38946	0.62326	0.89606	0.48800	0.30133
+colonocytes	adrenal medulla cells	High_θ_Low_KPNA	Low_θ_Low_KPNA	1.90785	1.58152	0.89560	0.36200	0.32133
+goblet cells	choroid plexus epithelial cells	High_θ_Low_KPNA	Low_θ_High_KPNA	1.68239	-1.75713	0.89274	0.32667	0.32200
+b-cells	choroid plexus epithelial cells	High_θ_High_KPNA	Low_θ_High_KPNA	1.32967	0.04800	0.89075	0.54600	0.28533
+late spermatids	megakaryocytes	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.16774	3.56611	0.89049	0.32800	0.31733
+enterocytes	adrenal medulla cells	High_θ_Low_KPNA	Low_θ_Low_KPNA	1.76998	1.78012	0.88955	0.32867	0.31933
+kupffer cells	b-cells	High_θ_Low_KPNA	High_θ_High_KPNA	1.15529	-1.69005	0.88736	0.40400	0.28867
+paneth cells	differentiating spermatogonia	High_θ_Low_KPNA	Low_θ_Low_KPNA	1.80299	-1.61951	0.88610	0.33333	0.31867
+microglia	enterocytes	High_θ_High_KPNA	High_θ_Low_KPNA	0.31341	2.30360	0.88168	0.45667	0.28267
+sertoli cells	retinal pigment epithelial cells	Low_θ_High_KPNA	Low_θ_High_KPNA	1.46617	0.73601	0.88020	0.44733	0.29733
+vascular endothelial cells	enterocytes	High_θ_High_KPNA	High_θ_Low_KPNA	1.28146	1.33396	0.87708	0.33000	0.31867
+goblet cells	sertoli cells	High_θ_Low_KPNA	Low_θ_High_KPNA	1.45225	-1.31544	0.87465	0.32267	0.31467
+extravillous trophoblasts	monocytes	High_θ_Low_KPNA	High_θ_High_KPNA	1.56136	-1.06636	0.86976	0.36867	0.29267
+oocytes	erythrocytes	Low_θ_Low_KPNA	Low_θ_Low_KPNA	1.65983	-1.65218	0.86855	0.32533	0.31000
+macrophages	neutrophils	High_θ_High_KPNA	High_θ_High_KPNA	1.21576	-1.21608	0.86506	0.32533	0.30267
+pdcs	goblet cells	High_θ_High_KPNA	High_θ_Low_KPNA	1.40895	0.82884	0.86270	0.38667	0.29133
+hepatocytes	late spermatids	High_θ_Low_KPNA	Low_θ_High_KPNA	1.67803	-1.54654	0.86139	0.33267	0.30867
+hepatocytes	platelets	High_θ_Low_KPNA	Low_θ_Low_KPNA	1.67349	1.75192	0.85949	0.31467	0.29733
+extravillous trophoblasts	macrophages	High_θ_Low_KPNA	High_θ_High_KPNA	1.46548	-0.91507	0.85845	0.36067	0.29533
+proximal tubule cells	megakaryocytes	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.13481	3.11033	0.85402	0.31933	0.30800
+sertoli cells	rod photoreceptor cells	Low_θ_High_KPNA	Low_θ_High_KPNA	1.35758	-0.39604	0.85206	0.51133	0.28000
+pdcs	microglia	High_θ_High_KPNA	High_θ_High_KPNA	1.38238	-0.85247	0.84965	0.37467	0.28267
+macrophages	hepatocytes	High_θ_High_KPNA	High_θ_Low_KPNA	1.27052	0.55003	0.84760	0.45600	0.25600
+megakaryocytes	cardiomyocytes	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.10320	-3.07290	0.84681	0.32267	0.30400
+pdcs	colonocytes	High_θ_High_KPNA	High_θ_Low_KPNA	1.55792	1.64973	0.84462	0.31800	0.29667
+enterocytes	b-cells	High_θ_Low_KPNA	High_θ_High_KPNA	0.06588	-2.42741	0.84181	0.31600	0.30467
+kupffer cells	paneth cells	High_θ_Low_KPNA	High_θ_Low_KPNA	1.44468	1.73695	0.84106	0.31467	0.28667
+platelets	late spermatids	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.00454	-3.29846	0.83847	0.32400	0.31067
+differentiating spermatogonia	myonuclei	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.12092	-3.04435	0.83793	0.31667	0.30000
+oligodendrocytes	platelets	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.10805	2.86725	0.83624	0.31133	0.29667
+platelets	cardiomyocytes	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.27548	-2.80524	0.83559	0.33667	0.27267
+hofbauer cells	enterocytes	High_θ_Low_KPNA	High_θ_Low_KPNA	1.35211	0.11924	0.83089	0.51600	0.30267
+esophageal apical cells	monocytes	High_θ_Low_KPNA	High_θ_High_KPNA	0.68809	-2.06024	0.82882	0.51000	0.22800
+monocytes	neutrophils	High_θ_High_KPNA	High_θ_High_KPNA	1.11988	-1.06480	0.82370	0.31733	0.29733
+esophageal apical cells	enterocytes	High_θ_Low_KPNA	High_θ_Low_KPNA	1.40831	-0.50567	0.82201	0.45267	0.28333
+colonocytes	b-cells	High_θ_Low_KPNA	High_θ_High_KPNA	0.20375	-2.62601	0.82112	0.31867	0.27467
+macrophages	enterocytes	High_θ_High_KPNA	High_θ_Low_KPNA	0.81610	1.40329	0.82047	0.39600	0.27800
+platelets	proximal tubule cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.03747	-2.84267	0.81226	0.32000	0.29600
+monocytes	enterocytes	High_θ_High_KPNA	High_θ_Low_KPNA	0.72022	1.55457	0.81173	0.46000	0.25467
+sertoli cells	cardiomyocytes	Low_θ_High_KPNA	Low_θ_High_KPNA	1.23798	0.03115	0.80143	0.50533	0.26400
+sertoli cells	megakaryocyte-erythroid progenitors	Low_θ_High_KPNA	Low_θ_Low_KPNA	1.25464	0.79124	0.79958	0.34533	0.26267
+paneth cells	adrenal medulla cells	High_θ_Low_KPNA	Low_θ_Low_KPNA	1.41471	0.78054	0.79872	0.37800	0.29600
+t-cells	enterocytes	High_θ_High_KPNA	High_θ_Low_KPNA	0.20731	2.17788	0.79629	0.30800	0.25267
+vascular endothelial cells	t-cells	High_θ_High_KPNA	High_θ_High_KPNA	1.07416	-0.84392	0.79599	0.29933	0.26600
+vascular endothelial cells	colonocytes	High_θ_High_KPNA	High_θ_Low_KPNA	1.14360	1.53256	0.79570	0.29667	0.26533
+microglia	colonocytes	High_θ_High_KPNA	High_θ_Low_KPNA	0.17554	2.50220	0.79278	0.30600	0.27133
+megakaryocytes	erythrocyte progenitors	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.25468	-2.48079	0.78889	0.33200	0.26200
+sertoli cells	myonuclei	Low_θ_High_KPNA	Low_θ_High_KPNA	1.11377	-1.72654	0.78834	0.30600	0.23600
+choroid plexus epithelial cells	cone photoreceptor cells	Low_θ_High_KPNA	Low_θ_High_KPNA	1.28576	0.46408	0.78569	0.43067	0.26933
+esophageal apical cells	macrophages	High_θ_Low_KPNA	High_θ_High_KPNA	0.59221	-1.90896	0.78024	0.46933	0.21733
+platelets	oocytes	Low_θ_Low_KPNA	Low_θ_Low_KPNA	0.24308	2.72534	0.77888	0.30600	0.25867
+myonuclei	retinal pigment epithelial cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.35240	2.46255	0.77875	0.34133	0.22867
+kupffer cells	microglia	High_θ_Low_KPNA	High_θ_High_KPNA	0.77600	-1.56623	0.77575	0.42667	0.21267
+goblet cells	b-cells	High_θ_Low_KPNA	High_θ_High_KPNA	0.35272	-1.80513	0.77509	0.41867	0.22667
+myonuclei	megakaryocyte-erythroid progenitors	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.14087	2.51778	0.77219	0.29867	0.26800
+vascular endothelial cells	microglia	High_θ_High_KPNA	High_θ_High_KPNA	0.96806	-0.96963	0.76859	0.30600	0.27200
+b-cells	sertoli cells	High_θ_High_KPNA	Low_θ_High_KPNA	1.09953	0.48968	0.76752	0.37200	0.20867
+platelets	erythrocyte progenitors	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.42696	-2.21314	0.76441	0.39267	0.21200
+megakaryocytes	retinal pigment epithelial cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.33139	-2.36804	0.76357	0.33467	0.22800
+adrenal medulla cells	differentiating spermatogonia	Low_θ_Low_KPNA	Low_θ_Low_KPNA	0.38828	-2.40004	0.76149	0.35800	0.21933
+myonuclei	erythrocyte progenitors	Low_θ_High_KPNA	Low_θ_High_KPNA	0.27569	2.34980	0.76056	0.31467	0.23600
+choroid plexus epithelial cells	retinal pigment epithelial cells	Low_θ_High_KPNA	Low_θ_High_KPNA	1.23603	1.17769	0.76044	0.30467	0.27533
+macrophages	b-cells	High_θ_High_KPNA	High_θ_High_KPNA	0.88198	-1.02413	0.75755	0.31867	0.25800
+monocytes	hepatocytes	High_θ_High_KPNA	High_θ_Low_KPNA	1.17464	0.70132	0.75723	0.31267	0.23333
+t-cells	colonocytes	High_θ_High_KPNA	High_θ_Low_KPNA	0.06944	2.37649	0.75362	0.30400	0.26733
+kupffer cells	t-cells	High_θ_Low_KPNA	High_θ_High_KPNA	0.88211	-1.44052	0.75337	0.33000	0.22400
+paneth cells	tuft cells	High_θ_Low_KPNA	Low_θ_Low_KPNA	0.96955	1.51819	0.74840	0.30067	0.22067
+vascular endothelial cells	goblet cells	High_θ_High_KPNA	High_θ_Low_KPNA	0.99463	0.71168	0.74816	0.29067	0.23933
+choroid plexus epithelial cells	differentiating spermatogonia	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.76271	1.75949	0.74477	0.43400	0.16733
+megakaryocytes	megakaryocyte-erythroid progenitors	Low_θ_Low_KPNA	Low_θ_Low_KPNA	0.11986	-2.31281	0.73959	0.29933	0.25733
+choroid plexus epithelial cells	erythrocyte progenitors	Low_θ_High_KPNA	Low_θ_High_KPNA	1.15932	1.06494	0.73758	0.30067	0.26667
+hepatocytes	choroid plexus epithelial cells	High_θ_Low_KPNA	Low_θ_High_KPNA	0.94113	-1.52616	0.72316	0.28333	0.19600
+choroid plexus epithelial cells	megakaryocyte-erythroid progenitors	Low_θ_High_KPNA	Low_θ_Low_KPNA	1.02450	1.23292	0.71733	0.29267	0.24867
+platelets	retinal pigment epithelial cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.50367	-2.10038	0.71619	0.37867	0.17800
+microglia	hepatocytes	High_θ_High_KPNA	High_θ_Low_KPNA	0.76783	1.45034	0.71365	0.33133	0.18533
+kupffer cells	enterocytes	High_θ_Low_KPNA	High_θ_Low_KPNA	1.08941	0.73737	0.70614	0.30133	0.24067
+esophageal apical cells	goblet cells	High_θ_Low_KPNA	High_θ_Low_KPNA	1.12147	-1.12796	0.70295	0.28800	0.25200
+goblet cells	paneth cells	High_θ_Low_KPNA	High_θ_Low_KPNA	0.64210	1.62187	0.70188	0.39000	0.16067
+monocytes	colonocytes	High_θ_High_KPNA	High_θ_Low_KPNA	0.58235	1.75317	0.69962	0.39267	0.14467
+megakaryocytes	oocytes	Low_θ_Low_KPNA	Low_θ_Low_KPNA	0.07079	2.45769	0.69805	0.29000	0.24200
+macrophages	colonocytes	High_θ_High_KPNA	High_θ_Low_KPNA	0.67823	1.60189	0.68849	0.36467	0.15333
+platelets	megakaryocyte-erythroid progenitors	Low_θ_Low_KPNA	Low_θ_Low_KPNA	0.29214	-2.04516	0.68798	0.31467	0.18467
+choroid plexus epithelial cells	rod photoreceptor cells	Low_θ_High_KPNA	Low_θ_High_KPNA	1.12744	0.04564	0.68498	0.39733	0.21800
+sertoli cells	differentiating spermatogonia	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.99285	1.31781	0.68376	0.26333	0.21200
+esophageal apical cells	colonocytes	High_θ_Low_KPNA	High_θ_Low_KPNA	1.27044	-0.30707	0.67965	0.38533	0.25800
+extravillous trophoblasts	kupffer cells	High_θ_Low_KPNA	High_θ_Low_KPNA	1.19217	-0.24915	0.66911	0.35600	0.23400
+tuft cells	platelets	Low_θ_Low_KPNA	Low_θ_Low_KPNA	0.80310	-1.61910	0.66767	0.32067	0.13400
+neutrophils	choroid plexus epithelial cells	High_θ_High_KPNA	Low_θ_High_KPNA	0.99589	0.23996	0.65577	0.34000	0.18000
+monocytes	b-cells	High_θ_High_KPNA	High_θ_High_KPNA	0.78610	-0.87284	0.65571	0.29400	0.22667
+tuft cells	megakaryocytes	Low_θ_Low_KPNA	Low_θ_Low_KPNA	0.97538	-1.35145	0.65198	0.24667	0.20267
+hofbauer cells	colonocytes	High_θ_Low_KPNA	High_θ_Low_KPNA	1.21425	0.31784	0.64880	0.35667	0.24533
+microglia	goblet cells	High_θ_High_KPNA	High_θ_Low_KPNA	0.02657	1.68131	0.64238	0.28000	0.23200
+b-cells	hepatocytes	High_θ_High_KPNA	High_θ_Low_KPNA	0.38854	1.57416	0.64187	0.32600	0.16000
+neutrophils	hepatocytes	High_θ_High_KPNA	High_θ_Low_KPNA	0.05476	1.76612	0.63840	0.27267	0.22933
+t-cells	hepatocytes	High_θ_High_KPNA	High_θ_Low_KPNA	0.66173	1.32463	0.63074	0.28867	0.14867
+tuft cells	oocytes	Low_θ_Low_KPNA	Low_θ_Low_KPNA	1.04618	1.10624	0.63050	0.25800	0.20533
+extravillous trophoblasts	vascular endothelial cells	High_θ_Low_KPNA	High_θ_High_KPNA	1.00012	-0.84575	0.62923	0.27400	0.22533
+esophageal apical cells	vascular endothelial cells	High_θ_Low_KPNA	High_θ_High_KPNA	0.12684	-1.83964	0.62749	0.26933	0.20333
+adrenal medulla cells	oocytes	Low_θ_Low_KPNA	Low_θ_Low_KPNA	0.60101	1.84388	0.62326	0.33733	0.04133
+sertoli cells	proximal tubule cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.99997	-0.00628	0.62207	0.34267	0.17533
+hofbauer cells	goblet cells	High_θ_Low_KPNA	High_θ_Low_KPNA	1.06528	-0.50305	0.62098	0.31067	0.19733
+pdcs	esophageal apical cells	High_θ_High_KPNA	High_θ_Low_KPNA	0.28748	1.95680	0.61878	0.28133	0.14733
+paneth cells	hepatocytes	High_θ_Low_KPNA	High_θ_Low_KPNA	0.09915	-1.85284	0.61382	0.26667	0.20333
+choroid plexus epithelial cells	cardiomyocytes	Low_θ_High_KPNA	Low_θ_High_KPNA	1.00784	0.47283	0.60552	0.30400	0.19067
+hofbauer cells	monocytes	High_θ_Low_KPNA	High_θ_High_KPNA	0.63190	-1.43533	0.59767	0.28867	0.09733
+pdcs	monocytes	High_θ_High_KPNA	High_θ_High_KPNA	0.97557	-0.10344	0.59143	0.31267	0.13933
+differentiating spermatogonia	rod photoreceptor cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.36473	-1.71385	0.58927	0.28733	0.10067
+choroid plexus epithelial cells	myonuclei	Low_θ_High_KPNA	Low_θ_High_KPNA	0.88363	-1.28486	0.58874	0.23200	0.15267
+goblet cells	t-cells	High_θ_Low_KPNA	High_θ_High_KPNA	0.07953	-1.55560	0.58805	0.25933	0.20200
+oligodendrocytes	myonuclei	Low_θ_High_KPNA	Low_θ_High_KPNA	0.25932	-1.69569	0.57817	0.26533	0.13267
+kupffer cells	colonocytes	High_θ_Low_KPNA	High_θ_Low_KPNA	0.95155	0.93597	0.57481	0.26467	0.19067
+myonuclei	cone photoreceptor cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.40213	1.74893	0.56715	0.27800	0.07600
+sertoli cells	oligodendrocytes	Low_θ_High_KPNA	Low_θ_High_KPNA	0.85445	-0.03085	0.55716	0.29000	0.08667
+pdcs	macrophages	High_θ_High_KPNA	High_θ_High_KPNA	0.87969	0.04784	0.55521	0.29533	0.11067
+late spermatids	differentiating spermatogonia	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.02581	1.77987	0.55360	0.26867	0.17800
+sertoli cells	late spermatids	Low_θ_High_KPNA	Low_θ_High_KPNA	0.96704	-0.46206	0.54373	0.29533	0.18000
+neutrophils	sertoli cells	High_θ_High_KPNA	Low_θ_High_KPNA	0.76575	0.68164	0.53655	0.24467	0.17400
+myonuclei	cardiomyocytes	Low_θ_High_KPNA	Low_θ_High_KPNA	0.12421	1.75769	0.53548	0.25200	0.15533
+hepatocytes	sertoli cells	High_θ_Low_KPNA	Low_θ_High_KPNA	0.71099	-1.08448	0.53490	0.21733	0.14000
+proximal tubule cells	myonuclei	Low_θ_High_KPNA	Low_θ_High_KPNA	0.11380	-1.72026	0.53040	0.25200	0.14800
+macrophages	t-cells	High_θ_High_KPNA	High_θ_High_KPNA	0.60879	-0.77460	0.52522	0.25400	0.16867
+differentiating spermatogonia	megakaryocytes	Low_θ_Low_KPNA	Low_θ_Low_KPNA	0.14194	1.78624	0.52186	0.23000	0.13267
+hofbauer cells	macrophages	High_θ_Low_KPNA	High_θ_High_KPNA	0.53601	-1.28405	0.52066	0.25533	0.05667
+macrophages	microglia	High_θ_High_KPNA	High_θ_High_KPNA	0.50269	-0.90031	0.51826	0.27733	0.13133
+differentiating spermatogonia	cone photoreceptor cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.52305	-1.29541	0.49224	0.24533	0.04667
+microglia	neutrophils	High_θ_High_KPNA	High_θ_High_KPNA	0.71307	-0.31577	0.49017	0.18867	0.08200
+kupffer cells	goblet cells	High_θ_Low_KPNA	High_θ_Low_KPNA	0.80258	0.11508	0.48646	0.26000	0.09333
+extravillous trophoblasts	esophageal apical cells	High_θ_Low_KPNA	High_θ_Low_KPNA	0.87327	0.99389	0.48582	0.21200	0.12133
+extravillous trophoblasts	hofbauer cells	High_θ_Low_KPNA	High_θ_Low_KPNA	0.92947	0.36897	0.45970	0.26600	0.16733
+macrophages	goblet cells	High_θ_High_KPNA	High_θ_Low_KPNA	0.52926	0.78100	0.45954	0.23000	0.12133
+monocytes	goblet cells	High_θ_High_KPNA	High_θ_Low_KPNA	0.43338	0.93228	0.45219	0.23667	0.08333
+oligodendrocytes	differentiating spermatogonia	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.13839	1.34866	0.44405	0.20333	0.09200
+goblet cells	hepatocytes	High_θ_Low_KPNA	High_θ_Low_KPNA	0.74126	-0.23097	0.43815	0.23800	0.08267
+platelets	differentiating spermatogonia	Low_θ_Low_KPNA	Low_θ_Low_KPNA	0.03035	-1.51859	0.43173	0.23133	0.10800
+choroid plexus epithelial cells	proximal tubule cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.76984	0.43540	0.42158	0.21400	0.12800
+oligodendrocytes	retinal pigment epithelial cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.61172	0.76686	0.41929	0.20400	0.11467
+t-cells	neutrophils	High_θ_High_KPNA	High_θ_High_KPNA	0.60697	-0.44148	0.41816	0.19600	0.08200
+monocytes	t-cells	High_θ_High_KPNA	High_θ_High_KPNA	0.51291	-0.62331	0.41612	0.22267	0.12267
+colonocytes	hepatocytes	High_θ_Low_KPNA	High_θ_Low_KPNA	0.59229	-1.05185	0.41372	0.15600	0.05133
+late spermatids	retinal pigment epithelial cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.49913	1.19808	0.41096	0.12000	0.02467
+pdcs	hofbauer cells	High_θ_High_KPNA	High_θ_Low_KPNA	0.34367	1.33189	0.40427	0.18467	0.00133
+differentiating spermatogonia	cardiomyocytes	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.24514	-1.28666	0.39608	0.19600	0.01467
+myonuclei	rod photoreceptor cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.24381	1.33050	0.39547	0.17933	0.00000
+differentiating spermatogonia	proximal tubule cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.00713	-1.32409	0.38975	0.20400	0.10067
+vascular endothelial cells	monocytes	High_θ_High_KPNA	High_θ_High_KPNA	0.56125	-0.22061	0.38686	0.14867	0.00000
+late spermatids	megakaryocyte-erythroid progenitors	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.28760	1.25330	0.38633	0.18133	0.00067
+megakaryocyte-erythroid progenitors	rod photoreceptor cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.10294	-1.18728	0.37936	0.19267	0.07533
+esophageal apical cells	kupffer cells	High_θ_Low_KPNA	High_θ_Low_KPNA	0.31889	-1.24304	0.37448	0.17533	0.00133
+oligodendrocytes	cone photoreceptor cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.66145	0.05325	0.37225	0.20000	0.04333
+oligodendrocytes	erythrocyte progenitors	Low_θ_High_KPNA	Low_θ_High_KPNA	0.53501	0.65411	0.37169	0.19133	0.09867
+late spermatids	erythrocyte progenitors	Low_θ_High_KPNA	Low_θ_High_KPNA	0.42242	1.08532	0.36810	0.12533	0.01200
+monocytes	microglia	High_θ_High_KPNA	High_θ_High_KPNA	0.40681	-0.74903	0.36333	0.18867	0.06333
+choroid plexus epithelial cells	late spermatids	Low_θ_High_KPNA	Low_θ_High_KPNA	0.73690	-0.02038	0.35828	0.22067	0.10533
+enterocytes	hepatocytes	High_θ_Low_KPNA	High_θ_Low_KPNA	0.45442	-0.85325	0.35767	0.14800	0.04600
+choroid plexus epithelial cells	oligodendrocytes	Low_θ_High_KPNA	Low_θ_High_KPNA	0.62431	0.41083	0.35459	0.17333	0.09200
+extravillous trophoblasts	pdcs	High_θ_Low_KPNA	High_θ_High_KPNA	0.58579	-0.96292	0.35233	0.13800	0.04000
+hofbauer cells	vascular endothelial cells	High_θ_Low_KPNA	High_θ_High_KPNA	0.07065	-1.21472	0.35051	0.17533	0.06533
+pdcs	kupffer cells	High_θ_High_KPNA	High_θ_Low_KPNA	0.60637	0.71376	0.35027	0.17133	0.07200
+enterocytes	paneth cells	High_θ_Low_KPNA	High_θ_Low_KPNA	0.35526	0.99958	0.34514	0.16267	0.01133
+oligodendrocytes	megakaryocyte-erythroid progenitors	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.40019	0.82209	0.34015	0.15800	0.04067
+rod photoreceptor cells	retinal pigment epithelial cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.10859	1.13205	0.32274	0.16400	0.03267
+late spermatids	myonuclei	Low_θ_High_KPNA	Low_θ_High_KPNA	0.14673	-1.26447	0.30857	0.14400	0.00000
+vascular endothelial cells	macrophages	High_θ_High_KPNA	High_θ_High_KPNA	0.46537	-0.06932	0.30840	0.00000	0.00000
+kupffer cells	monocytes	High_θ_Low_KPNA	High_θ_High_KPNA	0.36920	-0.81720	0.30485	0.12933	0.01600
+colonocytes	paneth cells	High_θ_Low_KPNA	High_θ_Low_KPNA	0.49313	0.80098	0.28991	0.12333	0.02333
+proximal tubule cells	retinal pigment epithelial cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.46620	0.74229	0.28338	0.11467	0.03400
+rod photoreceptor cells	erythrocyte progenitors	Low_θ_High_KPNA	Low_θ_High_KPNA	0.03188	1.01930	0.27827	0.15333	0.03333
+late spermatids	cone photoreceptor cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.54886	0.48446	0.26207	0.15667	0.04333
+differentiating spermatogonia	retinal pigment epithelial cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.47333	-0.58180	0.26187	0.13000	0.03600
+tuft cells	adrenal medulla cells	Low_θ_Low_KPNA	Low_θ_Low_KPNA	0.44517	-0.73765	0.26028	0.10267	0.01933
+oligodendrocytes	rod photoreceptor cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.50312	-0.36519	0.25908	0.13600	0.04800
+adrenal medulla cells	megakaryocytes	Low_θ_Low_KPNA	Low_θ_Low_KPNA	0.53021	-0.61380	0.25096	0.13000	0.02333
+differentiating spermatogonia	erythrocyte progenitors	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.39662	-0.69455	0.23974	0.09800	0.01467
+adrenal medulla cells	platelets	Low_θ_Low_KPNA	Low_θ_Low_KPNA	0.35793	-0.88146	0.23918	0.05067	0.00067
+proximal tubule cells	megakaryocyte-erythroid progenitors	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.25467	0.79752	0.22958	0.07200	0.00133
+megakaryocyte-erythroid progenitors	cone photoreceptor cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.26126	-0.76884	0.22259	0.06733	0.00000
+kupffer cells	macrophages	High_θ_Low_KPNA	High_θ_High_KPNA	0.27332	-0.66592	0.22159	0.08867	0.00200
+proximal tubule cells	erythrocyte progenitors	Low_θ_High_KPNA	Low_θ_High_KPNA	0.38949	0.62954	0.22131	0.10000	0.01467
+goblet cells	enterocytes	High_θ_Low_KPNA	High_θ_Low_KPNA	0.28684	0.62229	0.21253	0.09200	0.00467
+proximal tubule cells	cone photoreceptor cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.51592	0.02867	0.20736	0.11200	0.03000
+goblet cells	colonocytes	High_θ_Low_KPNA	High_θ_Low_KPNA	0.14897	0.82089	0.19727	0.05933	0.00000
+microglia	b-cells	High_θ_High_KPNA	High_θ_High_KPNA	0.37929	-0.12382	0.19059	0.02800	0.00000
+cardiomyocytes	retinal pigment epithelial cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.22819	0.70486	0.18101	0.01733	0.00000
+pdcs	vascular endothelial cells	High_θ_High_KPNA	High_θ_High_KPNA	0.41432	0.11717	0.17604	0.07200	0.00600
+b-cells	neutrophils	High_θ_High_KPNA	High_θ_High_KPNA	0.33378	-0.19196	0.17257	0.03333	0.00000
+cardiomyocytes	megakaryocyte-erythroid progenitors	Low_θ_High_KPNA	Low_θ_Low_KPNA	0.01666	0.76009	0.16635	0.09133	0.00133
+vascular endothelial cells	kupffer cells	High_θ_High_KPNA	High_θ_Low_KPNA	0.19205	0.59659	0.16288	0.04400	0.00067
+hofbauer cells	kupffer cells	High_θ_Low_KPNA	High_θ_Low_KPNA	0.26270	-0.61813	0.15911	0.02267	0.00000
+proximal tubule cells	rod photoreceptor cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.35760	-0.38976	0.14466	0.07400	0.00467
+differentiating spermatogonia	megakaryocyte-erythroid progenitors	Low_θ_Low_KPNA	Low_θ_Low_KPNA	0.26180	-0.52657	0.14332	0.03933	0.00067
+retinal pigment epithelial cells	cone photoreceptor cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.04973	-0.71362	0.14058	0.05600	0.00000
+oligodendrocytes	cardiomyocytes	Low_θ_High_KPNA	Low_θ_High_KPNA	0.38353	0.06200	0.13961	0.04400	0.00133
+late spermatids	rod photoreceptor cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.39054	0.06602	0.13675	0.11867	0.01867
+t-cells	b-cells	High_θ_High_KPNA	High_θ_High_KPNA	0.27319	-0.24953	0.13271	0.04000	0.00000
+late spermatids	cardiomyocytes	Low_θ_High_KPNA	Low_θ_High_KPNA	0.27094	0.49322	0.13076	0.03333	0.00067
+cardiomyocytes	erythrocyte progenitors	Low_θ_High_KPNA	Low_θ_High_KPNA	0.15148	0.59211	0.12606	0.00267	0.00000
+erythrocyte progenitors	cone photoreceptor cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.12644	-0.60086	0.12358	0.00867	0.00000
+sertoli cells	choroid plexus epithelial cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.23014	-0.44168	0.11157	0.03000	0.00000
+esophageal apical cells	hofbauer cells	High_θ_Low_KPNA	High_θ_Low_KPNA	0.05619	-0.62491	0.10847	0.00000	0.00000
+rod photoreceptor cells	cone photoreceptor cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.15832	0.41844	0.07392	0.00267	0.00000
+cardiomyocytes	cone photoreceptor cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.27792	-0.00876	0.07250	0.04067	0.00200
+platelets	megakaryocytes	Low_θ_Low_KPNA	Low_θ_Low_KPNA	0.17228	0.26765	0.07178	0.00133	0.00000
+oligodendrocytes	late spermatids	Low_θ_High_KPNA	Low_θ_High_KPNA	0.11259	-0.43121	0.07008	0.00067	0.00000
+late spermatids	proximal tubule cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.03293	0.45578	0.06865	0.00000	0.00000
+cardiomyocytes	rod photoreceptor cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.11960	-0.42719	0.06732	0.00067	0.00000
+proximal tubule cells	cardiomyocytes	Low_θ_High_KPNA	Low_θ_High_KPNA	0.23801	0.03743	0.05825	0.03533	0.00067
+megakaryocyte-erythroid progenitors	retinal pigment epithelial cells	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.21153	-0.05523	0.04588	0.02000	0.00000
+macrophages	monocytes	High_θ_High_KPNA	High_θ_High_KPNA	0.09588	-0.15128	0.03817	0.00667	0.00067
+colonocytes	enterocytes	High_θ_Low_KPNA	High_θ_Low_KPNA	0.13787	-0.19860	0.03394	0.00200	0.00000
+megakaryocyte-erythroid progenitors	erythrocyte progenitors	Low_θ_Low_KPNA	Low_θ_High_KPNA	0.13482	-0.16798	0.02942	0.00200	0.00000
+microglia	t-cells	High_θ_High_KPNA	High_θ_High_KPNA	0.10610	0.12571	0.02510	0.00133	0.00000
+oligodendrocytes	proximal tubule cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.14552	0.02457	0.02234	0.00000	0.00000
+erythrocyte progenitors	retinal pigment epithelial cells	Low_θ_High_KPNA	Low_θ_High_KPNA	0.07671	0.11275	0.01410	0.00000	0.00000

@@ -1,0 +1,29 @@
+gene_id	gene_symbol	gene_name	panther_molecular_function	panther_biological_process	chromosome
+115004	C6orf150	chromosome 6 open reading frame 150	Molecular function unclassified	Biological process unclassified	6
+972	CD74	CD74 molecule, major histocompatibility complex, class II invariant chain	Major histocompatibility	complex antigen MHCII-mediated immunity	5
+54541	DDIT4	DNA-damage-inducible transcript 4	Molecular function unclassified	Biological process unclassified	10
+23586	DDX58	DEAD (Asp-Glu-Ala-Asp) box polypeptide 58	Helicase;Hydrolase	Nucleoside, nucleotide and nucleic acid metabolism;Apoptosis	9
+55601	DDX60	DEAD (Asp-Glu-Ala-Asp) box polypeptide 60	Helicase;Hydrolase	Nucleoside, nucleotide and nucleic acid metabolism;Meiosis	4
+10855	HPSE	heparanase	Glycosidase	Developmental processes	4
+10964	IFI44L	interferon-induced protein 44-like	Molecular function unclassified	Biological process unclassified	1
+2537	IFI6	interferon, alpha-inducible protein 6	Molecular function unclassified	Immunity and defense	1
+64135	IFIH1	interferon induced with helicase C domain 1	Helicase;Hydrolase	Nucleoside, nucleotide and nucleic acid metabolism;Apoptosis	2
+10581	IFITM2	interferon induced transmembrane protein 2 (1-8D)	Other miscellaneous function	protein Immunity and defense;Cell proliferation and differentiation	11
+10410	IFITM3	interferon induced transmembrane protein 3 (1-8U)	Other miscellaneous function	protein Immunity and defense;Cell proliferation and differentiation	11
+3659	IRF1	interferon regulatory factor 1	Other transcription	factor;Nucleic acid binding mRNA transcription regulation;Interferon-mediated immunity;Oncogenesis	5
+3665	IRF7	interferon regulatory factor 7	Other transcription	factor;Nucleic acid binding mRNA transcription regulation;Interferon-mediated immunity;Oncogenesis	11
+9020	MAP3K14	mitogen-activated protein kinase kinase kinase 14	Protein kinase;Transferase	Protein phosphorylation;Phosphate metabolism;Other metabolism	17
+4343	MOV10	Mov10, Moloney leukemia virus 10, homolog (mouse)	Helicase;Hydrolase	Other nucleoside, nucleotide and nucleic acid metabolism;Translational regulation;Developmental processes	1
+51338	MS4A4A	membrane-spanning 4-domains, subfamily A, member 4	Receptor	Biological process unclassified	11
+4600	MX2	myxovirus (influenza virus) resistance 2 (mouse)	Microtubule family cytoskeletal	protein;Small GTPase;Other hydrolase Endocytosis;Transport;Cell structure	21
+51251	NT5C3	5'-nucleotidase, cytosolic III	Esterase	Biological process unclassified	7
+8638	OASL	2'-5'-oligoadenylate synthetase-like	Nucleic acid	binding;Synthetase;Nucleotidyltransferase;Defense/immunity protein Nucleoside, nucleotide and nucleic acid metabolism;Interferon-mediated immunity;Other metabolism	12
+5031	P2RY6	pyrimidinergic receptor P2Y, G-protein coupled, 6	G-protein coupled receptor	G-protein mediated signaling	11
+10135	PBEF1	pre-B-cell colony enhancing factor 1	Other cytokine	Ligand-mediated signaling;Immunity and defense	7
+23338	PHF15	PHD finger protein 15	Other zinc finger transcription	factor;Nucleic acid binding mRNA transcription initiation;Oncogenesis	5
+64108	RTP4	receptor (chemosensory) transporter protein 4	Molecular function unclassified	Biological process unclassified	3
+51296	SLC15A3	solute carrier family 15, member 3	Other transporter	Small molecule transport;Other transport	11
+81894	SLC25A28	solute carrier family 25, member 28	Mitochondrial carrier protein	Small molecule transport	10
+23648	SSBP3	single stranded DNA binding protein 3	Single-stranded DNA-binding	protein mRNA transcription initiation;mRNA transcription regulation	1
+11277	TREX1	three prime repair exonuclease 1	Molecular function unclassified	Biological process unclassified	3
+25777	UNC84B	unc-84 homolog B (C. elegans)	Non-motor microtubule binding	protein Mitosis	22

@@ -1,0 +1,236 @@
+{
+  "wp": "WP2.1",
+  "model": "z_{c,a,g} = lambda_g*theta_c + u_{a,g} + eps; theta~N(0,1); u~N(0,omega_g^2); Var(eps)=sigma_g^2 + delta_g^2*1[atlas] + tau_g^2/n_cells (production fit; donor-level sensitivity separate)",
+  "seed": 20261220,
+  "n_obs": 1764,
+  "n_cells": 154,
+  "n_atlases": 18,
+  "n_genes": 6,
+  "n_atlas_obs": 840,
+  "fit": {
+    "n_iter": 6684,
+    "converged": true,
+    "dtheta_tail": [
+      1.0007392703403895e-07,
+      1.0004943418184808e-07,
+      1.0002495032246372e-07,
+      1.0000047800939882e-07,
+      9.997601302380588e-08
+    ]
+  },
+  "hyper": {
+    "lam": {
+      "IFNAR1": 0.5768719864087706,
+      "IFNAR2": 0.529761343613796,
+      "IFNLR1": 0.26164937582411896,
+      "IL10RB": 0.5523263730846864,
+      "ISG15": 0.5012513964389983,
+      "MX1": 0.6270350730246896
+    },
+    "sigma2": {
+      "IFNAR1": 0.6829156163252086,
+      "IFNAR2": 0.8033138739448829,
+      "IFNLR1": 0.9180646428635443,
+      "IL10RB": 0.7029393247848709,
+      "ISG15": 0.6535465354437485,
+      "MX1": 0.5396302276201905
+    },
+    "delta2": {
+      "IFNAR1": 0.0,
+      "IFNAR2": 0.0,
+      "IFNLR1": 0.04092044757615673,
+      "IL10RB": 0.0,
+      "ISG15": 0.15989881160237346,
+      "MX1": 0.0
+    },
+    "tau2": {
+      "IFNAR1": 44.166482260847786,
+      "IFNAR2": 36.16558488720217,
+      "IFNLR1": 38.897349918926814,
+      "IL10RB": 56.52962405450169,
+      "ISG15": 23.084859997730984,
+      "MX1": 53.272100224857994
+    },
+    "omega2": {
+      "IFNAR1": 2.9655844653816328e-05,
+      "IFNAR2": 2.6478982046783238e-05,
+      "IFNLR1": 0.0001418761774015184,
+      "IL10RB": 8.351145877397773e-05,
+      "ISG15": 0.0007681605468852175,
+      "MX1": 0.04537117726295008
+    }
+  },
+  "theta": {
+    "mean": -0.08955084712963894,
+    "sd": 0.8646902296299578,
+    "min": -3.2496273086517404,
+    "max": 2.606192256904238,
+    "median_ci_width": 2.1078984240260255,
+    "theta_sd_median": 0.5377390708841743
+  },
+  "agreement_with_frozen_delta": {
+    "spearman_theta_vs_frozen_delta": 0.9439315902314006,
+    "p": 4.757289435481264e-75,
+    "top20_overlap": 13,
+    "bottom20_overlap": 17,
+    "n": 154
+  },
+  "i2": {
+    "n_cells_with_k_ge_2": 20,
+    "sum_Q": 132.18633010720384,
+    "sum_df": 102.0,
+    "I2_pooled": 0.22836196513453821,
+    "median_I2": 0.0,
+    "mean_I2": 0.21752174821385362,
+    "n_cells_I2_gt_0.5": 5
+  },
+  "top10_theta": [
+    {
+      "cell_type": "extravillous trophoblasts",
+      "theta_mean": 2.606192256904238,
+      "delta_frozen": 1.7743,
+      "rank_theta": 1,
+      "p_top20": 0.99905
+    },
+    {
+      "cell_type": "esophageal apical cells",
+      "theta_mean": 1.8699797782336973,
+      "delta_frozen": 1.3885,
+      "rank_theta": 2,
+      "p_top20": 0.95245
+    },
+    {
+      "cell_type": "pdcs",
+      "theta_mean": 1.8526085391258573,
+      "delta_frozen": 1.414,
+      "rank_theta": 3,
+      "p_top20": 0.97435
+    },
+    {
+      "cell_type": "hofbauer cells",
+      "theta_mean": 1.7428093940949279,
+      "delta_frozen": 1.0186,
+      "rank_theta": 4,
+      "p_top20": 0.92525
+    },
+    {
+      "cell_type": "kupffer cells",
+      "theta_mean": 1.490353869700019,
+      "delta_frozen": 1.0144,
+      "rank_theta": 5,
+      "p_top20": 0.88945
+    },
+    {
+      "cell_type": "urothelial cells",
+      "theta_mean": 1.4293707191532439,
+      "delta_frozen": 1.1309,
+      "rank_theta": 6,
+      "p_top20": 0.80275
+    },
+    {
+      "cell_type": "vascular endothelial cells",
+      "theta_mean": 1.3424010549636123,
+      "delta_frozen": 0.7253,
+      "rank_theta": 7,
+      "p_top20": 0.96395
+    },
+    {
+      "cell_type": "prostatic club cells",
+      "theta_mean": 1.1924418764588323,
+      "delta_frozen": 0.8258,
+      "rank_theta": 8,
+      "p_top20": 0.6593
+    },
+    {
+      "cell_type": "monocytes",
+      "theta_mean": 1.1235637279898172,
+      "delta_frozen": 1.0018,
+      "rank_theta": 9,
+      "p_top20": 0.7191
+    },
+    {
+      "cell_type": "macrophages",
+      "theta_mean": 1.0989425959113575,
+      "delta_frozen": 0.9482,
+      "rank_theta": 10,
+      "p_top20": 0.73165
+    }
+  ],
+  "bottom10_theta": [
+    {
+      "cell_type": "rod photoreceptor cells",
+      "theta_mean": -1.4902656641371252,
+      "delta_frozen": -0.9999,
+      "rank_theta": 145,
+      "p_bottom20": 0.685
+    },
+    {
+      "cell_type": "megakaryocyte-erythroid progenitors",
+      "theta_mean": -1.4926490197826179,
+      "delta_frozen": -0.9184,
+      "rank_theta": 146,
+      "p_bottom20": 0.731
+    },
+    {
+      "cell_type": "thymic myoid cells",
+      "theta_mean": -1.5105006534400771,
+      "delta_frozen": -1.2599,
+      "rank_theta": 147,
+      "p_bottom20": 0.7017
+    },
+    {
+      "cell_type": "cardiomyocytes",
+      "theta_mean": -1.5253334267188974,
+      "delta_frozen": -1.0551,
+      "rank_theta": 148,
+      "p_bottom20": 0.7091
+    },
+    {
+      "cell_type": "early primary spermatocytes",
+      "theta_mean": -1.6088712502047953,
+      "delta_frozen": -1.1793,
+      "rank_theta": 149,
+      "p_bottom20": 0.7612
+    },
+    {
+      "cell_type": "retinal pigment epithelial cells",
+      "theta_mean": -1.6169636325364827,
+      "delta_frozen": -1.0246,
+      "rank_theta": 150,
+      "p_bottom20": 0.7642
+    },
+    {
+      "cell_type": "erythrocyte progenitors",
+      "theta_mean": -1.6189717557270435,
+      "delta_frozen": -1.0374,
+      "rank_theta": 151,
+      "p_bottom20": 0.8234
+    },
+    {
+      "cell_type": "retinal ganglion cells",
+      "theta_mean": -1.8319619068116249,
+      "delta_frozen": -1.2906,
+      "rank_theta": 152,
+      "p_bottom20": 0.86605
+    },
+    {
+      "cell_type": "cone photoreceptor cells",
+      "theta_mean": -1.9366118525195657,
+      "delta_frozen": -1.2095,
+      "rank_theta": 153,
+      "p_bottom20": 0.9033
+    },
+    {
+      "cell_type": "erythrocytes",
+      "theta_mean": -3.2496273086517404,
+      "delta_frozen": -2.0368,
+      "rank_theta": 154,
+      "p_bottom20": 1.0
+    }
+  ],
+  "inputs": {
+    "obs_long": "wp2_1_obs_long.tsv",
+    "hpa_gene_z": "wp2_1_hpa_gene_z.tsv",
+    "pair_gene_z": "wp2_1_pair_gene_z.tsv"
+  }
+}

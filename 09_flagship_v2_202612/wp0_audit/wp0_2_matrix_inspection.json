@@ -1,0 +1,1150 @@
+{
+  "generated_utc": "2026-12-19T14:31:14.521105+00:00",
+  "elapsed_s": 123.25,
+  "datasets": {
+    "GSE166877": {
+      "files": {
+        "filelist.txt": {
+          "download": {
+            "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\downloads\\GSE166877\\filelist.txt",
+            "bytes": 878,
+            "sha256": "cde38ae5518197cce0a067ccc33fe6b4c4e244022a17b3cab562a0412383a109",
+            "status": "cached"
+          },
+          "inspection": {
+            "format": "filelist",
+            "n_lines": 14,
+            "lines": [
+              "#Archive/File\tName\tTime\tSize\tType",
+              "Archive\tGSE166877_RAW.tar\t02/01/2022 15:25:39\t4321280\tTAR",
+              "File\tGSM5087472_HOS_CTRL_1.txt.gz\t02/16/2021 15:32:47\t359168\tTXT",
+              "File\tGSM5087473_HOS_CTRL_2.txt.gz\t02/16/2021 15:32:47\t358518\tTXT",
+              "File\tGSM5087474_HOS_CTRL_3.txt.gz\t02/16/2021 15:32:47\t359681\tTXT",
+              "File\tGSM5087475_HOS_IFN_1.txt.gz\t02/16/2021 15:32:47\t359205\tTXT",
+              "File\tGSM5087476_HOS_IFN_2.txt.gz\t02/16/2021 15:32:47\t359120\tTXT",
+              "File\tGSM5087477_HOS_IFN_3.txt.gz\t02/16/2021 15:32:48\t359225\tTXT",
+              "File\tGSM5087478_DBTRG_CTRL_1.txt.gz\t02/16/2021 15:32:48\t358893\tTXT",
+              "File\tGSM5087479_DBTRG_CTRL_2.txt.gz\t02/16/2021 15:32:48\t358342\tTXT",
+              "File\tGSM5087480_DBTRG_CTRL_3.txt.gz\t02/16/2021 15:32:48\t357573\tTXT",
+              "File\tGSM5087481_DBTRG_IFN_1.txt.gz\t02/16/2021 15:32:48\t357270\tTXT",
+              "File\tGSM5087482_DBTRG_IFN_2.txt.gz\t02/16/2021 15:32:49\t357529\tTXT",
+              "File\tGSM5087483_DBTRG_IFN_3.txt.gz\t02/16/2021 15:32:49\t357869\tTXT"
+            ],
+            "tail": []
+          }
+        },
+        "GSE166877_CPMs_all.tsv.gz": {
+          "download": {
+            "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\downloads\\GSE166877\\GSE166877_CPMs_all.tsv.gz",
+            "bytes": 2536487,
+            "sha256": "2376b04d6450163c3a25059ccfad1a70b38fdcc1e17673f2a4e62a79ab951643",
+            "status": "cached"
+          },
+          "inspection": {
+            "format": "delimited('\\t')",
+            "n_cols": 24,
+            "cols": [
+              "ensemble_id",
+              "HOS_IFN_1",
+              "HOS_IFN_2",
+              "HOS_IFN_3",
+              "HOS_K_1",
+              "HOS_K_2",
+              "HOS_K_3",
+              "DBTRG_IFN_1",
+              "DBTRG_IFN_2",
+              "DBTRG_IFN_3",
+              "DBTRG_K_1",
+              "DBTRG_K_2",
+              "DBTRG_K_3",
+              "gene_name",
+              "type",
+              "chr",
+              "start",
+              "end",
+              "strand",
+              "description",
+              "HOS_IFN",
+              "DBTRG_K",
+              "DBTRG_IFN",
+              "HOS_K"
+            ],
+            "n_rows": 15006,
+            "head_rows": [
+              [
+                "ENSG00000000003",
+                "44.8317202563159",
+                "40.6174915486888",
+                "37.6325206724982\t46.0539695563387\t42.547"
+              ],
+              [
+                "ENSG00000000419",
+                "45.2973028119851",
+                "49.7176924557828",
+                "45.2852554843061\t47.0783016194245\t46.209"
+              ],
+              [
+                "ENSG00000000457",
+                "11.4261718870489",
+                "10.2573385224357",
+                "10.3548602479358\t10.6530534560926\t10.038"
+              ]
+            ],
+            "gene_check": {
+              "n_unique_tokens": 15006,
+              "delta6_present": "0/6",
+              "kpna3_present": "0/3",
+              "stat_fb5_present": "0/5",
+              "isg17_present": "0/17",
+              "missing": {
+                "delta6": [
+                  "IFNAR1",
+                  "IFNAR2",
+                  "IFNLR1",
+                  "IL10RB",
+                  "ISG15",
+                  "MX1"
+                ],
+                "kpna3": [
+                  "KPNA1",
+                  "KPNA5",
+                  "KPNA6"
+                ],
+                "stat_fb5": [
+                  "STAT1",
+                  "STAT2",
+                  "IRF9",
+                  "SOCS1",
+                  "USP18"
+                ],
+                "isg17": [
+                  "ISG15",
+                  "MX1",
+                  "MX2",
+                  "OAS1",
+                  "OAS2",
+                  "IFIT1",
+                  "IFIT2",
+                  "IFIT3",
+                  "BST2",
+                  "RSAD2",
+                  "USP18",
+                  "STAT1",
+                  "IRF7",
+                  "IFI27",
+                  "IFI6",
+                  "DDX58",
+                  "IFIH1"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "GSE267610": {
+      "files": {
+        "GSE267610_HEK293_4h-VS-HEK293_mock_allgenes_edgeR_-_HEK293_4h-VS-HEK293_mock_allgenes_edgeR.csv.gz": {
+          "download": {
+            "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\downloads\\GSE267610\\GSE267610_HEK293_4h-VS-HEK293_mock_allgenes_edgeR_-_HEK293_4h-VS-HEK293_mock_allgenes_edgeR.csv.gz",
+            "bytes": 1494556,
+            "sha256": "7f600136a9ecc262fe23444caefc6be20bfca657bbd8b62013d600637c972c57",
+            "status": "cached"
+          },
+          "inspection": {
+            "format": "delimited(',')",
+            "n_cols": 11,
+            "cols": [
+              "ID",
+              "NAME",
+              "logFC",
+              "Pvalue",
+              "FDR",
+              "CPM1",
+              "CPM1",
+              "CPM1",
+              "CPM2",
+              "CPM2",
+              "CPM2"
+            ],
+            "n_rows": 60676,
+            "head_rows": [
+              [
+                "ENSG00000134321",
+                "RSAD2",
+                "-5.721770197",
+                "0,0,32.07271382,30.58035731,32.10763551,"
+              ],
+              [
+                "ENSG00000119917",
+                "IFIT3",
+                "-5.563741851",
+                "0,0,131.4412769,119.0598514,120.6889792,"
+              ],
+              [
+                "ENSG00000185745",
+                "IFIT1",
+                "-5.547796661",
+                "0,0,190.0675448,180.2450892,181.0582816,"
+              ]
+            ],
+            "gene_check": {
+              "n_unique_tokens": 121318,
+              "delta6_present": "6/6",
+              "kpna3_present": "3/3",
+              "stat_fb5_present": "5/5",
+              "isg17_present": "17/17",
+              "missing": {
+                "delta6": [],
+                "kpna3": [],
+                "stat_fb5": [],
+                "isg17": []
+              }
+            }
+          }
+        },
+        "GSE267610_HEK293_20h-VS-HEK293_mock_allgenes_edgeR_-_HEK293_20h-VS-HEK293_mock_allgenes_edgeR.csv.gz": {
+          "download": {
+            "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\downloads\\GSE267610\\GSE267610_HEK293_20h-VS-HEK293_mock_allgenes_edgeR_-_HEK293_20h-VS-HEK293_mock_allgenes_edgeR.csv.gz",
+            "bytes": 1505602,
+            "sha256": "23445c5f54ffac5a7ee5ddffeaff0adcadcee227d18369d5cbd486b868af520e",
+            "status": "cached"
+          },
+          "inspection": {
+            "format": "delimited(',')",
+            "n_cols": 11,
+            "cols": [
+              "ID",
+              "NAME",
+              "logFC",
+              "Pvalue",
+              "FDR",
+              "CPM1",
+              "CPM1",
+              "CPM1",
+              "CPM2",
+              "CPM2",
+              "CPM2"
+            ],
+            "n_rows": 60676,
+            "head_rows": [
+              [
+                "ENSG00000089127",
+                "OAS1",
+                "-14.55482087",
+                "0,0,71.66256197,72.59950393,73.22118479,"
+              ],
+              [
+                "ENSG00000111335",
+                "OAS2",
+                "-10.86380684",
+                "0,0,89.40908062,100.5259146,100.9384109,"
+              ],
+              [
+                "ENSG00000137965",
+                "IFI44",
+                "-10.46647644",
+                "0,0,127.8786623,135.8749315,130.2631843,"
+              ]
+            ],
+            "gene_check": {
+              "n_unique_tokens": 121318,
+              "delta6_present": "6/6",
+              "kpna3_present": "3/3",
+              "stat_fb5_present": "5/5",
+              "isg17_present": "17/17",
+              "missing": {
+                "delta6": [],
+                "kpna3": [],
+                "stat_fb5": [],
+                "isg17": []
+              }
+            }
+          }
+        },
+        "GSE267610_All-TPM.tsv.gz": {
+          "download": {
+            "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\downloads\\GSE267610\\GSE267610_All-TPM.tsv.gz",
+            "bytes": 5176517,
+            "sha256": "9bc195a178522bd6cd845c83b44f40a610f122781063e7e268c716af07bd3e5c",
+            "status": "cached"
+          },
+          "inspection": {
+            "format": "delimited('\\t')",
+            "n_cols": 10,
+            "cols": [
+              "target_id",
+              "HEK293_4h_1_S2",
+              "HEK293_4h_2_S5",
+              "HEK293_4h_3_S8",
+              "HEK293_20h_1_S3",
+              "HEK293_20h_2_S6",
+              "HEK293_20h_3_S9",
+              "HEK293_mock_1_S1",
+              "HEK293_mock_2_S4",
+              "HEK293_mock_3_S7"
+            ],
+            "n_rows": 190432,
+            "head_rows": [
+              [
+                "ENST00000434970.2",
+                "0",
+                "0",
+                "0\t0\t0\t0\t0\t0\t0"
+              ],
+              [
+                "ENST00000415118.1",
+                "0",
+                "0",
+                "0\t0\t0\t0\t0\t0\t0"
+              ],
+              [
+                "ENST00000448914.1",
+                "0",
+                "0",
+                "0\t0\t0\t0\t0\t0\t0"
+              ]
+            ],
+            "gene_check": {
+              "n_unique_tokens": 190432,
+              "delta6_present": "0/6",
+              "kpna3_present": "0/3",
+              "stat_fb5_present": "0/5",
+              "isg17_present": "0/17",
+              "missing": {
+                "delta6": [
+                  "IFNAR1",
+                  "IFNAR2",
+                  "IFNLR1",
+                  "IL10RB",
+                  "ISG15",
+                  "MX1"
+                ],
+                "kpna3": [
+                  "KPNA1",
+                  "KPNA5",
+                  "KPNA6"
+                ],
+                "stat_fb5": [
+                  "STAT1",
+                  "STAT2",
+                  "IRF9",
+                  "SOCS1",
+                  "USP18"
+                ],
+                "isg17": [
+                  "ISG15",
+                  "MX1",
+                  "MX2",
+                  "OAS1",
+                  "OAS2",
+                  "IFIT1",
+                  "IFIT2",
+                  "IFIT3",
+                  "BST2",
+                  "RSAD2",
+                  "USP18",
+                  "STAT1",
+                  "IRF7",
+                  "IFI27",
+                  "IFI6",
+                  "DDX58",
+                  "IFIH1"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "GSE163949": {
+      "files": {
+        "filelist.txt": {
+          "download": {
+            "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\downloads\\GSE163949\\filelist.txt",
+            "bytes": 1724,
+            "sha256": "015b51e8f9931ce073b04008f1e8dcde5d736cf4cd821ec4ab6da751c98d9aef",
+            "status": "downloaded",
+            "elapsed_s": 0.87
+          },
+          "inspection": {
+            "format": "filelist",
+            "n_lines": 26,
+            "lines": [
+              "#Archive/File\tName\tTime\tSize\tType",
+              "Archive\tGSE163949_RAW.tar\t12/29/2021 14:55:56\t5980160\tTAR",
+              "File\tGSM4991066_3821a1.counts.txt.gz\t12/28/2020 16:34:35\t244184\tTXT",
+              "File\tGSM4991067_3821a2.counts.txt.gz\t12/28/2020 16:34:36\t246684\tTXT",
+              "File\tGSM4991068_3821a3.counts.txt.gz\t12/28/2020 16:34:36\t247477\tTXT",
+              "File\tGSM4991069_3821k1.counts.txt.gz\t12/28/2020 16:34:36\t246423\tTXT",
+              "File\tGSM4991070_3821k2.counts.txt.gz\t12/28/2020 16:34:37\t248687\tTXT",
+              "File\tGSM4991071_3821k3.counts.txt.gz\t12/28/2020 16:34:38\t248880\tTXT",
+              "File\tGSM4991072_4114a1.counts.txt.gz\t12/28/2020 16:34:39\t252949\tTXT",
+              "File\tGSM4991073_4114a2.counts.txt.gz\t12/28/2020 16:34:39\t250427\tTXT",
+              "File\tGSM4991074_4114a3.counts.txt.gz\t12/28/2020 16:34:39\t253341\tTXT",
+              "File\tGSM4991075_4114k1.counts.txt.gz\t12/28/2020 16:34:40\t247427\tTXT",
+              "File\tGSM4991076_4114k2.counts.txt.gz\t12/28/2020 16:34:42\t249209\tTXT",
+              "File\tGSM4991077_4114k3.counts.txt.gz\t12/28/2020 16:34:43\t251273\tTXT",
+              "File\tGSM4991078_4446a1.counts.txt.gz\t12/28/2020 16:34:43\t248098\tTXT",
+              "File\tGSM4991079_4446a2.counts.txt.gz\t12/28/2020 16:34:44\t248070\tTXT",
+              "File\tGSM4991080_4446a3.counts.txt.gz\t12/28/2020 16:34:45\t247471\tTXT",
+              "File\tGSM4991081_4446k1.counts.txt.gz\t12/28/2020 16:34:46\t248960\tTXT",
+              "File\tGSM4991082_4446k2.counts.txt.gz\t12/28/2020 16:34:46\t247035\tTXT",
+              "File\tGSM4991083_4446k3.counts.txt.gz\t12/28/2020 16:34:47\t248131\tTXT",
+              "File\tGSM4991084_5522a1.counts.txt.gz\t12/28/2020 16:34:47\t249616\tTXT",
+              "File\tGSM4991085_5522a2.counts.txt.gz\t12/28/2020 16:34:48\t244840\tTXT",
+              "File\tGSM4991086_5522a3.counts.txt.gz\t12/28/2020 16:34:48\t247083\tTXT",
+              "File\tGSM4991087_5522k1.counts.txt.gz\t12/28/2020 16:34:49\t243049\tTXT",
+              "File\tGSM4991088_5522k2.counts.txt.gz\t12/28/2020 16:34:50\t246306\tTXT",
+              "File\tGSM4991089_5522k3.counts.txt.gz\t12/28/2020 16:34:51\t247947\tTXT"
+            ],
+            "tail": []
+          }
+        },
+        "GSE163949_RAW.tar": {
+          "download": {
+            "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE163nnn/GSE163949/suppl/GSE163949_RAW.tar",
+            "status": "ERR: RuntimeError(\"chunk 4983470-5980159 failed: OSError('HTTP 503')\")"
+          }
+        }
+      }
+    },
+    "GSE300073": {
+      "files": {
+        "GSE300073_counts.csv.gz": {
+          "download": {
+            "path": "<WORKSPACE>\\analysis\\gapd_enteric_organoid_20260926\\raw\\GSE300073_counts.csv.gz",
+            "bytes": 1104564,
+            "remote_bytes": 1104564,
+            "size_match_remote": true,
+            "sha256": "e1a39c3ac7f6bb5e1c2e913aae0f4762c155375d51381aa165450d373b14d6b9",
+            "status": "reused_readonly_local"
+          },
+          "inspection": {
+            "format": "delimited(',')",
+            "n_cols": 19,
+            "cols": [
+              "Genes",
+              "MG-MA-13",
+              "MG-MA-14",
+              "MG-MA-15",
+              "MG-MA-16",
+              "MG-MA-17",
+              "MG-MA-18",
+              "MG-MA-19",
+              "MG-MA-20",
+              "MG-MA-21",
+              "MG-MA-22",
+              "MG-MA-23",
+              "MG-MA-24",
+              "MG-MA-25",
+              "MG-MA-26",
+              "MG-MA-27",
+              "MG-MA-28",
+              "MG-MA-29",
+              "MG-MA-30"
+            ],
+            "n_rows": 58409,
+            "head_rows": [
+              [
+                "DDX11L1",
+                "0",
+                "0",
+                "0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0"
+              ],
+              [
+                "WASH7P",
+                "44",
+                "51",
+                "44,50,67,0,70,100,59,61,67,43,59,59,69,1"
+              ],
+              [
+                "MIR6859.1",
+                "6",
+                "2",
+                "5,5,3,0,10,12,3,4,6,4,10,6,7,10,7,6"
+              ]
+            ],
+            "gene_check": {
+              "n_unique_tokens": 58409,
+              "delta6_present": "6/6",
+              "kpna3_present": "3/3",
+              "stat_fb5_present": "5/5",
+              "isg17_present": "17/17",
+              "missing": {
+                "delta6": [],
+                "kpna3": [],
+                "stat_fb5": [],
+                "isg17": []
+              }
+            }
+          }
+        }
+      }
+    },
+    "GSE330155": {
+      "files": {
+        "filelist.txt": {
+          "download": {
+            "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\downloads\\GSE330155\\filelist.txt",
+            "bytes": 1203,
+            "sha256": "9a3bb7c418e89c1d709bd21d957f862f5c5d9b13e5f251c881ce7ef04ffbce69",
+            "status": "downloaded",
+            "elapsed_s": 1.13
+          },
+          "inspection": {
+            "format": "filelist",
+            "n_lines": 17,
+            "lines": [
+              "#Archive/File\tName\tTime\tSize\tType",
+              "Archive\tGSE330155_RAW.tar\t11/16/2026 00:35:18\t1121464320\tTAR",
+              "File\tGSM9720114_IFN_A_1_barcodes.tsv.gz\t05/01/2026 09:44:55\t78928\tTSV",
+              "File\tGSM9720114_IFN_A_1_features.tsv.gz\t05/01/2026 09:44:55\t174929\tTSV",
+              "File\tGSM9720114_IFN_A_1_matrix.mtx.gz\t05/01/2026 09:46:30\t202479933\tMTX",
+              "File\tGSM9720115_IFN_B_2_barcodes.tsv.gz\t05/01/2026 09:45:10\t124701\tTSV",
+              "File\tGSM9720115_IFN_B_2_features.tsv.gz\t05/01/2026 09:45:11\t174929\tTSV",
+              "File\tGSM9720115_IFN_B_2_matrix.mtx.gz\t05/01/2026 09:47:04\t264589938\tMTX",
+              "File\tGSM9720116_IFN_C_3_barcodes.tsv.gz\t05/01/2026 09:46:30\t92308\tTSV",
+              "File\tGSM9720116_IFN_C_3_features.tsv.gz\t05/01/2026 09:46:30\t174929\tTSV",
+              "File\tGSM9720116_IFN_C_3_matrix.mtx.gz\t05/01/2026 09:47:38\t216491451\tMTX",
+              "File\tGSM9720117_BRRO04_HAEintB_barcodes.tsv.gz\t05/01/2026 09:43:36\t81245\tTSV",
+              "File\tGSM9720117_BRRO04_HAEintB_features.tsv.gz\t05/01/2026 09:43:36\t174912\tTSV",
+              "File\tGSM9720117_BRRO04_HAEintB_matrix.mtx.gz\t05/01/2026 09:44:54\t214478363\tMTX",
+              "File\tGSM9720118_BRRO04_HAEintE_barcodes.tsv.gz\t05/01/2026 09:43:48\t81546\tTSV",
+              "File\tGSM9720118_BRRO04_HAEintE_features.tsv.gz\t05/01/2026 09:43:48\t174912\tTSV",
+              "File\tGSM9720118_BRRO04_HAEintE_matrix.mtx.gz\t05/01/2026 09:45:10\t222071915\tMTX"
+            ],
+            "tail": []
+          }
+        },
+        "GSE330155_scRNA_HAEifn_pseudobulk.xlsx": {
+          "download": {
+            "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE330nnn/GSE330155/suppl/GSE330155_scRNA_HAEifn_pseudobulk.xlsx",
+            "status": "ERR: RuntimeError(\"chunk 0-2163334 failed: OSError('HTTP 503')\")"
+          }
+        }
+      }
+    },
+    "GSE298600": {
+      "files": {
+        "GSE298600_counts.csv.gz": {
+          "download": {
+            "path": "<WORKSPACE>\\analysis\\gapd_enteric_organoid_20260926\\raw\\GSE298600_counts.csv.gz",
+            "bytes": 807759,
+            "remote_bytes": 807759,
+            "size_match_remote": true,
+            "sha256": "20860489ac0849251d244736f88038483a51530a7b5e4ed3c146961f35f40794",
+            "status": "reused_readonly_local"
+          },
+          "inspection": {
+            "format": "delimited(',')",
+            "n_cols": 10,
+            "cols": [
+              "Gene",
+              "S1",
+              "S2",
+              "S3",
+              "S4",
+              "S5",
+              "S6",
+              "S7",
+              "S8",
+              "S9"
+            ],
+            "n_rows": 58409,
+            "head_rows": [
+              [
+                "DDX11L1",
+                "1",
+                "2",
+                "0,0,0,0,0,0,0"
+              ],
+              [
+                "WASH7P",
+                "55",
+                "103",
+                "177,109,105,79,135,140,182"
+              ],
+              [
+                "MIR6859.1",
+                "14",
+                "21",
+                "17,24,16,36,20,24,27"
+              ]
+            ],
+            "gene_check": {
+              "n_unique_tokens": 58409,
+              "delta6_present": "6/6",
+              "kpna3_present": "3/3",
+              "stat_fb5_present": "5/5",
+              "isg17_present": "17/17",
+              "missing": {
+                "delta6": [],
+                "kpna3": [],
+                "stat_fb5": [],
+                "isg17": []
+              }
+            }
+          }
+        }
+      }
+    },
+    "GSE100839": {
+      "files": {
+        "GSE100839_Read_Counts_Non_Normalized.txt.xlsx": {
+          "download": {
+            "path": "<WORKSPACE>\\analysis\\gapd_enteric_organoid_20260926\\raw\\GSE100839_Read_Counts.xlsx",
+            "bytes": 1152413,
+            "remote_bytes": null,
+            "size_match_remote": true,
+            "sha256": "e7567074f0b52973dc7a84301e074091938f0a61123a6ecf9c90715ce4e33ef0",
+            "status": "reused_readonly_local"
+          },
+          "inspection": {
+            "format": "xlsx",
+            "n_sheets": 1,
+            "sheets": [
+              {
+                "sheet": "Sheet1",
+                "n_cols": 7,
+                "cols_head": [
+                  "Gene",
+                  "1_24C",
+                  "2_24C",
+                  "3_24C",
+                  "1_24E",
+                  "2_24E",
+                  "3_24E"
+                ],
+                "n_cols_total": 7,
+                "cols_tail": [],
+                "n_data_rows": 26485,
+                "head": [
+                  [
+                    "A1BG",
+                    "96",
+                    "31",
+                    "44",
+                    "51",
+                    "27",
+                    "45"
+                  ],
+                  [
+                    "A1BG-AS1",
+                    "81",
+                    "43",
+                    "61",
+                    "91",
+                    "47",
+                    "85"
+                  ],
+                  [
+                    "A1CF",
+                    "7",
+                    "4",
+                    "9",
+                    "3",
+                    "3",
+                    "6"
+                  ]
+                ],
+                "gene_check": {
+                  "n_unique_tokens": 26457,
+                  "delta6_present": "6/6",
+                  "kpna3_present": "3/3",
+                  "stat_fb5_present": "5/5",
+                  "isg17_present": "17/17",
+                  "missing": {
+                    "delta6": [],
+                    "kpna3": [],
+                    "stat_fb5": [],
+                    "isg17": []
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "GSE312753": {
+      "files": {
+        "filelist.txt": {
+          "download": {
+            "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE312nnn/GSE312753/suppl/filelist.txt",
+            "status": "HTTP 503"
+          }
+        }
+      }
+    },
+    "GSE312754": {
+      "files": {
+        "filelist.txt": {
+          "download": {
+            "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE312nnn/GSE312754/suppl/filelist.txt",
+            "status": "HTTP 503"
+          }
+        }
+      }
+    },
+    "GSE243730": {
+      "files": {
+        "GSE243730_barcodes.tsv.gz": {
+          "download": {
+            "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE243nnn/GSE243730/suppl/GSE243730_barcodes.tsv.gz",
+            "status": "HTTP 503"
+          }
+        },
+        "GSE243730_raw_counts.txt.gz": {
+          "download": {
+            "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE243nnn/GSE243730/suppl/GSE243730_raw_counts.txt.gz",
+            "status": "HTTP 503"
+          }
+        },
+        "GSE243730_features.tsv.gz": {
+          "download": {
+            "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE243nnn/GSE243730/suppl/GSE243730_features.tsv.gz",
+            "status": "HTTP 503"
+          }
+        }
+      }
+    },
+    "GSE215433": {
+      "files": {
+        "filelist.txt": {
+          "download": {
+            "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE215nnn/GSE215433/suppl/filelist.txt",
+            "status": "HTTP 503"
+          }
+        },
+        "GSE215433_RAW.tar": {
+          "download": {
+            "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE215nnn/GSE215433/suppl/GSE215433_RAW.tar",
+            "status": "HTTP 503"
+          }
+        }
+      }
+    },
+    "GSE213759": {
+      "files": {
+        "GSE213759_UK-4-5-6-7-8.NY-3.mRNA_counts.final.table.txt.gz": {
+          "download": {
+            "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE213nnn/GSE213759/suppl/GSE213759_UK-4-5-6-7-8.NY-3.mRNA_counts.final.table.txt.gz",
+            "status": "HTTP 503"
+          }
+        }
+      }
+    },
+    "GSE249500": {
+      "files": {
+        "GSE249500_Raw_counts.txt.gz": {
+          "download": {
+            "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE249nnn/GSE249500/suppl/GSE249500_Raw_counts.txt.gz",
+            "status": "HTTP 503"
+          }
+        }
+      }
+    }
+  },
+  "pmc_xml_ncbi": {
+    "PMC13056009_Ashander2026_RPE_VP24": {
+      "status": "ok",
+      "bytes": 135288,
+      "saved": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\metadata_raw\\PMC13056009_Ashander2026_RPE_VP24.xml",
+      "accessions": [],
+      "suppl_count": 0,
+      "suppl_blocks": [],
+      "da_excerpts": []
+    },
+    "PMC12136899_GSE267610_MultiProt": {
+      "status": "ok",
+      "bytes": 241109,
+      "saved": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\metadata_raw\\PMC12136899_GSE267610_MultiProt.xml",
+      "accessions": [
+        "GSE267610",
+        "PXD052223"
+      ],
+      "suppl_count": 13,
+      "suppl_blocks": [
+        {
+          "hrefs": [
+            "mmc1.pdf"
+          ],
+          "caption": "Figure S1"
+        },
+        {
+          "hrefs": [
+            "mmc2.pdf"
+          ],
+          "caption": "Figure S2"
+        },
+        {
+          "hrefs": [
+            "mmc3.pdf"
+          ],
+          "caption": "Figure S3"
+        },
+        {
+          "hrefs": [
+            "mmc4.pdf"
+          ],
+          "caption": "Figure S4"
+        },
+        {
+          "hrefs": [
+            "mmc5.pdf"
+          ],
+          "caption": "Figure S5"
+        },
+        {
+          "hrefs": [
+            "mmc6.pdf"
+          ],
+          "caption": "Figure S6"
+        },
+        {
+          "hrefs": [
+            "mmc7.xlsx"
+          ],
+          "caption": "Table S1"
+        },
+        {
+          "hrefs": [
+            "mmc8.xlsx"
+          ],
+          "caption": "Table S2"
+        },
+        {
+          "hrefs": [
+            "mmc9.xlsx"
+          ],
+          "caption": "Table S3"
+        },
+        {
+          "hrefs": [
+            "mmc10.xlsx"
+          ],
+          "caption": "Table S4"
+        },
+        {
+          "hrefs": [
+            "mmc11.xlsx"
+          ],
+          "caption": "Table S5"
+        },
+        {
+          "hrefs": [
+            "mmc12.xlsx"
+          ],
+          "caption": "Table S6"
+        },
+        {
+          "hrefs": [
+            "mmc13.docx"
+          ],
+          "caption": "Supplementary figure legends"
+        }
+      ],
+      "da_excerpts": [
+        "Data Availability The mass spectrometry proteomics data have been deposited to the ProteomeXchange Consortium via the PRIDE ( 130 ) partner repository with the accession number PXD052223 . The RNA-seq data have been deposited to the Gene Expression Omnibus (GEO) repository with assession number GSE267610 ."
+      ]
+    },
+    "PMC9102229_GSE166877_HOS_DBTRG": {
+      "status": "ok",
+      "bytes": 146364,
+      "saved": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\metadata_raw\\PMC9102229_GSE166877_HOS_DBTRG.xml",
+      "accessions": [
+        "GSE166877",
+        "PXD022868"
+      ],
+      "suppl_count": 1,
+      "suppl_blocks": [
+        {
+          "hrefs": [
+            "ijms-23-05244-s001.zip"
+          ],
+          "caption": "Click here for additional data file."
+        }
+      ],
+      "da_excerpts": [
+        "2.2. Exome Analysis of DBTRG-05MG and HOS Cell Lines Confirmed Their Authenticity Exomes of both cell lines were sequenced before, according to their accessions in the Cellosaurus knowledgebase [ 16 ]. Then, the particular cell lines at hand were re-sequenced ( Figure 2 ). SNP calling made for our exome data confirmed identities for the cell line of interest and identified some of the drivers making these cells cancerous. Specifically, there was a missense mutation within the TP53 tumor-suppressor gene in HOS. In addition, DBTRG−05MG exhibited actionable V600E mutation in the BRAF receptor kinase gene, frequently found across different types of cancers [ 17 ].",
+        "3.13. Data Availability Genomic and transcriptomic data are available from Gene Expression Omnibus [ 37 ] project accession GSE166877 . Proteomic data are available from the Proteomexchange repositorium [ 51 ], project accession PXD022868. The differential expression analysis of transcriptomes for DBTRG-05MG and HOS cell lines after type I interferon treatment is provided in Table S1 and Table S2 , respectively. The results of label-free quantitation analysis of proteomes for the same condition and the same cell lines are provided in Table S3 and Table S4 , respectively.",
+        "Data Availability Statement Genomic and transcriptomic data are available from Gene Expression Omnibus [ 37 ] project accession GSE166877 . Proteomic data are available from Proteomexchange repositorium [ 51 ], project accession PXD022868."
+      ]
+    },
+    "PMC8582528_GSE163949_GBM": {
+      "status": "ok",
+      "bytes": 144878,
+      "saved": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\metadata_raw\\PMC8582528_GSE163949_GBM.xml",
+      "accessions": [
+        "GSE163949",
+        "PXD022836",
+        "PXD022906"
+      ],
+      "suppl_count": 1,
+      "suppl_blocks": [
+        {
+          "hrefs": [
+            "cancers-13-05268-s001.zip"
+          ],
+          "caption": "Click here for additional data file."
+        }
+      ],
+      "da_excerpts": [
+        "2.8. Transcriptomics Data Publicly available data of differentially expressed IFN-stimulated genes derived from large-scale quantitative transcriptomics study of human skin primary fibroblasts treated with IFNα was used to compare the classic IFN response determined at transcript level with the proteomic responses in GBM cells [ 33 ]. Experimental data were obtained at the Genome Center of EIMB RAS, Moscow, Russia. Experiments were performed in triplicate. GBM cells were washed with PBS, followed by lysis using 500 μL of lysis buffer (MagNA Pure Compact RNA Isolation Kit, Roche Diagnostics, Mannheim, Germany). Total RNA was extracted using the RNeasy Mini kit (QIAGEN, Hilden, Germany) according to the manufacturer’s protocol. The quality and quantity of RNA were determined using Agilent 2100 bioanalyzer (Agilent Technologies, Santa Clara, CA, USA). All RNA samples had RINs above 9.5. Total RNA (2 μg) from each sample was used to prepare the mRNA library using the TruSeq RNA Sample Preparation Kit v2 Low Sample (LS) protocol (Illumina, San Diego, CA, USA) according to the manufacturer’s protocol. The cDNA libraries were sequenced (single-end reads, 50 bp) using Illumina NextSeq 500 ",
+        "2.10. LC-MS/MS Analysis LC-MS/MS analysis was performed using Orbitrap Fusion Lumos, QExactive HF and Q-Exactive Plus mass spectrometers (Thermo Scientific, Waltham, MA, USA) coupled with UltiMate 3000 nanoflow LC system (Thermo Scientific, Bremen, Germany). The loaded sample quantity was 1 μg per injection. Trap column μ-Precolumn C18 PepMap100 (5 μm, 300 μm i.d. × 5 mm, 100 Å) (Thermo Scientific), analytical C18 column (1.8 μm, 75 μm i.d. × 300 mm, 100 Å) home-packed with ReproSil ODS-3 2-μm sorbent (GL Sciences) or EASY-Spray PepMap RSLC C18 analytical column (2 μm, 75 μm i.d. × 500 mm, 100 Å) (Thermo Scientific) were employed for separations. The column temperature was at room temperature or set to 50 °C. Mobile phases were: (A) 0.1% FA in water; (B) 95% ACN, 0.1% FA in water or (A) 0.1 v/v % FA in water; (B) 80 v/v % ACN, 0.1 v/v % FA in water. Pre-concentrated peptides were eluted using a linear gradient from 5%B to 20%B for 105 min, followed by a linear gradient to 32%B for 15 min at 270 nL/min flow rate. Another set of employed gradient conditions was a linear gradient from 8%B to 20%B in 65 min followed by a linear gradient to 35%B for 95 min, and then to 55%B in 18 min at",
+        "Data Availability Statement Proteomics data are deposited to ProteomeXchange (projects PXD022836 and PXD022906). The RNA sequencing data is available at NCBI Gene Expression Omnibus (GEO) under the accession number GSE163949 ."
+      ]
+    },
+    "PMC12698023_GSE300073_298600_GutOrg": {
+      "status": "HTTP 429"
+    },
+    "PMC10590924_GSE243730_IAV_NS1": {
+      "status": "ok",
+      "bytes": 118414,
+      "saved": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\metadata_raw\\PMC10590924_GSE243730_IAV_NS1.xml",
+      "accessions": [
+        "GSE147507",
+        "GSE243730",
+        "GSM4462363",
+        "GSM4462364",
+        "GSM4462365",
+        "GSM4462366",
+        "GSM4462375",
+        "GSM4462376",
+        "GSM4462377",
+        "GSM4462378",
+        "GSM4462379",
+        "GSM4462380",
+        "SRR5127216"
+      ],
+      "suppl_count": 8,
+      "suppl_blocks": [
+        {
+          "hrefs": [
+            "Table_1.XLSX"
+          ],
+          "caption": "Click here for additional data file."
+        },
+        {
+          "hrefs": [
+            "Table_2.XLSX"
+          ],
+          "caption": "Click here for additional data file."
+        },
+        {
+          "hrefs": [
+            "Table_3.XLSX"
+          ],
+          "caption": "Click here for additional data file."
+        },
+        {
+          "hrefs": [
+            "Image_1.JPEG"
+          ],
+          "caption": "Click here for additional data file."
+        },
+        {
+          "hrefs": [
+            "Image_2.JPEG"
+          ],
+          "caption": "Click here for additional data file."
+        },
+        {
+          "hrefs": [
+            "Image_3.JPEG"
+          ],
+          "caption": "Click here for additional data file."
+        },
+        {
+          "hrefs": [
+            "Image_4.JPEG"
+          ],
+          "caption": "Click here for additional data file."
+        },
+        {
+          "hrefs": [
+            "Image_5.JPEG"
+          ],
+          "caption": "Click here for additional data file."
+        }
+      ],
+      "da_excerpts": [
+        "Analysis of bulk RNA sequencing data Sequencing reads were aligned to the human genome (hg19) using the STAR aligner ( Dobin et al., 2013 ) followed by differential gene expression analysis by DESeq2 ( Love et al., 2014 ), as implemented in the RNA Express application in BaseSpace (Illumina ® ). Heatmap plots of statistically significant differentially expressed genes (L2FC ≥2, adjusted p -value &lt;0.05) were constructed using the heatmap.2 function form the ggplots package in R. Sequencing reads were also aligned to the IAV (A/Puerto Rico/8/34/Mount Sinai) genome reference using Bowtie2 ( Langmead and Salzberg, 2012 ). Expression of NS1 transcripts was addressed by counting the total number of reads aligning to the non-overlapping NS1 portion in segment 8 (S8:27-514) using SAMtools ( Li et al., 2009 ). The viral genome references for IAV (A/Puerto Rico/8/34/Mount Sinai) were: AF389122.1 , AF389121.1 , AF389120.1 , AF389119.1 , AF389118.1 , AF389117.1 , AF389116.1 , AF389115.1 . Defective viral genomes (DVGs) identification and quantification was performed using ViReMa ( Routh and Johnson, 2014 ) following a previously described pipeline ( Alnaji et al., 2019 ). Only strand congru",
+        "Data availability statement The raw sequencing data presented in this study can be found in NCBI GEO repositories ( www.ncbi.nlm.nih.gov/geo ) under the accession numbers: GSE147507 and GSE243730 . All other original contributions presented in the study are included as Supplementary material . Further inquiries can be directed to the corresponding author."
+      ]
+    }
+  },
+  "extra_checks": {
+    "GSE312819_self_head": "^SERIES = GSE312819\r\n!Series_title = Chromatin remodeling during Ebola virus infections and its role in VP35-mediated dysregulation of the host transcriptional response\r\n!Series_geo_accession = GSE312819\r\n!Series_status = Public on Nov 27 2026\r\n!Series_submission_date = Dec 08 2025\r\n!Series_last_update_date = Nov 27 2026\r\n!Series_summary = This SuperSeries is composed of the SubSeries listed below.\r\n!Series_overall_design = Refer to individual Series\r\n!Series_type = Genome binding/occupancy profiling by high throughput sequencing\r\n!Series_type = Expression profiling by high throughput sequencing\r\n!Series_sample_id = GSM9352362\r\n!Series_sample_id = GSM9352363\r\n!Series_sample_id = GSM9352364\r\n!Series_sample_id = GSM9352365\r\n!Series_sample_id = GSM9352366\r\n!Series_sample_id = GSM9352367\r\n!Series_sample_id = GSM9352401\r\n!Series_sample_id = GSM9352402\r\n!Series_sample_id = GSM9352403\r\n!Series_sample_id = GSM9352404\r\n!Series_sample_id = GSM9352405\r\n!Series_sample_id = GSM9352406\r\n!Series_sample_id = GSM9352407\r\n!Series_sample_id = GSM9352408\r\n!Series_sample_id = GSM9352409\r\n!Series_sample_id = GSM9352410\r\n!Series_sample_id = GSM9352411\r\n!Series_sample_id = GSM9352412\r\n!Series_sample_id = GSM9352413\r\n!Series_sample_id = GSM9352414\r\n!Series_sample_id = GSM9352415\r\n!Series_sample_id = GSM9352416\r\n!Series_sample_id = GSM9352417\r\n!Series_sample_id = GSM9352418\r\n!Series_sample_id = GSM9352419\r\n!Series_sample_id = GSM9352420\r\n!Series_sample_id = GSM9352421\r\n!Series_sample_id = GSM9352422\r\n!Series_sample_id = GSM9352423\r\n!Series_sample_id = GSM9352424\r\n!Series_sample_id = GSM9352425\r\n!Series_sample_id = GSM9352426\r\n!Series_sample_id = GSM9352427\r\n!Series_sample_id = GSM9352428\r\n!Series_sample_id = GSM9352429\r\n!Series_sample_id = GSM9352430\r\n!Series_sample_id = GSM9352431\r\n!Series_sample_id = GSM9352432\r\n!Series_sample_id = GSM9352433\r\n!Series_sample_id = GSM9352434\r\n!Series_sample_id = GSM9352435\r\n!Series_sample_id = GSM9352436\r\n!Series_sample_id = GSM9352437\r\n!Series_sample_id = GSM9352438\r\n!Series_sample_id = GSM9352439\r\n!Series_sample_id = GSM9352440\r\n!Series_sample_id = GSM9352441\r\n!Series_sample_id = GSM9352442\r\n!Series_sample_id = GSM9352443\r\n!Series_sample_id = GSM9352444\r\n!Series_sample_id = GSM9352445\r\n!Series_sample_id = GSM9352446\r\n!Series_sample_id = GSM9352447\r\n!Series_sample_id = GSM9352448\r\n!Series_sample_id = GSM9352449\r\n!Series_sample_id = GSM9352450\r\n!Series_sample_id = GSM9352451\r\n!Series_sample_id = GSM9352452\r\n!Series_sample_id = GSM9352453\r\n!Series_",
+    "schoggins_2011_2014": [
+      {
+        "pmid": "21478870",
+        "pubdate": "2011 Apr 28",
+        "source": "Nature",
+        "title": "A diverse range of gene products are effectors of the type I interferon antiviral response.",
+        "articleids": [
+          {
+            "idtype": "pubmed",
+            "idtypen": 1,
+            "value": "21478870"
+          },
+          {
+            "idtype": "mid",
+            "idtypen": 8,
+            "value": "NIHMS270222"
+          },
+          {
+            "idtype": "pmc",
+            "idtypen": 8,
+            "value": "PMC3409588"
+          },
+          {
+            "idtype": "pmcid",
+            "idtypen": 5,
+            "value": "pmc-id: PMC3409588;manuscript-id: NIHMS270222;"
+          },
+          {
+            "idtype": "doi",
+            "idtypen": 3,
+            "value": "10.1038/nature09907"
+          },
+          {
+            "idtype": "pii",
+            "idtypen": 4,
+            "value": "nature09907"
+          }
+        ]
+      },
+      {
+        "pmid": "24284630",
+        "pubdate": "2014 Jan 30",
+        "source": "Nature",
+        "title": "Pan-viral specificity of IFN-induced genes reveals new roles for cGAS in innate immunity.",
+        "articleids": [
+          {
+            "idtype": "pubmed",
+            "idtypen": 1,
+            "value": "24284630"
+          },
+          {
+            "idtype": "mid",
+            "idtypen": 8,
+            "value": "NIHMS539023"
+          },
+          {
+            "idtype": "pmc",
+            "idtypen": 8,
+            "value": "PMC4077721"
+          },
+          {
+            "idtype": "pmcid",
+            "idtypen": 5,
+            "value": "pmc-id: PMC4077721;manuscript-id: NIHMS539023;"
+          },
+          {
+            "idtype": "doi",
+            "idtypen": 3,
+            "value": "10.1038/nature12862"
+          },
+          {
+            "idtype": "pii",
+            "idtypen": 4,
+            "value": "nature12862"
+          }
+        ]
+      },
+      {
+        "pmid": "21654804",
+        "pubdate": "2011 Jun 8",
+        "source": "Nature",
+        "title": "A genetically humanized mouse model for hepatitis C virus infection.",
+        "articleids": [
+          {
+            "idtype": "pubmed",
+            "idtypen": 1,
+            "value": "21654804"
+          },
+          {
+            "idtype": "mid",
+            "idtypen": 8,
+            "value": "NIHMS313073"
+          },
+          {
+            "idtype": "pmc",
+            "idtypen": 8,
+            "value": "PMC3159410"
+          },
+          {
+            "idtype": "pmcid",
+            "idtypen": 5,
+            "value": "pmc-id: PMC3159410;manuscript-id: NIHMS313073;"
+          },
+          {
+            "idtype": "doi",
+            "idtypen": 3,
+            "value": "10.1038/nature10168"
+          },
+          {
+            "idtype": "pii",
+            "idtypen": 4,
+            "value": "nature10168"
+          }
+        ]
+      }
+    ],
+    "panviral_isg_screens": [
+      {
+        "pmid": "43042969",
+        "pubdate": "2026 Nov 17",
+        "source": "J Virol",
+        "title": "A chicken interferon-stimulated gene screen reveals limited genes restricting influenza virus replication.",
+        "articleids": [
+          {
+            "idtype": "pubmed",
+            "idtypen": 1,
+            "value": "43042969"
+          },
+          {
+            "idtype": "doi",
+            "idtypen": 3,
+            "value": "10.1128/jvi.01243-26"
+          }
+        ]
+      },
+      {
+        "pmid": "36016278",
+        "pubdate": "2022 Jul 28",
+        "source": "Viruses",
+        "title": "A Human and Rhesus Macaque Interferon-Stimulated Gene Screen Shows That Over-Expression of ARHGEF3/XPLN Inhibits Replication of Hepatitis C Virus and Other Flavivirids.",
+        "articleids": [
+          {
+            "idtype": "pubmed",
+            "idtypen": 1,
+            "value": "36016278"
+          },
+          {
+            "idtype": "pmc",
+            "idtypen": 8,
+            "value": "PMC9414520"
+          },
+          {
+            "idtype": "pmcid",
+            "idtypen": 5,
+            "value": "pmc-id: PMC9414520;"
+          },
+          {
+            "idtype": "doi",
+            "idtypen": 3,
+            "value": "10.3390/v14081655"
+          },
+          {
+            "idtype": "pii",
+            "idtypen": 4,
+            "value": "v14081655"
+          }
+        ]
+      }
+    ]
+  }
+}

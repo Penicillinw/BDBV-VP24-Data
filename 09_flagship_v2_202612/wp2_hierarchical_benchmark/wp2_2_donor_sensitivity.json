@@ -1,0 +1,140 @@
+{
+  "n_pairs_total": 213,
+  "n_pairs_nd_ge_2": 186,
+  "n_donors_per_pair_median": 4.0,
+  "n_extreme_var_gt50": 18,
+  "top10_extreme_contributors": [
+    {
+      "atlas": "HLiCA_cholangiocyte.h5ad",
+      "hpa_cell_type": "cholangiocytes",
+      "gene": "MX1",
+      "within_pair_var": 15965.070163100747,
+      "n_donors": 86,
+      "atlas_label_sd": 0.00599601345,
+      "atlas_n_labels": 3
+    },
+    {
+      "atlas": "HLiCA_hepatocyte.h5ad",
+      "hpa_cell_type": "hepatocytes",
+      "gene": "IFNAR1",
+      "within_pair_var": 710.8995021202691,
+      "n_donors": 96,
+      "atlas_label_sd": 0.02111983979,
+      "atlas_n_labels": 4
+    },
+    {
+      "atlas": "HBCA_microglia.h5ad",
+      "hpa_cell_type": "microglia",
+      "gene": "IL10RB",
+      "within_pair_var": 308.08574056949004,
+      "n_donors": 4,
+      "atlas_label_sd": 0.01017788294,
+      "atlas_n_labels": 2
+    },
+    {
+      "atlas": "HLiCA_cholangiocyte.h5ad",
+      "hpa_cell_type": "cholangiocytes",
+      "gene": "IFNAR1",
+      "within_pair_var": 190.558087754608,
+      "n_donors": 86,
+      "atlas_label_sd": 0.05262655352,
+      "atlas_n_labels": 3
+    },
+    {
+      "atlas": "43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad",
+      "hpa_cell_type": "smooth muscle cells",
+      "gene": "IFNAR1",
+      "within_pair_var": 176.23411125144608,
+      "n_donors": 6,
+      "atlas_label_sd": 0.06919770272897006,
+      "atlas_n_labels": 6
+    },
+    {
+      "atlas": "HLiCA_myeloid.h5ad",
+      "hpa_cell_type": "macrophages",
+      "gene": "IFNAR2",
+      "within_pair_var": 113.079016914966,
+      "n_donors": 93,
+      "atlas_label_sd": 0.0766929644,
+      "atlas_n_labels": 11
+    },
+    {
+      "atlas": "HLiCA_cholangiocyte.h5ad",
+      "hpa_cell_type": "cholangiocytes",
+      "gene": "IFNAR2",
+      "within_pair_var": 104.44539635425625,
+      "n_donors": 86,
+      "atlas_label_sd": 0.06545408057,
+      "atlas_n_labels": 3
+    },
+    {
+      "atlas": "3e524d45_Human_adult_ureter.h5ad",
+      "hpa_cell_type": "mast cells",
+      "gene": "IFNAR1",
+      "within_pair_var": 97.14209739121917,
+      "n_donors": 10,
+      "atlas_label_sd": 0.0983605820630381,
+      "atlas_n_labels": 13
+    },
+    {
+      "atlas": "43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad",
+      "hpa_cell_type": "mesothelial cells",
+      "gene": "IFNAR1",
+      "within_pair_var": 91.56656201869065,
+      "n_donors": 9,
+      "atlas_label_sd": 0.06919770272897006,
+      "atlas_n_labels": 6
+    },
+    {
+      "atlas": "43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad",
+      "hpa_cell_type": "sertoli cells",
+      "gene": "IFNAR1",
+      "within_pair_var": 91.56656201869065,
+      "n_donors": 9,
+      "atlas_label_sd": 0.06919770272897006,
+      "atlas_n_labels": 6
+    }
+  ],
+  "variants": {
+    "median_phi2_primary": {
+      "phi2_per_gene": {
+        "IFNAR1": 1.1823132521401525,
+        "IFNAR2": 1.1207789856013282,
+        "IFNLR1": 0.37371533946413193,
+        "IL10RB": 0.9332588581627943,
+        "ISG15": 1.2818181435786717,
+        "MX1": 0.7323297166443803
+      },
+      "converged": true,
+      "n_iter": 57,
+      "zero_vs_warm_max_dtheta": 0.0,
+      "sd_ratio_all_median": 0.9999679538524365,
+      "sd_ratio_linked_median": 1.0673631770695395,
+      "sd_ratio_linked_max": 1.2570611565544365,
+      "sd_ratio_hpa_only_median": 0.9999679538524365,
+      "spearman_vs_expanded_main": 0.9988204079285674,
+      "top20_overlap": 19,
+      "bottom20_overlap": 20
+    },
+    "mean_phi2_upper_bound": {
+      "phi2_per_gene": {
+        "IFNAR1": 14.587891682847465,
+        "IFNAR2": 5.075858073290219,
+        "IFNLR1": 1.3340464367573857,
+        "IL10RB": 5.868573398388026,
+        "ISG15": 2.883786833475475,
+        "MX1": 87.83742826051241
+      },
+      "converged": true,
+      "n_iter": 44,
+      "zero_vs_warm_max_dtheta": 0.0,
+      "sd_ratio_all_median": 0.9784083733900781,
+      "sd_ratio_linked_median": 1.2274552337556381,
+      "sd_ratio_linked_max": 1.7677820887974065,
+      "sd_ratio_hpa_only_median": 0.9784083733900781,
+      "spearman_vs_expanded_main": 0.986748482384156,
+      "top20_overlap": 17,
+      "bottom20_overlap": 18
+    }
+  }
+}

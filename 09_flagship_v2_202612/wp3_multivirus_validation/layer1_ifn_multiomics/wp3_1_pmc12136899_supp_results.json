@@ -1,0 +1,503 @@
+{
+  "schema": "wp3_1_pmc12136899_supp_closure@1",
+  "generated_utc": "2026-12-20T03:57:32.492033+00:00",
+  "role": "SUPPLEMENTARY_EXPLORATORY_DOES_NOT_ALTER_M9_OR_H1_MMC8",
+  "files_sha256": {
+    "PMC12136899_mmc7.xlsx": {
+      "bytes": 2856472,
+      "sha256": "9cc647422812e3df4f25906204225a86bfb12425ff8c2a25f76489821866e517"
+    },
+    "PMC12136899_mmc8.xlsx": {
+      "bytes": 3792014,
+      "sha256": "ec026458da2fd561e5c0bb9fb7ce669fa7ffe33c86081d7393125f75e6c9a862"
+    },
+    "PMC12136899_mmc9.xlsx": {
+      "bytes": 8779867,
+      "sha256": "7cd9cbb358e36463773b875273d078ef323006050bcca4990a2a577ccb18cb17"
+    },
+    "PMC12136899_mmc10.xlsx": {
+      "bytes": 14220142,
+      "sha256": "df831b2fda7a5ad01bbe46cec2925d0d784e75a3789294001ec94ee83b0010e3"
+    },
+    "PMC12136899_mmc11.xlsx": {
+      "bytes": 171361,
+      "sha256": "b64633d242b1fef281ada09969e32c1e209feb7ac0120442f2c8a56423c867fa"
+    },
+    "PMC12136899_mmc12.xlsx": {
+      "bytes": 1163800,
+      "sha256": "e4fa0af631ea63b9be386539fabe1ea4ef158a1dda56efffb9abc8082429ce45"
+    },
+    "PMC12136899_mmc13.docx": {
+      "bytes": 20550,
+      "sha256": "e55ac88d4e5e30e942dcecea9fdc22817a3410ed424fd842a4231e093dd26e1e"
+    }
+  },
+  "mmc13_directory": [
+    "Supplementary Figure S1: Host processes underlying different permissiveness between HEK293 and HEK293T cells",
+    "Supplementary Figure S2: IFN-α stimulation induce temporal changes in HEK293 cell proteome",
+    "Supplementary Figure S3: IFN-α stimulation induces signature antiviral response in HEK293 cell transcriptome and discordant mRNA-protein changes",
+    "Supplementary Figure S4: Antiviral activities and other processes among IFN-α regulated genes in HEK293 cells",
+    "Supplementary Figure S5: Phosphoproteome analysis of HEK293 cells after IFN-α stimulation",
+    "Supplementary Figure S6: Virus-inhibitory effects against SINV and HIV-1 in candidate genes",
+    "Supplementary Table S1: HEK293 vs HEK293T deep proteome results",
+    "Supplementary Table S2: IFN-α vs mock deep proteome results",
+    "Supplementary Table S3: IFN-α vs mock RNA-sequencing results",
+    "Supplementary Table S4: IFN-α vs mock deep phosphoproteome results",
+    "Supplementary Table S5: Kinase-substrate enrichment analysis results",
+    "Supplementary Table S6: Candidate genes for stable expression cell line"
+  ],
+  "mmc9_rna_seq_sign_flip_crosscheck": {
+    "4h": {
+      "n_mmc9_rows": 60676,
+      "n_geo_rows": 60676,
+      "n_joined_by_ensg": 60676,
+      "spearman_vs_neg_geo_logFC": 1.0,
+      "spearman_vs_raw_geo_logFC": -1.0,
+      "max_abs_diff_vs_neg_geo": 4.440892098500626e-16,
+      "median_abs_diff_vs_neg_geo": 0.0,
+      "exact_match_neg_within_1e6": 60676,
+      "sign_agreement_vs_neg_geo_nonzero": 1.0,
+      "sign_agreement_vs_raw_geo_nonzero": 0.0,
+      "n_joined_h1_tsv_by_gene": 60639,
+      "spearman_vs_h1_tsv": 0.9997711062743826
+    },
+    "20h": {
+      "n_mmc9_rows": 60676,
+      "n_geo_rows": 60676,
+      "n_joined_by_ensg": 60676,
+      "spearman_vs_neg_geo_logFC": 1.0,
+      "spearman_vs_raw_geo_logFC": -1.0,
+      "max_abs_diff_vs_neg_geo": 2.220446049250313e-16,
+      "median_abs_diff_vs_neg_geo": 0.0,
+      "exact_match_neg_within_1e6": 60676,
+      "sign_agreement_vs_neg_geo_nonzero": 1.0,
+      "sign_agreement_vs_raw_geo_nonzero": 0.0,
+      "n_joined_h1_tsv_by_gene": 60639,
+      "spearman_vs_h1_tsv": 0.9998549169492268
+    }
+  },
+  "mmc7_hek293_vs_293t_proteome": {
+    "sign_convention_note": "INVERTED relative to sheet name 'test result, HEK293vsHEK293T': PMC12136899_fullText.xml explicitly states RIG-I (DDX58) and MAVS are MORE abundant in HEK293 than HEK293T, yet raw mmc7 logFC is DDX58=-4.139 and MAVS=-1.556. Therefore raw logFC = HEK293T/HEK293; negated value = HEK293/HEK293T (less-permissive / more-permissive).",
+    "n_test_rows": 8047,
+    "n_quantified_logFC": 7435,
+    "n_proteinGroups": 8844,
+    "n_fdr_lt005": 2129,
+    "panel_detection_quantified": {
+      "IFNAR1": false,
+      "IFNAR2": false,
+      "IFNLR1": false,
+      "IL10RB": false,
+      "ISG15": false,
+      "MX1": false,
+      "KPNA1": true,
+      "KPNA5": true,
+      "KPNA6": true
+    },
+    "panel_detection_any_row": {
+      "IFNAR1": false,
+      "IFNAR2": false,
+      "IFNLR1": false,
+      "IL10RB": false,
+      "ISG15": false,
+      "MX1": false,
+      "KPNA1": true,
+      "KPNA5": true,
+      "KPNA6": true
+    },
+    "ISG17_quant_n": 3,
+    "ISG17_median_logFC_293_vs_293T_negated": 0.59526698810177,
+    "KPNA3_rows": [
+      {
+        "gene": "KPNA1",
+        "in_table": true,
+        "quantified_logFC": true,
+        "logFC_raw_mmc7_293T_vs_293": 0.427652165467183,
+        "logFC_HEK293_vs_HEK293T_negated": -0.427652165467183,
+        "AveExpr": 31.2361215843384,
+        "FDR": 0.0859010341424703,
+        "ON_OFF_HEK": null
+      },
+      {
+        "gene": "KPNA5",
+        "in_table": true,
+        "quantified_logFC": true,
+        "logFC_raw_mmc7_293T_vs_293": 1.40097531434803,
+        "logFC_HEK293_vs_HEK293T_negated": -1.40097531434803,
+        "AveExpr": 28.1365264298718,
+        "FDR": 0.0134961029989802,
+        "ON_OFF_HEK": null
+      },
+      {
+        "gene": "KPNA6",
+        "in_table": true,
+        "quantified_logFC": true,
+        "logFC_raw_mmc7_293T_vs_293": -0.300465191725863,
+        "logFC_HEK293_vs_HEK293T_negated": 0.300465191725863,
+        "AveExpr": 33.4205128911965,
+        "FDR": 0.142417931582489,
+        "ON_OFF_HEK": null
+      }
+    ],
+    "DELTA6_rows": [
+      {
+        "gene": "IFNAR1",
+        "in_table": false,
+        "quantified_logFC": false,
+        "logFC_raw_mmc7_293T_vs_293": null,
+        "logFC_HEK293_vs_HEK293T_negated": null,
+        "AveExpr": null,
+        "FDR": null,
+        "ON_OFF_HEK": null
+      },
+      {
+        "gene": "IFNAR2",
+        "in_table": false,
+        "quantified_logFC": false,
+        "logFC_raw_mmc7_293T_vs_293": null,
+        "logFC_HEK293_vs_HEK293T_negated": null,
+        "AveExpr": null,
+        "FDR": null,
+        "ON_OFF_HEK": null
+      },
+      {
+        "gene": "IFNLR1",
+        "in_table": false,
+        "quantified_logFC": false,
+        "logFC_raw_mmc7_293T_vs_293": null,
+        "logFC_HEK293_vs_HEK293T_negated": null,
+        "AveExpr": null,
+        "FDR": null,
+        "ON_OFF_HEK": null
+      },
+      {
+        "gene": "IL10RB",
+        "in_table": false,
+        "quantified_logFC": false,
+        "logFC_raw_mmc7_293T_vs_293": null,
+        "logFC_HEK293_vs_HEK293T_negated": null,
+        "AveExpr": null,
+        "FDR": null,
+        "ON_OFF_HEK": null
+      },
+      {
+        "gene": "ISG15",
+        "in_table": false,
+        "quantified_logFC": false,
+        "logFC_raw_mmc7_293T_vs_293": null,
+        "logFC_HEK293_vs_HEK293T_negated": null,
+        "AveExpr": null,
+        "FDR": null,
+        "ON_OFF_HEK": null
+      },
+      {
+        "gene": "MX1",
+        "in_table": false,
+        "quantified_logFC": false,
+        "logFC_raw_mmc7_293T_vs_293": null,
+        "logFC_HEK293_vs_HEK293T_negated": null,
+        "AveExpr": null,
+        "FDR": null,
+        "ON_OFF_HEK": null
+      }
+    ],
+    "innate_key_rows": [
+      {
+        "gene": "STAT1",
+        "in_table": true,
+        "quantified_logFC": true,
+        "logFC_raw_mmc7_293T_vs_293": -0.59526698810177,
+        "logFC_HEK293_vs_HEK293T_negated": 0.59526698810177,
+        "AveExpr": 33.4775996395639,
+        "FDR": 0.0275532592594047,
+        "ON_OFF_HEK": null
+      },
+      {
+        "gene": "STAT2",
+        "in_table": true,
+        "quantified_logFC": true,
+        "logFC_raw_mmc7_293T_vs_293": -0.199850237260218,
+        "logFC_HEK293_vs_HEK293T_negated": 0.199850237260218,
+        "AveExpr": 29.5852325638305,
+        "FDR": 0.465282613762412,
+        "ON_OFF_HEK": null
+      },
+      {
+        "gene": "JAK1",
+        "in_table": true,
+        "quantified_logFC": true,
+        "logFC_raw_mmc7_293T_vs_293": -1.37001389305885,
+        "logFC_HEK293_vs_HEK293T_negated": 1.37001389305885,
+        "AveExpr": 28.3029748508731,
+        "FDR": 0.0227316987353913,
+        "ON_OFF_HEK": null
+      },
+      {
+        "gene": "TYK2",
+        "in_table": true,
+        "quantified_logFC": true,
+        "logFC_raw_mmc7_293T_vs_293": -1.0227511078251,
+        "logFC_HEK293_vs_HEK293T_negated": 1.0227511078251,
+        "AveExpr": 27.0851481774082,
+        "FDR": 0.0640294537687746,
+        "ON_OFF_HEK": null
+      },
+      {
+        "gene": "IRF3",
+        "in_table": true,
+        "quantified_logFC": true,
+        "logFC_raw_mmc7_293T_vs_293": -0.693538442717003,
+        "logFC_HEK293_vs_HEK293T_negated": 0.693538442717003,
+        "AveExpr": 29.5772386048509,
+        "FDR": 0.163052551152353,
+        "ON_OFF_HEK": null
+      },
+      {
+        "gene": "TBK1",
+        "in_table": true,
+        "quantified_logFC": true,
+        "logFC_raw_mmc7_293T_vs_293": 0.291221780201187,
+        "logFC_HEK293_vs_HEK293T_negated": -0.291221780201187,
+        "AveExpr": 30.8422815022196,
+        "FDR": 0.302968538041755,
+        "ON_OFF_HEK": null
+      },
+      {
+        "gene": "MAVS",
+        "in_table": true,
+        "quantified_logFC": true,
+        "logFC_raw_mmc7_293T_vs_293": -1.55634862094561,
+        "logFC_HEK293_vs_HEK293T_negated": 1.55634862094561,
+        "AveExpr": 31.0221451573791,
+        "FDR": 0.0125708806832768,
+        "ON_OFF_HEK": null
+      },
+      {
+        "gene": "DDX58",
+        "in_table": true,
+        "quantified_logFC": true,
+        "logFC_raw_mmc7_293T_vs_293": -4.13911189988253,
+        "logFC_HEK293_vs_HEK293T_negated": 4.13911189988253,
+        "AveExpr": 25.4796331990369,
+        "FDR": 0.004016319912436,
+        "ON_OFF_HEK": null
+      }
+    ]
+  },
+  "mmc10_phosphoproteome": {
+    "sheets": [
+      "Combined test result",
+      "test result, OrbitrapElite",
+      "test result, Q-Exactive",
+      "phospho(STY) from OrbitrapElite",
+      "phospho(STY) from Q-Exactive"
+    ],
+    "columns_combined": [
+      "GeneName",
+      "Phosphosite",
+      "logFC_Phospho.10min",
+      "AveExpr_Phospho.10min",
+      "P.Value_Phospho.10min",
+      "FDR_Phospho.10min",
+      "Z.score_Phospho.10min",
+      "FDR.derived.from.Z_Phospho.10min",
+      "ON.OFF_Phospho.10min",
+      "SemiQ.Rank_Phospho.10min",
+      "Proteins_Phospho.10min",
+      "Positions.within.proteins_Phospho.10min",
+      "Gene.names_Phospho.10min",
+      "Localization.prob_Phospho.10min",
+      "Score_Phospho.10min",
+      "Instrument_Phospho.10min",
+      "quantile_Phospho.10min",
+      "logFC_Phospho.4h",
+      "AveExpr_Phospho.4h",
+      "P.Value_Phospho.4h",
+      "FDR_Phospho.4h",
+      "Z.score_Phospho.4h",
+      "FDR.derived.from.Z_Phospho.4h",
+      "ON.OFF_Phospho.4h",
+      "SemiQ.Rank_Phospho.4h",
+      "Proteins_Phospho.4h",
+      "Positions.within.proteins_Phospho.4h",
+      "Gene.names_Phospho.4h",
+      "Localization.prob_Phospho.4h",
+      "Score_Phospho.4h",
+      "Instrument_Phospho.4h",
+      "quantile_Phospho.4h"
+    ],
+    "n_combined": 8313,
+    "n_orbitrap_elite": 11619,
+    "n_qexactive": 2885,
+    "sig_fdr05_10min": 5,
+    "sig_fdr05_4h": 8,
+    "sig_fdr10_10min": 5,
+    "sig_fdr10_4h": 9,
+    "panel_sites_total": 9,
+    "panel_sites_fdr10": 1,
+    "panel_sites_fdr10_records": [
+      {
+        "GeneName": "IFNAR1",
+        "Phosphosite": "IFNAR1_S426",
+        "Positions.within.proteins_Phospho.10min": "426;434;495",
+        "logFC_Phospho.10min": -0.249184575607362,
+        "FDR_Phospho.10min": 0.570059736845851,
+        "Z.score_Phospho.10min": -0.783362493104482,
+        "ON.OFF_Phospho.10min": "NA",
+        "logFC_Phospho.4h": -1.45859486973203,
+        "FDR_Phospho.4h": 0.0375184322938785,
+        "Z.score_Phospho.4h": -4.38115759094867,
+        "ON.OFF_Phospho.4h": "NA"
+      }
+    ]
+  },
+  "mmc11_ksea": {
+    "curated": {
+      "n_kinases": 226,
+      "fdr05_10min": 4,
+      "fdr05_4h": 0,
+      "fdr10_10min": 6,
+      "fdr10_4h": 0
+    },
+    "curated_textmining": {
+      "n_kinases": 286,
+      "fdr05_10min": 1,
+      "fdr05_4h": 0,
+      "fdr10_10min": 5,
+      "fdr10_4h": 1
+    },
+    "curated_textmining_predict": {
+      "n_kinases": 390,
+      "fdr05_10min": 0,
+      "fdr05_4h": 0,
+      "fdr10_10min": 0,
+      "fdr10_4h": 0
+    }
+  },
+  "mmc12_candidate_scoring": {
+    "n_rows": 11153,
+    "n_marked_interested": 39,
+    "panel_hits": 26,
+    "top_panel_by_score_all": [
+      {
+        "gene": "IFIH1",
+        "in_mmc12": true,
+        "Gene_names": "IFIH1",
+        "Score_HEK293T": 2.0,
+        "Score_IFN": 5.31885540376138,
+        "Score_exclude_HEK293T": 1.31885540376138,
+        "Score_all_data": 3.31885540376138,
+        "rank_all": 187.0
+      },
+      {
+        "gene": "IRF7",
+        "in_mmc12": true,
+        "Gene_names": "IRF7",
+        "Score_HEK293T": 2.0,
+        "Score_IFN": 1.14757005881982,
+        "Score_exclude_HEK293T": 0.1475700588198201,
+        "Score_all_data": 2.14757005881982,
+        "rank_all": 772.0
+      },
+      {
+        "gene": "STAT1",
+        "in_mmc12": true,
+        "Gene_names": "STAT1",
+        "Score_HEK293T": 0.5,
+        "Score_IFN": 4.88788084584703,
+        "Score_exclude_HEK293T": 0.8878808458470298,
+        "Score_all_data": 1.3878808458470298,
+        "rank_all": 4426.0
+      },
+      {
+        "gene": "KPNA5",
+        "in_mmc12": true,
+        "Gene_names": "KPNA5",
+        "Score_HEK293T": 0.5,
+        "Score_IFN": 0.100352945225303,
+        "Score_exclude_HEK293T": 0.100352945225303,
+        "Score_all_data": 0.600352945225303,
+        "rank_all": 4792.0
+      },
+      {
+        "gene": "KPNA1",
+        "in_mmc12": true,
+        "Gene_names": "KPNA1",
+        "Score_HEK293T": 0.5,
+        "Score_IFN": 0.0958258892522357,
+        "Score_exclude_HEK293T": 0.0958258892522357,
+        "Score_all_data": 0.5958258892522357,
+        "rank_all": 4803.0
+      },
+      {
+        "gene": "IFIT1",
+        "in_mmc12": true,
+        "Gene_names": "IFIT1",
+        "Score_HEK293T": 2.0,
+        "Score_IFN": 5.47278176834208,
+        "Score_exclude_HEK293T": -1.52721823165792,
+        "Score_all_data": 0.4727817683420801,
+        "rank_all": 6443.0
+      },
+      {
+        "gene": "OAS1",
+        "in_mmc12": true,
+        "Gene_names": "OAS1",
+        "Score_HEK293T": 2.0,
+        "Score_IFN": 5.4415081508895,
+        "Score_exclude_HEK293T": -1.5584918491105002,
+        "Score_all_data": 0.4415081508894998,
+        "rank_all": 6458.0
+      },
+      {
+        "gene": "IFIT2",
+        "in_mmc12": true,
+        "Gene_names": "IFIT2",
+        "Score_HEK293T": 2.0,
+        "Score_IFN": 5.35925412022439,
+        "Score_exclude_HEK293T": -1.6407458797756096,
+        "Score_all_data": 0.3592541202243904,
+        "rank_all": 6503.0
+      },
+      {
+        "gene": "DDX58",
+        "in_mmc12": true,
+        "Gene_names": "DDX58",
+        "Score_HEK293T": 2.0,
+        "Score_IFN": 5.23625640400102,
+        "Score_exclude_HEK293T": -1.7637435959989798,
+        "Score_all_data": 0.23625640400102021,
+        "rank_all": 6585.0
+      },
+      {
+        "gene": "KPNA6",
+        "in_mmc12": true,
+        "Gene_names": "KPNA6",
+        "Score_HEK293T": 0.0,
+        "Score_IFN": 0.0188679150775907,
+        "Score_exclude_HEK293T": 0.0188679150775907,
+        "Score_all_data": 0.0188679150775907,
+        "rank_all": 9097.0
+      },
+      {
+        "gene": "IFIT3",
+        "in_mmc12": true,
+        "Gene_names": "IFIT3",
+        "Score_HEK293T": 2.0,
+        "Score_IFN": 4.87511822820977,
+        "Score_exclude_HEK293T": -2.12488177179023,
+        "Score_all_data": -0.12488177179023019,
+        "rank_all": 10576.0
+      },
+      {
+        "gene": "ISG15",
+        "in_mmc12": true,
+        "Gene_names": "ISG15",
+        "Score_HEK293T": 2.0,
+        "Score_IFN": 4.63187365714007,
+        "Score_exclude_HEK293T": -2.36812634285993,
+        "Score_all_data": -0.36812634285992996,
+        "rank_all": 10657.0
+      }
+    ]
+  }
+}

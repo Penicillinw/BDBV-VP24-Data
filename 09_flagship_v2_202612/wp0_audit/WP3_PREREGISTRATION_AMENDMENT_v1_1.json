@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.1",
+  "amendment_id": "WP3_PREREG_FLAGSHIP_B_v1.1_AMENDMENT",
+  "base_frozen_file": "WP3_PREREGISTRATION_FROZEN_v1_0.json",
+  "base_frozen_sha256": "027746cbc37ce8540e1664c4881a24115051319128db4ecdf664afd1054f06cd",
+  "date": "2026-12-19",
+  "status": "FROZEN_BEFORE_OUTCOME_ANALYSIS",
+  "decision_b_upgrade": {
+    "dataset": "GSE330155",
+    "previous_status": "PARTIAL",
+    "new_status": "PASS",
+    "blindness": "NAIVE",
+    "file": "analysis/flagship_v2_20261219/wp0_audit/downloads/GSE330155/GSE330155_scRNA_HAEifn_pseudobulk.xlsx",
+    "bytes": 21633346,
+    "sha256": "228fdca515bd00ae8768846f0a0b59542d7dfd0c8f8a6f3dc98227b87ca68495",
+    "design_verified_from_soft_and_headers": {
+      "multiplexing": "MULTI-seq oligo pooled across timepoints (steady-state and IFNb stimulation)",
+      "donors": ["A", "B", "C", "E"],
+      "timepoints": ["0", "2", "6"],
+      "major_sheet": {"name": "major cell types", "genes": 15881, "cols": 72, "cell_types": 6, "complete_factorial": true},
+      "minor_sheet": {"name": "minor cell types", "genes": 18160, "cols": 202, "cell_types": 17, "missing_cells": 2},
+      "gene_coverage": {"DELTA6": "6/6", "KPNA3": "3/3", "STAT_FB5": "5/5", "ISG17": "17/17"}
+    }
+  },
+  "decision_a_sidetrack": {
+    "datasets": ["GSE300073", "GSE298600"],
+    "blindness": "NON-NAIVE",
+    "included_in_primary_m9_family": false,
+    "plan_doc": "SIDETRACK_GSE300073_GSE298600_SRA_PLAN.md",
+    "sra_sizes_mb": {"GSE300073_PRJNA1278776_18runs_PE151": 3157.0, "GSE298600_PRJNA1270006_9runs_PE100": 17130.0}
+  },
+  "updated_primary_family_size": 9,
+  "added_primary_hypothesis": {
+    "id": "H9_L1_primary_scrna_hae_330155",
+    "dataset": "GSE330155",
+    "blindness": "NAIVE",
+    "primary_metric": "minor cell types (17 subtypes, donor-aggregated & donor-mixed-effects): Spearman rho(baseline_DELTA6_t0, post_IFNb_ISG17_t6) + mixed-effects slope 95% CI (co-report t=2, major 6 types, fold induction, KPNA3)",
+    "expected_direction": "positive under M1",
+    "sidedness": "two-sided"
+  },
+  "multiplicity_method": "Benjamini-Hochberg FDR across primary confirmatory family (m=9)"
+}

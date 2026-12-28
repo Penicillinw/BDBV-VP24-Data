@@ -1,0 +1,211 @@
+{
+  "overlap_audit": [
+    {
+      "signature": "DELTA6",
+      "n_genes_canon": 6,
+      "overlap_ISG15_nonD6_of15": 0,
+      "overlap_HALL_IFNA_nonD6_of95": 0,
+      "shared_ISG15_examples": ""
+    },
+    {
+      "signature": "KPNA3",
+      "n_genes_canon": 3,
+      "overlap_ISG15_nonD6_of15": 0,
+      "overlap_HALL_IFNA_nonD6_of95": 0,
+      "shared_ISG15_examples": ""
+    },
+    {
+      "signature": "HALLMARK_IFNA_97",
+      "n_genes_canon": 97,
+      "overlap_ISG15_nonD6_of15": 9,
+      "overlap_HALL_IFNA_nonD6_of95": 95,
+      "shared_ISG15_examples": "BST2;IFI27;IFIH1;IFIT2;IFIT3;IRF7;OAS1;RSAD2;USP18"
+    },
+    {
+      "signature": "PROGENY_JAKSTAT_500",
+      "n_genes_canon": 499,
+      "overlap_ISG15_nonD6_of15": 15,
+      "overlap_HALL_IFNA_nonD6_of95": 87,
+      "shared_ISG15_examples": "BST2;IFI27;IFI6;IFIH1;IFIT1;IFIT2;IFIT3;IRF7;MX2;OAS1;OAS2;RIGI;RSAD2;STAT1;USP18"
+    },
+    {
+      "signature": "CytoSig_IFNL1",
+      "n_genes_canon": 500,
+      "overlap_ISG15_nonD6_of15": 6,
+      "overlap_HALL_IFNA_nonD6_of95": 32,
+      "shared_ISG15_examples": "IFI6;IFIT2;IFIT3;IRF7;RIGI;STAT1"
+    },
+    {
+      "signature": "CytoSig_IFNG",
+      "n_genes_canon": 500,
+      "overlap_ISG15_nonD6_of15": 6,
+      "overlap_HALL_IFNA_nonD6_of95": 33,
+      "shared_ISG15_examples": "IFI6;IFIT2;IFIT3;IRF7;RIGI;STAT1"
+    }
+  ],
+  "strict_disjoint_target": "HALLMARK_IFNG_200 minus all genes in DELTA6/KPNA3/HALLMARK_IFNA_97/PROGENY_JAKSTAT_500/CytoSig_IFNL1/CytoSig_IFNG",
+  "n_disjoint_genes_total": 67,
+  "n_disjoint_genes_expressed_range": [
+    64,
+    66
+  ],
+  "disjoint_genes": [
+    "ARL4A",
+    "AUTS2",
+    "BANK1",
+    "BPGM",
+    "BTG1",
+    "CASP3",
+    "CCL2",
+    "CCL5",
+    "CCL7",
+    "CD40",
+    "CD69",
+    "CD86",
+    "CFB",
+    "CMKLR1",
+    "CSF2RB",
+    "EIF4E3",
+    "FCGR1A",
+    "FGL2",
+    "FPR1",
+    "GCH1",
+    "GPR18",
+    "GZMA",
+    "HIF1A",
+    "HLA-A",
+    "HLA-DMA",
+    "HLA-DQA1",
+    "HLA-DRB1",
+    "ICAM1",
+    "IL10RA",
+    "IL2RB",
+    "IL6",
+    "IRF4",
+    "IRF5",
+    "ISOC1",
+    "ITGB7",
+    "KLRK1",
+    "LATS2",
+    "LCP2",
+    "LYSMD2",
+    "MARCHF1",
+    "METTL7B",
+    "NCOA3",
+    "NFKBIA",
+    "NUP93",
+    "P2RY14",
+    "PDE4B",
+    "PELI1",
+    "PFKP",
+    "PLA2G4A",
+    "PNP",
+    "PTPN1",
+    "PTPN6",
+    "SELP",
+    "SLAMF7",
+    "SOD2",
+    "SPPL2A",
+    "SRI",
+    "SSPN",
+    "ST3GAL5",
+    "ST8SIA4",
+    "STAT4",
+    "TNFAIP6",
+    "TOR1B",
+    "UPP1",
+    "VAMP8",
+    "VCAM1",
+    "XCL1"
+  ],
+  "results": [
+    {
+      "method": "DELTA6_frozen",
+      "rho_IFNG_nonAll": 0.48162847185462954,
+      "p_two": 9.071957074538927e-14,
+      "n_pairs": 213,
+      "rho_dedup_188": 0.48361860314643185,
+      "p_dedup_188": 2.0609470701837873e-12
+    },
+    {
+      "method": "theta_EB_LOAO",
+      "rho_IFNG_nonAll": 0.4894553201333472,
+      "p_two": 3.128112182411964e-14,
+      "n_pairs": 213,
+      "rho_dedup_188": 0.4900154774998328,
+      "p_dedup_188": 9.525860044190864e-13
+    },
+    {
+      "method": "DeltaR_ODE_sqrt",
+      "rho_IFNG_nonAll": 0.5596717082191051,
+      "p_two": 5.8941510564429385e-19,
+      "n_pairs": 213,
+      "rho_dedup_188": 0.5511719060948848,
+      "p_dedup_188": 2.483052902093219e-16
+    },
+    {
+      "method": "ssGSEA_HallIFNA",
+      "rho_IFNG_nonAll": 0.5941542542607847,
+      "p_two": 1.025087752556682e-21,
+      "n_pairs": 213,
+      "rho_dedup_188": 0.5769469227247345,
+      "p_dedup_188": 4.494279236174047e-18
+    },
+    {
+      "method": "GSVA_HallIFNA",
+      "rho_IFNG_nonAll": 0.59844016940979,
+      "p_two": 4.408629180025074e-22,
+      "n_pairs": 213,
+      "rho_dedup_188": 0.598330932858886,
+      "p_dedup_188": 1.2200360335112683e-19
+    },
+    {
+      "method": "AUCell_HallIFNA",
+      "rho_IFNG_nonAll": 0.3571499017447168,
+      "p_two": 8.341865846627493e-08,
+      "n_pairs": 213,
+      "rho_dedup_188": 0.38020970467687304,
+      "p_dedup_188": 7.37040284375637e-08
+    },
+    {
+      "method": "PROGENy_JAKSTAT",
+      "rho_IFNG_nonAll": 0.6101742294465097,
+      "p_two": 4.0962674033610134e-23,
+      "n_pairs": 213,
+      "rho_dedup_188": 0.5985244287645396,
+      "p_dedup_188": 1.179407972909338e-19
+    },
+    {
+      "method": "CytoSig_IFNL1",
+      "rho_IFNG_nonAll": 0.5002177587030556,
+      "p_two": 6.916241458036292e-15,
+      "n_pairs": 213,
+      "rho_dedup_188": 0.49691195270213145,
+      "p_dedup_188": 4.0708113686756344e-13
+    },
+    {
+      "method": "CytoSig_IFNG",
+      "rho_IFNG_nonAll": 0.5415716192286518,
+      "p_two": 1.2449728411435081e-17,
+      "n_pairs": 213,
+      "rho_dedup_188": 0.5929745321808854,
+      "p_dedup_188": 3.087673561261336e-19
+    },
+    {
+      "method": "KPNA3_equal",
+      "rho_IFNG_nonAll": 0.34563146183794907,
+      "p_two": 2.2788935075034105e-07,
+      "n_pairs": 213,
+      "rho_dedup_188": 0.3083456717102904,
+      "p_dedup_188": 1.669923234058932e-05
+    },
+    {
+      "method": "KPNA3_kappa_wt",
+      "rho_IFNG_nonAll": 0.35731642278871,
+      "p_two": 8.219116978774479e-08,
+      "n_pairs": 213,
+      "rho_dedup_188": 0.3223008857657025,
+      "p_dedup_188": 6.462980788208109e-06
+    }
+  ]
+}

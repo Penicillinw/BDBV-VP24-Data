@@ -1,0 +1,155 @@
+rank,cell_type,delta_restriction
+1,extravillous trophoblasts,1.7743
+2,pdcs,1.414
+3,oesophageal apical cells,1.3885
+4,plasma cells,1.3707
+5,enterocytes,1.2837
+6,neutrophils,1.2004
+7,urothelial cells,1.1309
+8,hofbauer cells,1.0186
+9,kupffer cells,1.0144
+10,monocytes,1.0018
+11,macrophages,0.9482
+12,prostatic club cells,0.8258
+13,b-cells,0.7781
+14,microglia,0.7595
+15,migrating cytotrophoblasts,0.7587
+16,vascular endothelial cells,0.7253
+17,pancreatic duct cells,0.7085
+18,epididymal basal cells,0.7053
+19,fallopian secretory cells,0.7031
+20,colonocytes,0.6965
+21,epididymal efferent duct ciliated cells,0.6892
+22,cdc,0.6358
+23,goblet cells,0.6336
+24,salivary duct cells,0.6152
+25,fallopian tube ciliated cells,0.5974
+26,prostatic hillock cells,0.5759
+27,granulosa cells,0.5724
+28,respiratory ciliated cells,0.572
+29,ocular epithelial cells,0.5707
+30,foveolar cells,0.5287
+31,t-cells,0.5245
+32,thymocytes,0.5197
+33,epididymal efferent duct absorptive cells,0.493
+34,hepatocytes,0.4669
+35,alveolar cells type 1,0.4639
+36,oesophageal suprabasal cells,0.421
+37,epididymal principal cells,0.4202
+38,submucosal glandular cells,0.4154
+39,respiratory secretory cells,0.3965
+40,pancreatic acinar cells,0.3797
+41,schwann cells,0.3761
+42,basal prostatic cells,0.3587
+43,other brain neurons,0.3568
+44,gastric progenitor cells,0.3323
+45,lacrimal acinar cells,0.3107
+46,oesophageal basal cells,0.2893
+47,nk-cells,0.2748
+48,salivary acinar cells,0.2705
+49,brain inhibitory neurons,0.2483
+50,salivary ionocytes,0.2469
+51,paneth cells,0.2422
+52,pericytes,0.2404
+53,endometrial secretory cells,0.2363
+54,decidual stromal cells,0.2209
+55,innate lymphoid cells,0.2195
+56,mucous neck cells,0.2149
+57,endometrial glandular cells,0.2022
+58,parietal cells,0.1994
+59,gastric chief cells,0.1931
+60,ovarian stromal cells,0.1909
+61,ependymal cells,0.1903
+62,lymphatic endothelial cells,0.1869
+63,pancreatic islet cells,0.1553
+64,brain excitatory neurons,0.1488
+65,prostatic glandular cells,0.1407
+66,oligodendrocyte progenitor cells,0.132
+67,suprabasal keratinocytes,0.1286
+68,breast secretory cells,0.1285
+69,epididymal clear cells,0.125
+70,enteric transient amplifying cells,0.1235
+71,breast myoepithelial cells,0.119
+72,syncytiotrophoblasts,0.1057
+73,fibroblasts,0.1039
+74,transitional alveolar cells,0.0972
+75,conjunctival goblet cells,0.0961
+76,cholangiocytes,0.0743
+77,endometrial ciliated cells,0.0674
+78,respiratory basal cells,0.0669
+79,cytotrophoblasts,0.0607
+80,endometrial luminal cells,0.0395
+81,tuft cells,0.034
+82,mesothelial cells,0.028
+83,salivary basal cells,0.0247
+84,basal keratinocytes,0.016
+85,neuroendocrine cells,0.0033
+86,melanocytes,-0.0019
+87,enteric stem cells,-0.0146
+88,astrocytes,-0.0184
+89,somatotrophs,-0.0475
+90,monocyte progenitors,-0.0582
+91,salivary myoepithelial cells,-0.0623
+92,alveolar cells type 2,-0.068
+93,peritubular myoid cells,-0.0695
+94,choroid plexus epithelial cells,-0.08
+95,breast lactating cells,-0.0808
+96,papillary tip epithelial cells,-0.0894
+97,vascular smooth muscle cells,-0.0906
+98,mast cells,-0.1035
+99,neutrophil progenitors,-0.1115
+100,renal collecting duct principal cells,-0.1203
+101,pituicytes/fscs,-0.1325
+102,medullary thymic epithelial cells,-0.1939
+103,corticotrophs,-0.2173
+104,breast hormone-responsive cells,-0.2176
+105,gonadotrophs,-0.2273
+106,oligodendrocytes,-0.2324
+107,respiratory deuterosomal cells,-0.2561
+108,endometrial stromal cells,-0.261
+109,lactotrophs,-0.2763
+110,renal collecting duct intercalated cells,-0.3092
+111,müller glia,-0.3121
+112,thyrotrophs,-0.3143
+113,respiratory ionocytes,-0.3301
+114,leydig cells,-0.356
+115,podocytes,-0.3597
+116,smooth muscle cells,-0.3722
+117,pituitary stem cells,-0.4287
+118,loop of henle epithelial cells,-0.455
+119,renal connecting tubule cells,-0.4789
+120,bergmann glia,-0.5343
+121,distal convoluted tubule cells,-0.562
+122,hepatic stellate cells,-0.5728
+123,undifferentiated spermatogonia,-0.6236
+124,retinal amacrine cells,-0.6418
+125,myosatellite cells,-0.6419
+126,epicardial cells,-0.6426
+127,haematopoietic stem cells,-0.6522
+128,proximal tubule cells,-0.6551
+129,sertoli cells,-0.6769
+130,late spermatids,-0.7089
+131,myonuclei,-0.7099
+132,retinal bipolar cells,-0.7438
+133,early spermatids,-0.7902
+134,differentiating spermatogonia,-0.7944
+135,megakaryocyte progenitors,-0.8223
+136,fibro-adipogenic progenitors,-0.8304
+137,megakaryocytes,-0.8655
+138,adrenal cortex cells,-0.8899
+139,megakaryocyte-erythroid progenitors,-0.9184
+140,retinal horizontal cells,-0.9251
+141,oocytes,-0.93
+142,rod photoreceptor cells,-0.9999
+143,retinal pigment epithelial cells,-1.0246
+144,erythrocyte progenitors,-1.0374
+145,adrenal medulla cells,-1.0481
+146,platelets,-1.0529
+147,cardiomyocytes,-1.0551
+148,late primary spermatocytes,-1.115
+149,adipocytes,-1.1312
+150,early primary spermatocytes,-1.1793
+151,cone photoreceptor cells,-1.2095
+152,thymic myoid cells,-1.2599
+153,retinal ganglion cells,-1.2906
+154,erythrocytes,-2.0368

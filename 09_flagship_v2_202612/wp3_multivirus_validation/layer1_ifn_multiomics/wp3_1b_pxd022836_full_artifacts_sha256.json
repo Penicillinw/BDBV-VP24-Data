@@ -1,0 +1,87 @@
+[
+  {
+    "file": "wp3_1b_pxd022836_fetch_full.py",
+    "bytes": 10538,
+    "sha256": "9b2e766aba1d65651b5a69ad5915cfab6a403ff4743098d2ada19f9332513f28"
+  },
+  {
+    "file": "wp3_1b_pxd022836_analyze_full.py",
+    "bytes": 27677,
+    "sha256": "fa7965c779c1608dc0f49eac2f7e0a3622fa5c2d5b77c5d1bdba40eabcd90dd5"
+  },
+  {
+    "file": "wp3_1b_pxd022836_3821_audit_full.py",
+    "bytes": 12903,
+    "sha256": "12feb86f40599f282d6098a8618c0e1988f5fbe6b156cd30556b7023a535019f"
+  },
+  {
+    "file": "wp3_1b_pxd022836_fig_isg17.py",
+    "bytes": 4648,
+    "sha256": "047b2fd3ea0247ff9f82957457307e8c2947a94f1573ed00fd01cd826e5538d8"
+  },
+  {
+    "file": "wp3_1b_pxd022836_full_manifest.json",
+    "bytes": 109906,
+    "sha256": "fe63b48ff288733a6896aacd996b98a520290a9e71ba699c0c3e2c31bd0d46f0"
+  },
+  {
+    "file": "wp3_1b_pxd022836_full_results.json",
+    "bytes": 70235,
+    "sha256": "0704b337e39b2da595ccb9392e7fe51ee34bd9c80959cdffb8f06c502c1074c3"
+  },
+  {
+    "file": "wp3_1b_pxd022836_full_panel_detection.tsv",
+    "bytes": 19707,
+    "sha256": "3f4ff54c85a666d7437caa9eec6a3b9839dc2aea1f8243f577e90e6c1532796b"
+  },
+  {
+    "file": "wp3_1b_pxd022836_full_contrasts.tsv",
+    "bytes": 11260,
+    "sha256": "ffd373398872555ec98fc79f167020516a966e767f87d7c93c71abd7dd063a4b"
+  },
+  {
+    "file": "wp3_1b_pxd022836_full_label_audit.tsv",
+    "bytes": 1318,
+    "sha256": "4d65c5ac3362cfb19dbe4c751b6b4c17bd9efc25849d15cf816d6775c900fa5a"
+  },
+  {
+    "file": "wp3_1b_pxd022836_full_isg17_two_definitions.tsv",
+    "bytes": 2049,
+    "sha256": "c16224e289e1a9828f3578c60894c42f1e23cea1816c9b759ddcb736be40ea83"
+  },
+  {
+    "file": "wp3_1b_pxd022836_full_per_run_isg17.tsv",
+    "bytes": 9131,
+    "sha256": "942e47de7a2b4b3620323d6bee04e4f763c68792b8b55445d5cea209492271ea"
+  },
+  {
+    "file": "wp3_1b_pxd022836_full_per_line_summary.tsv",
+    "bytes": 2522,
+    "sha256": "6ed7ba9621376e4e77f6e3e2b18dbec09742c887e08c7df1f41af37a38b70654"
+  },
+  {
+    "file": "wp3_1b_pxd022836_full_3821_audit.json",
+    "bytes": 22049,
+    "sha256": "f794a82640d979b4bab8efdb219d38ac768ffdf264ed91c03e313da81c7f5299"
+  },
+  {
+    "file": "wp3_1b_pxd022836_full_3821_mrna_vs_protein.tsv",
+    "bytes": 1216358,
+    "sha256": "317b280e28415f0d5596d445601c8693b79bbbb3460fd7734ab7f24951272a45"
+  },
+  {
+    "file": "wp3_1b_pxd022836_full_rna_protein_4lines.tsv",
+    "bytes": 959,
+    "sha256": "1d9af83de8ed316aee813070361eb33518a617abbb3ab0968183d1313256dca2"
+  },
+  {
+    "file": "figures/fig_wp3_1b_pxd022836_8lines_isg17.png",
+    "bytes": 157410,
+    "sha256": "c786d3083dd903e07ffd177e4d7095a082305ed4b6512a29147fc50a814d4caf"
+  },
+  {
+    "file": "figures/fig_wp3_1b_pxd022836_8lines_isg17.pdf",
+    "bytes": 25965,
+    "sha256": "fa243dbd71216e9580ef3034d82b36c6c49cbeeb5413ac4c8154678fef2c54a6"
+  }
+]

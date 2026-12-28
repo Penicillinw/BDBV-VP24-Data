@@ -1,0 +1,412 @@
+{
+  "meta": {
+    "wp": "WP2.1",
+    "section": "3.1-B donor random-effect sensitivity refit",
+    "script": "wp2_1_donor_sensitivity.py",
+    "created_utc": "2026-12-19T17:53:55.038306+00:00",
+    "python": "3.14.6",
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "scipy": "1.18.0",
+    "genes": [
+      "IFNAR1",
+      "IFNAR2",
+      "IFNLR1",
+      "IL10RB",
+      "ISG15",
+      "MX1"
+    ],
+    "mc_draws": 20000,
+    "mc_seed": 20261220,
+    "metric_note": "theta is a dimensionless latent IFN-tone score; CI widths are conditional on the frozen hyper-parameters (empirical-Bayes point estimates).",
+    "input_sha256": {
+      "wp2_1_donor_pseudobulk.tsv": "b3f0fcccd0ab1e30efd6ded327ddd84e91684ba902bb667325c895e48a439498",
+      "wp2_1_pair_gene_z.tsv": "504ef2a8790271846a08d3c7a01fa560671e291835e4571583675ac4cfed2077",
+      "wp2_1_atlas_label_stats.tsv": "5b455da2a7ee08342d7f3e688f89132dbb81ff58b1392dcadc2e9796eb73ab67",
+      "wp2_1_model_summary.json": "a7b37a14791860fc823d3a14d4344be2a0d8025501e1567e04d6c84559881bf4",
+      "wp2_1_obs_long.tsv": "7336ab956eaa945f9b9d49a1cdafa5f534ca1b27a6037f052051ddbbff0cbe72",
+      "wp2_1_theta_posterior_154.tsv": "a94ad1cd6fb1bf249655d8a8e895195b49f153dcfcb0270cf2665c343ebbb0bd"
+    },
+    "elapsed_s": 9.24
+  },
+  "hyper_used": {
+    "lam": {
+      "IFNAR1": 0.5768719864087706,
+      "IFNAR2": 0.529761343613796,
+      "IFNLR1": 0.26164937582411896,
+      "IL10RB": 0.5523263730846864,
+      "ISG15": 0.5012513964389983,
+      "MX1": 0.6270350730246896
+    },
+    "sigma2": {
+      "IFNAR1": 0.6829156163252086,
+      "IFNAR2": 0.8033138739448829,
+      "IFNLR1": 0.9180646428635443,
+      "IL10RB": 0.7029393247848709,
+      "ISG15": 0.6535465354437485,
+      "MX1": 0.5396302276201905
+    },
+    "delta2": {
+      "IFNAR1": 0.0,
+      "IFNAR2": 0.0,
+      "IFNLR1": 0.04092044757615673,
+      "IL10RB": 0.0,
+      "ISG15": 0.15989881160237346,
+      "MX1": 0.0
+    },
+    "tau2": {
+      "IFNAR1": 44.166482260847786,
+      "IFNAR2": 36.16558488720217,
+      "IFNLR1": 38.897349918926814,
+      "IL10RB": 56.52962405450169,
+      "ISG15": 23.084859997730984,
+      "MX1": 53.272100224857994
+    },
+    "omega2": {
+      "IFNAR1": 2.9655844653816328e-05,
+      "IFNAR2": 2.6478982046783238e-05,
+      "IFNLR1": 0.0001418761774015184,
+      "IL10RB": 8.351145877397773e-05,
+      "ISG15": 0.0007681605468852175,
+      "MX1": 0.04537117726295008
+    },
+    "source": "wp2_1_model_summary.json -> hyper (frozen main fit)"
+  },
+  "extra_var": {
+    "definition": "extra_var = phi_g^2 / n_donors(cell, atlas) for atlas observations; 0 for HPA observations",
+    "n_obs": 1764,
+    "n_atlas_obs": 840,
+    "n_hpa_obs_extra_zero": 924,
+    "min": 0.015084497990246502,
+    "median": 1.3965040341160977,
+    "max": 126.78613800696037,
+    "mean": 7.961231616759408,
+    "n_pairs_with_nd_ge_2": 128,
+    "n_pairs_with_nd_eq_1": 12,
+    "nd_eq_1_handling": "pairs with n_donors==1 use extra_var = phi_g^2 / 1 (spec-sanctioned option 'use 1'); their 12 pair list is recorded in wp2_1_donor_variance.json -> pairs_with_nd_eq_1"
+  },
+  "refit": {
+    "n_iter": 39,
+    "converged": true,
+    "trace_tail": [
+      4.152541488444683e-07,
+      2.6606781888816045e-07,
+      1.7047892164612222e-07,
+      1.0923178317412408e-07,
+      6.998860779816596e-08
+    ],
+    "lam_refit": {
+      "IFNAR1": 0.5549238885583838,
+      "IFNAR2": 0.4695358242736011,
+      "IFNLR1": 0.3126680292482871,
+      "IL10RB": 0.5195026753955698,
+      "ISG15": 0.5083797336167493,
+      "MX1": 0.6966960058056617
+    },
+    "max_abs_lam_diff_vs_main": 0.06966093278097207,
+    "u_max_abs": 0.060100895371481396,
+    "omega2_used": {
+      "IFNAR1": 2.9655844653816328e-05,
+      "IFNAR2": 2.6478982046783238e-05,
+      "IFNLR1": 0.0001418761774015184,
+      "IL10RB": 8.351145877397773e-05,
+      "ISG15": 0.0007681605468852175,
+      "MX1": 0.04537117726295008
+    }
+  },
+  "control_no_extra_var": {
+    "purpose": "fit_model_fixed_var with extra_var=None and the frozen hyper-parameters must reproduce the main posterior (validates the fixed-variance refit machinery).",
+    "n_iter": 51,
+    "converged": true,
+    "max_abs_dtheta_vs_main": 2.2735901039627748e-07,
+    "spearman_vs_main": {
+      "rho": 1.0,
+      "p": 0.0
+    },
+    "max_abs_lam_diff_vs_main": 4.948021037343153e-08
+  },
+  "zero_init_vs_warm_start": {
+    "purpose": "zero-init vs warm-start (main theta) of the donor refit: same fixed point?",
+    "n_iter_zero_init": 39,
+    "n_iter_warm_start": 39,
+    "max_abs_dtheta_zero_vs_warm": 0.0,
+    "max_abs_dtheta_sd_zero_vs_warm": 0.0,
+    "same_fixed_point_le_1e-6": true
+  },
+  "comparison": {
+    "n_cells": 154,
+    "n_atlas_linked_cells": 38,
+    "n_hpa_only_cells": 116,
+    "theta_sd_ratio": {
+      "n": 154,
+      "mean": 1.0687994393012785,
+      "sd": 0.16140391702455015,
+      "median": 0.9924995318360136,
+      "q025": 0.9924995318360136,
+      "q975": 1.5455115741667527,
+      "min": 0.9924995318360136,
+      "max": 1.622066673432155,
+      "n_gt_1": 38,
+      "n_eq_1_within_1e-9": 0
+    },
+    "theta_sd_ratio_atlas_linked_cells": {
+      "n": 38,
+      "mean": 1.3017149463005075,
+      "sd": 0.18373283091016596,
+      "median": 1.2622604101283679,
+      "q025": 1.0596582959872392,
+      "q975": 1.613419010869275,
+      "min": 1.0588121773212444,
+      "max": 1.622066673432155,
+      "n_gt_1": 38
+    },
+    "theta_sd_ratio_hpa_only_cells": {
+      "n": 116,
+      "mean": 0.9924995318360139,
+      "sd": 3.3451188990914683e-16,
+      "median": 0.9924995318360136,
+      "q025": 0.9924995318360136,
+      "q975": 0.9924995318360136,
+      "min": 0.9924995318360136,
+      "max": 0.9924995318360136,
+      "n_gt_1": 0
+    },
+    "ci_width": {
+      "median_main": 2.10789841,
+      "median_refit": 2.0920881955637975,
+      "ratio_median": 0.9924995368082268,
+      "ratio_max": 1.622066654791514,
+      "ratio_min": 0.9924994944319175,
+      "ratio_q025": 0.9924995085573535,
+      "ratio_q975": 1.5455115637193055,
+      "ratio_max_cell": "fibroblasts"
+    },
+    "spearman_theta_mean_vs_main": {
+      "rho": 0.9815832491354315,
+      "p": 3.526919797742058e-111
+    },
+    "max_abs_delta_theta_mean_vs_main": 0.8298984360752177,
+    "mean_abs_delta_theta_mean_vs_main": 0.07782115749122823,
+    "top20_overlap": 17,
+    "bottom20_overlap": 18,
+    "top20_entered_in_refit": [
+      "enterocytes",
+      "neutrophils",
+      "plasma cells"
+    ],
+    "top20_dropped_from_main": [
+      "alveolar cells type 1",
+      "granulosa cells",
+      "respiratory ciliated cells"
+    ],
+    "bottom20_entered_in_refit": [
+      "differentiating spermatogonia",
+      "retinal horizontal cells"
+    ],
+    "bottom20_dropped_from_main": [
+      "adrenal cortex cells",
+      "alveolar cells type 2"
+    ],
+    "p_top20_sum_refit": 20.0,
+    "p_bottom20_sum_refit": 20.000000000000004,
+    "p_top20_sum_main": 20.0,
+    "p_bottom20_sum_main": 20.000000000000004,
+    "mc_draws": 20000,
+    "mc_seed": 20261220
+  },
+  "comparison_median_phi2": {
+    "description": "supplementary robustness refit using the median-over-pairs phi_g^2 instead of the mean (guards against the heavy right tail of pair-level donor variance); extra_var = median_phi2_g / n_donors",
+    "extra_var_median": 0.17182437913838547,
+    "extra_var_max": 0.8604597084768627,
+    "refit": {
+      "n_iter": 47,
+      "converged": true,
+      "max_abs_lam_diff_vs_main": 0.017033679218944386
+    },
+    "theta_sd_ratio": {
+      "n": 154,
+      "mean": 1.0149077417073182,
+      "sd": 0.029512927988715718,
+      "median": 1.0006182698955512,
+      "q025": 1.0006182698955512,
+      "q975": 1.1032011865935385,
+      "min": 1.0006182698955512,
+      "max": 1.1107116536252357,
+      "n_gt_1": 154,
+      "n_eq_1_within_1e-9": 0
+    },
+    "theta_sd_ratio_atlas_linked_cells": {
+      "n": 38,
+      "mean": 1.0585282346063967,
+      "sd": 0.03173992743233537,
+      "median": 1.0539001095802683,
+      "q025": 1.0030790440318071,
+      "q975": 1.106991411346812,
+      "min": 1.0030215543908012,
+      "max": 1.1107116536252357,
+      "n_gt_1": 38
+    },
+    "theta_sd_ratio_hpa_only_cells": {
+      "n": 116,
+      "mean": 1.000618269895551,
+      "sd": 2.230079266060979e-16,
+      "median": 1.0006182698955512,
+      "q025": 1.0006182698955512,
+      "q975": 1.0006182698955512,
+      "min": 1.0006182698955512,
+      "max": 1.0006182698955512,
+      "n_gt_1": 116
+    },
+    "ci_width": {
+      "median_main": 2.10789841,
+      "median_refit": 2.1092016706964385,
+      "ratio_median": 1.0006182749084378,
+      "ratio_max": 1.1107116623138626,
+      "ratio_min": 1.0006182321854864,
+      "ratio_q025": 1.0006182464264697,
+      "ratio_q975": 1.1032011640320614,
+      "ratio_max_cell": "vascular smooth muscle cells"
+    },
+    "spearman_theta_mean_vs_main": {
+      "rho": 0.9989288383975292,
+      "p": 8.716465982696551e-205
+    },
+    "max_abs_delta_theta_mean_vs_main": 0.20899776521238067,
+    "mean_abs_delta_theta_mean_vs_main": 0.01694825127267145,
+    "top20_overlap": 20,
+    "bottom20_overlap": 19,
+    "top20_entered_in_refit": [],
+    "top20_dropped_from_main": [],
+    "bottom20_entered_in_refit": [
+      "retinal horizontal cells"
+    ],
+    "bottom20_dropped_from_main": [
+      "alveolar cells type 2"
+    ],
+    "p_top20_sum_refit": 20.0,
+    "p_bottom20_sum_refit": 20.000000000000004
+  },
+  "top10_rank_changes": [
+    {
+      "cell_type": "microglia",
+      "theta_mean_main": -0.027861894,
+      "theta_mean_donor": 0.6454648416996769,
+      "rank_theta_main": 83,
+      "rank_theta_donor": 31,
+      "rank_change": -52,
+      "p_top20_main": 0.0078,
+      "p_top20_donor": 0.22365
+    },
+    {
+      "cell_type": "pericytes",
+      "theta_mean_main": -0.24959648,
+      "theta_mean_donor": 0.19228724923056795,
+      "rank_theta_main": 97,
+      "rank_theta_donor": 61,
+      "rank_change": -36,
+      "p_top20_main": 0.0,
+      "p_top20_donor": 0.022
+    },
+    {
+      "cell_type": "neutrophil progenitors",
+      "theta_mean_main": 0.22957484,
+      "theta_mean_donor": 0.028318120369525,
+      "rank_theta_main": 53,
+      "rank_theta_donor": 83,
+      "rank_change": 30,
+      "p_top20_main": 0.0016,
+      "p_top20_donor": 0.00385
+    },
+    {
+      "cell_type": "plasma cells",
+      "theta_mean_main": 0.42801888,
+      "theta_mean_donor": 0.8921724677174686,
+      "rank_theta_main": 42,
+      "rank_theta_donor": 14,
+      "rank_change": -28,
+      "p_top20_main": 0.0197,
+      "p_top20_donor": 0.37335
+    },
+    {
+      "cell_type": "alveolar cells type 2",
+      "theta_mean_main": -1.2363844,
+      "theta_mean_donor": -0.4064859639247822,
+      "rank_theta_main": 135,
+      "rank_theta_donor": 109,
+      "rank_change": -26,
+      "p_top20_main": 0.0,
+      "p_top20_donor": 0.00215
+    },
+    {
+      "cell_type": "enterocytes",
+      "theta_mean_main": 0.5745496,
+      "theta_mean_donor": 0.9824723486376592,
+      "rank_theta_main": 31,
+      "rank_theta_donor": 10,
+      "rank_change": -21,
+      "p_top20_main": 0.12995,
+      "p_top20_donor": 0.4709
+    },
+    {
+      "cell_type": "fibroblasts",
+      "theta_mean_main": 0.25063012,
+      "theta_mean_donor": 0.08996660625086493,
+      "rank_theta_main": 51,
+      "rank_theta_donor": 72,
+      "rank_change": 21,
+      "p_top20_main": 0.00095,
+      "p_top20_donor": 0.0049
+    },
+    {
+      "cell_type": "oligodendrocyte progenitor cells",
+      "theta_mean_main": 0.24640918,
+      "theta_mean_donor": 0.13061760948215195,
+      "rank_theta_main": 52,
+      "rank_theta_donor": 67,
+      "rank_change": 15,
+      "p_top20_main": 0.08735,
+      "p_top20_donor": 0.04865
+    },
+    {
+      "cell_type": "respiratory basal cells",
+      "theta_mean_main": -0.18120621,
+      "theta_mean_donor": 0.03402306662159997,
+      "rank_theta_main": 95,
+      "rank_theta_donor": 80,
+      "rank_change": -15,
+      "p_top20_main": 0.0033,
+      "p_top20_donor": 0.0256
+    },
+    {
+      "cell_type": "alveolar cells type 1",
+      "theta_mean_main": 0.94716304,
+      "theta_mean_donor": 0.7778326719173595,
+      "rank_theta_main": 12,
+      "rank_theta_donor": 26,
+      "rank_change": 14,
+      "p_top20_main": 0.46855,
+      "p_top20_donor": 0.31425
+    }
+  ],
+  "gates": {
+    "all_19_atlases_processed": true,
+    "n_donors_match_qc": true,
+    "n_pairs_eq_140": true,
+    "pairs_n_cells_reconcile": true,
+    "all_donor_pseudobulk_n_cells_match_atlas_pseudobulk": true,
+    "phi2_nonnegative": true,
+    "refit_no_nan": true,
+    "refit_converged": true,
+    "zero_vs_warm_same_fixed_point": true,
+    "control_reproduces_main_le_1e-4": true,
+    "pair_pool_reproduces_pair_cpm_le_5e-5": true,
+    "pair_pool_reproduces_pair_z_within_rounding_bound": true
+  },
+  "all_gates_pass": true,
+  "interpretation_limits": [
+    "The donor random-effect refit re-estimates theta/lambda/u with variance components fixed at the frozen main-fit hyper-parameters plus extra_var = phi_g^2 / n_donors; it is a sensitivity check, not a replacement of the main model.",
+    "theta_sd / CI width ratios quantify the extra uncertainty induced by donor-level sampling variance only; they do not include uncertainty in phi_g^2 or in the hyper-parameters themselves.",
+    "The mean-over-pairs phi_g^2 is heavy-tailed (see wp2_1_donor_variance.json phi2_detail / top5_pair_phi2_contributors); the median-phi2 refit is reported as a supplementary robustness variant (comparison_median_phi2).",
+    "Latent theta is a dimensionless relative IFN-tone ordering; it is NOT a validated restriction readout, NOT a viral titer and NOT virulence (D-024/D-025/D-026)."
+  ]
+}

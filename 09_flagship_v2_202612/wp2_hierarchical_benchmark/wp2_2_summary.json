@@ -1,0 +1,1914 @@
+{
+  "wp": "WP2.2",
+  "generated_utc": "2026-12-19T18:40:47.406492+00:00",
+  "elapsed_s": 66.2,
+  "obo_fix": {
+    "parser": "regex CL:\\d+ qualifier-safe",
+    "CL_0000077_in_ancestors_CL_0000216": true
+  },
+  "mapping_audit": {
+    "n_arm_a": 97,
+    "n_arm_b": 103,
+    "h2c_repair_audit": [
+      {
+        "hpa_cell_type": "rod photoreceptor cells",
+        "cl_id": "CL:0000604",
+        "already_in_b5_hpa": false,
+        "cl_shared_with_other_b5_type": false
+      },
+      {
+        "hpa_cell_type": "cone photoreceptor cells",
+        "cl_id": "CL:0000573",
+        "already_in_b5_hpa": false,
+        "cl_shared_with_other_b5_type": false
+      },
+      {
+        "hpa_cell_type": "retinal amacrine cells",
+        "cl_id": "CL:0000561",
+        "already_in_b5_hpa": false,
+        "cl_shared_with_other_b5_type": false
+      },
+      {
+        "hpa_cell_type": "retinal bipolar cells",
+        "cl_id": "CL:0000748",
+        "already_in_b5_hpa": false,
+        "cl_shared_with_other_b5_type": false
+      },
+      {
+        "hpa_cell_type": "retinal horizontal cells",
+        "cl_id": "CL:0000745",
+        "already_in_b5_hpa": false,
+        "cl_shared_with_other_b5_type": false
+      },
+      {
+        "hpa_cell_type": "müller glia",
+        "cl_id": "CL:0000636",
+        "already_in_b5_hpa": false,
+        "cl_shared_with_other_b5_type": false
+      }
+    ]
+  },
+  "new_atlas_summaries_armB": [
+    {
+      "atlas": "090da8ea_HBCA_choroid.h5ad",
+      "source_tag": "WP2_2_HBCA_choroid",
+      "n_labels_all_ge50": 11,
+      "n_labels_cl_ge50": 11,
+      "n_matched_hpa": 9,
+      "atlas_status": "informative_included",
+      "reason": "Multi-label atlas with non-degenerate within-atlas z variance",
+      "has_all_pooled_pair": false,
+      "is_fetal": false,
+      "low_variance_genes": [],
+      "CL_0000706_n_cells": 0
+    },
+    {
+      "atlas": "0ee5ae70_HBCA_choroid.h5ad",
+      "source_tag": "WP2_2_HBCA_choroid",
+      "n_labels_all_ge50": 12,
+      "n_labels_cl_ge50": 12,
+      "n_matched_hpa": 8,
+      "atlas_status": "informative_included",
+      "reason": "Multi-label atlas with non-degenerate within-atlas z variance",
+      "has_all_pooled_pair": false,
+      "is_fetal": false,
+      "low_variance_genes": [],
+      "CL_0000706_n_cells": 341
+    },
+    {
+      "atlas": "2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad",
+      "source_tag": "H2_local",
+      "n_labels_all_ge50": 44,
+      "n_labels_cl_ge50": 44,
+      "n_matched_hpa": 24,
+      "atlas_status": "informative_included",
+      "reason": "Multi-label atlas with non-degenerate within-atlas z variance",
+      "has_all_pooled_pair": false,
+      "is_fetal": false,
+      "low_variance_genes": [],
+      "CL_0000706_n_cells": 0
+    },
+    {
+      "atlas": "3e524d45_Human_adult_ureter.h5ad",
+      "source_tag": "H2_local",
+      "n_labels_all_ge50": 13,
+      "n_labels_cl_ge50": 13,
+      "n_matched_hpa": 7,
+      "atlas_status": "informative_included",
+      "reason": "Multi-label atlas with non-degenerate within-atlas z variance",
+      "has_all_pooled_pair": false,
+      "is_fetal": false,
+      "low_variance_genes": [],
+      "CL_0000706_n_cells": 0
+    },
+    {
+      "atlas": "43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad",
+      "source_tag": "H2_local",
+      "n_labels_all_ge50": 6,
+      "n_labels_cl_ge50": 6,
+      "n_matched_hpa": 4,
+      "atlas_status": "informative_included",
+      "reason": "Multi-label atlas with non-degenerate within-atlas z variance",
+      "has_all_pooled_pair": false,
+      "is_fetal": true,
+      "low_variance_genes": [
+        {
+          "gene": "MX1",
+          "n_labels": 6,
+          "sd": 0.008543992610366712
+        }
+      ],
+      "CL_0000706_n_cells": 0
+    },
+    {
+      "atlas": "77044335_HBCA_choroid.h5ad",
+      "source_tag": "WP2_2_HBCA_choroid",
+      "n_labels_all_ge50": 12,
+      "n_labels_cl_ge50": 12,
+      "n_matched_hpa": 6,
+      "atlas_status": "informative_included",
+      "reason": "Multi-label atlas with non-degenerate within-atlas z variance",
+      "has_all_pooled_pair": false,
+      "is_fetal": false,
+      "low_variance_genes": [],
+      "CL_0000706_n_cells": 0
+    },
+    {
+      "atlas": "7b75b2c4_Photoreceptor_cells_of_the_human_fovea_and_perip.h5ad",
+      "source_tag": "H2_local",
+      "n_labels_all_ge50": 2,
+      "n_labels_cl_ge50": 2,
+      "n_matched_hpa": 2,
+      "atlas_status": "degenerate_k2_order_only",
+      "reason": "Only 2 valid CL labels >=50 cells; within-atlas z is +-1 (order-only check)",
+      "has_all_pooled_pair": false,
+      "is_fetal": false,
+      "low_variance_genes": [
+        {
+          "gene": "IFNAR1",
+          "n_labels": 2,
+          "sd": 0.031597030396468107
+        },
+        {
+          "gene": "IFNAR2",
+          "n_labels": 2,
+          "sd": 0.04582353650973431
+        },
+        {
+          "gene": "IFNLR1",
+          "n_labels": 2,
+          "sd": 0.11972616442446103
+        },
+        {
+          "gene": "IL10RB",
+          "n_labels": 2,
+          "sd": 0.07671958236566939
+        },
+        {
+          "gene": "ISG15",
+          "n_labels": 2,
+          "sd": 0.104963838046086
+        },
+        {
+          "gene": "MX1",
+          "n_labels": 2,
+          "sd": 0.31333764675276193
+        }
+      ],
+      "CL_0000706_n_cells": 0
+    },
+    {
+      "atlas": "8e5978bd_Adult_bladder_urothelial_subset.h5ad",
+      "source_tag": "H2_local",
+      "n_labels_all_ge50": 3,
+      "n_labels_cl_ge50": 3,
+      "n_matched_hpa": 1,
+      "atlas_status": "single_pooled_hpa_excluded",
+      "reason": "All atlas CL labels collapse into 1 HPA type; pooled z is mechanically ~0",
+      "has_all_pooled_pair": true,
+      "is_fetal": false,
+      "low_variance_genes": [
+        {
+          "gene": "IFNAR1",
+          "n_labels": 3,
+          "sd": 0.0415235391766275
+        },
+        {
+          "gene": "IFNAR2",
+          "n_labels": 3,
+          "sd": 0.15780503167430263
+        },
+        {
+          "gene": "IFNLR1",
+          "n_labels": 3,
+          "sd": 0.21766185481758388
+        },
+        {
+          "gene": "IL10RB",
+          "n_labels": 3,
+          "sd": 0.11987033112799814
+        },
+        {
+          "gene": "ISG15",
+          "n_labels": 3,
+          "sd": 0.023294597150603624
+        },
+        {
+          "gene": "MX1",
+          "n_labels": 3,
+          "sd": 0.036506819294223294
+        }
+      ],
+      "CL_0000706_n_cells": 0
+    },
+    {
+      "atlas": "b8681124_HBCA_choroid.h5ad",
+      "source_tag": "WP2_2_HBCA_choroid",
+      "n_labels_all_ge50": 9,
+      "n_labels_cl_ge50": 9,
+      "n_matched_hpa": 6,
+      "atlas_status": "informative_included",
+      "reason": "Multi-label atlas with non-degenerate within-atlas z variance",
+      "has_all_pooled_pair": false,
+      "is_fetal": false,
+      "low_variance_genes": [],
+      "CL_0000706_n_cells": 0
+    },
+    {
+      "atlas": "cfa755c1_Supercluster__Choroid_plexus.h5ad",
+      "source_tag": "H2_local",
+      "n_labels_all_ge50": 1,
+      "n_labels_cl_ge50": 1,
+      "n_matched_hpa": 2,
+      "atlas_status": "degenerate_k1_excluded",
+      "reason": "Only 1 valid CL label >=50 cells; within-atlas z is identically 0",
+      "has_all_pooled_pair": true,
+      "is_fetal": false,
+      "low_variance_genes": [
+        {
+          "gene": "IFNAR1",
+          "n_labels": 1,
+          "sd": 0.0
+        },
+        {
+          "gene": "IFNAR2",
+          "n_labels": 1,
+          "sd": 0.0
+        },
+        {
+          "gene": "IFNLR1",
+          "n_labels": 1,
+          "sd": 0.0
+        },
+        {
+          "gene": "IL10RB",
+          "n_labels": 1,
+          "sd": 0.0
+        },
+        {
+          "gene": "ISG15",
+          "n_labels": 1,
+          "sd": 0.0
+        },
+        {
+          "gene": "MX1",
+          "n_labels": 1,
+          "sd": 0.0
+        }
+      ],
+      "CL_0000706_n_cells": 7689
+    },
+    {
+      "atlas": "e6dad530_All_cell_types_of_human_eye.h5ad",
+      "source_tag": "H2_local",
+      "n_labels_all_ge50": 11,
+      "n_labels_cl_ge50": 10,
+      "n_matched_hpa": 9,
+      "atlas_status": "informative_included",
+      "reason": "Multi-label atlas with non-degenerate within-atlas z variance",
+      "has_all_pooled_pair": false,
+      "is_fetal": false,
+      "low_variance_genes": [],
+      "CL_0000706_n_cells": 0
+    }
+  ],
+  "new_atlas_summaries_armA": [
+    {
+      "atlas": "090da8ea_HBCA_choroid.h5ad",
+      "source_tag": "WP2_2_HBCA_choroid",
+      "n_labels_all_ge50": 11,
+      "n_labels_cl_ge50": 11,
+      "n_matched_hpa": 9,
+      "atlas_status": "informative_included",
+      "reason": "Multi-label atlas with non-degenerate within-atlas z variance",
+      "has_all_pooled_pair": false,
+      "is_fetal": false,
+      "low_variance_genes": [],
+      "CL_0000706_n_cells": 0
+    },
+    {
+      "atlas": "0ee5ae70_HBCA_choroid.h5ad",
+      "source_tag": "WP2_2_HBCA_choroid",
+      "n_labels_all_ge50": 12,
+      "n_labels_cl_ge50": 12,
+      "n_matched_hpa": 8,
+      "atlas_status": "informative_included",
+      "reason": "Multi-label atlas with non-degenerate within-atlas z variance",
+      "has_all_pooled_pair": false,
+      "is_fetal": false,
+      "low_variance_genes": [],
+      "CL_0000706_n_cells": 341
+    },
+    {
+      "atlas": "2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad",
+      "source_tag": "H2_local",
+      "n_labels_all_ge50": 44,
+      "n_labels_cl_ge50": 44,
+      "n_matched_hpa": 24,
+      "atlas_status": "informative_included",
+      "reason": "Multi-label atlas with non-degenerate within-atlas z variance",
+      "has_all_pooled_pair": false,
+      "is_fetal": false,
+      "low_variance_genes": [],
+      "CL_0000706_n_cells": 0
+    },
+    {
+      "atlas": "3e524d45_Human_adult_ureter.h5ad",
+      "source_tag": "H2_local",
+      "n_labels_all_ge50": 13,
+      "n_labels_cl_ge50": 13,
+      "n_matched_hpa": 7,
+      "atlas_status": "informative_included",
+      "reason": "Multi-label atlas with non-degenerate within-atlas z variance",
+      "has_all_pooled_pair": false,
+      "is_fetal": false,
+      "low_variance_genes": [],
+      "CL_0000706_n_cells": 0
+    },
+    {
+      "atlas": "43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad",
+      "source_tag": "H2_local",
+      "n_labels_all_ge50": 6,
+      "n_labels_cl_ge50": 6,
+      "n_matched_hpa": 4,
+      "atlas_status": "informative_included",
+      "reason": "Multi-label atlas with non-degenerate within-atlas z variance",
+      "has_all_pooled_pair": false,
+      "is_fetal": true,
+      "low_variance_genes": [
+        {
+          "gene": "MX1",
+          "n_labels": 6,
+          "sd": 0.008543992610366712
+        }
+      ],
+      "CL_0000706_n_cells": 0
+    },
+    {
+      "atlas": "77044335_HBCA_choroid.h5ad",
+      "source_tag": "WP2_2_HBCA_choroid",
+      "n_labels_all_ge50": 12,
+      "n_labels_cl_ge50": 12,
+      "n_matched_hpa": 6,
+      "atlas_status": "informative_included",
+      "reason": "Multi-label atlas with non-degenerate within-atlas z variance",
+      "has_all_pooled_pair": false,
+      "is_fetal": false,
+      "low_variance_genes": [],
+      "CL_0000706_n_cells": 0
+    },
+    {
+      "atlas": "7b75b2c4_Photoreceptor_cells_of_the_human_fovea_and_perip.h5ad",
+      "source_tag": "H2_local",
+      "n_labels_all_ge50": 2,
+      "n_labels_cl_ge50": 2,
+      "n_matched_hpa": 0,
+      "atlas_status": "degenerate_k2_order_only",
+      "reason": "Only 2 valid CL labels >=50 cells; within-atlas z is +-1 (order-only check)",
+      "has_all_pooled_pair": false,
+      "is_fetal": false,
+      "low_variance_genes": [
+        {
+          "gene": "IFNAR1",
+          "n_labels": 2,
+          "sd": 0.031597030396468107
+        },
+        {
+          "gene": "IFNAR2",
+          "n_labels": 2,
+          "sd": 0.04582353650973431
+        },
+        {
+          "gene": "IFNLR1",
+          "n_labels": 2,
+          "sd": 0.11972616442446103
+        },
+        {
+          "gene": "IL10RB",
+          "n_labels": 2,
+          "sd": 0.07671958236566939
+        },
+        {
+          "gene": "ISG15",
+          "n_labels": 2,
+          "sd": 0.104963838046086
+        },
+        {
+          "gene": "MX1",
+          "n_labels": 2,
+          "sd": 0.31333764675276193
+        }
+      ],
+      "CL_0000706_n_cells": 0
+    },
+    {
+      "atlas": "8e5978bd_Adult_bladder_urothelial_subset.h5ad",
+      "source_tag": "H2_local",
+      "n_labels_all_ge50": 3,
+      "n_labels_cl_ge50": 3,
+      "n_matched_hpa": 1,
+      "atlas_status": "single_pooled_hpa_excluded",
+      "reason": "All atlas CL labels collapse into 1 HPA type; pooled z is mechanically ~0",
+      "has_all_pooled_pair": true,
+      "is_fetal": false,
+      "low_variance_genes": [
+        {
+          "gene": "IFNAR1",
+          "n_labels": 3,
+          "sd": 0.0415235391766275
+        },
+        {
+          "gene": "IFNAR2",
+          "n_labels": 3,
+          "sd": 0.15780503167430263
+        },
+        {
+          "gene": "IFNLR1",
+          "n_labels": 3,
+          "sd": 0.21766185481758388
+        },
+        {
+          "gene": "IL10RB",
+          "n_labels": 3,
+          "sd": 0.11987033112799814
+        },
+        {
+          "gene": "ISG15",
+          "n_labels": 3,
+          "sd": 0.023294597150603624
+        },
+        {
+          "gene": "MX1",
+          "n_labels": 3,
+          "sd": 0.036506819294223294
+        }
+      ],
+      "CL_0000706_n_cells": 0
+    },
+    {
+      "atlas": "b8681124_HBCA_choroid.h5ad",
+      "source_tag": "WP2_2_HBCA_choroid",
+      "n_labels_all_ge50": 9,
+      "n_labels_cl_ge50": 9,
+      "n_matched_hpa": 6,
+      "atlas_status": "informative_included",
+      "reason": "Multi-label atlas with non-degenerate within-atlas z variance",
+      "has_all_pooled_pair": false,
+      "is_fetal": false,
+      "low_variance_genes": [],
+      "CL_0000706_n_cells": 0
+    },
+    {
+      "atlas": "cfa755c1_Supercluster__Choroid_plexus.h5ad",
+      "source_tag": "H2_local",
+      "n_labels_all_ge50": 1,
+      "n_labels_cl_ge50": 1,
+      "n_matched_hpa": 2,
+      "atlas_status": "degenerate_k1_excluded",
+      "reason": "Only 1 valid CL label >=50 cells; within-atlas z is identically 0",
+      "has_all_pooled_pair": true,
+      "is_fetal": false,
+      "low_variance_genes": [
+        {
+          "gene": "IFNAR1",
+          "n_labels": 1,
+          "sd": 0.0
+        },
+        {
+          "gene": "IFNAR2",
+          "n_labels": 1,
+          "sd": 0.0
+        },
+        {
+          "gene": "IFNLR1",
+          "n_labels": 1,
+          "sd": 0.0
+        },
+        {
+          "gene": "IL10RB",
+          "n_labels": 1,
+          "sd": 0.0
+        },
+        {
+          "gene": "ISG15",
+          "n_labels": 1,
+          "sd": 0.0
+        },
+        {
+          "gene": "MX1",
+          "n_labels": 1,
+          "sd": 0.0
+        }
+      ],
+      "CL_0000706_n_cells": 7689
+    },
+    {
+      "atlas": "e6dad530_All_cell_types_of_human_eye.h5ad",
+      "source_tag": "H2_local",
+      "n_labels_all_ge50": 11,
+      "n_labels_cl_ge50": 10,
+      "n_matched_hpa": 3,
+      "atlas_status": "informative_included",
+      "reason": "Multi-label atlas with non-degenerate within-atlas z variance",
+      "has_all_pooled_pair": false,
+      "is_fetal": false,
+      "low_variance_genes": [],
+      "CL_0000706_n_cells": 0
+    }
+  ],
+  "low_variance_qc": {
+    "b5_flagged": [
+      {
+        "atlas": "HBCA_microglia.h5ad",
+        "gene": "IFNAR1",
+        "n_labels": 2,
+        "mean": 1.84596032,
+        "sd": 0.02714278962
+      },
+      {
+        "atlas": "HBCA_microglia.h5ad",
+        "gene": "IFNAR2",
+        "n_labels": 2,
+        "mean": 1.922555037,
+        "sd": 0.1917509666
+      },
+      {
+        "atlas": "HBCA_microglia.h5ad",
+        "gene": "IFNLR1",
+        "n_labels": 2,
+        "mean": 0.7233887809,
+        "sd": 0.4937581254
+      },
+      {
+        "atlas": "HBCA_microglia.h5ad",
+        "gene": "IL10RB",
+        "n_labels": 2,
+        "mean": 1.550184333,
+        "sd": 0.01017788294
+      },
+      {
+        "atlas": "HBCA_microglia.h5ad",
+        "gene": "ISG15",
+        "n_labels": 2,
+        "mean": 0.8486109411,
+        "sd": 0.1181032134
+      },
+      {
+        "atlas": "HBCA_microglia.h5ad",
+        "gene": "MX1",
+        "n_labels": 2,
+        "mean": 1.874352004,
+        "sd": 0.1678288021
+      },
+      {
+        "atlas": "HBCA_vascular.h5ad",
+        "gene": "IFNAR1",
+        "n_labels": 3,
+        "mean": 1.848180795,
+        "sd": 0.1889321672
+      },
+      {
+        "atlas": "HBCA_vascular.h5ad",
+        "gene": "IFNAR2",
+        "n_labels": 3,
+        "mean": 1.820329465,
+        "sd": 0.4947759873
+      },
+      {
+        "atlas": "HBCA_vascular.h5ad",
+        "gene": "IFNLR1",
+        "n_labels": 3,
+        "mean": 0.1318833296,
+        "sd": 0.09344719806
+      },
+      {
+        "atlas": "HBCA_vascular.h5ad",
+        "gene": "IL10RB",
+        "n_labels": 3,
+        "mean": 1.366729892,
+        "sd": 0.1610591303
+      },
+      {
+        "atlas": "HBCA_vascular.h5ad",
+        "gene": "ISG15",
+        "n_labels": 3,
+        "mean": 1.882790763,
+        "sd": 0.06878161844
+      },
+      {
+        "atlas": "HBCA_vascular.h5ad",
+        "gene": "MX1",
+        "n_labels": 3,
+        "mean": 1.69852172,
+        "sd": 0.3623570208
+      },
+      {
+        "atlas": "HLiCA_cholangiocyte.h5ad",
+        "gene": "IFNAR1",
+        "n_labels": 3,
+        "mean": 1.842545464,
+        "sd": 0.05262655352
+      },
+      {
+        "atlas": "HLiCA_cholangiocyte.h5ad",
+        "gene": "IFNAR2",
+        "n_labels": 3,
+        "mean": 1.231273243,
+        "sd": 0.06545408057
+      },
+      {
+        "atlas": "HLiCA_cholangiocyte.h5ad",
+        "gene": "IFNLR1",
+        "n_labels": 3,
+        "mean": 1.089366831,
+        "sd": 0.2987389194
+      },
+      {
+        "atlas": "HLiCA_cholangiocyte.h5ad",
+        "gene": "IL10RB",
+        "n_labels": 3,
+        "mean": 0.9234579665,
+        "sd": 0.07964146528
+      },
+      {
+        "atlas": "HLiCA_cholangiocyte.h5ad",
+        "gene": "ISG15",
+        "n_labels": 3,
+        "mean": 1.124424789,
+        "sd": 0.2028214461
+      },
+      {
+        "atlas": "HLiCA_cholangiocyte.h5ad",
+        "gene": "MX1",
+        "n_labels": 3,
+        "mean": 1.519337334,
+        "sd": 0.00599601345
+      },
+      {
+        "atlas": "HLiCA_hepatocyte.h5ad",
+        "gene": "IFNAR1",
+        "n_labels": 4,
+        "mean": 1.734655307,
+        "sd": 0.02111983979
+      },
+      {
+        "atlas": "HLiCA_hepatocyte.h5ad",
+        "gene": "IFNAR2",
+        "n_labels": 4,
+        "mean": 1.17555242,
+        "sd": 0.07894035242
+      },
+      {
+        "atlas": "HLiCA_hepatocyte.h5ad",
+        "gene": "IFNLR1",
+        "n_labels": 4,
+        "mean": 1.588641339,
+        "sd": 0.1439856157
+      },
+      {
+        "atlas": "HLiCA_hepatocyte.h5ad",
+        "gene": "IL10RB",
+        "n_labels": 4,
+        "mean": 0.6899780185,
+        "sd": 0.04337806658
+      },
+      {
+        "atlas": "HLiCA_hepatocyte.h5ad",
+        "gene": "ISG15",
+        "n_labels": 4,
+        "mean": 1.014834742,
+        "sd": 0.3078232927
+      },
+      {
+        "atlas": "HLiCA_hepatocyte.h5ad",
+        "gene": "MX1",
+        "n_labels": 4,
+        "mean": 1.434852214,
+        "sd": 0.1685462773
+      },
+      {
+        "atlas": "gut_APC_lamina_propria.h5ad",
+        "gene": "IFNAR1",
+        "n_labels": 1,
+        "mean": 1.731099405,
+        "sd": NaN
+      },
+      {
+        "atlas": "gut_APC_lamina_propria.h5ad",
+        "gene": "IFNAR2",
+        "n_labels": 1,
+        "mean": 1.629584913,
+        "sd": NaN
+      },
+      {
+        "atlas": "gut_APC_lamina_propria.h5ad",
+        "gene": "IFNLR1",
+        "n_labels": 1,
+        "mean": 0.1464381353,
+        "sd": NaN
+      },
+      {
+        "atlas": "gut_APC_lamina_propria.h5ad",
+        "gene": "IL10RB",
+        "n_labels": 1,
+        "mean": 1.628088396,
+        "sd": NaN
+      },
+      {
+        "atlas": "gut_APC_lamina_propria.h5ad",
+        "gene": "ISG15",
+        "n_labels": 1,
+        "mean": 2.012322513,
+        "sd": NaN
+      },
+      {
+        "atlas": "gut_APC_lamina_propria.h5ad",
+        "gene": "MX1",
+        "n_labels": 1,
+        "mean": 1.422402689,
+        "sd": NaN
+      }
+    ],
+    "new_flagged": [
+      {
+        "atlas": "43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad",
+        "source_tag": "H2_local",
+        "gene": "MX1",
+        "n_labels": 6,
+        "n_labels_incl_non_cl": 6,
+        "mean": 0.003820989655207169,
+        "sd": 0.008543992610366712,
+        "low_variance_flag": true
+      },
+      {
+        "atlas": "7b75b2c4_Photoreceptor_cells_of_the_human_fovea_and_perip.h5ad",
+        "source_tag": "H2_local",
+        "gene": "IFNAR1",
+        "n_labels": 2,
+        "n_labels_incl_non_cl": 2,
+        "mean": 1.8181798890215972,
+        "sd": 0.031597030396468107,
+        "low_variance_flag": true
+      },
+      {
+        "atlas": "7b75b2c4_Photoreceptor_cells_of_the_human_fovea_and_perip.h5ad",
+        "source_tag": "H2_local",
+        "gene": "IFNAR2",
+        "n_labels": 2,
+        "n_labels_incl_non_cl": 2,
+        "mean": 1.0203580799504313,
+        "sd": 0.04582353650973431,
+        "low_variance_flag": true
+      },
+      {
+        "atlas": "7b75b2c4_Photoreceptor_cells_of_the_human_fovea_and_perip.h5ad",
+        "source_tag": "H2_local",
+        "gene": "IFNLR1",
+        "n_labels": 2,
+        "n_labels_incl_non_cl": 2,
+        "mean": 0.24377619454311814,
+        "sd": 0.11972616442446103,
+        "low_variance_flag": true
+      },
+      {
+        "atlas": "7b75b2c4_Photoreceptor_cells_of_the_human_fovea_and_perip.h5ad",
+        "source_tag": "H2_local",
+        "gene": "IL10RB",
+        "n_labels": 2,
+        "n_labels_incl_non_cl": 2,
+        "mean": 0.8975992719481893,
+        "sd": 0.07671958236566939,
+        "low_variance_flag": true
+      },
+      {
+        "atlas": "7b75b2c4_Photoreceptor_cells_of_the_human_fovea_and_perip.h5ad",
+        "source_tag": "H2_local",
+        "gene": "ISG15",
+        "n_labels": 2,
+        "n_labels_incl_non_cl": 2,
+        "mean": 0.5287073850072025,
+        "sd": 0.104963838046086,
+        "low_variance_flag": true
+      },
+      {
+        "atlas": "7b75b2c4_Photoreceptor_cells_of_the_human_fovea_and_perip.h5ad",
+        "source_tag": "H2_local",
+        "gene": "MX1",
+        "n_labels": 2,
+        "n_labels_incl_non_cl": 2,
+        "mean": 0.7633313876972456,
+        "sd": 0.31333764675276193,
+        "low_variance_flag": true
+      },
+      {
+        "atlas": "8e5978bd_Adult_bladder_urothelial_subset.h5ad",
+        "source_tag": "H2_local",
+        "gene": "IFNAR1",
+        "n_labels": 3,
+        "n_labels_incl_non_cl": 3,
+        "mean": 1.800099112561054,
+        "sd": 0.0415235391766275,
+        "low_variance_flag": true
+      },
+      {
+        "atlas": "8e5978bd_Adult_bladder_urothelial_subset.h5ad",
+        "source_tag": "H2_local",
+        "gene": "IFNAR2",
+        "n_labels": 3,
+        "n_labels_incl_non_cl": 3,
+        "mean": 1.8464577732167033,
+        "sd": 0.15780503167430263,
+        "low_variance_flag": true
+      },
+      {
+        "atlas": "8e5978bd_Adult_bladder_urothelial_subset.h5ad",
+        "source_tag": "H2_local",
+        "gene": "IFNLR1",
+        "n_labels": 3,
+        "n_labels_incl_non_cl": 3,
+        "mean": 1.285726504061967,
+        "sd": 0.21766185481758388,
+        "low_variance_flag": true
+      },
+      {
+        "atlas": "8e5978bd_Adult_bladder_urothelial_subset.h5ad",
+        "source_tag": "H2_local",
+        "gene": "IL10RB",
+        "n_labels": 3,
+        "n_labels_incl_non_cl": 3,
+        "mean": 1.605336034339235,
+        "sd": 0.11987033112799814,
+        "low_variance_flag": true
+      },
+      {
+        "atlas": "8e5978bd_Adult_bladder_urothelial_subset.h5ad",
+        "source_tag": "H2_local",
+        "gene": "ISG15",
+        "n_labels": 3,
+        "n_labels_incl_non_cl": 3,
+        "mean": 1.6359960864338268,
+        "sd": 0.023294597150603624,
+        "low_variance_flag": true
+      },
+      {
+        "atlas": "8e5978bd_Adult_bladder_urothelial_subset.h5ad",
+        "source_tag": "H2_local",
+        "gene": "MX1",
+        "n_labels": 3,
+        "n_labels_incl_non_cl": 3,
+        "mean": 1.596672387154393,
+        "sd": 0.036506819294223294,
+        "low_variance_flag": true
+      },
+      {
+        "atlas": "cfa755c1_Supercluster__Choroid_plexus.h5ad",
+        "source_tag": "H2_local",
+        "gene": "IFNAR1",
+        "n_labels": 1,
+        "n_labels_incl_non_cl": 1,
+        "mean": 1.2725944635974253,
+        "sd": 0.0,
+        "low_variance_flag": true
+      },
+      {
+        "atlas": "cfa755c1_Supercluster__Choroid_plexus.h5ad",
+        "source_tag": "H2_local",
+        "gene": "IFNAR2",
+        "n_labels": 1,
+        "n_labels_incl_non_cl": 1,
+        "mean": 1.3032700665614243,
+        "sd": 0.0,
+        "low_variance_flag": true
+      },
+      {
+        "atlas": "cfa755c1_Supercluster__Choroid_plexus.h5ad",
+        "source_tag": "H2_local",
+        "gene": "IFNLR1",
+        "n_labels": 1,
+        "n_labels_incl_non_cl": 1,
+        "mean": 1.2501358219608358,
+        "sd": 0.0,
+        "low_variance_flag": true
+      },
+      {
+        "atlas": "cfa755c1_Supercluster__Choroid_plexus.h5ad",
+        "source_tag": "H2_local",
+        "gene": "IL10RB",
+        "n_labels": 1,
+        "n_labels_incl_non_cl": 1,
+        "mean": 0.8626352004848388,
+        "sd": 0.0,
+        "low_variance_flag": true
+      },
+      {
+        "atlas": "cfa755c1_Supercluster__Choroid_plexus.h5ad",
+        "source_tag": "H2_local",
+        "gene": "ISG15",
+        "n_labels": 1,
+        "n_labels_incl_non_cl": 1,
+        "mean": 0.23406743809242667,
+        "sd": 0.0,
+        "low_variance_flag": true
+      },
+      {
+        "atlas": "cfa755c1_Supercluster__Choroid_plexus.h5ad",
+        "source_tag": "H2_local",
+        "gene": "MX1",
+        "n_labels": 1,
+        "n_labels_incl_non_cl": 1,
+        "mean": 1.0969607627382085,
+        "sd": 0.0,
+        "low_variance_flag": true
+      }
+    ]
+  },
+  "fovea_k2_order_only_check": {
+    "rows": [
+      {
+        "hpa_cell_type": "cone photoreceptor cells",
+        "cl_id": "CL:0000573",
+        "n_cells": 1997,
+        "hpa_delta": -1.2095,
+        "wp21_theta": -1.9366119,
+        "atlas_delta": 0.77382974507759,
+        "atlas_z_mean6": -0.6666666666666664
+      },
+      {
+        "hpa_cell_type": "rod photoreceptor cells",
+        "cl_id": "CL:0000604",
+        "n_cells": 7073,
+        "hpa_delta": -0.9999,
+        "wp21_theta": -1.4902657,
+        "atlas_delta": 0.9834876576450048,
+        "atlas_z_mean6": 0.666666666666667
+      }
+    ],
+    "cone_lt_rod_ref_delta": true,
+    "cone_lt_rod_wp21_theta": true,
+    "cone_lt_rod_atlas_z": true
+  },
+  "zero_shot_external_holdout": {
+    "arm_A_all_informative": {
+      "label": "Arm A (frozen B5) all informative new atlases",
+      "n_pairs": 67,
+      "n_atlases": 8,
+      "n_unique_pools": 60,
+      "selection_shift": {
+        "s_obs_mean": 0.2967474539468479,
+        "theta_pred_mean": 0.029626718865671635,
+        "delta_pred_mean": 0.3001701869862912
+      },
+      "theta": {
+        "coverage_count": 59,
+        "coverage_fraction": 0.8805970149253731,
+        "spearman_rho": 0.6158019469828626,
+        "spearman_p": 2.9173051358997768e-08,
+        "pearson_r": 0.6337885899178932,
+        "pearson_p": 8.56714705909656e-09,
+        "raw_rmse": 1.061717624854502,
+        "raw_mae": 0.8859280410394984,
+        "raw_mean_resid": 0.26712073508117623,
+        "ols": {
+          "n": 67,
+          "slope": 1.0432778819820274,
+          "intercept": 0.2658385534385928,
+          "r2": 0.40168797671011147,
+          "rmse_ols": 1.0269724288055426
+        },
+        "dedup_coverage_count": 53,
+        "dedup_coverage_fraction": 0.8833333333333333,
+        "dedup_spearman_rho": 0.6359118850439927
+      },
+      "delta": {
+        "cov_fixed_count": 57,
+        "cov_fixed_fraction": 0.8507462686567164,
+        "cov_same_width_count": 59,
+        "cov_same_width_fraction": 0.8805970149253731,
+        "spearman_rho": 0.6688659231355191,
+        "spearman_p": 6.160546740279083e-10,
+        "pearson_r": 0.6404748452134423,
+        "pearson_p": 5.322853840010242e-09,
+        "raw_rmse": 1.0265780319840803,
+        "raw_mae": 0.8156537431802343,
+        "raw_mean_resid": -0.003422733039443381,
+        "ols": {
+          "n": 67,
+          "slope": 0.8771001397024021,
+          "intercept": 0.03346814100667584,
+          "r2": 0.410208027351183,
+          "rmse_ols": 1.0196340916568023
+        },
+        "dedup_cov_fixed_count": 51,
+        "dedup_cov_fixed_fraction": 0.85,
+        "dedup_spearman_rho": 0.6663153779716652
+      }
+    },
+    "arm_A_no_hcl": {
+      "label": "Arm A excluding 2adb1f8a (HCL)",
+      "n_pairs": 43,
+      "n_atlases": 7,
+      "n_unique_pools": 38,
+      "selection_shift": {
+        "s_obs_mean": 0.2683136086888697,
+        "theta_pred_mean": 0.1217076968372093,
+        "delta_pred_mean": 0.36258453079530306
+      },
+      "theta": {
+        "coverage_count": 38,
+        "coverage_fraction": 0.8837209302325582,
+        "spearman_rho": 0.6096407656000938,
+        "spearman_p": 1.4291533639105678e-05,
+        "pearson_r": 0.6021655104106463,
+        "pearson_p": 1.9377451329542323e-05,
+        "raw_rmse": 1.1247301334750195,
+        "raw_mae": 0.9551314534494574,
+        "raw_mean_resid": 0.14660591185166033,
+        "ols": {
+          "n": 43,
+          "slope": 1.1006093420879095,
+          "intercept": 0.13436098054583404,
+          "r2": 0.3626033019281142,
+          "rmse_ols": 1.1124932356318011
+        },
+        "dedup_coverage_count": 34,
+        "dedup_coverage_fraction": 0.8947368421052632,
+        "dedup_spearman_rho": 0.6811774599048944
+      },
+      "delta": {
+        "cov_fixed_count": 36,
+        "cov_fixed_fraction": 0.8372093023255814,
+        "cov_same_width_count": 37,
+        "cov_same_width_fraction": 0.8604651162790697,
+        "spearman_rho": 0.6868498061353282,
+        "spearman_p": 3.658920117658896e-07,
+        "pearson_r": 0.6258376796315636,
+        "pearson_p": 7.189985876849142e-06,
+        "raw_rmse": 1.0911988228817462,
+        "raw_mae": 0.8525820022842351,
+        "raw_mean_resid": -0.09427092210643336,
+        "ols": {
+          "n": 43,
+          "slope": 1.0296655460014559,
+          "intercept": -0.10502719018415749,
+          "r2": 0.39167280124661974,
+          "rmse_ols": 1.086828683025852
+        },
+        "dedup_cov_fixed_count": 31,
+        "dedup_cov_fixed_fraction": 0.8157894736842105,
+        "dedup_spearman_rho": 0.7110661950386469
+      }
+    },
+    "arm_B_all_informative": {
+      "label": "Arm B (+h2c retina) all informative new atlases",
+      "n_pairs": 73,
+      "n_atlases": 8,
+      "n_unique_pools": 66,
+      "selection_shift": {
+        "s_obs_mean": 0.23259358626990617,
+        "theta_pred_mean": -0.0704207144657534,
+        "delta_pred_mean": 0.1719763264808774
+      },
+      "theta": {
+        "coverage_count": 65,
+        "coverage_fraction": 0.8904109589041096,
+        "spearman_rho": 0.615196112649436,
+        "spearman_p": 6.99002176863361e-09,
+        "pearson_r": 0.6429798041334296,
+        "pearson_p": 8.59105223749686e-10,
+        "raw_rmse": 1.0485801965118808,
+        "raw_mae": 0.870960732231654,
+        "raw_mean_resid": 0.3030143007356596,
+        "ols": {
+          "n": 73,
+          "slope": 0.989764285366308,
+          "intercept": 0.30229349439808734,
+          "r2": 0.41342302852346346,
+          "rmse_ols": 1.0038061613444245
+        },
+        "dedup_coverage_count": 59,
+        "dedup_coverage_fraction": 0.8939393939393939,
+        "dedup_spearman_rho": 0.6256279237929624
+      },
+      "delta": {
+        "cov_fixed_count": 62,
+        "cov_fixed_fraction": 0.8493150684931506,
+        "cov_same_width_count": 64,
+        "cov_same_width_fraction": 0.8767123287671232,
+        "spearman_rho": 0.663510994779729,
+        "spearman_p": 1.5832251730636562e-10,
+        "pearson_r": 0.6437738317165,
+        "pearson_p": 8.066123952388254e-10,
+        "raw_rmse": 1.0220248030180104,
+        "raw_mae": 0.8123723817988698,
+        "raw_mean_resid": 0.06061725978902879,
+        "ols": {
+          "n": 73,
+          "slope": 0.8185395513589767,
+          "intercept": 0.09182416114788379,
+          "r2": 0.4144447464029444,
+          "rmse_ols": 1.002931550040018
+        },
+        "dedup_cov_fixed_count": 56,
+        "dedup_cov_fixed_fraction": 0.8484848484848485,
+        "dedup_spearman_rho": 0.6558169537664641
+      }
+    },
+    "arm_B_no_hcl": {
+      "label": "Arm B excluding 2adb1f8a (HCL)",
+      "n_pairs": 49,
+      "n_atlases": 7,
+      "n_unique_pools": 44,
+      "selection_shift": {
+        "s_obs_mean": 0.17621913381399473,
+        "theta_pred_mean": -0.0386177827755102,
+        "delta_pred_mean": 0.16395926794327684
+      },
+      "theta": {
+        "coverage_count": 44,
+        "coverage_fraction": 0.8979591836734694,
+        "spearman_rho": 0.5964010246216206,
+        "spearman_p": 6.121700396257775e-06,
+        "pearson_r": 0.6092380102973931,
+        "pearson_p": 3.3913406402629098e-06,
+        "raw_rmse": 1.098564840468403,
+        "raw_mae": 0.9243593306447144,
+        "raw_mean_resid": 0.21483691658950488,
+        "ols": {
+          "n": 49,
+          "slope": 0.9764835305243477,
+          "intercept": 0.21392876267964703,
+          "r2": 0.37117095319112636,
+          "rmse_ols": 1.0771687867360988
+        },
+        "dedup_coverage_count": 40,
+        "dedup_coverage_fraction": 0.9090909090909091,
+        "dedup_spearman_rho": 0.6282749463523826
+      },
+      "delta": {
+        "cov_fixed_count": 41,
+        "cov_fixed_fraction": 0.8367346938775511,
+        "cov_same_width_count": 42,
+        "cov_same_width_fraction": 0.8571428571428571,
+        "spearman_rho": 0.6623723264362228,
+        "spearman_p": 2.1736169862124316e-07,
+        "pearson_r": 0.6168633542367191,
+        "pearson_p": 2.3582902095326498e-06,
+        "raw_rmse": 1.0770612689159544,
+        "raw_mae": 0.8431716158462023,
+        "raw_mean_resid": 0.012259865870717843,
+        "ols": {
+          "n": 49,
+          "slope": 0.8657979655469538,
+          "intercept": 0.034263533196137695,
+          "r2": 0.380520397800176,
+          "rmse_ols": 1.0691311137333097
+        },
+        "dedup_cov_fixed_count": 36,
+        "dedup_cov_fixed_fraction": 0.8181818181818182,
+        "dedup_spearman_rho": 0.653572711597479
+      }
+    },
+    "arm_B_no_fetal": {
+      "label": "Arm B excluding fetal gonad (43dc52cb)",
+      "n_pairs": 69,
+      "n_atlases": 7,
+      "n_unique_pools": 63,
+      "selection_shift": {
+        "s_obs_mean": 0.25735428752746703,
+        "theta_pred_mean": -0.07410849153623186,
+        "delta_pred_mean": 0.18864990582903457
+      },
+      "theta": {
+        "coverage_count": 61,
+        "coverage_fraction": 0.8840579710144928,
+        "spearman_rho": 0.6242721950608727,
+        "spearman_p": 9.951059161018076e-09,
+        "pearson_r": 0.6530949293801311,
+        "pearson_p": 1.1864314205350408e-09,
+        "raw_rmse": 1.0645665660436634,
+        "raw_mae": 0.884820638461809,
+        "raw_mean_resid": 0.3314627790636988,
+        "ols": {
+          "n": 69,
+          "slope": 1.025012514408547,
+          "intercept": 0.3333164187760444,
+          "r2": 0.42653298678203855,
+          "rmse_ols": 1.0114253934698172
+        },
+        "dedup_coverage_count": 56,
+        "dedup_coverage_fraction": 0.8888888888888888,
+        "dedup_spearman_rho": 0.6282383732632446
+      },
+      "delta": {
+        "cov_fixed_count": 58,
+        "cov_fixed_fraction": 0.8405797101449275,
+        "cov_same_width_count": 60,
+        "cov_same_width_fraction": 0.8695652173913043,
+        "spearman_rho": 0.6616977960657527,
+        "spearman_p": 6.012869480064772e-10,
+        "pearson_r": 0.6465333711117832,
+        "pearson_p": 1.9638332343122956e-09,
+        "raw_rmse": 1.0362423426517322,
+        "raw_mae": 0.8233161961797125,
+        "raw_mean_resid": 0.06870438169843242,
+        "ols": {
+          "n": 69,
+          "slope": 0.8308981871216877,
+          "intercept": 0.100605422773445,
+          "r2": 0.4180053999611669,
+          "rmse_ols": 1.018917707642055
+        },
+        "dedup_cov_fixed_count": 53,
+        "dedup_cov_fixed_fraction": 0.8412698412698413,
+        "dedup_spearman_rho": 0.6500650594282734
+      }
+    },
+    "arm_B_new_HBCA_choroid_only": {
+      "label": "Arm B new HBCA choroid atlases only",
+      "n_pairs": 29,
+      "n_atlases": 4,
+      "n_unique_pools": 25,
+      "selection_shift": {
+        "s_obs_mean": 0.5150200964009268,
+        "theta_pred_mean": 0.23926488531034482,
+        "delta_pred_mean": 0.5291218174500427
+      },
+      "theta": {
+        "coverage_count": 26,
+        "coverage_fraction": 0.896551724137931,
+        "spearman_rho": 0.7739197854364444,
+        "spearman_p": 8.455807652252371e-07,
+        "pearson_r": 0.7504016199846035,
+        "pearson_p": 2.7611722509533316e-06,
+        "raw_rmse": 1.1772431396670977,
+        "raw_mae": 1.0181483985991087,
+        "raw_mean_resid": 0.2757552110905819,
+        "ols": {
+          "n": 29,
+          "slope": 1.969939907130434,
+          "intercept": 0.043682650453092026,
+          "r2": 0.5631025912755174,
+          "rmse_ols": 0.9990099146003888
+        },
+        "dedup_coverage_count": 23,
+        "dedup_coverage_fraction": 0.92,
+        "dedup_spearman_rho": 0.8439308308831137
+      },
+      "delta": {
+        "cov_fixed_count": 25,
+        "cov_fixed_fraction": 0.8620689655172413,
+        "cov_same_width_count": 26,
+        "cov_same_width_fraction": 0.896551724137931,
+        "spearman_rho": 0.7962443946317266,
+        "spearman_p": 2.397868558393316e-07,
+        "pearson_r": 0.8156584600978828,
+        "pearson_p": 7.020225824758861e-08,
+        "raw_rmse": 1.0542304462092011,
+        "raw_mae": 0.8142486479862353,
+        "raw_mean_resid": -0.014101721049115905,
+        "ols": {
+          "n": 29,
+          "slope": 1.9141691958863194,
+          "intercept": -0.49780858743332973,
+          "r2": 0.6652987235292498,
+          "rmse_ols": 0.8743971798980783
+        },
+        "dedup_cov_fixed_count": 21,
+        "dedup_cov_fixed_fraction": 0.84,
+        "dedup_spearman_rho": 0.8431551591635521
+      }
+    },
+    "per_atlas_arm_B": {
+      "090da8ea_HBCA_choroid.h5ad": {
+        "label": "090da8ea_HBCA_choroid.h5ad",
+        "n_pairs": 9,
+        "n_atlases": 1,
+        "n_unique_pools": 8,
+        "selection_shift": {
+          "s_obs_mean": 0.40641752238064704,
+          "theta_pred_mean": 0.24999831844444445,
+          "delta_pred_mean": 0.563247082283142
+        },
+        "theta": {
+          "coverage_count": 9,
+          "coverage_fraction": 1.0,
+          "spearman_rho": 0.7029350233548074,
+          "spearman_p": 0.03467010659432658,
+          "pearson_r": 0.6531795902862061,
+          "pearson_p": 0.05644606444919009,
+          "raw_rmse": 1.0903798812279977,
+          "raw_mae": 1.0202953058646462,
+          "raw_mean_resid": 0.15641920393620254,
+          "ols": {
+            "n": 9,
+            "slope": 1.5985007300259666,
+            "intercept": 0.006795027841938427,
+            "r2": 0.42664357716645573,
+            "rmse_ols": 1.0268716585500457
+          },
+          "dedup_coverage_count": 8,
+          "dedup_coverage_fraction": 1.0,
+          "dedup_spearman_rho": 0.7619047619047621
+        },
+        "delta": {
+          "cov_fixed_count": 8,
+          "cov_fixed_fraction": 0.8888888888888888,
+          "cov_same_width_count": 8,
+          "cov_same_width_fraction": 0.8888888888888888,
+          "spearman_rho": 0.8451956828432803,
+          "spearman_p": 0.0041165974193028195,
+          "pearson_r": 0.8466903202403047,
+          "pearson_p": 0.003985280738133324,
+          "raw_rmse": 0.9273603393894037,
+          "raw_mae": 0.8097207262075071,
+          "raw_mean_resid": -0.15682955990249492,
+          "ols": {
+            "n": 9,
+            "slope": 1.9553352740877286,
+            "intercept": -0.6949193656345738,
+            "r2": 0.7168844983886296,
+            "rmse_ols": 0.7215819337606263
+          },
+          "dedup_cov_fixed_count": 7,
+          "dedup_cov_fixed_fraction": 0.875,
+          "dedup_spearman_rho": 0.9047619047619048
+        }
+      },
+      "0ee5ae70_HBCA_choroid.h5ad": {
+        "label": "0ee5ae70_HBCA_choroid.h5ad",
+        "n_pairs": 8,
+        "n_atlases": 1,
+        "n_unique_pools": 7,
+        "selection_shift": {
+          "s_obs_mean": 0.32328187770075956,
+          "theta_pred_mean": 0.25414316575,
+          "delta_pred_mean": 0.4684820769056787
+        },
+        "theta": {
+          "coverage_count": 7,
+          "coverage_fraction": 0.875,
+          "spearman_rho": 0.8263621207201486,
+          "spearman_p": 0.011442764999941228,
+          "pearson_r": 0.8521215264794266,
+          "pearson_p": 0.007214404762160814,
+          "raw_rmse": 1.27577479374773,
+          "raw_mae": 1.0837107368844352,
+          "raw_mean_resid": 0.06913871195075949,
+          "ols": {
+            "n": 8,
+            "slope": 2.5091272187882447,
+            "intercept": -0.31439565695157784,
+            "r2": 0.7261110958896283,
+            "rmse_ols": 0.9101523749809072
+          },
+          "dedup_coverage_count": 6,
+          "dedup_coverage_fraction": 0.8571428571428571,
+          "dedup_spearman_rho": 0.8928571428571429
+        },
+        "delta": {
+          "cov_fixed_count": 6,
+          "cov_fixed_fraction": 0.75,
+          "cov_same_width_count": 7,
+          "cov_same_width_fraction": 0.875,
+          "spearman_rho": 0.8263621207201486,
+          "spearman_p": 0.011442764999941228,
+          "pearson_r": 0.8627901056885423,
+          "pearson_p": 0.005811637841968474,
+          "raw_rmse": 1.230234540848191,
+          "raw_mae": 0.9501574810704468,
+          "raw_mean_resid": -0.14520019920491933,
+          "ols": {
+            "n": 8,
+            "slope": 2.3001592313744763,
+            "intercept": -0.754301496227325,
+            "r2": 0.7444067664740458,
+            "rmse_ols": 0.8792281082139554
+          },
+          "dedup_cov_fixed_count": 5,
+          "dedup_cov_fixed_fraction": 0.7142857142857143,
+          "dedup_spearman_rho": 0.8214285714285715
+        }
+      },
+      "2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad": {
+        "label": "2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad",
+        "n_pairs": 24,
+        "n_atlases": 1,
+        "n_unique_pools": 22,
+        "selection_shift": {
+          "s_obs_mean": 0.34769142670072545,
+          "theta_pred_mean": -0.13535169999999996,
+          "delta_pred_mean": 0.18834448766181175
+        },
+        "theta": {
+          "coverage_count": 21,
+          "coverage_fraction": 0.875,
+          "spearman_rho": 0.6381035836357178,
+          "spearman_p": 0.0007937365239148272,
+          "pearson_r": 0.7421962844407932,
+          "pearson_p": 3.294373534198808e-05,
+          "raw_rmse": 0.9382963407771353,
+          "raw_mae": 0.761938593804989,
+          "raw_mean_resid": 0.4830431267007254,
+          "ols": {
+            "n": 24,
+            "slope": 1.0400507102655028,
+            "intercept": 0.4884640584213684,
+            "r2": 0.5508553246377188,
+            "rmse_ols": 0.8036757230270952
+          },
+          "dedup_coverage_count": 19,
+          "dedup_coverage_fraction": 0.8636363636363636,
+          "dedup_spearman_rho": 0.6555618294748731
+        },
+        "delta": {
+          "cov_fixed_count": 21,
+          "cov_fixed_fraction": 0.875,
+          "cov_same_width_count": 22,
+          "cov_same_width_fraction": 0.9166666666666666,
+          "spearman_rho": 0.6698565226987087,
+          "spearman_p": 0.000342715194319964,
+          "pearson_r": 0.7165947894825324,
+          "pearson_p": 8.175946579590501e-05,
+          "raw_rmse": 0.8992599985517894,
+          "raw_mae": 0.7494906122855665,
+          "raw_mean_resid": 0.1593469390389137,
+          "ols": {
+            "n": 24,
+            "slope": 0.7481572105912749,
+            "intercept": 0.20678014018142152,
+            "r2": 0.5135080923135149,
+            "rmse_ols": 0.8364221634130539
+          },
+          "dedup_cov_fixed_count": 20,
+          "dedup_cov_fixed_fraction": 0.9090909090909091,
+          "dedup_spearman_rho": 0.72557876905703
+        }
+      },
+      "3e524d45_Human_adult_ureter.h5ad": {
+        "label": "3e524d45_Human_adult_ureter.h5ad",
+        "n_pairs": 7,
+        "n_atlases": 1,
+        "n_unique_pools": 7,
+        "selection_shift": {
+          "s_obs_mean": -0.29810709873253216,
+          "theta_pred_mean": 0.27129008571428576,
+          "delta_pred_mean": 0.6226736488061112
+        },
+        "theta": {
+          "coverage_count": 6,
+          "coverage_fraction": 0.8571428571428571,
+          "spearman_rho": 0.42857142857142866,
+          "spearman_p": 0.3373683110858243,
+          "pearson_r": 0.5711814895505221,
+          "pearson_p": 0.1804338901557513,
+          "raw_rmse": 0.9783996176017492,
+          "raw_mae": 0.7938682449212635,
+          "raw_mean_resid": -0.569397184446818,
+          "ols": {
+            "n": 7,
+            "slope": 0.5983398815186143,
+            "intercept": -0.4604307764759927,
+            "r2": 0.3262482940051532,
+            "rmse_ols": 0.7208738376773484
+          },
+          "dedup_coverage_count": 6,
+          "dedup_coverage_fraction": 0.8571428571428571,
+          "dedup_spearman_rho": 0.42857142857142866
+        },
+        "delta": {
+          "cov_fixed_count": 5,
+          "cov_fixed_fraction": 0.7142857142857143,
+          "cov_same_width_count": 5,
+          "cov_same_width_fraction": 0.7142857142857143,
+          "spearman_rho": 0.5357142857142858,
+          "spearman_p": 0.21521745567801298,
+          "pearson_r": 0.4878006589805416,
+          "pearson_p": 0.26678489665107086,
+          "raw_rmse": 1.2483550210549332,
+          "raw_mae": 0.9988635203444304,
+          "raw_mean_resid": -0.9207807475386435,
+          "ols": {
+            "n": 7,
+            "slope": 0.5500685608270924,
+            "intercept": -0.6406202965962642,
+            "r2": 0.23794948290185047,
+            "rmse_ols": 0.7666571781520514
+          },
+          "dedup_cov_fixed_count": 5,
+          "dedup_cov_fixed_fraction": 0.7142857142857143,
+          "dedup_spearman_rho": 0.5357142857142858
+        }
+      },
+      "43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad": {
+        "label": "43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad",
+        "n_pairs": 4,
+        "n_atlases": 1,
+        "n_unique_pools": 3,
+        "selection_shift": {
+          "s_obs_mean": -0.1945285104230175,
+          "theta_pred_mean": -0.006806560000000017,
+          "delta_pred_mean": -0.11564291727483383
+        },
+        "theta": {
+          "coverage_count": 4,
+          "coverage_fraction": 1.0,
+          "spearman_rho": 0.632455532033676,
+          "spearman_p": 0.367544467966324,
+          "pearson_r": 0.5994813913052098,
+          "pearson_p": 0.40051860869479006,
+          "raw_rmse": 0.7188802243092204,
+          "raw_mae": 0.6318773497614785,
+          "raw_mean_resid": -0.1877219504230175,
+          "ols": {
+            "n": 4,
+            "slope": 0.43455271439602067,
+            "intercept": -0.19157070129931805,
+            "r2": 0.35937793852123023,
+            "rmse_ols": 0.49695980122725747
+          },
+          "dedup_coverage_count": 3,
+          "dedup_coverage_fraction": 1.0,
+          "dedup_spearman_rho": 1.0
+        },
+        "delta": {
+          "cov_fixed_count": 4,
+          "cov_fixed_fraction": 1.0,
+          "cov_same_width_count": 4,
+          "cov_same_width_fraction": 1.0,
+          "spearman_rho": 0.632455532033676,
+          "spearman_p": 0.367544467966324,
+          "pearson_r": 0.5157341036735266,
+          "pearson_p": 0.48426589632647343,
+          "raw_rmse": 0.7346695951637097,
+          "raw_mae": 0.623591583729336,
+          "raw_mean_resid": -0.07888559314818361,
+          "ols": {
+            "n": 4,
+            "slope": 0.39014861174445203,
+            "intercept": -0.1494105867901625,
+            "r2": 0.2659816656919357,
+            "rmse_ols": 0.531953620359931
+          },
+          "dedup_cov_fixed_count": 3,
+          "dedup_cov_fixed_fraction": 1.0,
+          "dedup_spearman_rho": 1.0
+        }
+      },
+      "77044335_HBCA_choroid.h5ad": {
+        "label": "77044335_HBCA_choroid.h5ad",
+        "n_pairs": 6,
+        "n_atlases": 1,
+        "n_unique_pools": 5,
+        "selection_shift": {
+          "s_obs_mean": 0.8309191378763027,
+          "theta_pred_mean": 0.34371804266666667,
+          "delta_pred_mean": 0.6184100986159112
+        },
+        "theta": {
+          "coverage_count": 5,
+          "coverage_fraction": 0.8333333333333334,
+          "spearman_rho": 0.898645105261295,
+          "spearman_p": 0.01488862200558035,
+          "pearson_r": 0.8552036653123711,
+          "pearson_p": 0.029931069385666448,
+          "raw_rmse": 1.2152943361379553,
+          "raw_mae": 0.8920970780509782,
+          "raw_mean_resid": 0.4872010952096361,
+          "ols": {
+            "n": 6,
+            "slope": 2.15161608946778,
+            "intercept": 0.0913698670343301,
+            "r2": 0.731373309163714,
+            "rmse_ols": 0.8345081645121362
+          },
+          "dedup_coverage_count": 4,
+          "dedup_coverage_fraction": 0.8,
+          "dedup_spearman_rho": 0.9999999999999999
+        },
+        "delta": {
+          "cov_fixed_count": 5,
+          "cov_fixed_fraction": 0.8333333333333334,
+          "cov_same_width_count": 5,
+          "cov_same_width_fraction": 0.8333333333333334,
+          "spearman_rho": 0.8116794499134278,
+          "spearman_p": 0.049857585101340404,
+          "pearson_r": 0.7944546896096261,
+          "pearson_p": 0.059031282911149646,
+          "raw_rmse": 1.1632764743979163,
+          "raw_mae": 0.7422533572161777,
+          "raw_mean_resid": 0.21250903926039164,
+          "ols": {
+            "n": 6,
+            "slope": 1.8646772498446527,
+            "intercept": -0.32221610408697465,
+            "r2": 0.6311582538427272,
+            "rmse_ols": 0.9778585640268449
+          },
+          "dedup_cov_fixed_count": 4,
+          "dedup_cov_fixed_fraction": 0.8,
+          "dedup_spearman_rho": 0.8999999999999998
+        }
+      },
+      "b8681124_HBCA_choroid.h5ad": {
+        "label": "b8681124_HBCA_choroid.h5ad",
+        "n_pairs": 6,
+        "n_atlases": 1,
+        "n_unique_pools": 5,
+        "selection_shift": {
+          "s_obs_mean": 0.61767587422286,
+          "theta_pred_mean": 0.09887387100000002,
+          "delta_pred_mean": 0.4694986264270103
+        },
+        "theta": {
+          "coverage_count": 5,
+          "coverage_fraction": 0.8333333333333334,
+          "spearman_rho": 0.8406680016960504,
+          "spearman_p": 0.036057572845159175,
+          "pearson_r": 0.6068877557623241,
+          "pearson_p": 0.20143061491129455,
+          "raw_rmse": 1.126079762038242,
+          "raw_mae": 1.0535629072018313,
+          "raw_mean_resid": 0.51880200322286,
+          "ols": {
+            "n": 6,
+            "slope": 1.5207431419122441,
+            "intercept": 0.467314112985294,
+            "r2": 0.3683127480942304,
+            "rmse_ols": 0.966942582900939
+          },
+          "dedup_coverage_count": 5,
+          "dedup_coverage_fraction": 1.0,
+          "dedup_spearman_rho": 0.7999999999999999
+        },
+        "delta": {
+          "cov_fixed_count": 6,
+          "cov_fixed_fraction": 1.0,
+          "cov_same_width_count": 6,
+          "cov_same_width_fraction": 1.0,
+          "spearman_rho": 0.6377481392176932,
+          "spearman_p": 0.17307111024125982,
+          "pearson_r": 0.7651999813998681,
+          "pearson_p": 0.07622418746776645,
+          "raw_rmse": 0.8429698735990594,
+          "raw_mae": 0.7118240439787695,
+          "raw_mean_resid": 0.1481772477958497,
+          "ols": {
+            "n": 6,
+            "slope": 1.4174693410607577,
+            "intercept": -0.047824034407564914,
+            "r2": 0.5855310115343586,
+            "rmse_ols": 0.7832414284048771
+          },
+          "dedup_cov_fixed_count": 5,
+          "dedup_cov_fixed_fraction": 1.0,
+          "dedup_spearman_rho": 0.7
+        }
+      },
+      "e6dad530_All_cell_types_of_human_eye.h5ad": {
+        "label": "e6dad530_All_cell_types_of_human_eye.h5ad",
+        "n_pairs": 9,
+        "n_atlases": 1,
+        "n_unique_pools": 9,
+        "selection_shift": {
+          "s_obs_mean": -0.3817757228801488,
+          "theta_pred_mean": -1.1891952655555555,
+          "delta_pred_mean": -1.2451858277082346
+        },
+        "theta": {
+          "coverage_count": 8,
+          "coverage_fraction": 0.8888888888888888,
+          "spearman_rho": 0.75,
+          "spearman_p": 0.01994212613199253,
+          "pearson_r": 0.7413544227832746,
+          "pearson_p": 0.022255464402311378,
+          "raw_rmse": 1.0633403369872096,
+          "raw_mae": 0.8536351698580105,
+          "raw_mean_resid": 0.8074195426754067,
+          "ols": {
+            "n": 9,
+            "slope": 1.3045340747387257,
+            "intercept": 1.1695700225550418,
+            "r2": 0.5496063801803222,
+            "rmse_ols": 0.6700102057836316
+          },
+          "dedup_coverage_count": 8,
+          "dedup_coverage_fraction": 0.8888888888888888,
+          "dedup_spearman_rho": 0.75
+        },
+        "delta": {
+          "cov_fixed_count": 7,
+          "cov_fixed_fraction": 0.7777777777777778,
+          "cov_same_width_count": 7,
+          "cov_same_width_fraction": 0.7777777777777778,
+          "spearman_rho": 0.7166666666666667,
+          "spearman_p": 0.02981803569584528,
+          "pearson_r": 0.6821680943790495,
+          "pearson_p": 0.042936578860160377,
+          "raw_rmse": 1.132580398364768,
+          "raw_mae": 0.9128652675038595,
+          "raw_mean_resid": 0.863410104828086,
+          "ols": {
+            "n": 9,
+            "slope": 1.1075195394158552,
+            "intercept": 0.9972919115104254,
+            "r2": 0.46535330898874383,
+            "rmse_ols": 0.7299930826438409
+          },
+          "dedup_cov_fixed_count": 7,
+          "dedup_cov_fixed_fraction": 0.7777777777777778,
+          "dedup_spearman_rho": 0.7166666666666667
+        }
+      }
+    }
+  },
+  "expanded_model_armB": {
+    "n_obs": 2202,
+    "n_cells": 154,
+    "n_atlases": 26,
+    "n_atlas_pairs": 213,
+    "n_linked_cells": 56,
+    "new_linked_cells_added": [
+      "astrocytes",
+      "cardiomyocytes",
+      "choroid plexus epithelial cells",
+      "cone photoreceptor cells",
+      "ependymal cells",
+      "gastric chief cells",
+      "mesothelial cells",
+      "müller glia",
+      "oligodendrocytes",
+      "proximal tubule cells",
+      "retinal amacrine cells",
+      "retinal bipolar cells",
+      "retinal ganglion cells",
+      "retinal horizontal cells",
+      "retinal pigment epithelial cells",
+      "rod photoreceptor cells",
+      "sertoli cells",
+      "urothelial cells"
+    ],
+    "converged": true,
+    "n_iter": 3697,
+    "dtheta_last": 9.999692390794124e-08,
+    "zero_vs_warm_max_dtheta": 0.0,
+    "hyper": {
+      "lam": {
+        "IFNAR1": 0.5125517995520309,
+        "IFNAR2": 0.46553845350289585,
+        "IFNLR1": 0.3111665861568014,
+        "IL10RB": 0.4622379175516477,
+        "ISG15": 0.5128472081043031,
+        "MX1": 0.7217097389605335
+      },
+      "sigma2": {
+        "IFNAR1": 0.7110398678311308,
+        "IFNAR2": 0.8571385241076065,
+        "IFNLR1": 0.8835698765940374,
+        "IL10RB": 0.7744514991484246,
+        "ISG15": 0.6305932369355548,
+        "MX1": 0.4012768831598912
+      },
+      "delta2": {
+        "IFNAR1": 0.0,
+        "IFNAR2": 0.0,
+        "IFNLR1": 0.007345287103088016,
+        "IL10RB": 0.0,
+        "ISG15": 0.03175646634945978,
+        "MX1": 0.0
+      },
+      "tau2": {
+        "IFNAR1": 43.62941527874657,
+        "IFNAR2": 42.123237818291415,
+        "IFNLR1": 52.821221709561094,
+        "IL10RB": 52.317866834030816,
+        "ISG15": 40.18176589109425,
+        "MX1": 39.6453830151594
+      },
+      "omega2": {
+        "IFNAR1": 7.309529222980362e-05,
+        "IFNAR2": 0.00038872439056601867,
+        "IFNLR1": 0.00010435185785098578,
+        "IL10RB": 0.018361281487022325,
+        "ISG15": 0.02258818926795101,
+        "MX1": 0.10502601641072852
+      }
+    },
+    "agreement_with_frozen_delta": {
+      "spearman_theta_vs_frozen_delta": 0.9292803338344136,
+      "p": 1.249723017892269e-67,
+      "top20_overlap": 11,
+      "bottom20_overlap": 14,
+      "n": 154
+    },
+    "comparison_vs_wp21": {
+      "spearman_theta_wp22_vs_wp21": 0.9586978486409228,
+      "top20_overlap": 17,
+      "bottom20_overlap": 16,
+      "armB_vs_armA_spearman": 0.999073412356145
+    },
+    "i2_triple_definition": {
+      "d2_only": {
+        "n_cells_with_k_ge_2": 30,
+        "sum_Q": 231.53878787355075,
+        "sum_df": 157.0,
+        "I2_pooled": 0.32192786598787193,
+        "median_I2": 0.005989372932695819,
+        "mean_I2": 0.2210339528539105,
+        "n_cells_I2_gt_0.5": 7
+      },
+      "no_d2": {
+        "n_cells_with_k_ge_2": 30,
+        "sum_Q": 233.2776426759511,
+        "sum_df": 157.0,
+        "I2_pooled": 0.32698222513294745,
+        "median_I2": 0.018227385683807128,
+        "mean_I2": 0.2233506236176143,
+        "n_cells_I2_gt_0.5": 7
+      },
+      "d2_plus_o2": {
+        "n_cells_with_k_ge_2": 30,
+        "sum_Q": 213.61486218837786,
+        "sum_df": 157.0,
+        "I2_pooled": 0.2650324121102193,
+        "median_I2": 0.0,
+        "mean_I2": 0.19824865711853432,
+        "n_cells_I2_gt_0.5": 5
+      }
+    }
+  },
+  "expanded_loao_overview": {
+    "n_folds": 26,
+    "all_converged": true,
+    "n_pairs_total": 213,
+    "all_theta_cov": 0.8779342723004695,
+    "all_theta_rho": 0.5782522322496673,
+    "all_dedup_theta_cov": 0.8617021276595744,
+    "all_dedup_theta_rho": 0.5831730500065919,
+    "all_delta_cov_fixed": 0.7981220657276995,
+    "all_delta_rho": 0.5192122683874957,
+    "new_theta_cov": 0.8356164383561644,
+    "new_theta_rho": 0.6920804385247857
+  },
+  "expanded_donor_sensitivity_overview": {
+    "median_phi2_primary": {
+      "phi2_per_gene": {
+        "IFNAR1": 1.1823132521401525,
+        "IFNAR2": 1.1207789856013282,
+        "IFNLR1": 0.37371533946413193,
+        "IL10RB": 0.9332588581627943,
+        "ISG15": 1.2818181435786717,
+        "MX1": 0.7323297166443803
+      },
+      "converged": true,
+      "n_iter": 57,
+      "zero_vs_warm_max_dtheta": 0.0,
+      "sd_ratio_all_median": 0.9999679538524365,
+      "sd_ratio_linked_median": 1.0673631770695395,
+      "sd_ratio_linked_max": 1.2570611565544365,
+      "sd_ratio_hpa_only_median": 0.9999679538524365,
+      "spearman_vs_expanded_main": 0.9988204079285674,
+      "top20_overlap": 19,
+      "bottom20_overlap": 20
+    },
+    "mean_phi2_upper_bound": {
+      "phi2_per_gene": {
+        "IFNAR1": 14.587891682847465,
+        "IFNAR2": 5.075858073290219,
+        "IFNLR1": 1.3340464367573857,
+        "IL10RB": 5.868573398388026,
+        "ISG15": 2.883786833475475,
+        "MX1": 87.83742826051241
+      },
+      "converged": true,
+      "n_iter": 44,
+      "zero_vs_warm_max_dtheta": 0.0,
+      "sd_ratio_all_median": 0.9784083733900781,
+      "sd_ratio_linked_median": 1.2274552337556381,
+      "sd_ratio_linked_max": 1.7677820887974065,
+      "sd_ratio_hpa_only_median": 0.9784083733900781,
+      "spearman_vs_expanded_main": 0.986748482384156,
+      "top20_overlap": 17,
+      "bottom20_overlap": 18
+    }
+  }
+}

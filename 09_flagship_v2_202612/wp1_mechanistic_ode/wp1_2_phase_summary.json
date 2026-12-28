@@ -1,0 +1,2509 @@
+{
+  "wp": "WP1.2-B",
+  "spec": "WP1_2_SPEC.md v1.0 (2026-12-20) section 3.3",
+  "script": "wp1_2_phase_map.py",
+  "run_utc": "2026-12-19T17:04:25Z",
+  "smoke": false,
+  "grid_cell": "median_cell_154",
+  "solver": {
+    "entry": "wp1_2_workers.worker_phase_points -> wp1_2_model.apply_phase_axes -> wp1_2_model.delta_r_of",
+    "rtol": 1e-09,
+    "atol": 1e-11,
+    "n_eval": 145,
+    "method": "LSODA",
+    "need_mock": "True for both tone band points on grids; True for the cell nominal point and for feedback=1 tone band points",
+    "n_workers": 3,
+    "n_solves_estimate": {
+      "grid": 7500,
+      "cells": 3850
+    }
+  },
+  "phase_rules": {
+    "tone_band_factor": 1.25,
+    "tone_lo_formula": "tone_scale / 1.25",
+    "tone_hi_formula": "tone_scale * 1.25",
+    "slope_formula": "DeltaR(tone_hi) - DeltaR(tone_lo)",
+    "M1": "slope_sign > 0",
+    "M2": "slope_sign < 0",
+    "flat": "slope_sign == 0",
+    "M3": "max(DeltaR_rel(tone_lo), DeltaR_rel(tone_hi)) < 0.02 (frozen in spec, never tuned)",
+    "priority": "M3 first, then M1/M2/flat",
+    "feedback_levels": [
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "feedback_flip": "slope sign sequence over the 5 feedback levels contains BOTH a positive and a negative sign",
+    "slope_rel_formula": "(DeltaR_hi - DeltaR_lo) / (0.5*(DeltaR_hi + DeltaR_lo) + 1e-12) at feedback_scale=1",
+    "phase_critical": "feedback_flip OR |slope_rel| < median_154(|slope_rel|)",
+    "median_abs_slope_rel_threshold": 0.27921502714408436
+  },
+  "grids": {
+    "G1": {
+      "description": "kappa_scale x kpna_scale, 25x25 log grid, tone_scale=1, feedback_scale=1",
+      "x_axis": "kappa_scale",
+      "y_axis": "kpna_scale",
+      "x_values": [
+        0.3,
+        0.33020825137566284,
+        0.3634582975885765,
+        0.4000564296489972,
+        0.44033978028662085,
+        0.4846794295319622,
+        0.5334838230116768,
+        0.5872025344462981,
+        0.6463304070095651,
+        0.7114121116984965,
+        0.783047164704761,
+        0.8618954500060994,
+        0.9486832980505138,
+        1.0442101765285232,
+        1.1493560548671864,
+        1.2650895102857467,
+        1.3924766500838335,
+        1.5326909323520783,
+        1.6870239755710472,
+        1.8568974566737815,
+        2.043876207173884,
+        2.2496826279973674,
+        2.476212555804055,
+        2.7255527269550606,
+        3.0
+      ],
+      "y_values": [
+        0.1,
+        0.12115276586285884,
+        0.14677992676220694,
+        0.1778279410038923,
+        0.2154434690031884,
+        0.2610157215682537,
+        0.316227766016838,
+        0.3831186849557288,
+        0.46415888336127786,
+        0.5623413251903492,
+        0.6812920690579614,
+        0.8254041852680184,
+        1.0,
+        1.2115276586285884,
+        1.46779926762207,
+        1.778279410038923,
+        2.1544346900318834,
+        2.6101572156825377,
+        3.1622776601683795,
+        3.8311868495572874,
+        4.64158883361278,
+        5.623413251903491,
+        6.812920690579611,
+        8.254041852680187,
+        10.0
+      ],
+      "fixed_axes": {
+        "tone_scale": 1.0,
+        "feedback_scale": 1.0
+      },
+      "n_points": 625,
+      "grid_shape": [
+        25,
+        25
+      ],
+      "phase_counts": {
+        "M1": 529,
+        "M2": 63,
+        "M3": 33,
+        "flat": 0
+      },
+      "m1m2_counts_before_m3": {
+        "M1": 545,
+        "M2": 80,
+        "flat": 0
+      },
+      "m3_slope_sign_breakdown": {
+        "M1": 16,
+        "M2": 17,
+        "flat": 0
+      },
+      "ranges": {
+        "DeltaR_lo": [
+          0.5479624617671561,
+          390.2256530197236
+        ],
+        "DeltaR_hi": [
+          0.8981469120749921,
+          471.4330443692995
+        ],
+        "DeltaR_rel_lo": [
+          0.004875604722764687,
+          0.5104410268358421
+        ],
+        "DeltaR_rel_hi": [
+          0.003696906459929046,
+          0.5080159990583323
+        ],
+        "max_DeltaR_rel": [
+          0.004875604722764687,
+          0.5104410268358421
+        ],
+        "slope": [
+          -8.813534681564306,
+          95.9263459290674
+        ]
+      },
+      "boundary": {
+        "definition": "adjacent grid points along the kappa_scale (x) / kpna_scale (y) axes whose raw slope_sign is non-zero and changes sign (M1<->M2); pre-M3 raw sign",
+        "n_adjacent_sign_transitions_along_x": 1,
+        "n_adjacent_sign_transitions_along_y": 25,
+        "n_rows_with_both_signs": 1
+      }
+    },
+    "G2": {
+      "description": "tone_scale x feedback_scale, 25x25 grid (tone log 0.1-10, feedback linear 0-2), kappa_scale=1, kpna_scale=1",
+      "x_axis": "tone_scale",
+      "y_axis": "feedback_scale",
+      "x_values": [
+        0.1,
+        0.12115276586285884,
+        0.14677992676220694,
+        0.1778279410038923,
+        0.2154434690031884,
+        0.2610157215682537,
+        0.316227766016838,
+        0.3831186849557288,
+        0.46415888336127786,
+        0.5623413251903492,
+        0.6812920690579614,
+        0.8254041852680184,
+        1.0,
+        1.2115276586285884,
+        1.46779926762207,
+        1.778279410038923,
+        2.1544346900318834,
+        2.6101572156825377,
+        3.1622776601683795,
+        3.8311868495572874,
+        4.64158883361278,
+        5.623413251903491,
+        6.812920690579611,
+        8.254041852680187,
+        10.0
+      ],
+      "y_values": [
+        0.0,
+        0.08333333333333333,
+        0.16666666666666666,
+        0.25,
+        0.3333333333333333,
+        0.4166666666666667,
+        0.5,
+        0.5833333333333334,
+        0.6666666666666666,
+        0.75,
+        0.8333333333333334,
+        0.9166666666666666,
+        1.0,
+        1.0833333333333333,
+        1.1666666666666667,
+        1.25,
+        1.3333333333333333,
+        1.4166666666666667,
+        1.5,
+        1.5833333333333333,
+        1.6666666666666667,
+        1.75,
+        1.8333333333333333,
+        1.9166666666666667,
+        2.0
+      ],
+      "fixed_axes": {
+        "kappa_scale": 1.0,
+        "kpna_scale": 1.0
+      },
+      "n_points": 625,
+      "grid_shape": [
+        25,
+        25
+      ],
+      "phase_counts": {
+        "M1": 625,
+        "M2": 0,
+        "M3": 0,
+        "flat": 0
+      },
+      "m1m2_counts_before_m3": {
+        "M1": 625,
+        "M2": 0,
+        "flat": 0
+      },
+      "m3_slope_sign_breakdown": {
+        "M1": 0,
+        "M2": 0,
+        "flat": 0
+      },
+      "ranges": {
+        "DeltaR_lo": [
+          6.850230286433199,
+          618.9229702314715
+        ],
+        "DeltaR_hi": [
+          14.03507104053885,
+          634.2624634299286
+        ],
+        "DeltaR_rel_lo": [
+          0.1633755613918053,
+          0.373122358047252
+        ],
+        "DeltaR_rel_hi": [
+          0.17341936781087605,
+          0.3731356361682198
+        ],
+        "max_DeltaR_rel": [
+          0.17341936781087605,
+          0.3731356361682198
+        ],
+        "slope": [
+          7.184840754105652,
+          103.20975397045555
+        ]
+      },
+      "boundary": {
+        "definition": "adjacent grid points along the feedback_scale axis (fixed tone row) whose raw slope_sign is non-zero and changes sign (M1<->M2); computed on raw pre-M3 slope sign, plus a non-M3 subset",
+        "n_rows_total": 25,
+        "n_rows_with_both_signs": 0,
+        "n_adjacent_sign_transitions": 0,
+        "n_adjacent_sign_transitions_non_M3": 0,
+        "rows": [
+          {
+            "row_i": 0,
+            "tone_scale": 0.1,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 1,
+            "tone_scale": 0.12115276586285884,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 2,
+            "tone_scale": 0.14677992676220694,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 3,
+            "tone_scale": 0.1778279410038923,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 4,
+            "tone_scale": 0.2154434690031884,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 5,
+            "tone_scale": 0.2610157215682537,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 6,
+            "tone_scale": 0.316227766016838,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 7,
+            "tone_scale": 0.3831186849557288,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 8,
+            "tone_scale": 0.46415888336127786,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 9,
+            "tone_scale": 0.5623413251903492,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 10,
+            "tone_scale": 0.6812920690579614,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 11,
+            "tone_scale": 0.8254041852680184,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 12,
+            "tone_scale": 1.0,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 13,
+            "tone_scale": 1.2115276586285884,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 14,
+            "tone_scale": 1.46779926762207,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 15,
+            "tone_scale": 1.778279410038923,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 16,
+            "tone_scale": 2.1544346900318834,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 17,
+            "tone_scale": 2.6101572156825377,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 18,
+            "tone_scale": 3.1622776601683795,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 19,
+            "tone_scale": 3.8311868495572874,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 20,
+            "tone_scale": 4.64158883361278,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 21,
+            "tone_scale": 5.623413251903491,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 22,
+            "tone_scale": 6.812920690579611,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 23,
+            "tone_scale": 8.254041852680187,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          },
+          {
+            "row_i": 24,
+            "tone_scale": 10.0,
+            "n_pos": 25,
+            "n_neg": 0,
+            "n_zero": 0,
+            "n_m3": 0,
+            "has_both_signs": false,
+            "n_adjacent_sign_transitions": 0,
+            "transitions": [],
+            "n_adjacent_sign_transitions_non_M3": 0,
+            "transitions_non_M3": []
+          }
+        ]
+      }
+    }
+  },
+  "grid_total": {
+    "n_points": 1250,
+    "phase_counts": {
+      "M1": 1154,
+      "M2": 63,
+      "M3": 33,
+      "flat": 0
+    }
+  },
+  "cells_154": {
+    "n_cells": 154,
+    "n_Q2_highD_lowK": 47,
+    "n_other": 107,
+    "phase_counts": {
+      "M1": 140,
+      "M2": 3,
+      "M3": 11,
+      "flat": 0
+    },
+    "m1m2_counts_nominal": {
+      "M1": 142,
+      "M2": 3,
+      "flat": 9
+    },
+    "M3_count": 11,
+    "M3_names": [
+      "adrenal medulla cells",
+      "cone photoreceptor cells",
+      "erythrocytes",
+      "hepatic stellate cells",
+      "megakaryocytes",
+      "myosatellite cells",
+      "oocytes",
+      "respiratory ionocytes",
+      "retinal ganglion cells",
+      "retinal pigment epithelial cells",
+      "thymic myoid cells"
+    ],
+    "feedback_flip_total": 28,
+    "feedback_flip_names": [
+      "alveolar cells type 1",
+      "b-cells",
+      "brain excitatory neurons",
+      "brain inhibitory neurons",
+      "cardiomyocytes",
+      "cdc",
+      "endometrial glandular cells",
+      "epicardial cells",
+      "fibro-adipogenic progenitors",
+      "innate lymphoid cells",
+      "macrophages",
+      "mesothelial cells",
+      "microglia",
+      "monocytes",
+      "myonuclei",
+      "neutrophil progenitors",
+      "nk-cells",
+      "ocular epithelial cells",
+      "other brain neurons",
+      "pdcs",
+      "pericytes",
+      "plasma cells",
+      "podocytes",
+      "rod photoreceptor cells",
+      "t-cells",
+      "thymocytes",
+      "urothelial cells",
+      "vascular endothelial cells"
+    ],
+    "phase_critical_total": 77,
+    "phase_critical_names": [
+      "adrenal medulla cells",
+      "alveolar cells type 1",
+      "b-cells",
+      "brain excitatory neurons",
+      "brain inhibitory neurons",
+      "cardiomyocytes",
+      "cdc",
+      "choroid plexus epithelial cells",
+      "colonocytes",
+      "cone photoreceptor cells",
+      "endometrial ciliated cells",
+      "endometrial glandular cells",
+      "endometrial luminal cells",
+      "endometrial secretory cells",
+      "endometrial stromal cells",
+      "enterocytes",
+      "ependymal cells",
+      "epicardial cells",
+      "epididymal basal cells",
+      "epididymal clear cells",
+      "epididymal efferent duct ciliated cells",
+      "erythrocytes",
+      "esophageal apical cells",
+      "extravillous trophoblasts",
+      "fallopian secretory cells",
+      "fallopian tube ciliated cells",
+      "fibro-adipogenic progenitors",
+      "fibroblasts",
+      "foveolar cells",
+      "goblet cells",
+      "gonadotrophs",
+      "hepatic stellate cells",
+      "hepatocytes",
+      "hofbauer cells",
+      "innate lymphoid cells",
+      "kupffer cells",
+      "lymphatic endothelial cells",
+      "macrophages",
+      "mast cells",
+      "medullary thymic epithelial cells",
+      "mesothelial cells",
+      "microglia",
+      "migrating cytotrophoblasts",
+      "monocyte progenitors",
+      "monocytes",
+      "myonuclei",
+      "myosatellite cells",
+      "neutrophil progenitors",
+      "nk-cells",
+      "ocular epithelial cells",
+      "oligodendrocyte progenitor cells",
+      "oligodendrocytes",
+      "other brain neurons",
+      "pancreatic duct cells",
+      "pancreatic islet cells",
+      "pdcs",
+      "pericytes",
+      "pituicytes/fscs",
+      "plasma cells",
+      "podocytes",
+      "prostatic club cells",
+      "respiratory ciliated cells",
+      "respiratory ionocytes",
+      "retinal amacrine cells",
+      "retinal bipolar cells",
+      "retinal ganglion cells",
+      "retinal pigment epithelial cells",
+      "rod photoreceptor cells",
+      "salivary myoepithelial cells",
+      "schwann cells",
+      "t-cells",
+      "thymic myoid cells",
+      "thymocytes",
+      "transitional alveolar cells",
+      "urothelial cells",
+      "vascular endothelial cells",
+      "vascular smooth muscle cells"
+    ],
+    "median_abs_slope_rel_threshold": 0.27921502714408436,
+    "DeltaR_range": [
+      0.0,
+      583.3713742472971
+    ],
+    "DeltaR_rel_range": [
+      0.0,
+      0.4102615415140111
+    ],
+    "slope_rel_range": [
+      -0.29148994757767444,
+      0.6316287466029435
+    ],
+    "Q2_highD_lowK": {
+      "n": 47,
+      "phase_counts": {
+        "M1": 47,
+        "M2": 0,
+        "M3": 0,
+        "flat": 0
+      },
+      "m1m2_counts_nominal": {
+        "M1": 47,
+        "M2": 0,
+        "flat": 0
+      },
+      "M3_count": 0,
+      "M1_names": [
+        "basal prostatic cells",
+        "breast myoepithelial cells",
+        "breast secretory cells",
+        "cdc",
+        "cholangiocytes",
+        "colonocytes",
+        "conjunctival goblet cells",
+        "decidual stromal cells",
+        "endometrial glandular cells",
+        "endometrial secretory cells",
+        "enteric transient amplifying cells",
+        "enterocytes",
+        "epididymal basal cells",
+        "epididymal clear cells",
+        "epididymal efferent duct absorptive cells",
+        "epididymal efferent duct ciliated cells",
+        "epididymal principal cells",
+        "esophageal apical cells",
+        "esophageal basal cells",
+        "esophageal suprabasal cells",
+        "extravillous trophoblasts",
+        "fallopian secretory cells",
+        "fallopian tube ciliated cells",
+        "fibroblasts",
+        "foveolar cells",
+        "gastric chief cells",
+        "gastric progenitor cells",
+        "goblet cells",
+        "granulosa cells",
+        "hepatocytes",
+        "hofbauer cells",
+        "kupffer cells",
+        "migrating cytotrophoblasts",
+        "mucous neck cells",
+        "ovarian stromal cells",
+        "pancreatic acinar cells",
+        "pancreatic duct cells",
+        "paneth cells",
+        "parietal cells",
+        "prostatic club cells",
+        "prostatic hillock cells",
+        "respiratory secretory cells",
+        "salivary duct cells",
+        "schwann cells",
+        "submucosal glandular cells",
+        "suprabasal keratinocytes",
+        "syncytiotrophoblasts"
+      ],
+      "M2_names": [],
+      "M3_names": [],
+      "flat_names": [],
+      "feedback_flip_count": 2,
+      "feedback_flip_names": [
+        "cdc",
+        "endometrial glandular cells"
+      ],
+      "phase_critical_count": 22,
+      "phase_critical_names": [
+        "cdc",
+        "colonocytes",
+        "endometrial glandular cells",
+        "endometrial secretory cells",
+        "enterocytes",
+        "epididymal basal cells",
+        "epididymal clear cells",
+        "epididymal efferent duct ciliated cells",
+        "esophageal apical cells",
+        "extravillous trophoblasts",
+        "fallopian secretory cells",
+        "fallopian tube ciliated cells",
+        "fibroblasts",
+        "foveolar cells",
+        "goblet cells",
+        "hepatocytes",
+        "hofbauer cells",
+        "kupffer cells",
+        "migrating cytotrophoblasts",
+        "pancreatic duct cells",
+        "prostatic club cells",
+        "schwann cells"
+      ],
+      "slope_rel_min": 0.14573389322624403,
+      "slope_rel_max": 0.5625700797848868,
+      "slope_rel_median_abs": 0.28423520487942344
+    },
+    "other_107": {
+      "n": 107,
+      "phase_counts": {
+        "M1": 93,
+        "M2": 3,
+        "M3": 11,
+        "flat": 0
+      },
+      "m1m2_counts_nominal": {
+        "M1": 95,
+        "M2": 3,
+        "flat": 9
+      },
+      "M3_count": 11,
+      "M1_names": [
+        "adipocytes",
+        "adrenal cortex cells",
+        "alveolar cells type 1",
+        "alveolar cells type 2",
+        "astrocytes",
+        "basal keratinocytes",
+        "bergmann glia",
+        "brain excitatory neurons",
+        "brain inhibitory neurons",
+        "breast hormone-responsive cells",
+        "breast lactating cells",
+        "cardiomyocytes",
+        "choroid plexus epithelial cells",
+        "corticotrophs",
+        "cytotrophoblasts",
+        "differentiating spermatogonia",
+        "distal convoluted tubule cells",
+        "early primary spermatocytes",
+        "early spermatids",
+        "endometrial ciliated cells",
+        "endometrial luminal cells",
+        "endometrial stromal cells",
+        "enteric stem cells",
+        "ependymal cells",
+        "erythrocyte progenitors",
+        "fibro-adipogenic progenitors",
+        "gonadotrophs",
+        "hematopoietic stem cells",
+        "innate lymphoid cells",
+        "lacrimal acinar cells",
+        "lactotrophs",
+        "late primary spermatocytes",
+        "late spermatids",
+        "leydig cells",
+        "loop of henle epithelial cells",
+        "lymphatic endothelial cells",
+        "macrophages",
+        "mast cells",
+        "medullary thymic epithelial cells",
+        "megakaryocyte progenitors",
+        "megakaryocyte-erythroid progenitors",
+        "melanocytes",
+        "mesothelial cells",
+        "microglia",
+        "monocyte progenitors",
+        "monocytes",
+        "myonuclei",
+        "müller glia",
+        "neuroendocrine cells",
+        "neutrophil progenitors",
+        "nk-cells",
+        "ocular epithelial cells",
+        "oligodendrocyte progenitor cells",
+        "oligodendrocytes",
+        "other brain neurons",
+        "pancreatic islet cells",
+        "papillary tip epithelial cells",
+        "pdcs",
+        "pericytes",
+        "peritubular myoid cells",
+        "pituicytes/fscs",
+        "pituitary stem cells",
+        "plasma cells",
+        "platelets",
+        "podocytes",
+        "prostatic glandular cells",
+        "proximal tubule cells",
+        "renal collecting duct intercalated cells",
+        "renal collecting duct principal cells",
+        "renal connecting tubule cells",
+        "respiratory basal cells",
+        "respiratory ciliated cells",
+        "respiratory deuterosomal cells",
+        "retinal amacrine cells",
+        "retinal bipolar cells",
+        "retinal horizontal cells",
+        "rod photoreceptor cells",
+        "salivary acinar cells",
+        "salivary basal cells",
+        "salivary ionocytes",
+        "salivary myoepithelial cells",
+        "sertoli cells",
+        "smooth muscle cells",
+        "somatotrophs",
+        "t-cells",
+        "thymocytes",
+        "thyrotrophs",
+        "transitional alveolar cells",
+        "tuft cells",
+        "undifferentiated spermatogonia",
+        "urothelial cells",
+        "vascular endothelial cells",
+        "vascular smooth muscle cells"
+      ],
+      "M2_names": [
+        "b-cells",
+        "epicardial cells",
+        "neutrophils"
+      ],
+      "M3_names": [
+        "adrenal medulla cells",
+        "cone photoreceptor cells",
+        "erythrocytes",
+        "hepatic stellate cells",
+        "megakaryocytes",
+        "myosatellite cells",
+        "oocytes",
+        "respiratory ionocytes",
+        "retinal ganglion cells",
+        "retinal pigment epithelial cells",
+        "thymic myoid cells"
+      ],
+      "flat_names": [],
+      "feedback_flip_count": 26,
+      "feedback_flip_names": [
+        "alveolar cells type 1",
+        "b-cells",
+        "brain excitatory neurons",
+        "brain inhibitory neurons",
+        "cardiomyocytes",
+        "epicardial cells",
+        "fibro-adipogenic progenitors",
+        "innate lymphoid cells",
+        "macrophages",
+        "mesothelial cells",
+        "microglia",
+        "monocytes",
+        "myonuclei",
+        "neutrophil progenitors",
+        "nk-cells",
+        "ocular epithelial cells",
+        "other brain neurons",
+        "pdcs",
+        "pericytes",
+        "plasma cells",
+        "podocytes",
+        "rod photoreceptor cells",
+        "t-cells",
+        "thymocytes",
+        "urothelial cells",
+        "vascular endothelial cells"
+      ],
+      "phase_critical_count": 55,
+      "phase_critical_names": [
+        "adrenal medulla cells",
+        "alveolar cells type 1",
+        "b-cells",
+        "brain excitatory neurons",
+        "brain inhibitory neurons",
+        "cardiomyocytes",
+        "choroid plexus epithelial cells",
+        "cone photoreceptor cells",
+        "endometrial ciliated cells",
+        "endometrial luminal cells",
+        "endometrial stromal cells",
+        "ependymal cells",
+        "epicardial cells",
+        "erythrocytes",
+        "fibro-adipogenic progenitors",
+        "gonadotrophs",
+        "hepatic stellate cells",
+        "innate lymphoid cells",
+        "lymphatic endothelial cells",
+        "macrophages",
+        "mast cells",
+        "medullary thymic epithelial cells",
+        "mesothelial cells",
+        "microglia",
+        "monocyte progenitors",
+        "monocytes",
+        "myonuclei",
+        "myosatellite cells",
+        "neutrophil progenitors",
+        "nk-cells",
+        "ocular epithelial cells",
+        "oligodendrocyte progenitor cells",
+        "oligodendrocytes",
+        "other brain neurons",
+        "pancreatic islet cells",
+        "pdcs",
+        "pericytes",
+        "pituicytes/fscs",
+        "plasma cells",
+        "podocytes",
+        "respiratory ciliated cells",
+        "respiratory ionocytes",
+        "retinal amacrine cells",
+        "retinal bipolar cells",
+        "retinal ganglion cells",
+        "retinal pigment epithelial cells",
+        "rod photoreceptor cells",
+        "salivary myoepithelial cells",
+        "t-cells",
+        "thymic myoid cells",
+        "thymocytes",
+        "transitional alveolar cells",
+        "urothelial cells",
+        "vascular endothelial cells",
+        "vascular smooth muscle cells"
+      ],
+      "slope_rel_min": -0.29148994757767444,
+      "slope_rel_max": 0.6316287466029435,
+      "slope_rel_median_abs": 0.27553734671683544
+    },
+    "fisher_primary": {
+      "feedback_flip_Q2_vs_other107": {
+        "test": "scipy.stats.fisher_exact(table, alternative='two-sided')",
+        "table_layout": "[[Q2_positive, Q2_negative], [other107_positive, other107_negative]]",
+        "table": [
+          [
+            2,
+            45
+          ],
+          [
+            26,
+            81
+          ]
+        ],
+        "n_Q2": 47,
+        "n_other107": 107,
+        "odds_ratio": 0.13846153846153847,
+        "odds_ratio_nonfinite": false,
+        "odds_ratio_raw": null,
+        "p_two_sided": 0.0026264526637297617
+      },
+      "phase_critical_Q2_vs_other107": {
+        "test": "scipy.stats.fisher_exact(table, alternative='two-sided')",
+        "table_layout": "[[Q2_positive, Q2_negative], [other107_positive, other107_negative]]",
+        "table": [
+          [
+            22,
+            25
+          ],
+          [
+            55,
+            52
+          ]
+        ],
+        "n_Q2": 47,
+        "n_other107": 107,
+        "odds_ratio": 0.832,
+        "odds_ratio_nonfinite": false,
+        "odds_ratio_raw": null,
+        "p_two_sided": 0.7265764889122679
+      }
+    },
+    "fisher_secondary_descriptive": {
+      "M3_Q2_vs_other107": {
+        "test": "scipy.stats.fisher_exact(table, alternative='two-sided')",
+        "table_layout": "[[Q2_positive, Q2_negative], [other107_positive, other107_negative]]",
+        "table": [
+          [
+            0,
+            47
+          ],
+          [
+            11,
+            96
+          ]
+        ],
+        "n_Q2": 47,
+        "n_other107": 107,
+        "odds_ratio": 0.0,
+        "odds_ratio_nonfinite": false,
+        "odds_ratio_raw": null,
+        "p_two_sided": 0.01894996457332919
+      },
+      "M1_vs_M2_among_non_M3_Q2_vs_other107": {
+        "test": "scipy.stats.fisher_exact(table, alternative='two-sided')",
+        "table_layout": "[[Q2_positive, Q2_negative], [other107_positive, other107_negative]]",
+        "table": [
+          [
+            47,
+            0
+          ],
+          [
+            93,
+            3
+          ]
+        ],
+        "n_Q2": 47,
+        "n_other107": 96,
+        "odds_ratio": null,
+        "odds_ratio_nonfinite": true,
+        "odds_ratio_raw": "inf",
+        "p_two_sided": 0.5508716635477199
+      },
+      "note": "secondary tests are descriptive only; the two primary tests are feedback flip and phase_critical (as requested)"
+    },
+    "m1_to_m2_flip_records": [
+      {
+        "cell_type": "alveolar cells type 1",
+        "quadrant": "Q1_highD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.18519282882064167,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M1",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -11.514607694481356,
+          66.54896278101808,
+          71.34424086414691,
+          69.09310548199392,
+          65.6789050671469
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "b-cells",
+        "quadrant": "Q1_highD_highK",
+        "phase_M1M2_nominal": "M2",
+        "phase_label": "M2",
+        "is_M3": false,
+        "slope_rel": -0.007443079412717682,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M2",
+          "M2",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -53.084053264592285,
+          -33.7026633541667,
+          -3.360128524556785,
+          15.74277263296949,
+          27.713146913503692
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "brain excitatory neurons",
+        "quadrant": "Q1_highD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.11700169142340269,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M1",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -48.50431041584761,
+          28.178802131136536,
+          49.28978541418337,
+          55.519477600114385,
+          57.04351775154504
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "brain inhibitory neurons",
+        "quadrant": "Q1_highD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.1705826389470332,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M1",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -9.241057453009603,
+          57.469073427069986,
+          62.679213335364125,
+          60.92397504251022,
+          57.96190634790901
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "cardiomyocytes",
+        "quadrant": "Q3_lowD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.2494274013410855,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M1",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -18.99703329630495,
+          74.74285261418481,
+          68.15462457699732,
+          61.128804121979755,
+          55.46152377240617
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "cdc",
+        "quadrant": "Q2_highD_lowK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.15037205988090452,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M1",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -41.41784114719849,
+          50.38697506960739,
+          64.175904981661,
+          65.86840852330255,
+          64.53247576972063
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "endometrial glandular cells",
+        "quadrant": "Q2_highD_lowK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.21128944044985543,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M1",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -9.560083938552225,
+          76.20194077719663,
+          76.23839575629006,
+          71.50646165218336,
+          66.67033250561576
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "epicardial cells",
+        "quadrant": "Q4_lowD_lowK",
+        "phase_M1M2_nominal": "M2",
+        "phase_label": "M2",
+        "is_M3": false,
+        "slope_rel": -0.02482264132315018,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M2",
+          "M2",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -14.434681709147526,
+          -56.15371663544329,
+          -8.588301171365174,
+          11.241597638988424,
+          19.763131151261177
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "fibro-adipogenic progenitors",
+        "quadrant": "Q3_lowD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.22439177758647974,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M1",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -79.14994720669733,
+          61.36072047881356,
+          56.70837135343811,
+          50.6145670512106,
+          45.66175085941009
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "innate lymphoid cells",
+        "quadrant": "Q1_highD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.1544533811395519,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M1",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -69.67210591812739,
+          44.87204803275898,
+          57.11814049164525,
+          57.262507213358504,
+          55.03239208749687
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "macrophages",
+        "quadrant": "Q1_highD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.1241630147584117,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M1",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -28.421723697367497,
+          42.21353603096941,
+          60.410506960135535,
+          66.1288777747713,
+          67.5729767152477
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "mesothelial cells",
+        "quadrant": "Q3_lowD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.0629520746168571,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M2",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -115.23354883294417,
+          -6.067322274770845,
+          32.20320935476593,
+          48.504289731840004,
+          56.26732377341466
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "microglia",
+        "quadrant": "Q1_highD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.03312445712672613,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M2",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -39.8819504682574,
+          -10.630981162703847,
+          15.646700583969846,
+          30.836096676877332,
+          39.80927129411407
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "monocytes",
+        "quadrant": "Q1_highD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.13299596339953554,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M1",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -28.398879651513425,
+          43.08608293920645,
+          57.352579996354734,
+          59.34921032283319,
+          58.22101335556141
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "myonuclei",
+        "quadrant": "Q3_lowD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.06488810596025381,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M2",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -84.28641092378302,
+          -1.818690100898948,
+          22.79362774601509,
+          33.203558512916345,
+          38.13191808995191
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "neutrophil progenitors",
+        "quadrant": "Q3_lowD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.14794939920514363,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M1",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -89.86416664094872,
+          32.03638870968666,
+          45.77429246287255,
+          46.679948193982455,
+          45.099189140466535
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "nk-cells",
+        "quadrant": "Q1_highD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.14701278664964487,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M1",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -66.72649358119247,
+          40.782792332171994,
+          53.305174966961204,
+          53.49803792239726,
+          51.32274650896102
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "ocular epithelial cells",
+        "quadrant": "Q1_highD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.028456314967972275,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M2",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -64.86467915000014,
+          -13.203551944878313,
+          15.296742107263526,
+          31.95087271249156,
+          42.119241588496436
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "other brain neurons",
+        "quadrant": "Q1_highD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.16790147800196753,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M1",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -13.207059355983574,
+          58.47289137902396,
+          65.93311143155154,
+          65.20815947524727,
+          62.735703045037894
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "pdcs",
+        "quadrant": "Q1_highD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.08971449595130639,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M1",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -11.520233345704128,
+          33.27361916262737,
+          52.14210092399469,
+          61.509396578153144,
+          66.37725097702071
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "pericytes",
+        "quadrant": "Q1_highD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.21516222753929146,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M1",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -9.053792724619598,
+          62.55822226953495,
+          56.664792468187784,
+          50.41208141445759,
+          45.43268128451507
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "plasma cells",
+        "quadrant": "Q1_highD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.05995174546175235,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M1",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -23.039530316974833,
+          7.5767891915628525,
+          32.15908579252289,
+          45.44706492168592,
+          52.718425534173775
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "podocytes",
+        "quadrant": "Q3_lowD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.11963052014660158,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M1",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -13.304349926410964,
+          40.37966307409897,
+          56.84829521552251,
+          62.66115880534659,
+          64.5044625298429
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "rod photoreceptor cells",
+        "quadrant": "Q3_lowD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.16427761388907053,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M1",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -114.19320408549356,
+          39.79425906857347,
+          54.02234889485703,
+          55.2868927547031,
+          53.80510637043864
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "t-cells",
+        "quadrant": "Q1_highD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.08723742136726088,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M1",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -76.19380805676224,
+          6.005928029328629,
+          37.37089504031792,
+          48.63728588029943,
+          53.00028442771497
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "thymocytes",
+        "quadrant": "Q1_highD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.03594708123099948,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M2",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -91.61523768573261,
+          -19.2924389260279,
+          17.606520752063375,
+          35.7064237738839,
+          45.39381682929786
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "urothelial cells",
+        "quadrant": "Q1_highD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.09981081167631209,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M1",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -9.621291834465296,
+          37.97499160938719,
+          54.59290588461204,
+          62.33272035016512,
+          66.09216654528552
+        ],
+        "flip_direction": "M2->M1"
+      },
+      {
+        "cell_type": "vascular endothelial cells",
+        "quadrant": "Q1_highD_highK",
+        "phase_M1M2_nominal": "M1",
+        "phase_label": "M1",
+        "is_M3": false,
+        "slope_rel": 0.16243926633130895,
+        "feedback_levels": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ],
+        "slope_sign_sequence": [
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "phase_sequence": [
+          "M2",
+          "M1",
+          "M1",
+          "M1",
+          "M1"
+        ],
+        "slope_sequence": [
+          -25.127627382002174,
+          54.688296078796725,
+          56.22428603106766,
+          52.03749786023593,
+          47.71169056628662
+        ],
+        "flip_direction": "M2->M1"
+      }
+    ],
+    "nominal_reconciliation": {
+      "vs_wp1_1_reference_qss": {
+        "source": "wp1_1_ode_model.solve_qss_ode (6-state QSS reference, Radau, rtol=1e-10, atol=1e-12, n_eval=145)",
+        "n_cells": 12,
+        "cells": [
+          "median_cell_154",
+          "pdcs",
+          "urothelial cells",
+          "ocular epithelial cells",
+          "plasma cells",
+          "enterocytes",
+          "retinal pigment epithelial cells",
+          "epididymal basal cells",
+          "podocytes",
+          "monocyte progenitors",
+          "retinal horizontal cells",
+          "erythrocyte progenitors"
+        ],
+        "max_rel_diff": {
+          "L_mock": 1.632614159572573e-09,
+          "L_ebov": 7.895584100618722e-10,
+          "L_bdbv": 5.176466970737717e-10,
+          "DeltaR": 1.033545511728426e-09
+        },
+        "within_1e-8_rel": true,
+        "per_cell": [
+          {
+            "cell_type": "median_cell_154",
+            "fast_L_mock": 607.0502129082358,
+            "fast_L_ebov": 154.31522897241254,
+            "fast_L_bdbv": 326.3001830612893,
+            "fast_DeltaR": 171.98495408887678,
+            "fast_DeltaR_rel": 0.2833125669537896,
+            "ref_qss_L_mock": 607.050212650934,
+            "ref_qss_L_ebov": 154.31522895431345,
+            "ref_qss_L_bdbv": 326.3001830508075,
+            "ref_qss_DeltaR": 171.98495409649405,
+            "rel_diff_L_mock": 4.2385595754372777e-10,
+            "rel_diff_L_ebov": 1.1728645835199348e-10,
+            "rel_diff_L_bdbv": 3.212322056669878e-11,
+            "rel_diff_DeltaR": 4.42903506457861e-11
+          },
+          {
+            "cell_type": "pdcs",
+            "fast_L_mock": 1421.9499397736602,
+            "fast_L_ebov": 504.50993031385224,
+            "fast_L_bdbv": 1087.8813045611494,
+            "fast_DeltaR": 583.3713742472971,
+            "fast_DeltaR_rel": 0.4102615415140111,
+            "ref_qss_L_mock": 1421.949939682703,
+            "ref_qss_L_ebov": 504.5099302627965,
+            "ref_qss_L_bdbv": 1087.8813043588748,
+            "ref_qss_DeltaR": 583.3713740960783,
+            "rel_diff_L_mock": 6.396652817648017e-11,
+            "rel_diff_L_ebov": 1.011986733593997e-10,
+            "rel_diff_L_bdbv": 1.8593441832451312e-10,
+            "rel_diff_DeltaR": 2.5921539624249163e-10
+          },
+          {
+            "cell_type": "urothelial cells",
+            "fast_L_mock": 1374.9674396440034,
+            "fast_L_ebov": 492.814314417376,
+            "fast_L_bdbv": 1042.172749238021,
+            "fast_DeltaR": 549.358434820645,
+            "fast_DeltaR_rel": 0.3995428684208558,
+            "ref_qss_L_mock": 1374.9674390572445,
+            "ref_qss_L_ebov": 492.81431427946825,
+            "ref_qss_L_bdbv": 1042.1727489969521,
+            "ref_qss_DeltaR": 549.3584347174839,
+            "rel_diff_L_mock": 4.267438621203944e-10,
+            "rel_diff_L_ebov": 2.7983716718216483e-10,
+            "rel_diff_L_bdbv": 2.3131371156513882e-10,
+            "rel_diff_DeltaR": 1.8778476006145684e-10
+          },
+          {
+            "cell_type": "ocular epithelial cells",
+            "fast_L_mock": 1433.5513605132955,
+            "fast_L_ebov": 645.4581128993008,
+            "fast_L_bdbv": 1186.7801919316635,
+            "fast_DeltaR": 541.3220790323627,
+            "fast_DeltaR_rel": 0.3776091278923816,
+            "ref_qss_L_mock": 1433.5513607728888,
+            "ref_qss_L_ebov": 645.4581127878076,
+            "ref_qss_L_bdbv": 1186.7801916931762,
+            "ref_qss_DeltaR": 541.3220789053686,
+            "rel_diff_L_mock": 1.8108399494986114e-10,
+            "rel_diff_L_ebov": 1.7273489060256455e-10,
+            "rel_diff_L_bdbv": 2.0095317365492698e-10,
+            "rel_diff_DeltaR": 2.345999071521469e-10
+          },
+          {
+            "cell_type": "plasma cells",
+            "fast_L_mock": 1435.2097602757963,
+            "fast_L_ebov": 625.3494079852261,
+            "fast_L_bdbv": 1163.8494352427715,
+            "fast_DeltaR": 538.5000272575454,
+            "fast_DeltaR_rel": 0.37520649744889195,
+            "ref_qss_L_mock": 1435.209759840232,
+            "ref_qss_L_ebov": 625.3494080934685,
+            "ref_qss_L_bdbv": 1163.8494350372835,
+            "ref_qss_DeltaR": 538.500026943815,
+            "rel_diff_L_mock": 3.034847593881724e-10,
+            "rel_diff_L_ebov": 1.7309103304843824e-10,
+            "rel_diff_L_bdbv": 1.765589632996956e-10,
+            "rel_diff_DeltaR": 5.826005739141411e-10
+          },
+          {
+            "cell_type": "enterocytes",
+            "fast_L_mock": 1102.8154312649453,
+            "fast_L_ebov": 229.55261153091237,
+            "fast_L_bdbv": 588.3698712975447,
+            "fast_DeltaR": 358.81725976663233,
+            "fast_DeltaR_rel": 0.32536474335969684,
+            "ref_qss_L_mock": 1102.8154330654174,
+            "ref_qss_L_ebov": 229.55261159719862,
+            "ref_qss_L_bdbv": 588.369870992977,
+            "ref_qss_DeltaR": 358.81725939577836,
+            "rel_diff_L_mock": 1.632614159572573e-09,
+            "rel_diff_L_ebov": 2.88762768329029e-10,
+            "rel_diff_L_bdbv": 5.176466970737717e-10,
+            "rel_diff_DeltaR": 1.033545511728426e-09
+          },
+          {
+            "cell_type": "retinal pigment epithelial cells",
+            "fast_L_mock": 35.63172929322284,
+            "fast_L_ebov": 35.63172929322284,
+            "fast_L_bdbv": 35.63172929322284,
+            "fast_DeltaR": 0.0,
+            "fast_DeltaR_rel": 0.0,
+            "ref_qss_L_mock": 35.63172929322284,
+            "ref_qss_L_ebov": 35.63172929322284,
+            "ref_qss_L_bdbv": 35.63172929322284,
+            "ref_qss_DeltaR": 0.0,
+            "rel_diff_L_mock": 0.0,
+            "rel_diff_L_ebov": 0.0,
+            "rel_diff_L_bdbv": 0.0,
+            "rel_diff_DeltaR": 0.0
+          },
+          {
+            "cell_type": "epididymal basal cells",
+            "fast_L_mock": 1221.9090897998854,
+            "fast_L_ebov": 323.4563000200852,
+            "fast_L_bdbv": 789.5213963335036,
+            "fast_DeltaR": 466.0650963134184,
+            "fast_DeltaR_rel": 0.3814237083625811,
+            "ref_qss_L_mock": 1221.9090893756065,
+            "ref_qss_L_ebov": 323.4563000644671,
+            "ref_qss_L_bdbv": 789.5213962202786,
+            "ref_qss_DeltaR": 466.0650961558115,
+            "rel_diff_L_mock": 3.472261785420762e-10,
+            "rel_diff_L_ebov": 1.372113126526919e-10,
+            "rel_diff_L_bdbv": 1.4340971926643105e-10,
+            "rel_diff_DeltaR": 3.3816500442618286e-10
+          },
+          {
+            "cell_type": "podocytes",
+            "fast_L_mock": 1235.6381431101586,
+            "fast_L_ebov": 433.8643971284506,
+            "fast_L_bdbv": 913.1985262068033,
+            "fast_DeltaR": 479.3341290783527,
+            "fast_DeltaR_rel": 0.38792435451356855,
+            "ref_qss_L_mock": 1235.6381427892125,
+            "ref_qss_L_ebov": 433.86439715214306,
+            "ref_qss_L_bdbv": 913.1985262988293,
+            "ref_qss_DeltaR": 479.3341291466862,
+            "rel_diff_L_mock": 2.597411954408955e-10,
+            "rel_diff_L_ebov": 5.4607962357681723e-11,
+            "rel_diff_L_bdbv": 1.0077323626074798e-10,
+            "rel_diff_DeltaR": 1.4255926298697756e-10
+          },
+          {
+            "cell_type": "monocyte progenitors",
+            "fast_L_mock": 566.0131887864814,
+            "fast_L_ebov": 172.74325052477164,
+            "fast_L_bdbv": 356.58265079521703,
+            "fast_DeltaR": 183.8394002704454,
+            "fast_DeltaR_rel": 0.3247970257806053,
+            "ref_qss_L_mock": 566.0131884946277,
+            "ref_qss_L_ebov": 172.7432504947762,
+            "ref_qss_L_bdbv": 356.5826508248142,
+            "ref_qss_DeltaR": 183.83940033003802,
+            "rel_diff_L_mock": 5.156305056136455e-10,
+            "rel_diff_L_ebov": 1.7364179391878456e-10,
+            "rel_diff_L_bdbv": 8.300228410037671e-11,
+            "rel_diff_DeltaR": 3.2415587891016726e-10
+          },
+          {
+            "cell_type": "retinal horizontal cells",
+            "fast_L_mock": 508.25843613849725,
+            "fast_L_ebov": 86.058292758172,
+            "fast_L_bdbv": 233.50477401179995,
+            "fast_DeltaR": 147.44648125362795,
+            "fast_DeltaR_rel": 0.2901013948216094,
+            "ref_qss_L_mock": 508.25843590375996,
+            "ref_qss_L_ebov": 86.0582927159365,
+            "ref_qss_L_bdbv": 233.5047738917238,
+            "ref_qss_DeltaR": 147.4464811757873,
+            "rel_diff_L_mock": 4.618463148415838e-10,
+            "rel_diff_L_ebov": 4.907777893458868e-10,
+            "rel_diff_L_bdbv": 5.142342474937489e-10,
+            "rel_diff_DeltaR": 5.279246964920298e-10
+          },
+          {
+            "cell_type": "erythrocyte progenitors",
+            "fast_L_mock": 285.5082736969989,
+            "fast_L_ebov": 69.22721046888412,
+            "fast_L_bdbv": 153.85527325788422,
+            "fast_DeltaR": 84.6280627890001,
+            "fast_DeltaR_rel": 0.296411945241255,
+            "ref_qss_L_mock": 285.50827357381866,
+            "ref_qss_L_ebov": 69.22721052354305,
+            "ref_qss_L_bdbv": 153.85527328422523,
+            "ref_qss_DeltaR": 84.62806276068218,
+            "rel_diff_L_mock": 4.31441987875392e-10,
+            "rel_diff_L_ebov": 7.895584100618722e-10,
+            "rel_diff_L_bdbv": 1.712064355295889e-10,
+            "rel_diff_DeltaR": 3.346161122421503e-10
+          }
+        ],
+        "note": "fast QSS at production tolerance (rtol=1e-9, atol=1e-11, n_eval=145) vs the WP1.1 reference QSS solver on identical nominal parameters"
+      },
+      "vs_wp1_1_nominal_tsv": {
+        "source": "wp1_1_nominal_154cells.tsv",
+        "generated_by": "wp1_1_ode_model.solve_full_ode (15-state full mass-action ODE; verify_wp1_1_ode.py lines 123-125) — NOT the 6-state QSS",
+        "n_cells_compared": 154,
+        "max_abs_diff_DeltaR": 16.467528618942765,
+        "max_abs_diff_DeltaR_rel": 0.011442909567674298,
+        "max_abs_diff_L_mock": 0.19580094645539248,
+        "max_rel_diff_DeltaR": 0.04606632895043639,
+        "max_rel_diff_DeltaR_rel": 0.045932263036287564,
+        "max_rel_diff_L_mock": 0.00012817839059632927,
+        "known_structural_gap": "wp1_1_verification_report.json metrics.full_vs_qss_L_isg_rel_diff.nominal_kon = 0.0050659759136640345 (full 15-state ODE vs 6-state QSS reduction at nominal kon)",
+        "interpretation": "differences against this TSV are the documented full-ODE -> QSS reduction gap (amplified in DeltaR = L_bdbv - L_ebov), not solver-tolerance error; the fast QSS vs WP1.1 reference QSS agreement is reported under vs_wp1_1_reference_qss"
+      }
+    }
+  },
+  "gate_checks": {
+    "grid_G1_complete_25x25": true,
+    "grid_G2_complete_25x25": true,
+    "grid_M1_M2_M3_all_present": true,
+    "cells_table_154_rows": true,
+    "Q2_47_of_47_in_table": true,
+    "other_107_in_table": true,
+    "feedback_flip_names_listed": true,
+    "flip_records_listed_one_by_one": true,
+    "nominal_vs_wp1_1_reference_qss_max_rel_diff": 1.632614159572573e-09,
+    "nominal_vs_wp1_1_reference_qss_within_1e-8_rel": true,
+    "informational_vs_fullODE_nominal_tsv_max_rel_diff_DeltaR": 0.04606632895043639,
+    "informational_vs_fullODE_nominal_tsv_max_abs_diff_DeltaR": 16.467528618942765,
+    "informational_vs_fullODE_nominal_tsv_max_rel_diff_L_mock": 0.00012817839059632927
+  },
+  "resumed_from_checkpoint": false,
+  "ref_check_from_cache": false,
+  "worker_chunk_stats": [
+    {
+      "label": "grid G1",
+      "n_tasks": 1250,
+      "chunk_size": 10,
+      "n_chunks": 125,
+      "resumed_chunks": 0,
+      "computed_chunks": 125,
+      "pool_attempts": 1,
+      "worker_elapsed_s": 63.6
+    },
+    {
+      "label": "grid G2",
+      "n_tasks": 1250,
+      "chunk_size": 10,
+      "n_chunks": 125,
+      "resumed_chunks": 0,
+      "computed_chunks": 125,
+      "pool_attempts": 1,
+      "worker_elapsed_s": 57.2
+    },
+    {
+      "label": "cells",
+      "n_tasks": 1694,
+      "chunk_size": 11,
+      "n_chunks": 154,
+      "resumed_chunks": 0,
+      "computed_chunks": 154,
+      "pool_attempts": 1,
+      "worker_elapsed_s": 70.0
+    }
+  ],
+  "checkpoint_dir": "<LOCAL_USER_DIR>\\AppData\\Local\\Temp\\wp1_2_phase_ckpt",
+  "notes": {
+    "grid_M1_M2_M3_gate": "SPEC gate 7 requires M1/M2/M3 to each appear at least once across the phase maps (evaluated on the union of G1+G2). Per-grid counts are reported as-is: G1 contains M1/M2/M3, G2 is uniformly M1 (zero M2/M3/flat) and its feedback-axis slope-sign transition count is 0.",
+    "cell_M3_interpretation": "phase_label = M3 (swallowed: max DeltaR_rel < 0.02) takes priority over the nominal M1/M2 label; phase_M1M2_nominal keeps the raw slope-sign label.",
+    "full_ODE_vs_QSS": "Cells-table columns DeltaR_wp1_1 / DeltaR_rel_wp1_1 / abs_diff_* compare against the frozen WP1.1 nominal TSV, which was generated with the 15-state full ODE (solve_full_ode). WP1.2 production uses the 6-state QSS reduction, so these columns include the documented QSS reduction gap (see cells_154.nominal_reconciliation).",
+    "determinism": "fixed grids, fixed seeds (none), deterministic Fisher exact; no random numbers are used in this script.",
+    "checkpoint_resume": "worker result chunks and the reference-QSS check are cached as pickle files under checkpoint_dir (system temp). resumed_from_checkpoint=true means numeric results were loaded from that cache, written by an earlier compute pass of this same script (see _phase_run.log); elapsed_s then only measures final assembly. A clean run (empty checkpoint_dir) recomputes all 11,350 production solves plus 36 reference-QSS solves."
+  },
+  "outputs": {
+    "grid_G1": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp1_mechanistic_ode\\wp1_2_phase_grid_G1.tsv",
+    "grid_G2": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp1_mechanistic_ode\\wp1_2_phase_grid_G2.tsv",
+    "cells_154": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp1_mechanistic_ode\\wp1_2_phase_cells_154.tsv",
+    "summary": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp1_mechanistic_ode\\wp1_2_phase_summary.json"
+  },
+  "elapsed_s": 355.2
+}

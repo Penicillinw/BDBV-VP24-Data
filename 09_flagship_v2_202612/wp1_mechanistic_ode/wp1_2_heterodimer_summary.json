@@ -1,0 +1,1029 @@
+{
+  "meta": {
+    "wp": "WP1.2",
+    "section": "3.4 HPA zero-count heterodimer sensitivity",
+    "script": "wp1_2_heterodimer_sensitivity.py",
+    "created_utc": "2026-12-19T16:32:11.164803+00:00",
+    "python": "3.14.6",
+    "platform": "win32",
+    "numpy": "2.5.2",
+    "scipy": "1.18.0",
+    "variants": [
+      "sqrt",
+      "pseudocount_0.05",
+      "pseudocount_1.0",
+      "arithmetic"
+    ],
+    "variant_rules": {
+      "sqrt": "sqrt(IFNAR1*IFNAR2) / median(nonzero)  [WP1.1 nominal]",
+      "pseudocount_0.05": "sqrt((x+0.05)*(y+0.05)) / median(nonzero of sqrt((x+0.05)*(y+0.05)))",
+      "pseudocount_1.0": "sqrt((x+1.0)*(y+1.0)) / median(nonzero of sqrt((x+1.0)*(y+1.0)))",
+      "arithmetic": "0.5*(R1+R2) / median(nonzero of 0.5*(R1+R2))"
+    },
+    "receptor_variant_note": "pseudocount variants add eps to raw nCPM before the geometric mean and re-normalize by their own median of nonzero values; arithmetic uses 0.5*(x+y) normalized by its own median of nonzero values.",
+    "production_tol": {
+      "rtol": 1e-09,
+      "atol": 1e-11,
+      "n_eval": 145,
+      "method": "LSODA"
+    },
+    "n_solves_total": 1848,
+    "rank_method": "DeltaR descending, ties broken by cell_type ascending (rank 1 = highest DeltaR); top20/bottom20 use the same deterministic order",
+    "metric_note": "DeltaR / DeltaR_rel are dimensionless relative antiviral-ISG exposure metrics, NOT viral titers and NOT human virulence (D-026).",
+    "input_files": {
+      "wp1_2_model.py": {
+        "sha256": "065fe3951cb7b0581ee944eed021f509045a896ca2cdb6b4b54f8c43b6dae38b"
+      },
+      "wp1_2_workers.py": {
+        "sha256": "b8cfec5a25be4ea14d549e1f08b797cdd624e0957d790573270b038f3bacfd90"
+      },
+      "wp1_1_ode_model.py": {
+        "sha256": "429f75eefa9e4f4eceba470abf95dd874bd41462256fffe53b535e035bc0b203"
+      },
+      "wp1_1_nominal_154cells.tsv": {
+        "sha256": "35c4744c3c157c2be5e92d59859d8c387ceadde8a6ea8bc4c749bc80a05cb44d"
+      },
+      "wp1_1_verification_report.json": {
+        "sha256": "bf71eb276e1a44267d5cdba6e1b95a89d5326d7f8ccaa7854747ddd1d5042c4f"
+      }
+    },
+    "output_files": {
+      "cells_tsv": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp1_mechanistic_ode\\wp1_2_heterodimer_cells.tsv",
+      "summary_json": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp1_mechanistic_ode\\wp1_2_heterodimer_summary.json"
+    },
+    "elapsed_s": 255.42
+  },
+  "per_variant": {
+    "sqrt": {
+      "n_cells": 154,
+      "n_deltaR_pos": 145,
+      "n_deltaR_zero": 9,
+      "n_deltaR_neg": 0,
+      "deltaR_min": 0.0,
+      "deltaR_median": 178.52927290791627,
+      "deltaR_max": 583.3713742472971,
+      "deltaR_mean": 195.87995589646647,
+      "n_L_mock_zero": 1,
+      "n_R_I_zero": 20,
+      "n_R_III_zero": 18,
+      "spearman_vs_frozen_delta": {
+        "rho": 0.5109369505214031,
+        "p": 1.284510505683302e-11
+      },
+      "spearman_vs_sqrt": {
+        "rho": 1.0,
+        "p": 0.0,
+        "self_reference": true
+      },
+      "top20_jaccard_vs_sqrt": {
+        "jaccard": 1.0,
+        "intersection": 20,
+        "union": 20
+      },
+      "bottom20_jaccard_vs_sqrt": {
+        "jaccard": 1.0,
+        "intersection": 20,
+        "union": 20
+      },
+      "top20_cells": [
+        "pdcs",
+        "urothelial cells",
+        "ocular epithelial cells",
+        "plasma cells",
+        "mesothelial cells",
+        "thymocytes",
+        "macrophages",
+        "podocytes",
+        "microglia",
+        "epididymal basal cells",
+        "medullary thymic epithelial cells",
+        "b-cells",
+        "monocytes",
+        "t-cells",
+        "cdc",
+        "brain excitatory neurons",
+        "extravillous trophoblasts",
+        "other brain neurons",
+        "alveolar cells type 1",
+        "innate lymphoid cells"
+      ],
+      "bottom20_cells": [
+        "adrenal medulla cells",
+        "cone photoreceptor cells",
+        "erythrocytes",
+        "hepatic stellate cells",
+        "myosatellite cells",
+        "respiratory ionocytes",
+        "retinal ganglion cells",
+        "retinal pigment epithelial cells",
+        "thymic myoid cells",
+        "oocytes",
+        "megakaryocytes",
+        "paneth cells",
+        "early primary spermatocytes",
+        "late spermatids",
+        "platelets",
+        "early spermatids",
+        "müller glia",
+        "cytotrophoblasts",
+        "syncytiotrophoblasts",
+        "respiratory deuterosomal cells"
+      ],
+      "audit": {
+        "n_cell_types": 154,
+        "receptor_variant": "sqrt",
+        "ri_scale": 15.203417050460885,
+        "riii_scale": 8.099837956034744,
+        "n_ifnar1_zero": 0,
+        "n_ifnar2_zero": 20,
+        "n_ifnlr1_zero": 11,
+        "n_il10rb_zero": 10,
+        "n_r_i_zero": 20,
+        "n_r_iii_zero": 18
+      }
+    },
+    "pseudocount_0.05": {
+      "n_cells": 154,
+      "n_deltaR_pos": 154,
+      "n_deltaR_zero": 0,
+      "n_deltaR_neg": 0,
+      "deltaR_min": 0.0006927585515192902,
+      "deltaR_median": 197.71280173230573,
+      "deltaR_max": 597.8089594318755,
+      "deltaR_mean": 214.0873925350256,
+      "n_L_mock_zero": 0,
+      "n_R_I_zero": 0,
+      "n_R_III_zero": 0,
+      "spearman_vs_frozen_delta": {
+        "rho": 0.4787813072443054,
+        "p": 3.3679571776287124e-10
+      },
+      "spearman_vs_sqrt": {
+        "rho": 0.9898985466052352,
+        "p": 7.227368544347735e-131,
+        "self_reference": false
+      },
+      "top20_jaccard_vs_sqrt": {
+        "jaccard": 0.9047619047619048,
+        "intersection": 19,
+        "union": 21
+      },
+      "bottom20_jaccard_vs_sqrt": {
+        "jaccard": 0.8181818181818182,
+        "intersection": 18,
+        "union": 22
+      },
+      "top20_cells": [
+        "pdcs",
+        "urothelial cells",
+        "plasma cells",
+        "ocular epithelial cells",
+        "mesothelial cells",
+        "macrophages",
+        "thymocytes",
+        "podocytes",
+        "medullary thymic epithelial cells",
+        "epididymal basal cells",
+        "microglia",
+        "monocytes",
+        "b-cells",
+        "cdc",
+        "t-cells",
+        "brain excitatory neurons",
+        "extravillous trophoblasts",
+        "other brain neurons",
+        "alveolar cells type 1",
+        "endometrial secretory cells"
+      ],
+      "bottom20_cells": [
+        "erythrocytes",
+        "oocytes",
+        "megakaryocytes",
+        "retinal pigment epithelial cells",
+        "thymic myoid cells",
+        "paneth cells",
+        "hepatic stellate cells",
+        "early primary spermatocytes",
+        "late spermatids",
+        "respiratory ionocytes",
+        "platelets",
+        "adrenal medulla cells",
+        "early spermatids",
+        "müller glia",
+        "cytotrophoblasts",
+        "syncytiotrophoblasts",
+        "myosatellite cells",
+        "differentiating spermatogonia",
+        "enteric stem cells",
+        "respiratory deuterosomal cells"
+      ],
+      "audit": {
+        "n_cell_types": 154,
+        "receptor_variant": "pseudocount_0.05",
+        "ri_scale": 12.621461819613776,
+        "riii_scale": 7.1518203888046905,
+        "n_ifnar1_zero": 0,
+        "n_ifnar2_zero": 20,
+        "n_ifnlr1_zero": 11,
+        "n_il10rb_zero": 10,
+        "n_r_i_zero": 0,
+        "n_r_iii_zero": 0
+      }
+    },
+    "pseudocount_1.0": {
+      "n_cells": 154,
+      "n_deltaR_pos": 154,
+      "n_deltaR_zero": 0,
+      "n_deltaR_neg": 0,
+      "deltaR_min": 0.011104255539478913,
+      "deltaR_median": 202.4601488095627,
+      "deltaR_max": 579.8666605564584,
+      "deltaR_mean": 220.9083324388362,
+      "n_L_mock_zero": 0,
+      "n_R_I_zero": 0,
+      "n_R_III_zero": 0,
+      "spearman_vs_frozen_delta": {
+        "rho": 0.36235326975364923,
+        "p": 3.875066917123163e-06
+      },
+      "spearman_vs_sqrt": {
+        "rho": 0.9286720110848791,
+        "p": 2.340928108070843e-67,
+        "self_reference": false
+      },
+      "top20_jaccard_vs_sqrt": {
+        "jaccard": 1.0,
+        "intersection": 20,
+        "union": 20
+      },
+      "bottom20_jaccard_vs_sqrt": {
+        "jaccard": 0.48148148148148145,
+        "intersection": 13,
+        "union": 27
+      },
+      "top20_cells": [
+        "pdcs",
+        "urothelial cells",
+        "ocular epithelial cells",
+        "plasma cells",
+        "mesothelial cells",
+        "thymocytes",
+        "macrophages",
+        "podocytes",
+        "microglia",
+        "medullary thymic epithelial cells",
+        "epididymal basal cells",
+        "b-cells",
+        "monocytes",
+        "t-cells",
+        "cdc",
+        "brain excitatory neurons",
+        "extravillous trophoblasts",
+        "other brain neurons",
+        "alveolar cells type 1",
+        "innate lymphoid cells"
+      ],
+      "bottom20_cells": [
+        "erythrocytes",
+        "oocytes",
+        "megakaryocytes",
+        "paneth cells",
+        "late spermatids",
+        "early primary spermatocytes",
+        "platelets",
+        "early spermatids",
+        "retinal pigment epithelial cells",
+        "cytotrophoblasts",
+        "syncytiotrophoblasts",
+        "müller glia",
+        "thymic myoid cells",
+        "differentiating spermatogonia",
+        "enteric stem cells",
+        "breast lactating cells",
+        "enteric transient amplifying cells",
+        "epididymal efferent duct absorptive cells",
+        "parietal cells",
+        "conjunctival goblet cells"
+      ],
+      "audit": {
+        "n_cell_types": 154,
+        "receptor_variant": "pseudocount_1.0",
+        "ri_scale": 14.513092233416216,
+        "riii_scale": 8.868690865528945,
+        "n_ifnar1_zero": 0,
+        "n_ifnar2_zero": 20,
+        "n_ifnlr1_zero": 11,
+        "n_il10rb_zero": 10,
+        "n_r_i_zero": 0,
+        "n_r_iii_zero": 0
+      }
+    },
+    "arithmetic": {
+      "n_cells": 154,
+      "n_deltaR_pos": 154,
+      "n_deltaR_zero": 0,
+      "n_deltaR_neg": 0,
+      "deltaR_min": 0.0024194198167606373,
+      "deltaR_median": 212.15392142323822,
+      "deltaR_max": 625.5576132437247,
+      "deltaR_mean": 223.3249399813285,
+      "n_L_mock_zero": 0,
+      "n_R_I_zero": 0,
+      "n_R_III_zero": 3,
+      "spearman_vs_frozen_delta": {
+        "rho": 0.2985468674273229,
+        "p": 0.0001693565388243801
+      },
+      "spearman_vs_sqrt": {
+        "rho": 0.8686941919394554,
+        "p": 3.1405804091411104e-48,
+        "self_reference": false
+      },
+      "top20_jaccard_vs_sqrt": {
+        "jaccard": 0.5384615384615384,
+        "intersection": 14,
+        "union": 26
+      },
+      "bottom20_jaccard_vs_sqrt": {
+        "jaccard": 0.42857142857142855,
+        "intersection": 12,
+        "union": 28
+      },
+      "top20_cells": [
+        "pdcs",
+        "urothelial cells",
+        "plasma cells",
+        "ocular epithelial cells",
+        "epididymal basal cells",
+        "mesothelial cells",
+        "thymocytes",
+        "medullary thymic epithelial cells",
+        "microglia",
+        "monocytes",
+        "retinal ganglion cells",
+        "podocytes",
+        "macrophages",
+        "b-cells",
+        "cone photoreceptor cells",
+        "epididymal efferent duct ciliated cells",
+        "gonadotrophs",
+        "salivary myoepithelial cells",
+        "t-cells",
+        "kupffer cells"
+      ],
+      "bottom20_cells": [
+        "erythrocytes",
+        "oocytes",
+        "megakaryocytes",
+        "paneth cells",
+        "platelets",
+        "late spermatids",
+        "early primary spermatocytes",
+        "early spermatids",
+        "differentiating spermatogonia",
+        "cytotrophoblasts",
+        "müller glia",
+        "enteric stem cells",
+        "breast lactating cells",
+        "undifferentiated spermatogonia",
+        "syncytiotrophoblasts",
+        "parietal cells",
+        "retinal pigment epithelial cells",
+        "enteric transient amplifying cells",
+        "ovarian stromal cells",
+        "megakaryocyte progenitors"
+      ],
+      "audit": {
+        "n_cell_types": 154,
+        "receptor_variant": "arithmetic",
+        "ri_scale": 26.875,
+        "riii_scale": 9.9,
+        "n_ifnar1_zero": 0,
+        "n_ifnar2_zero": 20,
+        "n_ifnlr1_zero": 11,
+        "n_il10rb_zero": 10,
+        "n_r_i_zero": 0,
+        "n_r_iii_zero": 3
+      }
+    }
+  },
+  "zero_counts": {
+    "raw_hpa_zero_counts_from_audit": {
+      "n_ifnar1_zero": 0,
+      "n_ifnar2_zero": 20,
+      "n_ifnlr1_zero": 11,
+      "n_il10rb_zero": 10
+    },
+    "R_I_zero_n": 20,
+    "R_III_zero_n": 18,
+    "both_zero_n": 9,
+    "R_I_zero_cells": [
+      "adrenal medulla cells",
+      "cone photoreceptor cells",
+      "conjunctival goblet cells",
+      "distal convoluted tubule cells",
+      "erythrocytes",
+      "hepatic stellate cells",
+      "loop of henle epithelial cells",
+      "medullary thymic epithelial cells",
+      "myosatellite cells",
+      "papillary tip epithelial cells",
+      "podocytes",
+      "proximal tubule cells",
+      "renal collecting duct intercalated cells",
+      "renal collecting duct principal cells",
+      "renal connecting tubule cells",
+      "respiratory ionocytes",
+      "retinal ganglion cells",
+      "retinal horizontal cells",
+      "retinal pigment epithelial cells",
+      "thymic myoid cells"
+    ],
+    "R_III_zero_cells": [
+      "adrenal medulla cells",
+      "cone photoreceptor cells",
+      "epicardial cells",
+      "erythrocyte progenitors",
+      "erythrocytes",
+      "hepatic stellate cells",
+      "megakaryocyte progenitors",
+      "megakaryocyte-erythroid progenitors",
+      "megakaryocytes",
+      "monocyte progenitors",
+      "myosatellite cells",
+      "oocytes",
+      "platelets",
+      "respiratory deuterosomal cells",
+      "respiratory ionocytes",
+      "retinal ganglion cells",
+      "retinal pigment epithelial cells",
+      "thymic myoid cells"
+    ],
+    "both_zero_cells": [
+      "adrenal medulla cells",
+      "cone photoreceptor cells",
+      "erythrocytes",
+      "hepatic stellate cells",
+      "myosatellite cells",
+      "respiratory ionocytes",
+      "retinal ganglion cells",
+      "retinal pigment epithelial cells",
+      "thymic myoid cells"
+    ],
+    "R_I_only_zero_cells": [
+      "conjunctival goblet cells",
+      "distal convoluted tubule cells",
+      "loop of henle epithelial cells",
+      "medullary thymic epithelial cells",
+      "papillary tip epithelial cells",
+      "podocytes",
+      "proximal tubule cells",
+      "renal collecting duct intercalated cells",
+      "renal collecting duct principal cells",
+      "renal connecting tubule cells",
+      "retinal horizontal cells"
+    ],
+    "R_III_only_zero_cells": [
+      "epicardial cells",
+      "erythrocyte progenitors",
+      "megakaryocyte progenitors",
+      "megakaryocyte-erythroid progenitors",
+      "megakaryocytes",
+      "monocyte progenitors",
+      "oocytes",
+      "platelets",
+      "respiratory deuterosomal cells"
+    ],
+    "per_variant_r_i_zero_n": {
+      "sqrt": 20,
+      "pseudocount_0.05": 0,
+      "pseudocount_1.0": 0,
+      "arithmetic": 0
+    },
+    "per_variant_r_iii_zero_n": {
+      "sqrt": 18,
+      "pseudocount_0.05": 0,
+      "pseudocount_1.0": 0,
+      "arithmetic": 3
+    },
+    "note": "R_I/R_III zero lists are the raw HPA zero counts (variant-independent). The sqrt variant keeps them at 0 (DeltaR=0 whenever both are 0); pseudocount and arithmetic variants assign nonzero receptor sensitivities by construction."
+  },
+  "key_cells": {
+    "pdcs": {
+      "sqrt": {
+        "DeltaR": 583.3713742472971,
+        "DeltaR_rel": 0.4102615415140111,
+        "L_mock": 1421.9499397736602,
+        "rank_DeltaR": 1
+      },
+      "pseudocount_0.05": {
+        "DeltaR": 597.8089594318755,
+        "DeltaR_rel": 0.414565153891493,
+        "L_mock": 1442.0144911367638,
+        "rank_DeltaR": 1
+      },
+      "pseudocount_1.0": {
+        "DeltaR": 579.8666605564584,
+        "DeltaR_rel": 0.4085612359407028,
+        "L_mock": 1419.2894713110236,
+        "rank_DeltaR": 1
+      },
+      "arithmetic": {
+        "DeltaR": 625.5576132437247,
+        "DeltaR_rel": 0.4277964507978852,
+        "L_mock": 1462.2786422771724,
+        "rank_DeltaR": 1
+      }
+    },
+    "enterocytes": {
+      "sqrt": {
+        "DeltaR": 358.81725976663233,
+        "DeltaR_rel": 0.32536474335969684,
+        "L_mock": 1102.8154312649453,
+        "rank_DeltaR": 25
+      },
+      "pseudocount_0.05": {
+        "DeltaR": 373.5359760308295,
+        "DeltaR_rel": 0.3310008593759727,
+        "L_mock": 1128.5045505170203,
+        "rank_DeltaR": 26
+      },
+      "pseudocount_1.0": {
+        "DeltaR": 351.2533622626276,
+        "DeltaR_rel": 0.32261408751115556,
+        "L_mock": 1088.772548565418,
+        "rank_DeltaR": 36
+      },
+      "arithmetic": {
+        "DeltaR": 341.27888163887087,
+        "DeltaR_rel": 0.31856680304029095,
+        "L_mock": 1071.2945554333462,
+        "rank_DeltaR": 37
+      }
+    },
+    "retinal pigment epithelial cells": {
+      "sqrt": {
+        "DeltaR": 0.0,
+        "DeltaR_rel": 0.0,
+        "L_mock": 35.63172929322284,
+        "rank_DeltaR": 153
+      },
+      "pseudocount_0.05": {
+        "DeltaR": 3.7490666501212857,
+        "DeltaR_rel": 0.0659638474294483,
+        "L_mock": 56.83517254100594,
+        "rank_DeltaR": 151
+      },
+      "pseudocount_1.0": {
+        "DeltaR": 28.56741641216159,
+        "DeltaR_rel": 0.17755058204403404,
+        "L_mock": 160.89734025809406,
+        "rank_DeltaR": 146
+      },
+      "arithmetic": {
+        "DeltaR": 44.23157136675525,
+        "DeltaR_rel": 0.20543792748397652,
+        "L_mock": 215.30382392611102,
+        "rank_DeltaR": 138
+      }
+    },
+    "urothelial cells": {
+      "sqrt": {
+        "DeltaR": 549.358434820645,
+        "DeltaR_rel": 0.3995428684208558,
+        "L_mock": 1374.9674396440034,
+        "rank_DeltaR": 2
+      },
+      "pseudocount_0.05": {
+        "DeltaR": 564.1578690651332,
+        "DeltaR_rel": 0.4031547764337467,
+        "L_mock": 1399.3580184156526,
+        "rank_DeltaR": 2
+      },
+      "pseudocount_1.0": {
+        "DeltaR": 545.0942877944007,
+        "DeltaR_rel": 0.3975705132913938,
+        "L_mock": 1371.0631688494498,
+        "rank_DeltaR": 2
+      },
+      "arithmetic": {
+        "DeltaR": 589.010624043338,
+        "DeltaR_rel": 0.41098716616115094,
+        "L_mock": 1433.1606252940337,
+        "rank_DeltaR": 2
+      }
+    },
+    "retinal ganglion cells": {
+      "sqrt": {
+        "DeltaR": 0.0,
+        "DeltaR_rel": 0.0,
+        "L_mock": 54.04714651274465,
+        "rank_DeltaR": 152
+      },
+      "pseudocount_0.05": {
+        "DeltaR": 123.42427259478282,
+        "DeltaR_rel": 0.26964155415836133,
+        "L_mock": 457.73461356885434,
+        "rank_DeltaR": 102
+      },
+      "pseudocount_1.0": {
+        "DeltaR": 370.0754834340538,
+        "DeltaR_rel": 0.3638940478343588,
+        "L_mock": 1016.9869104385812,
+        "rank_DeltaR": 27
+      },
+      "arithmetic": {
+        "DeltaR": 468.1454065106934,
+        "DeltaR_rel": 0.39164413195185604,
+        "L_mock": 1195.3336417363748,
+        "rank_DeltaR": 11
+      }
+    },
+    "cone photoreceptor cells": {
+      "sqrt": {
+        "DeltaR": 0.0,
+        "DeltaR_rel": 0.0,
+        "L_mock": 0.0,
+        "rank_DeltaR": 147
+      },
+      "pseudocount_0.05": {
+        "DeltaR": 124.40371874313912,
+        "DeltaR_rel": 0.31508257669190076,
+        "L_mock": 394.82893674817706,
+        "rank_DeltaR": 100
+      },
+      "pseudocount_1.0": {
+        "DeltaR": 323.92478674754943,
+        "DeltaR_rel": 0.36228952614081145,
+        "L_mock": 894.1047515175728,
+        "rank_DeltaR": 40
+      },
+      "arithmetic": {
+        "DeltaR": 426.79329521144507,
+        "DeltaR_rel": 0.3795040768600436,
+        "L_mock": 1124.6079323907793,
+        "rank_DeltaR": 15
+      }
+    },
+    "adrenal medulla cells": {
+      "sqrt": {
+        "DeltaR": 0.0,
+        "DeltaR_rel": 0.0,
+        "L_mock": 38.19929419554994,
+        "rank_DeltaR": 146
+      },
+      "pseudocount_0.05": {
+        "DeltaR": 26.984609037652334,
+        "DeltaR_rel": 0.1671451179407557,
+        "L_mock": 161.44419514075776,
+        "rank_DeltaR": 143
+      },
+      "pseudocount_1.0": {
+        "DeltaR": 124.32528421464038,
+        "DeltaR_rel": 0.2584487489333404,
+        "L_mock": 481.04424853186885,
+        "rank_DeltaR": 104
+      },
+      "arithmetic": {
+        "DeltaR": 157.7003455692818,
+        "DeltaR_rel": 0.2717053158583517,
+        "L_mock": 580.4094964836677,
+        "rank_DeltaR": 93
+      }
+    },
+    "erythrocytes": {
+      "sqrt": {
+        "DeltaR": 0.0,
+        "DeltaR_rel": 0.0,
+        "L_mock": 10.874006675844402,
+        "rank_DeltaR": 148
+      },
+      "pseudocount_0.05": {
+        "DeltaR": 0.0006927585515192902,
+        "DeltaR_rel": 6.368177443290279e-05,
+        "L_mock": 10.87844297192446,
+        "rank_DeltaR": 154
+      },
+      "pseudocount_1.0": {
+        "DeltaR": 0.011104255539478913,
+        "DeltaR_rel": 0.0010145658822923007,
+        "L_mock": 10.944834370331932,
+        "rank_DeltaR": 154
+      },
+      "arithmetic": {
+        "DeltaR": 0.0024194198167606373,
+        "DeltaR_rel": 0.00022217949482233656,
+        "L_mock": 10.88948293223594,
+        "rank_DeltaR": 154
+      }
+    },
+    "hepatic stellate cells": {
+      "sqrt": {
+        "DeltaR": 0.0,
+        "DeltaR_rel": 0.0,
+        "L_mock": 81.14099590556934,
+        "rank_DeltaR": 149
+      },
+      "pseudocount_0.05": {
+        "DeltaR": 10.90603582353772,
+        "DeltaR_rel": 0.08020288932534331,
+        "L_mock": 135.98058517938608,
+        "rank_DeltaR": 148
+      },
+      "pseudocount_1.0": {
+        "DeltaR": 70.43801964909555,
+        "DeltaR_rel": 0.21196462855400405,
+        "L_mock": 332.3102544495977,
+        "rank_DeltaR": 132
+      },
+      "arithmetic": {
+        "DeltaR": 85.87202958495774,
+        "DeltaR_rel": 0.23035257040882018,
+        "L_mock": 372.78520240757734,
+        "rank_DeltaR": 124
+      }
+    }
+  },
+  "rank_changes_sqrt_vs_pseudocount_0.05_top10": [
+    {
+      "cell_type": "retinal ganglion cells",
+      "delta_frozen": -1.2906,
+      "rank_sqrt": 152,
+      "rank_pseudocount_0.05": 102,
+      "rank_change": -50,
+      "abs_rank_change": 50,
+      "DeltaR_sqrt": 0.0,
+      "DeltaR_pseudocount_0.05": 123.42427259478282,
+      "R_I_sqrt": 0.0,
+      "R_III_sqrt": 0.0
+    },
+    {
+      "cell_type": "cone photoreceptor cells",
+      "delta_frozen": -1.2095,
+      "rank_sqrt": 147,
+      "rank_pseudocount_0.05": 100,
+      "rank_change": -47,
+      "abs_rank_change": 47,
+      "DeltaR_sqrt": 0.0,
+      "DeltaR_pseudocount_0.05": 124.40371874313912,
+      "R_I_sqrt": 0.0,
+      "R_III_sqrt": 0.0
+    },
+    {
+      "cell_type": "myosatellite cells",
+      "delta_frozen": -0.6419,
+      "rank_sqrt": 150,
+      "rank_pseudocount_0.05": 138,
+      "rank_change": -12,
+      "abs_rank_change": 12,
+      "DeltaR_sqrt": 0.0,
+      "DeltaR_pseudocount_0.05": 44.114807148677755,
+      "R_I_sqrt": 0.0,
+      "R_III_sqrt": 0.0
+    },
+    {
+      "cell_type": "neutrophils",
+      "delta_frozen": 1.2004,
+      "rank_sqrt": 81,
+      "rank_pseudocount_0.05": 93,
+      "rank_change": 12,
+      "abs_rank_change": 12,
+      "DeltaR_sqrt": 158.245147330495,
+      "DeltaR_pseudocount_0.05": 142.64143780437757,
+      "R_I_sqrt": 4.873074296121355,
+      "R_III_sqrt": 1.8964162161665776
+    },
+    {
+      "cell_type": "renal connecting tubule cells",
+      "delta_frozen": -0.4789,
+      "rank_sqrt": 76,
+      "rank_pseudocount_0.05": 66,
+      "rank_change": -10,
+      "abs_rank_change": 10,
+      "DeltaR_sqrt": 181.73615651929032,
+      "DeltaR_pseudocount_0.05": 223.05569129954776,
+      "R_I_sqrt": 0.0,
+      "R_III_sqrt": 0.6771152349084488
+    },
+    {
+      "cell_type": "megakaryocytes",
+      "delta_frozen": -0.8655,
+      "rank_sqrt": 144,
+      "rank_pseudocount_0.05": 152,
+      "rank_change": 8,
+      "abs_rank_change": 8,
+      "DeltaR_sqrt": 0.1909669584096747,
+      "DeltaR_pseudocount_0.05": 0.27396056013827774,
+      "R_I_sqrt": 0.5767206186353605,
+      "R_III_sqrt": 0.0
+    },
+    {
+      "cell_type": "oocytes",
+      "delta_frozen": -0.93,
+      "rank_sqrt": 145,
+      "rank_pseudocount_0.05": 153,
+      "rank_change": 8,
+      "abs_rank_change": 8,
+      "DeltaR_sqrt": 0.05343783636739374,
+      "DeltaR_pseudocount_0.05": 0.06449643015706386,
+      "R_I_sqrt": 1.4822526777243203,
+      "R_III_sqrt": 0.0
+    },
+    {
+      "cell_type": "retinal horizontal cells",
+      "delta_frozen": -0.9251,
+      "rank_sqrt": 87,
+      "rank_pseudocount_0.05": 79,
+      "rank_change": -8,
+      "abs_rank_change": 8,
+      "DeltaR_sqrt": 147.44648125362795,
+      "DeltaR_pseudocount_0.05": 191.06503733517567,
+      "R_I_sqrt": 0.0,
+      "R_III_sqrt": 0.49383703991507877
+    },
+    {
+      "cell_type": "erythrocytes",
+      "delta_frozen": -2.0368,
+      "rank_sqrt": 148,
+      "rank_pseudocount_0.05": 154,
+      "rank_change": 6,
+      "abs_rank_change": 6,
+      "DeltaR_sqrt": 0.0,
+      "DeltaR_pseudocount_0.05": 0.0006927585515192902,
+      "R_I_sqrt": 0.0,
+      "R_III_sqrt": 0.0
+    },
+    {
+      "cell_type": "paneth cells",
+      "delta_frozen": 0.2422,
+      "rank_sqrt": 143,
+      "rank_pseudocount_0.05": 149,
+      "rank_change": 6,
+      "abs_rank_change": 6,
+      "DeltaR_sqrt": 8.593637595658208,
+      "DeltaR_pseudocount_0.05": 9.927593941531839,
+      "R_I_sqrt": 0.8080655221711185,
+      "R_III_sqrt": 1.5050387664908351
+    }
+  ],
+  "validation": {
+    "sqrt_profile_components": {
+      "n_cells": 154,
+      "fields_checked": [
+        "cell_type",
+        "quadrant",
+        "delta_rank",
+        "r_i",
+        "r_iii",
+        "g_base",
+        "stat1_tot_nM",
+        "kpna_axis_z",
+        "delta_frozen",
+        "kpna_tot_nM[0..2]"
+      ],
+      "max_abs_diff": 0.0,
+      "max_abs_diff_field": "",
+      "le_1e-12": true,
+      "wp1_1_audit_quadrant_counts": {
+        "Q1_highD_highK": 30,
+        "Q2_highD_lowK": 47,
+        "Q3_lowD_highK": 47,
+        "Q4_lowD_lowK": 30
+      }
+    },
+    "wp1_1_nominal_tsv_comparison": {
+      "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp1_mechanistic_ode\\wp1_1_nominal_154cells.tsv",
+      "sha256": "35c4744c3c157c2be5e92d59859d8c387ceadde8a6ea8bc4c749bc80a05cb44d",
+      "n_cells_joined": 154,
+      "max_abs_diff_DeltaR": 16.467528618942765,
+      "median_abs_diff_DeltaR": 2.2600091872616446,
+      "max_rel_diff_DeltaR": 0.04606632895043639,
+      "spearman_rho_DeltaR": 0.9999375580258477,
+      "spearman_p_DeltaR": 1.3925263277296474e-298,
+      "max_abs_diff_L_mock": 0.19580094645539248,
+      "max_abs_diff_L_ebov": 18.297403483970925,
+      "max_abs_diff_L_bdbv": 2.9806672902083164,
+      "le_1e-6": false,
+      "note": "WP1.1 nominal TSV DeltaR was produced by the full 15-state mass-action ODE (verify_wp1_1_ode.py -> solve_full_ode; Radau rtol=1e-10, atol=1e-12), NOT by the 6-state QSS reduction. The frozen WP1.1 verification report records full_vs_qss_L_isg_rel_diff.nominal_kon = 0.005066, i.e. the QSS reduction itself differs from the full ODE by ~0.5% on L_isg at nominal kon; this propagates to O(1-3%) differences in DeltaR. A <=1e-6 comparison against that TSV is therefore not a same-solver check. Same-solver equivalents reported here: (i) sqrt profile components vs w1.load_hpa_cell_profiles exact to 0.000e+00; (ii) fast QSS vs frozen WP1.1 solve_qss_ode in qss_reference_check; (iii) full-ODE diagnostic reproducing the TSV DeltaR on pdcs in full_ode_diagnostic."
+    },
+    "qss_reference_check": {
+      "description": "fast QSS (wp1_2_model.delta_r_of, rtol=1e-9, atol=1e-11, n_eval=145, LSODA) vs frozen WP1.1 reference QSS solver (wp1_1_ode_model.solve_qss_ode, rtol=1e-10, atol=1e-12, n_eval=145, Radau)",
+      "cells": [
+        "pdcs",
+        "enterocytes",
+        "retinal pigment epithelial cells",
+        "urothelial cells",
+        "erythrocytes",
+        "conjunctival goblet cells",
+        "epicardial cells"
+      ],
+      "per_cell": [
+        {
+          "cell_type": "pdcs",
+          "L_mock_fast": 1421.9499397736602,
+          "L_ebov_fast": 504.50993031385224,
+          "L_bdbv_fast": 1087.8813045611494,
+          "L_mock_qss_ref": 1421.949939682703,
+          "L_ebov_qss_ref": 504.5099302627965,
+          "L_bdbv_qss_ref": 1087.8813043588748,
+          "DeltaR_fast": 583.3713742472971,
+          "DeltaR_qss_ref": 583.3713740960783
+        },
+        {
+          "cell_type": "enterocytes",
+          "L_mock_fast": 1102.8154312649453,
+          "L_ebov_fast": 229.55261153091237,
+          "L_bdbv_fast": 588.3698712975447,
+          "L_mock_qss_ref": 1102.8154330654174,
+          "L_ebov_qss_ref": 229.55261159719862,
+          "L_bdbv_qss_ref": 588.369870992977,
+          "DeltaR_fast": 358.81725976663233,
+          "DeltaR_qss_ref": 358.81725939577836
+        },
+        {
+          "cell_type": "retinal pigment epithelial cells",
+          "L_mock_fast": 35.63172929322284,
+          "L_ebov_fast": 35.63172929322284,
+          "L_bdbv_fast": 35.63172929322284,
+          "L_mock_qss_ref": 35.63172929322284,
+          "L_ebov_qss_ref": 35.63172929322284,
+          "L_bdbv_qss_ref": 35.63172929322284,
+          "DeltaR_fast": 0.0,
+          "DeltaR_qss_ref": 0.0
+        },
+        {
+          "cell_type": "urothelial cells",
+          "L_mock_fast": 1374.9674396440034,
+          "L_ebov_fast": 492.814314417376,
+          "L_bdbv_fast": 1042.172749238021,
+          "L_mock_qss_ref": 1374.9674390572445,
+          "L_ebov_qss_ref": 492.81431427946825,
+          "L_bdbv_qss_ref": 1042.1727489969521,
+          "DeltaR_fast": 549.358434820645,
+          "DeltaR_qss_ref": 549.3584347174839
+        },
+        {
+          "cell_type": "erythrocytes",
+          "L_mock_fast": 10.874006675844402,
+          "L_ebov_fast": 10.874006675844402,
+          "L_bdbv_fast": 10.874006675844402,
+          "L_mock_qss_ref": 10.874006675844402,
+          "L_ebov_qss_ref": 10.874006675844402,
+          "L_bdbv_qss_ref": 10.874006675844402,
+          "DeltaR_fast": 0.0,
+          "DeltaR_qss_ref": 0.0
+        },
+        {
+          "cell_type": "conjunctival goblet cells",
+          "L_mock_fast": 277.6291433506316,
+          "L_ebov_fast": 102.45586992383087,
+          "L_bdbv_fast": 140.35198751781243,
+          "L_mock_qss_ref": 277.62914387253943,
+          "L_ebov_qss_ref": 102.45586995217283,
+          "L_bdbv_qss_ref": 140.35198747957557,
+          "DeltaR_fast": 37.89611759398156,
+          "DeltaR_qss_ref": 37.89611752740274
+        },
+        {
+          "cell_type": "epicardial cells",
+          "L_mock_fast": 1371.6877339925925,
+          "L_ebov_fast": 823.3029370854035,
+          "L_bdbv_fast": 1171.3455793394605,
+          "L_mock_qss_ref": 1371.6877334892301,
+          "L_ebov_qss_ref": 823.3029370083407,
+          "L_bdbv_qss_ref": 1171.3455789423713,
+          "DeltaR_fast": 348.042642254057,
+          "DeltaR_qss_ref": 348.0426419340306
+        }
+      ],
+      "max_rel_diff_L_isg": 1.879874147903286e-09,
+      "pass_le_1e-8": true,
+      "elapsed_s": 165.4
+    },
+    "full_ode_diagnostic": {
+      "cell_type": "pdcs",
+      "L_mock_full_ode": 1421.7792896166138,
+      "L_ebov_full_ode": 522.5692041260218,
+      "L_bdbv_full_ode": 1090.5563589141998,
+      "DeltaR_full_ode": 567.987154788178,
+      "DeltaR_full_ode_minus_wp1_1_tsv": 0.0,
+      "DeltaR_sqrt_qss_production": 583.3713742472971,
+      "DeltaR_full_ode_minus_qss_production": -15.384219459119095,
+      "L_isg_rel_diff_full_vs_qss_nominal_kon_from_wp1_1_report": 0.0050659759136640345,
+      "note": "Reproduces the WP1.1 nominal TSV DeltaR for pdcs from the full 15-state ODE, confirming the TSV provenance is the full ODE (not the QSS reduction)."
+    }
+  },
+  "gates": {
+    "four_variants_each_154_cells": true,
+    "sqrt_profile_components_match_wp1_1_le_1e-12": true,
+    "sqrt_fast_qss_matches_wp1_1_qss_reference_le_1e-8": true,
+    "no_nan": true,
+    "deltaR_zero_cells_are_both_receptor_zero_in_sqrt": true
+  },
+  "all_gates_pass": true,
+  "interpretation_limits": [
+    "DeltaR is a relative antiviral-ISG exposure metric in an uncalibrated ODE model, not a viral titer (D-026).",
+    "Zero-count HPA cells are measurement-dropout candidates; the four variants bracket plausible receptor-combination rules and are a sensitivity check only, not an imputation recommendation.",
+    "Spearman rho vs frozen delta_frozen is a nominal single-point descriptive readout, not a fitted prediction."
+  ]
+}

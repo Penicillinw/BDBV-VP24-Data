@@ -1,0 +1,139 @@
+{
+  "chg": "CHG-0044",
+  "all_pass": true,
+  "n_checks": 26,
+  "n_pass": 26,
+  "n_fail": 0,
+  "checks": [
+    {
+      "check": "input_frozen_alignment_sha_matches_recorded",
+      "passed": true,
+      "detail": "432faef2d9d075a8"
+    },
+    {
+      "check": "frozen_alignment_6x251_no_gaps",
+      "passed": true,
+      "detail": "n=6, lengths=[251, 251, 251, 251, 251, 251]"
+    },
+    {
+      "check": "mafft_6_seqs_251_columns_zero_gaps",
+      "passed": true,
+      "detail": "n=6, len=251"
+    },
+    {
+      "check": "mafft_alignment_identical_to_frozen",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mafft_version_recorded_7_526",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mfp_best_model_recorded",
+      "passed": true,
+      "detail": "Q.plant+G4"
+    },
+    {
+      "check": "mfp_topology_identical_to_old_T1_RF0",
+      "passed": true,
+      "detail": "{\"rf_distance\": 0, \"shared_splits\": 3, \"splits_in_new_not_old\": [], \"splits_in_old_not_new\": [], \"identical_topology\": true}"
+    },
+    {
+      "check": "mfp_ufboot_supports_present_3_splits",
+      "passed": true,
+      "detail": "{\"BDBV,TAFV\": 100, \"BDBV,EBOV,TAFV\": 95, \"RESTV,SUDV\": 79}"
+    },
+    {
+      "check": "mfp_treefile_exists",
+      "passed": true,
+      "detail": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp4_phylo_interface\\iqtree_mafft_rerun_20261226\\iqtree\\mfp\\wp4_1_mfp.treefile"
+    },
+    {
+      "check": "lg_g4_topology_identical_to_old_T1_RF0",
+      "passed": true,
+      "detail": "{\"rf_distance\": 0, \"shared_splits\": 3, \"splits_in_new_not_old\": [], \"splits_in_old_not_new\": [], \"identical_topology\": true}"
+    },
+    {
+      "check": "lg_g4_loglik_recorded",
+      "passed": true,
+      "detail": "-1600.3598"
+    },
+    {
+      "check": "asr_state_mfp_model_4_nodes_5_focal_sites",
+      "passed": true,
+      "detail": "nodes=['N_BT', 'N_BTE', 'N_SR', 'N_SRB'], n_rows=1004"
+    },
+    {
+      "check": "asr_state_mfp_model_20_prob_columns",
+      "passed": true,
+      "detail": "n_p=20"
+    },
+    {
+      "check": "asr_state_lg_g4_4_nodes_5_focal_sites",
+      "passed": true,
+      "detail": "nodes=['N_BT', 'N_BTE', 'N_SR', 'N_SRB'], n_rows=1004"
+    },
+    {
+      "check": "asr_state_lg_g4_20_prob_columns",
+      "passed": true,
+      "detail": "n_p=20"
+    },
+    {
+      "check": "asr_map_agreement_mfp_model_19_of_20",
+      "passed": true,
+      "detail": "19/20"
+    },
+    {
+      "check": "asr_map_agreement_lg_g4_20_of_20",
+      "passed": true,
+      "detail": "20/20"
+    },
+    {
+      "check": "two_step_flags_all_true_mfp_model",
+      "passed": true,
+      "detail": "{\"N_BT_135_Q\": true, \"N_BT_141_A\": true, \"N_BTE_83_P\": true, \"N_BTE_135_N\": true, \"N_BTE_141_V\": true, \"N_BT_83_P\": true, \"N_BT_140_Q\": true, \"N_BT_184_K\": true}"
+    },
+    {
+      "check": "two_step_N_BT_135Q_141A_mfp_model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "two_step_N_BTE_83P_135N_141V_mfp_model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "two_step_flags_all_true_lg_g4",
+      "passed": true,
+      "detail": "{\"N_BT_135_Q\": true, \"N_BT_141_A\": true, \"N_BTE_83_P\": true, \"N_BTE_135_N\": true, \"N_BTE_141_V\": true, \"N_BT_83_P\": true, \"N_BT_140_Q\": true, \"N_BT_184_K\": true}"
+    },
+    {
+      "check": "two_step_N_BT_135Q_141A_lg_g4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "two_step_N_BTE_83P_135N_141V_lg_g4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "topology_eval_mfp_model_T1_best_and_others_positive",
+      "passed": true,
+      "detail": "T1 delta=0, others=[12.63, 12.0, 55.32, 55.33]"
+    },
+    {
+      "check": "topology_eval_lg_g4_T1_best_and_others_positive",
+      "passed": true,
+      "detail": "T1 delta=0, others=[13.79, 11.39, 52.92, 52.92]"
+    },
+    {
+      "check": "mafft_strategy_LINSi_recorded",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

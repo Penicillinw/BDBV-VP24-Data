@@ -1,0 +1,4 @@
+k_cells	cells	quadrants	eig_bits_opt	frac_of_max_log2_3	dual_seed_rel_diff_opt	p_bf3_opt	p_bf10_opt	eig_bits_con	dual_seed_rel_diff_con	p_bf3_con	p_bf10_con
+2	pdcs; erythrocyte progenitors	High_θ_High_KPNA; Low_θ_High_KPNA	1.57805	0.99564	0.00017	0.99721	0.99467	1.54907	0.00120	0.98400	0.97017
+3	pdcs; erythrocyte progenitors; tuft cells	High_θ_High_KPNA; Low_θ_High_KPNA; Low_θ_Low_KPNA	1.58480	0.99990	0.00007	0.99983	0.99983	1.58312	0.00008	0.99921	0.99875
+4	pdcs; erythrocyte progenitors; tuft cells; myonuclei	High_θ_High_KPNA; Low_θ_High_KPNA; Low_θ_Low_KPNA; Low_θ_High_KPNA	1.58496	1.00000	0.00000	1.00000	1.00000	1.58495	0.00001	1.00000	1.00000

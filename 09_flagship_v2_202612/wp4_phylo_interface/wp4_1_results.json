@@ -1,0 +1,280 @@
+{
+  "wp": "WP4.1",
+  "generated_utc": "2026-12-19T19:21:36.306292+00:00",
+  "seed": 20261220,
+  "live_refresh": {
+    "query_utc": "2026-12-19T19:21:13.442674+00:00",
+    "ncbi_bdbv_complete_genomes_count": 71,
+    "ncbi_bdbv_vp24_cds_extracted": 31,
+    "ncbi_bdbv_vp24_len251_count": 31,
+    "ncbi_bdbv_vp24_unique_haplotypes": 2,
+    "ncbi_bdbv_vp24_focal_sites": {
+      "83": {
+        "S": 31
+      },
+      "135": {
+        "Q": 31
+      },
+      "140": {
+        "H": 31
+      },
+      "141": {
+        "A": 31
+      },
+      "184": {
+        "R": 31
+      }
+    },
+    "ncbi_bdbv_2026_genomes_count": 37,
+    "ncbi_bdbv_new_since_oct2026": [
+      "OZ591185.1"
+    ],
+    "ncbi_orthoebola_vp24_prot_total": 3161,
+    "ncbi_species_vp24_counts": {
+      "Zaire ebolavirus": 2997,
+      "Sudan ebolavirus": 11,
+      "Bundibugyo virus": 7,
+      "Tai Forest virus": 2,
+      "Reston virus": 23,
+      "Bombali virus": 3,
+      "Orthoebolavirus zairense": 3114,
+      "Orthoebolavirus sudanense": 11,
+      "Orthoebolavirus bundibugyoense": 8,
+      "Orthoebolavirus taiense": 2,
+      "Orthoebolavirus restonense": 23,
+      "Orthoebolavirus bombaliense": 3
+    },
+    "lapis_live": {
+      "ebola-bdbv": {
+        "status": "ok",
+        "total_count": 2279
+      },
+      "ebola-zaire": {
+        "status": "ok",
+        "total_count": 12106
+      },
+      "ebola-sudan": {
+        "status": "ok",
+        "total_count": 636
+      }
+    }
+  },
+  "bomv_vp24_header": "lcl|NC_039345.1_prot_YP_009513281.1_8 [gene=VP24] [locus_tag=D3P43_gp6] [db_xref=GeneID:37784989] [p",
+  "ml_and_asr": {
+    "model": "F81-AA (empirical stationary frequencies) exact Felsenstein pruning ML",
+    "method_note": "iqtree2/mafft/fasttree not installed locally; exact 6-species ungapped 251-aa ML pruning + L-BFGS-B branch optimization + exact marginal Empirical Bayes ASR + B=1000 NJ site bootstrap implemented directly.",
+    "best_topology": "T1_((BDBV,TAFV),EBOV)_((SUDV,RESTV),BOMV)",
+    "best_loglik": -1756.4136179590246,
+    "all_topologies": [
+      {
+        "name": "T1_((BDBV,TAFV),EBOV)_((SUDV,RESTV),BOMV)",
+        "loglik": -1756.4136179590246,
+        "AIC": 3532.827235918049
+      },
+      {
+        "name": "T2_((BDBV,TAFV),EBOV)_((RESTV,BOMV),SUDV)",
+        "loglik": -1777.852755315937,
+        "AIC": 3575.705510631874
+      },
+      {
+        "name": "T3_((BDBV,TAFV),EBOV)_((SUDV,BOMV),RESTV)",
+        "loglik": -1767.7638891468405,
+        "AIC": 3555.527778293681
+      },
+      {
+        "name": "T4_((BDBV,EBOV),TAFV)_((SUDV,RESTV),BOMV)",
+        "loglik": -1786.4475272347934,
+        "AIC": 3592.8950544695867
+      },
+      {
+        "name": "T5_((TAFV,EBOV),BDBV)_((SUDV,RESTV),BOMV)",
+        "loglik": -1790.7839450077772,
+        "AIC": 3601.5678900155544
+      }
+    ],
+    "best_edges": [
+      {
+        "parent": "R",
+        "child": "N_BTE",
+        "blen": 0.023217453996019034
+      },
+      {
+        "parent": "R",
+        "child": "N_SRB",
+        "blen": 0.02321759033064365
+      },
+      {
+        "parent": "N_BTE",
+        "child": "N_BT",
+        "blen": 0.06499739532939715
+      },
+      {
+        "parent": "N_BTE",
+        "child": "EBOV",
+        "blen": 0.030328417881383473
+      },
+      {
+        "parent": "N_BT",
+        "child": "BDBV",
+        "blen": 0.07975180567407669
+      },
+      {
+        "parent": "N_BT",
+        "child": "TAFV",
+        "blen": 0.04493211160403754
+      },
+      {
+        "parent": "N_SRB",
+        "child": "N_SR",
+        "blen": 0.06471310320877594
+      },
+      {
+        "parent": "N_SRB",
+        "child": "BOMV",
+        "blen": 0.12303087580001315
+      },
+      {
+        "parent": "N_SR",
+        "child": "SUDV",
+        "blen": 0.18690044911622672
+      },
+      {
+        "parent": "N_SR",
+        "child": "RESTV",
+        "blen": 0.1099112554375339
+      }
+    ],
+    "bootstrap_B1000_splits": {
+      "BDBV,TAFV": 0.996,
+      "RESTV,SUDV": 0.761,
+      "BDBV,EBOV,TAFV": 0.742,
+      "BOMV,RESTV,SUDV": 0.255,
+      "BOMV,SUDV": 0.234,
+      "BOMV,RESTV": 0.005,
+      "BDBV,EBOV": 0.004,
+      "BOMV,EBOV": 0.003
+    },
+    "asr_focal_sites": [
+      {
+        "site_1based": 83,
+        "BDBV": "S",
+        "TAFV": "P",
+        "EBOV": "P",
+        "SUDV": "Q",
+        "RESTV": "P",
+        "BOMV": "P",
+        "ASR_N_BT_MAP": "P",
+        "ASR_N_BT_P": 0.9981968248871973,
+        "ASR_N_BT_top3": "P:0.998;S:0.002;L:0.000",
+        "ASR_N_BTE_MAP": "P",
+        "ASR_N_BTE_P": 0.9999978198757781,
+        "ASR_N_BTE_top3": "P:1.000;S:0.000;L:0.000",
+        "ASR_N_SR_MAP": "P",
+        "ASR_N_SR_P": 0.9979557252556143,
+        "ASR_N_SR_top3": "P:0.998;Q:0.002;L:0.000",
+        "ASR_N_SRB_MAP": "P",
+        "ASR_N_SRB_P": 0.9999899922395938,
+        "ASR_N_SRB_top3": "P:1.000;Q:0.000;L:0.000",
+        "ASR_R_MAP": "P",
+        "ASR_R_P": 0.9999684128672446,
+        "ASR_R_top3": "P:1.000;Q:0.000;L:0.000"
+      },
+      {
+        "site_1based": 135,
+        "BDBV": "Q",
+        "TAFV": "Q",
+        "EBOV": "N",
+        "SUDV": "N",
+        "RESTV": "N",
+        "BOMV": "N",
+        "ASR_N_BT_MAP": "Q",
+        "ASR_N_BT_P": 0.996873548420448,
+        "ASR_N_BT_top3": "Q:0.997;N:0.003;L:0.000",
+        "ASR_N_BTE_MAP": "N",
+        "ASR_N_BTE_P": 0.9985389115917072,
+        "ASR_N_BTE_top3": "N:0.999;Q:0.001;L:0.000",
+        "ASR_N_SR_MAP": "N",
+        "ASR_N_SR_P": 0.9999933161222483,
+        "ASR_N_SR_top3": "N:1.000;L:0.000;Q:0.000",
+        "ASR_N_SRB_MAP": "N",
+        "ASR_N_SRB_P": 0.999980619143581,
+        "ASR_N_SRB_top3": "N:1.000;Q:0.000;L:0.000",
+        "ASR_R_MAP": "N",
+        "ASR_R_P": 0.9992170788655067,
+        "ASR_R_top3": "N:0.999;Q:0.001;L:0.000"
+      },
+      {
+        "site_1based": 140,
+        "BDBV": "H",
+        "TAFV": "Q",
+        "EBOV": "R",
+        "SUDV": "R",
+        "RESTV": "S",
+        "BOMV": "S",
+        "ASR_N_BT_MAP": "Q",
+        "ASR_N_BT_P": 0.45198228126257833,
+        "ASR_N_BT_top3": "Q:0.452;H:0.250;R:0.240",
+        "ASR_N_BTE_MAP": "R",
+        "ASR_N_BTE_P": 0.8002384687890379,
+        "ASR_N_BTE_top3": "R:0.800;S:0.128;Q:0.042",
+        "ASR_N_SR_MAP": "R",
+        "ASR_N_SR_P": 0.6008818113284773,
+        "ASR_N_SR_top3": "R:0.601;S:0.396;Q:0.001",
+        "ASR_N_SRB_MAP": "R",
+        "ASR_N_SRB_P": 0.6023273936505217,
+        "ASR_N_SRB_top3": "R:0.602;S:0.394;Q:0.002",
+        "ASR_R_MAP": "R",
+        "ASR_R_P": 0.7001646117988041,
+        "ASR_R_top3": "R:0.700;S:0.260;Q:0.022"
+      },
+      {
+        "site_1based": 141,
+        "BDBV": "A",
+        "TAFV": "A",
+        "EBOV": "V",
+        "SUDV": "V",
+        "RESTV": "V",
+        "BOMV": "V",
+        "ASR_N_BT_MAP": "A",
+        "ASR_N_BT_P": 0.9955374462909659,
+        "ASR_N_BT_top3": "A:0.996;V:0.004;L:0.000",
+        "ASR_N_BTE_MAP": "V",
+        "ASR_N_BTE_P": 0.9986233489331178,
+        "ASR_N_BTE_top3": "V:0.999;A:0.001;L:0.000",
+        "ASR_N_SR_MAP": "V",
+        "ASR_N_SR_P": 0.9999940446832254,
+        "ASR_N_SR_top3": "V:1.000;L:0.000;A:0.000",
+        "ASR_N_SRB_MAP": "V",
+        "ASR_N_SRB_P": 0.9999827597705889,
+        "ASR_N_SRB_top3": "V:1.000;A:0.000;L:0.000",
+        "ASR_R_MAP": "V",
+        "ASR_R_P": 0.9992626059842163,
+        "ASR_R_top3": "V:0.999;A:0.001;L:0.000"
+      },
+      {
+        "site_1based": 184,
+        "BDBV": "R",
+        "TAFV": "K",
+        "EBOV": "Q",
+        "SUDV": "P",
+        "RESTV": "S",
+        "BOMV": "N",
+        "ASR_N_BT_MAP": "K",
+        "ASR_N_BT_P": 0.478958152743534,
+        "ASR_N_BT_top3": "K:0.479;R:0.265;Q:0.188",
+        "ASR_N_BTE_MAP": "Q",
+        "ASR_N_BTE_P": 0.6260708413457058,
+        "ASR_N_BTE_top3": "Q:0.626;K:0.126;N:0.086",
+        "ASR_N_SR_MAP": "S",
+        "ASR_N_SR_P": 0.37604004905956623,
+        "ASR_N_SR_top3": "S:0.376;P:0.212;Q:0.185",
+        "ASR_N_SRB_MAP": "Q",
+        "ASR_N_SRB_P": 0.361627955898708,
+        "ASR_N_SRB_top3": "Q:0.362;N:0.262;S:0.151",
+        "ASR_R_MAP": "Q",
+        "ASR_R_P": 0.4924048611477753,
+        "ASR_R_top3": "Q:0.492;N:0.173;S:0.100"
+      }
+    ]
+  }
+}

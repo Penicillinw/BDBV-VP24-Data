@@ -1,0 +1,708 @@
+{
+  "meta": {
+    "wp": "WP2.1",
+    "section": "3.1-B add-on: filtered donor-variance sensitivity variant",
+    "script": "wp2_1_donor_sensitivity_filtered.py",
+    "created_utc": "2026-12-19T17:55:53.555723+00:00",
+    "python": "3.14.6",
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "scipy": "1.18.0",
+    "genes": [
+      "IFNAR1",
+      "IFNAR2",
+      "IFNLR1",
+      "IL10RB",
+      "ISG15",
+      "MX1"
+    ],
+    "mc_draws": 20000,
+    "mc_seed": 20261220,
+    "min_donor_cells_filter": 10,
+    "note": "New file only; the original wp2_1_donor_sensitivity.json / wp2_1_donor_variance.json are read-only inputs and were not modified.",
+    "input_sha256": {
+      "wp2_1_donor_pseudobulk.tsv": "b3f0fcccd0ab1e30efd6ded327ddd84e91684ba902bb667325c895e48a439498",
+      "wp2_1_pair_gene_z.tsv": "504ef2a8790271846a08d3c7a01fa560671e291835e4571583675ac4cfed2077",
+      "wp2_1_atlas_label_stats.tsv": "5b455da2a7ee08342d7f3e688f89132dbb81ff58b1392dcadc2e9796eb73ab67",
+      "wp2_1_model_summary.json": "a7b37a14791860fc823d3a14d4344be2a0d8025501e1567e04d6c84559881bf4",
+      "wp2_1_obs_long.tsv": "7336ab956eaa945f9b9d49a1cdafa5f534ca1b27a6037f052051ddbbff0cbe72",
+      "wp2_1_theta_posterior_154.tsv": "a94ad1cd6fb1bf249655d8a8e895195b49f153dcfcb0270cf2665c343ebbb0bd",
+      "wp2_1_donor_sensitivity.json": "40a68ac1f4877a8ec4c1a91fb61547072b377e21860077e5856d579e34e82bbb",
+      "wp2_1_donor_variance.json": "2cdcb6fc1c4e65ff25ca9eea3b6ba236d997f12317e871c05bd7b0d735833100"
+    },
+    "elapsed_s": 9.43
+  },
+  "filter": {
+    "rule": "keep (atlas, donor, pair) rows with n_cells >= 10 before computing within-pair donor variance; n_donors_used = number of kept donors in the pair",
+    "min_donor_cells": 10,
+    "n_pair_donor_rows_total": 1334,
+    "n_rows_used": 1012,
+    "n_rows_excluded": 322,
+    "share_rows_excluded": 0.2413793103448276,
+    "n_pairs_total": 140,
+    "n_pairs_with_nd_used_ge_2": 126,
+    "n_pairs_with_nd_used_eq_1": 14,
+    "n_pairs_with_nd_used_eq_0": 0,
+    "n_donors_used_per_pair": {
+      "n": 140,
+      "mean": 7.228571428571429,
+      "sd": 15.85244136482066,
+      "median": 3.0,
+      "q025": 1.0,
+      "q975": 68.55000000000013,
+      "min": 1.0,
+      "max": 96.0,
+      "counts": {
+        "1": 14,
+        "2": 24,
+        "3": 42,
+        "4": 25,
+        "5": 14,
+        "6": 5,
+        "7": 6,
+        "19": 1,
+        "33": 1,
+        "36": 2,
+        "53": 1,
+        "57": 1,
+        "79": 1,
+        "84": 1,
+        "89": 1,
+        "96": 1
+      }
+    },
+    "pairs_nd_used_eq_0": [],
+    "pairs_nd_used_eq_1": [
+      {
+        "hpa_cell_type": "nk-cells",
+        "atlas": "TS_muscle.h5ad",
+        "cl_id": "CL:0000623",
+        "n_donors_total": 4,
+        "n_donors_used": 1,
+        "n_cells_total": 91,
+        "n_cells_used": 74
+      },
+      {
+        "hpa_cell_type": "nk-cells",
+        "atlas": "TS_kidney.h5ad",
+        "cl_id": "CL:0000623",
+        "n_donors_total": 1,
+        "n_donors_used": 1,
+        "n_cells_total": 201,
+        "n_cells_used": 201
+      },
+      {
+        "hpa_cell_type": "macrophages",
+        "atlas": "TS_kidney.h5ad",
+        "cl_id": "CL:0000235",
+        "n_donors_total": 1,
+        "n_donors_used": 1,
+        "n_cells_total": 339,
+        "n_cells_used": 339
+      },
+      {
+        "hpa_cell_type": "vascular endothelial cells",
+        "atlas": "TS_testis.h5ad",
+        "cl_id": "CL:0000115",
+        "n_donors_total": 1,
+        "n_donors_used": 1,
+        "n_cells_total": 53,
+        "n_cells_used": 53
+      },
+      {
+        "hpa_cell_type": "vascular endothelial cells",
+        "atlas": "TS_kidney.h5ad",
+        "cl_id": "CL:0000115",
+        "n_donors_total": 1,
+        "n_donors_used": 1,
+        "n_cells_total": 101,
+        "n_cells_used": 101
+      },
+      {
+        "hpa_cell_type": "b-cells",
+        "atlas": "TS_kidney.h5ad",
+        "cl_id": "CL:0000236",
+        "n_donors_total": 1,
+        "n_donors_used": 1,
+        "n_cells_total": 494,
+        "n_cells_used": 494
+      },
+      {
+        "hpa_cell_type": "monocytes",
+        "atlas": "Krasnow_lung_10X.h5ad",
+        "cl_id": "CL:0000576",
+        "n_donors_total": 1,
+        "n_donors_used": 1,
+        "n_cells_total": 395,
+        "n_cells_used": 395
+      },
+      {
+        "hpa_cell_type": "monocytes",
+        "atlas": "TS_kidney.h5ad",
+        "cl_id": "CL:0000576",
+        "n_donors_total": 1,
+        "n_donors_used": 1,
+        "n_cells_total": 54,
+        "n_cells_used": 54
+      },
+      {
+        "hpa_cell_type": "innate lymphoid cells",
+        "atlas": "TS_muscle.h5ad",
+        "cl_id": "CL:0001065",
+        "n_donors_total": 4,
+        "n_donors_used": 1,
+        "n_cells_total": 91,
+        "n_cells_used": 74
+      },
+      {
+        "hpa_cell_type": "innate lymphoid cells",
+        "atlas": "TS_kidney.h5ad",
+        "cl_id": "CL:0001065",
+        "n_donors_total": 1,
+        "n_donors_used": 1,
+        "n_cells_total": 201,
+        "n_cells_used": 201
+      },
+      {
+        "hpa_cell_type": "goblet cells",
+        "atlas": "Krasnow_lung_10X.h5ad",
+        "cl_id": "CL:0000160",
+        "n_donors_total": 1,
+        "n_donors_used": 1,
+        "n_cells_total": 159,
+        "n_cells_used": 159
+      },
+      {
+        "hpa_cell_type": "peritubular myoid cells",
+        "atlas": "TS_testis.h5ad",
+        "cl_id": "CL:0002481",
+        "n_donors_total": 1,
+        "n_donors_used": 1,
+        "n_cells_total": 67,
+        "n_cells_used": 67
+      },
+      {
+        "hpa_cell_type": "differentiating spermatogonia",
+        "atlas": "TS_testis.h5ad",
+        "cl_id": "CL:0000020",
+        "n_donors_total": 1,
+        "n_donors_used": 1,
+        "n_cells_total": 64,
+        "n_cells_used": 64
+      },
+      {
+        "hpa_cell_type": "undifferentiated spermatogonia",
+        "atlas": "TS_testis.h5ad",
+        "cl_id": "CL:0000020",
+        "n_donors_total": 1,
+        "n_donors_used": 1,
+        "n_cells_total": 64,
+        "n_cells_used": 64
+      }
+    ],
+    "n_atlas_obs_with_extra_var_zero_due_to_nd_used_0": 0
+  },
+  "phi2_filtered_per_gene": {
+    "IFNAR1": 4.182493126841074,
+    "IFNAR2": 2.607593866974224,
+    "IFNLR1": 1.3866251129160791,
+    "IL10RB": 4.84951278732627,
+    "ISG15": 2.1356718785043083,
+    "MX1": 77.89681644129806
+  },
+  "phi2_filtered_detail": {
+    "IFNAR1": {
+      "mean_over_pairs": 4.182493126841074,
+      "median_over_pairs": 0.4786738160169564,
+      "df_weighted_mean": 29.79804507512388,
+      "n_pairs": 126,
+      "min_over_pairs": 0.005837722031661137,
+      "max_over_pairs": 239.34366592196972
+    },
+    "IFNAR2": {
+      "mean_over_pairs": 2.607593866974224,
+      "median_over_pairs": 0.689461693544981,
+      "df_weighted_mean": 13.36095916789094,
+      "n_pairs": 126,
+      "min_over_pairs": 0.0,
+      "max_over_pairs": 67.55943476097188
+    },
+    "IFNLR1": {
+      "mean_over_pairs": 1.3866251129160791,
+      "median_over_pairs": 0.3961904135737007,
+      "df_weighted_mean": 3.2776267182706267,
+      "n_pairs": 126,
+      "min_over_pairs": 0.0,
+      "max_over_pairs": 17.266432421192096
+    },
+    "IL10RB": {
+      "mean_over_pairs": 4.84951278732627,
+      "median_over_pairs": 0.5286884313940448,
+      "df_weighted_mean": 14.82202507818331,
+      "n_pairs": 126,
+      "min_over_pairs": 0.0,
+      "max_over_pairs": 308.08574056949004
+    },
+    "ISG15": {
+      "mean_over_pairs": 2.1356718785043083,
+      "median_over_pairs": 0.5703921500906195,
+      "df_weighted_mean": 6.939631403894863,
+      "n_pairs": 126,
+      "min_over_pairs": 0.0021973896074974097,
+      "max_over_pairs": 20.994186419832545
+    },
+    "MX1": {
+      "mean_over_pairs": 77.89681644129806,
+      "median_over_pairs": 0.5081954154339785,
+      "df_weighted_mean": 579.2337123818772,
+      "n_pairs": 126,
+      "min_over_pairs": 0.00015413061475976338,
+      "max_over_pairs": 9622.098217493221
+    }
+  },
+  "donor_score_sd_distribution_filtered": {
+    "n": 126,
+    "mean": 1.437660242481061,
+    "sd": 3.6516221008082046,
+    "median": 0.7913664316441478,
+    "q025": 0.17880135412354412,
+    "q975": 5.0708722262234245,
+    "min": 0.032776050737826745,
+    "max": 40.08467929016638
+  },
+  "donor_score_var_filtered": {
+    "observed_mean_over_pairs": 15.295382813198525,
+    "observed_median_over_pairs": 0.6262612243010055,
+    "n_pairs_used": 126
+  },
+  "extra_var_filtered": {
+    "definition": "extra_var = phi2_filtered_g / n_donors_used(cell, atlas) for atlas observations with n_donors_used >= 1; 0 for HPA observations and for atlas observations whose pair has n_donors_used == 0",
+    "n_obs": 1764,
+    "n_atlas_obs": 840,
+    "n_hpa_obs_extra_zero": 924,
+    "n_atlas_obs_extra_zero_due_to_nd_used_0": 0,
+    "min": 0.014444011592875824,
+    "median": 1.0456232817102684,
+    "max": 77.89681644129806,
+    "mean": 5.645738497368485
+  },
+  "refit_filtered": {
+    "n_iter": 39,
+    "converged": true,
+    "trace_tail": [
+      5.665827278455993e-07,
+      3.667764199022372e-07,
+      2.374321081966002e-07,
+      1.537012734864618e-07,
+      9.949825185984196e-08
+    ],
+    "lam_refit": {
+      "IFNAR1": 0.5615047378160324,
+      "IFNAR2": 0.48510934192235255,
+      "IFNLR1": 0.30248744506883246,
+      "IL10RB": 0.5249466148635108,
+      "ISG15": 0.49631340721663475,
+      "MX1": 0.6930847182852394
+    },
+    "max_abs_lam_diff_vs_main": 0.0660496452605498,
+    "u_max_abs": 0.04885432307486255
+  },
+  "zero_init_vs_warm_start_filtered": {
+    "n_iter_zero_init": 39,
+    "n_iter_warm_start": 39,
+    "max_abs_dtheta_zero_vs_warm": 0.0,
+    "max_abs_dtheta_sd_zero_vs_warm": 0.0,
+    "same_fixed_point_le_1e-6": true
+  },
+  "comparison_filtered": {
+    "n_cells": 154,
+    "n_atlas_linked_cells": 38,
+    "n_hpa_only_cells": 116,
+    "theta_sd_ratio": {
+      "all_154": {
+        "median": 0.9921205268236483,
+        "max": 1.5322128411010754,
+        "min": 0.9921205268236483,
+        "n_gt_1": 38,
+        "n": 154
+      },
+      "atlas_linked_38": {
+        "n": 38,
+        "median": 1.22925695778074,
+        "min": 1.0470819925056647,
+        "max": 1.5322128411010754,
+        "n_gt_1": 38
+      },
+      "hpa_only_116": {
+        "n": 116,
+        "median": 0.9921205268236483,
+        "min": 0.9921205268236483,
+        "max": 0.9921205268236483,
+        "n_gt_1": 0
+      }
+    },
+    "ci_width": {
+      "median_main": 2.10789841,
+      "median_refit": 2.091289291496848,
+      "ratio_median": 0.9921205317939626,
+      "ratio_max": 1.5322127526235532,
+      "ratio_min": 0.9921204894338355,
+      "ratio_max_cell": "macrophages"
+    },
+    "spearman_theta_mean_vs_main": {
+      "rho": 0.98637390440047,
+      "p": 4.7978743028569245e-121
+    },
+    "max_abs_delta_theta_mean_vs_main": 0.7309035076945346,
+    "mean_abs_delta_theta_mean_vs_main": 0.06647299565203318,
+    "top20_overlap": 17,
+    "bottom20_overlap": 18,
+    "top20_entered_in_refit": [
+      "enterocytes",
+      "neutrophils",
+      "plasma cells"
+    ],
+    "top20_dropped_from_main": [
+      "alveolar cells type 1",
+      "granulosa cells",
+      "schwann cells"
+    ],
+    "bottom20_entered_in_refit": [
+      "differentiating spermatogonia",
+      "retinal horizontal cells"
+    ],
+    "bottom20_dropped_from_main": [
+      "adrenal cortex cells",
+      "alveolar cells type 2"
+    ],
+    "p_top20_sum_refit": 19.999999999999996,
+    "p_bottom20_sum_refit": 20.0,
+    "p_top20_sum_main": 20.0,
+    "p_bottom20_sum_main": 20.000000000000004,
+    "mc_draws": 20000,
+    "mc_seed": 20261220
+  },
+  "report": {
+    "phi2_filtered_per_gene": {
+      "IFNAR1": 4.182493126841074,
+      "IFNAR2": 2.607593866974224,
+      "IFNLR1": 1.3866251129160791,
+      "IL10RB": 4.84951278732627,
+      "ISG15": 2.1356718785043083,
+      "MX1": 77.89681644129806
+    },
+    "theta_sd_ratio": {
+      "all_154": {
+        "median": 0.9921205268236483,
+        "max": 1.5322128411010754
+      },
+      "atlas_linked_38": {
+        "median": 1.22925695778074,
+        "max": 1.5322128411010754
+      },
+      "hpa_only_116": {
+        "median": 0.9921205268236483,
+        "max": 0.9921205268236483
+      }
+    },
+    "ci_width": {
+      "median_main": 2.10789841,
+      "median_refit": 2.091289291496848,
+      "ratio_median": 0.9921205317939626,
+      "ratio_max": 1.5322127526235532,
+      "ratio_min": 0.9921204894338355,
+      "ratio_max_cell": "macrophages"
+    },
+    "spearman_theta_mean_vs_main": {
+      "rho": 0.98637390440047,
+      "p": 4.7978743028569245e-121
+    },
+    "top20_overlap": 17,
+    "bottom20_overlap": 18,
+    "top20_entered_in_refit": [
+      "enterocytes",
+      "neutrophils",
+      "plasma cells"
+    ],
+    "top20_dropped_from_main": [
+      "alveolar cells type 1",
+      "granulosa cells",
+      "schwann cells"
+    ],
+    "bottom20_entered_in_refit": [
+      "differentiating spermatogonia",
+      "retinal horizontal cells"
+    ],
+    "bottom20_dropped_from_main": [
+      "adrenal cortex cells",
+      "alveolar cells type 2"
+    ]
+  },
+  "variants": {
+    "definition": "three donor random-effect sensitivity variants compared on the same 154 cells; all use fit_model_fixed_var with frozen main hyper-parameters and extra_var = phi_g^2 / n_donors(cell, atlas)",
+    "mean_phi2": {
+      "label": "mean_phi2 (original, all pair-donor rows)",
+      "phi2_per_gene": {
+        "IFNAR1": 11.005258068074237,
+        "IFNAR2": 5.0870496963750735,
+        "IFNLR1": 1.5989567869661292,
+        "IL10RB": 5.586016136464391,
+        "ISG15": 2.489018768621355,
+        "MX1": 126.78613800696037
+      },
+      "extra_var": {
+        "n_atlas_obs": 840,
+        "min": 0.015084497990246502,
+        "median": 1.3965040341160977,
+        "max": 126.78613800696037,
+        "mean": 7.961231616759408
+      },
+      "refit": {
+        "n_iter": 39,
+        "converged": true,
+        "max_abs_lam_diff_vs_main": 0.06966093278097207
+      },
+      "theta_sd_ratio": {
+        "all_154": {
+          "median": 0.9924995318360136,
+          "max": 1.622066673432155,
+          "min": 0.9924995318360136,
+          "n_gt_1": 38,
+          "n": 154
+        },
+        "atlas_linked_38": {
+          "n": 38,
+          "median": 1.2622604101283679,
+          "min": 1.0588121773212444,
+          "max": 1.622066673432155,
+          "n_gt_1": 38
+        },
+        "hpa_only_116": {
+          "n": 116,
+          "median": 0.9924995318360136,
+          "min": 0.9924995318360136,
+          "max": 0.9924995318360136,
+          "n_gt_1": 0
+        }
+      },
+      "ci_width": {
+        "median_main": 2.10789841,
+        "median_refit": 2.0920881955637975,
+        "ratio_median": 0.9924995368082268,
+        "ratio_max": 1.622066654791514,
+        "ratio_min": 0.9924994944319175,
+        "ratio_max_cell": "fibroblasts"
+      },
+      "spearman_theta_mean_vs_main": {
+        "rho": 0.9815832491354315,
+        "p": 3.526919797742058e-111
+      },
+      "max_abs_delta_theta_mean_vs_main": 0.8298984360752177,
+      "top20_overlap": 17,
+      "bottom20_overlap": 18,
+      "top20_entered_in_refit": [
+        "enterocytes",
+        "neutrophils",
+        "plasma cells"
+      ],
+      "top20_dropped_from_main": [
+        "alveolar cells type 1",
+        "granulosa cells",
+        "respiratory ciliated cells"
+      ],
+      "bottom20_entered_in_refit": [
+        "differentiating spermatogonia",
+        "retinal horizontal cells"
+      ],
+      "bottom20_dropped_from_main": [
+        "adrenal cortex cells",
+        "alveolar cells type 2"
+      ]
+    },
+    "median_phi2": {
+      "label": "median_phi2 (original robustness, median over pairs)",
+      "phi2_per_gene": {
+        "IFNAR1": 0.6760357886091937,
+        "IFNAR2": 0.8591218956919273,
+        "IFNLR1": 0.3961904135737007,
+        "IL10RB": 0.6189965781060729,
+        "ISG15": 0.8604597084768627,
+        "MX1": 0.7048838850512776
+      },
+      "extra_var": {
+        "n_atlas_obs": 840,
+        "min": 0.003737645411072648,
+        "median": 0.17182437913838547,
+        "max": 0.8604597084768627,
+        "mean": 0.21478481839262023
+      },
+      "refit": {
+        "n_iter": 47,
+        "converged": true,
+        "max_abs_lam_diff_vs_main": 0.017033679218944386
+      },
+      "theta_sd_ratio": {
+        "all_154": {
+          "median": 1.0006182698955512,
+          "max": 1.1107116536252357,
+          "min": 1.0006182698955512,
+          "n_gt_1": 154,
+          "n": 154
+        },
+        "atlas_linked_38": {
+          "n": 38,
+          "median": 1.0539001095802683,
+          "min": 1.0030215543908012,
+          "max": 1.1107116536252357,
+          "n_gt_1": 38
+        },
+        "hpa_only_116": {
+          "n": 116,
+          "median": 1.0006182698955512,
+          "min": 1.0006182698955512,
+          "max": 1.0006182698955512,
+          "n_gt_1": 116
+        }
+      },
+      "ci_width": {
+        "median_main": 2.10789841,
+        "median_refit": 2.1092016706964385,
+        "ratio_median": 1.0006182749084378,
+        "ratio_max": 1.1107116623138626,
+        "ratio_min": 1.0006182321854864,
+        "ratio_max_cell": "vascular smooth muscle cells"
+      },
+      "spearman_theta_mean_vs_main": {
+        "rho": 0.9989288383975292,
+        "p": 8.716465982696551e-205
+      },
+      "max_abs_delta_theta_mean_vs_main": 0.20899776521238067,
+      "top20_overlap": 20,
+      "bottom20_overlap": 19,
+      "top20_entered_in_refit": [],
+      "top20_dropped_from_main": [],
+      "bottom20_entered_in_refit": [
+        "retinal horizontal cells"
+      ],
+      "bottom20_dropped_from_main": [
+        "alveolar cells type 2"
+      ]
+    },
+    "filtered_ncells_ge10": {
+      "label": "filtered_ncells_ge10 (pair-donor rows with n_cells >= 10 only)",
+      "phi2_per_gene": {
+        "IFNAR1": 4.182493126841074,
+        "IFNAR2": 2.607593866974224,
+        "IFNLR1": 1.3866251129160791,
+        "IL10RB": 4.84951278732627,
+        "ISG15": 2.1356718785043083,
+        "MX1": 77.89681644129806
+      },
+      "extra_var": {
+        "n_atlas_obs": 840,
+        "min": 0.014444011592875824,
+        "median": 1.0456232817102684,
+        "max": 77.89681644129806,
+        "mean": 5.645738497368485
+      },
+      "refit": {
+        "n_iter": 39,
+        "converged": true,
+        "max_abs_lam_diff_vs_main": 0.0660496452605498
+      },
+      "theta_sd_ratio": {
+        "all_154": {
+          "median": 0.9921205268236483,
+          "max": 1.5322128411010754,
+          "min": 0.9921205268236483,
+          "n_gt_1": 38,
+          "n": 154
+        },
+        "atlas_linked_38": {
+          "n": 38,
+          "median": 1.22925695778074,
+          "min": 1.0470819925056647,
+          "max": 1.5322128411010754,
+          "n_gt_1": 38
+        },
+        "hpa_only_116": {
+          "n": 116,
+          "median": 0.9921205268236483,
+          "min": 0.9921205268236483,
+          "max": 0.9921205268236483,
+          "n_gt_1": 0
+        }
+      },
+      "ci_width": {
+        "median_main": 2.10789841,
+        "median_refit": 2.091289291496848,
+        "ratio_median": 0.9921205317939626,
+        "ratio_max": 1.5322127526235532,
+        "ratio_min": 0.9921204894338355,
+        "ratio_max_cell": "macrophages"
+      },
+      "spearman_theta_mean_vs_main": {
+        "rho": 0.98637390440047,
+        "p": 4.7978743028569245e-121
+      },
+      "max_abs_delta_theta_mean_vs_main": 0.7309035076945346,
+      "top20_overlap": 17,
+      "bottom20_overlap": 18,
+      "top20_entered_in_refit": [
+        "enterocytes",
+        "neutrophils",
+        "plasma cells"
+      ],
+      "top20_dropped_from_main": [
+        "alveolar cells type 1",
+        "granulosa cells",
+        "schwann cells"
+      ],
+      "bottom20_entered_in_refit": [
+        "differentiating spermatogonia",
+        "retinal horizontal cells"
+      ],
+      "bottom20_dropped_from_main": [
+        "adrenal cortex cells",
+        "alveolar cells type 2"
+      ]
+    }
+  },
+  "cross_check_vs_stored_json": {
+    "phi2_mean_matches_stored_max_abs_diff": 0.0,
+    "phi2_median_matches_stored_max_abs_diff": 0.0,
+    "mean_variant_vs_stored_sensitivity_json": {
+      "theta_sd_ratio_median_abs_diff": 0.0,
+      "theta_sd_ratio_max_abs_diff": 0.0,
+      "ci_width_ratio_median_abs_diff": 0.0,
+      "ci_width_ratio_max_abs_diff": 0.0,
+      "spearman_rho_abs_diff": 0.0,
+      "top20_overlap_equal": true,
+      "bottom20_overlap_equal": true,
+      "max_abs_delta_theta_abs_diff": 0.0
+    },
+    "median_variant_vs_stored_sensitivity_json": {
+      "theta_sd_ratio_median_abs_diff": 0.0,
+      "theta_sd_ratio_max_abs_diff": 0.0,
+      "spearman_rho_abs_diff": 0.0,
+      "top20_overlap_equal": true,
+      "bottom20_overlap_equal": true
+    }
+  },
+  "gates": {
+    "filtered_phi2_nonnegative": true,
+    "filtered_refit_converged": true,
+    "filtered_refit_no_nan": true,
+    "recomputed_mean_phi2_matches_stored_le_1e-12": true,
+    "recomputed_mean_variant_matches_stored_le_1e-9": true,
+    "recomputed_median_variant_matches_stored_le_1e-9": true,
+    "filtered_zero_init_vs_warm_start_same_fixed_point": true,
+    "p_top20_sums_ok": true
+  },
+  "all_gates_pass": true,
+  "interpretation_limits": [
+    "Filtered variant keeps only pair-donor rows with n_cells >= 10; it reduces donor-level sampling noise but discards 322/1334 pair-donor rows (24.1%) and some pairs lose all donors (needing extra_var=0) or drop to one donor (no variance estimable).",
+    "phi_g^2 is a within-pair across-donor variance in the z scale; it mixes biological donor variability with residual donor-level sampling noise and reflects the per-atlas label standardisation scale of the frozen main model.",
+    "All three variants are sensitivity checks: theta is a dimensionless latent IFN-tone ordering; it is NOT IFN activity, NOT a viral titer, NOT validated restriction and NOT virulence (D-024/D-025/D-026)."
+  ]
+}

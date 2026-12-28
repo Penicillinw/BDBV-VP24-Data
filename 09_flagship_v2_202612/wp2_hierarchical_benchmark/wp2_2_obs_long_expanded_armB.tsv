@@ -1,0 +1,2203 @@
+cell	atlas	gene	z	n_cells
+adipocytes	HPA	IFNAR1	-0.7690336031	1000000
+adipocytes	HPA	IFNAR2	-1.388575098	1000000
+adipocytes	HPA	IFNLR1	-1.617736194	1000000
+adipocytes	HPA	IL10RB	-0.4347436468	1000000
+adipocytes	HPA	ISG15	-1.614477729	1000000
+adipocytes	HPA	MX1	-0.962392017	1000000
+adrenal cortex cells	HPA	IFNAR1	-0.9630635985	1000000
+adrenal cortex cells	HPA	IFNAR2	-1.16594894	1000000
+adrenal cortex cells	HPA	IFNLR1	0.2769187259	1000000
+adrenal cortex cells	HPA	IL10RB	-1.539261949	1000000
+adrenal cortex cells	HPA	ISG15	-1.685531925	1000000
+adrenal cortex cells	HPA	MX1	-0.2624586046	1000000
+adrenal medulla cells	HPA	IFNAR1	-1.329388103	1000000
+adrenal medulla cells	HPA	IFNAR2	-1.476559666	1000000
+adrenal medulla cells	HPA	IFNLR1	0.2165044107	1000000
+adrenal medulla cells	HPA	IL10RB	-1.893264532	1000000
+adrenal medulla cells	HPA	ISG15	-2.141215737	1000000
+adrenal medulla cells	HPA	MX1	0.3356134382	1000000
+alveolar cells type 1	HPA	IFNAR1	1.233060824	1000000
+alveolar cells type 1	HPA	IFNAR2	0.2077533868	1000000
+alveolar cells type 1	HPA	IFNLR1	0.5159532448	1000000
+alveolar cells type 1	HPA	IL10RB	-0.1791398693	1000000
+alveolar cells type 1	HPA	ISG15	0.5876483091	1000000
+alveolar cells type 1	HPA	MX1	0.4183904273	1000000
+alveolar cells type 2	HPA	IFNAR1	0.09179647417	1000000
+alveolar cells type 2	HPA	IFNAR2	-0.1517768232	1000000
+alveolar cells type 2	HPA	IFNLR1	0.112516696	1000000
+alveolar cells type 2	HPA	IL10RB	-0.5752320816	1000000
+alveolar cells type 2	HPA	ISG15	-0.06591878766	1000000
+alveolar cells type 2	HPA	MX1	0.1807135614	1000000
+astrocytes	HPA	IFNAR1	-0.9261162485	1000000
+astrocytes	HPA	IFNAR2	1.612623477	1000000
+astrocytes	HPA	IFNLR1	-0.2770515129	1000000
+astrocytes	HPA	IL10RB	0.9971403615	1000000
+astrocytes	HPA	ISG15	-0.8458779749	1000000
+astrocytes	HPA	MX1	-0.6713073673	1000000
+b-cells	HPA	IFNAR1	0.645619408	1000000
+b-cells	HPA	IFNAR2	1.071313821	1000000
+b-cells	HPA	IFNLR1	1.219350001	1000000
+b-cells	HPA	IL10RB	0.3332487923	1000000
+b-cells	HPA	ISG15	0.5004085392	1000000
+b-cells	HPA	MX1	0.8988599874	1000000
+basal keratinocytes	HPA	IFNAR1	0.1740124275	1000000
+basal keratinocytes	HPA	IFNAR2	-0.34684454	1000000
+basal keratinocytes	HPA	IFNLR1	1.194785953	1000000
+basal keratinocytes	HPA	IL10RB	-0.5752320816	1000000
+basal keratinocytes	HPA	ISG15	-0.739718003	1000000
+basal keratinocytes	HPA	MX1	0.3891828576	1000000
+basal prostatic cells	HPA	IFNAR1	0.6160831122	1000000
+basal prostatic cells	HPA	IFNAR2	-0.009474281341	1000000
+basal prostatic cells	HPA	IFNLR1	0.8373312649	1000000
+basal prostatic cells	HPA	IL10RB	0.1981789125	1000000
+basal prostatic cells	HPA	ISG15	-0.02874016528	1000000
+basal prostatic cells	HPA	MX1	0.5390075128	1000000
+bergmann glia	HPA	IFNAR1	-0.6405261992	1000000
+bergmann glia	HPA	IFNAR2	0.9983965191	1000000
+bergmann glia	HPA	IFNLR1	-1.437323653	1000000
+bergmann glia	HPA	IL10RB	0.8681504064	1000000
+bergmann glia	HPA	ISG15	-1.649116279	1000000
+bergmann glia	HPA	MX1	-1.345383653	1000000
+brain excitatory neurons	HPA	IFNAR1	-0.3170130281	1000000
+brain excitatory neurons	HPA	IFNAR2	1.859311968	1000000
+brain excitatory neurons	HPA	IFNLR1	0.1282163037	1000000
+brain excitatory neurons	HPA	IL10RB	0.5501205731	1000000
+brain excitatory neurons	HPA	ISG15	-1.057792907	1000000
+brain excitatory neurons	HPA	MX1	-0.270279076	1000000
+brain inhibitory neurons	HPA	IFNAR1	-0.1462925531	1000000
+brain inhibitory neurons	HPA	IFNAR2	1.949330132	1000000
+brain inhibitory neurons	HPA	IFNLR1	-0.1469386047	1000000
+brain inhibitory neurons	HPA	IL10RB	0.7470859158	1000000
+brain inhibitory neurons	HPA	ISG15	-0.739718003	1000000
+brain inhibitory neurons	HPA	MX1	-0.1736642604	1000000
+breast hormone-responsive cells	HPA	IFNAR1	0.1963449591	1000000
+breast hormone-responsive cells	HPA	IFNAR2	0.1137937874	1000000
+breast hormone-responsive cells	HPA	IFNLR1	-0.7757161632	1000000
+breast hormone-responsive cells	HPA	IL10RB	-0.4347436468	1000000
+breast hormone-responsive cells	HPA	ISG15	0.1179938011	1000000
+breast hormone-responsive cells	HPA	MX1	-0.5233809682	1000000
+breast lactating cells	HPA	IFNAR1	0.8349043705	1000000
+breast lactating cells	HPA	IFNAR2	0.8476247504	1000000
+breast lactating cells	HPA	IFNLR1	-1.617736194	1000000
+breast lactating cells	HPA	IL10RB	-0.8482639203	1000000
+breast lactating cells	HPA	ISG15	0.2444809126	1000000
+breast lactating cells	HPA	MX1	0.05445185268	1000000
+breast myoepithelial cells	HPA	IFNAR1	-0.7579497868	1000000
+breast myoepithelial cells	HPA	IFNAR2	0.6113626091	1000000
+breast myoepithelial cells	HPA	IFNLR1	0.6528660618	1000000
+breast myoepithelial cells	HPA	IL10RB	0.2812826535	1000000
+breast myoepithelial cells	HPA	ISG15	-0.1907922691	1000000
+breast myoepithelial cells	HPA	MX1	0.1173212517	1000000
+breast secretory cells	HPA	IFNAR1	-0.142427567	1000000
+breast secretory cells	HPA	IFNAR2	0.9920518945	1000000
+breast secretory cells	HPA	IFNLR1	-0.4321962353	1000000
+breast secretory cells	HPA	IL10RB	-0.02583641104	1000000
+breast secretory cells	HPA	ISG15	0.4223534401	1000000
+breast secretory cells	HPA	MX1	-0.04308475007	1000000
+cardiomyocytes	HPA	IFNAR1	-1.217549129	1000000
+cardiomyocytes	HPA	IFNAR2	-1.102258913	1000000
+cardiomyocytes	HPA	IFNLR1	-0.2643188971	1000000
+cardiomyocytes	HPA	IL10RB	-1.539261949	1000000
+cardiomyocytes	HPA	ISG15	-0.8345185414	1000000
+cardiomyocytes	HPA	MX1	-1.372456473	1000000
+cdc	HPA	IFNAR1	0.5809697762	1000000
+cdc	HPA	IFNAR2	0.9983965191	1000000
+cdc	HPA	IFNLR1	-0.1469386047	1000000
+cdc	HPA	IL10RB	0.4972400754	1000000
+cdc	HPA	ISG15	1.240293552	1000000
+cdc	HPA	MX1	0.6450645222	1000000
+cholangiocytes	HPA	IFNAR1	-0.245856074	1000000
+cholangiocytes	HPA	IFNAR2	0.4658491449	1000000
+cholangiocytes	HPA	IFNLR1	0.6487929832	1000000
+cholangiocytes	HPA	IL10RB	0.04317851766	1000000
+cholangiocytes	HPA	ISG15	-0.1639985441	1000000
+cholangiocytes	HPA	MX1	-0.3022752288	1000000
+choroid plexus epithelial cells	HPA	IFNAR1	-1.298845333	1000000
+choroid plexus epithelial cells	HPA	IFNAR2	1.480021261	1000000
+choroid plexus epithelial cells	HPA	IFNLR1	0.7116210383	1000000
+choroid plexus epithelial cells	HPA	IL10RB	0.3582999859	1000000
+choroid plexus epithelial cells	HPA	ISG15	-1.723916919	1000000
+choroid plexus epithelial cells	HPA	MX1	-0.007412408281	1000000
+colonocytes	HPA	IFNAR1	-0.4410452138	1000000
+colonocytes	HPA	IFNAR2	-0.5944895536	1000000
+colonocytes	HPA	IFNLR1	1.423210615	1000000
+colonocytes	HPA	IL10RB	2.269893027	1000000
+colonocytes	HPA	ISG15	1.640617399	1000000
+colonocytes	HPA	MX1	-0.1190856949	1000000
+cone photoreceptor cells	HPA	IFNAR1	0.008985959321	1000000
+cone photoreceptor cells	HPA	IFNAR2	-1.476559666	1000000
+cone photoreceptor cells	HPA	IFNLR1	0.6405847463	1000000
+cone photoreceptor cells	HPA	IL10RB	-1.893264532	1000000
+cone photoreceptor cells	HPA	ISG15	-2.141215737	1000000
+cone photoreceptor cells	HPA	MX1	-2.395793341	1000000
+conjunctival goblet cells	HPA	IFNAR1	0.1415966439	1000000
+conjunctival goblet cells	HPA	IFNAR2	-1.476559666	1000000
+conjunctival goblet cells	HPA	IFNLR1	0.5489580066	1000000
+conjunctival goblet cells	HPA	IL10RB	-0.02583641104	1000000
+conjunctival goblet cells	HPA	ISG15	0.5861264448	1000000
+conjunctival goblet cells	HPA	MX1	0.8022266011	1000000
+corticotrophs	HPA	IFNAR1	0.667443089	1000000
+corticotrophs	HPA	IFNAR2	-0.5596499758	1000000
+corticotrophs	HPA	IFNLR1	0.8242905888	1000000
+corticotrophs	HPA	IL10RB	-1.334990324	1000000
+corticotrophs	HPA	ISG15	-1.212365574	1000000
+corticotrophs	HPA	MX1	0.3116174807	1000000
+cytotrophoblasts	HPA	IFNAR1	-0.5161603717	1000000
+cytotrophoblasts	HPA	IFNAR2	1.284291084	1000000
+cytotrophoblasts	HPA	IFNLR1	-0.8504003981	1000000
+cytotrophoblasts	HPA	IL10RB	2.130266381	1000000
+cytotrophoblasts	HPA	ISG15	-0.4388313127	1000000
+cytotrophoblasts	HPA	MX1	-1.244725742	1000000
+decidual stromal cells	HPA	IFNAR1	0.221517359	1000000
+decidual stromal cells	HPA	IFNAR2	0.8983196413	1000000
+decidual stromal cells	HPA	IFNLR1	-1.688085274	1000000
+decidual stromal cells	HPA	IL10RB	0.3332487923	1000000
+decidual stromal cells	HPA	ISG15	1.726915447	1000000
+decidual stromal cells	HPA	MX1	-0.1666538867	1000000
+differentiating spermatogonia	HPA	IFNAR1	-0.735994401	1000000
+differentiating spermatogonia	HPA	IFNAR2	0.9192218001	1000000
+differentiating spermatogonia	HPA	IFNLR1	-0.1918670734	1000000
+differentiating spermatogonia	HPA	IL10RB	-0.972183502	1000000
+differentiating spermatogonia	HPA	ISG15	-1.685531925	1000000
+differentiating spermatogonia	HPA	MX1	-2.099765997	1000000
+distal convoluted tubule cells	HPA	IFNAR1	-0.2417607549	1000000
+distal convoluted tubule cells	HPA	IFNAR2	-1.476559666	1000000
+distal convoluted tubule cells	HPA	IFNLR1	0.8437735651	1000000
+distal convoluted tubule cells	HPA	IL10RB	-0.9292346643	1000000
+distal convoluted tubule cells	HPA	ISG15	-1.436057189	1000000
+distal convoluted tubule cells	HPA	MX1	-0.1324162111	1000000
+early primary spermatocytes	HPA	IFNAR1	-0.3957131494	1000000
+early primary spermatocytes	HPA	IFNAR2	0.06296594634	1000000
+early primary spermatocytes	HPA	IFNLR1	-1.617736194	1000000
+early primary spermatocytes	HPA	IL10RB	-1.274853932	1000000
+early primary spermatocytes	HPA	ISG15	-1.685531925	1000000
+early primary spermatocytes	HPA	MX1	-2.164965986	1000000
+early spermatids	HPA	IFNAR1	-2.337657002	1000000
+early spermatids	HPA	IFNAR2	-0.06779720476	1000000
+early spermatids	HPA	IFNLR1	-0.2770515129	1000000
+early spermatids	HPA	IL10RB	0.9129273948	1000000
+early spermatids	HPA	ISG15	-1.042524589	1000000
+early spermatids	HPA	MX1	-1.928948072	1000000
+endometrial ciliated cells	HPA	IFNAR1	-0.1657489961	1000000
+endometrial ciliated cells	HPA	IFNAR2	-0.4321179769	1000000
+endometrial ciliated cells	HPA	IFNLR1	0.6649636101	1000000
+endometrial ciliated cells	HPA	IL10RB	-0.9292346643	1000000
+endometrial ciliated cells	HPA	ISG15	0.7990726738	1000000
+endometrial ciliated cells	HPA	MX1	0.4672806287	1000000
+endometrial glandular cells	HPA	IFNAR1	0.2707819692	1000000
+endometrial glandular cells	HPA	IFNAR2	-0.2687862968	1000000
+endometrial glandular cells	HPA	IFNLR1	0.1359532469	1000000
+endometrial glandular cells	HPA	IL10RB	-0.4887093436	1000000
+endometrial glandular cells	HPA	ISG15	1.167578132	1000000
+endometrial glandular cells	HPA	MX1	0.3965761552	1000000
+endometrial luminal cells	HPA	IFNAR1	0.09179647417	1000000
+endometrial luminal cells	HPA	IFNAR2	-0.8366883021	1000000
+endometrial luminal cells	HPA	IFNLR1	-0.016087808	1000000
+endometrial luminal cells	HPA	IL10RB	-0.54559349	1000000
+endometrial luminal cells	HPA	ISG15	1.059704432	1000000
+endometrial luminal cells	HPA	MX1	0.4841032681	1000000
+endometrial secretory cells	HPA	IFNAR1	-0.08174185605	1000000
+endometrial secretory cells	HPA	IFNAR2	0.2513743791	1000000
+endometrial secretory cells	HPA	IFNLR1	0.4560366239	1000000
+endometrial secretory cells	HPA	IL10RB	0.02634455175	1000000
+endometrial secretory cells	HPA	ISG15	0.3767901443	1000000
+endometrial secretory cells	HPA	MX1	0.3891828576	1000000
+endometrial stromal cells	HPA	IFNAR1	0.2555379867	1000000
+endometrial stromal cells	HPA	IFNAR2	-0.4623875491	1000000
+endometrial stromal cells	HPA	IFNLR1	-1.688085274	1000000
+endometrial stromal cells	HPA	IL10RB	-0.3586550481	1000000
+endometrial stromal cells	HPA	ISG15	0.689445343	1000000
+endometrial stromal cells	HPA	MX1	-0.001605144714	1000000
+enteric stem cells	HPA	IFNAR1	-0.6302388298	1000000
+enteric stem cells	HPA	IFNAR2	-0.34684454	1000000
+enteric stem cells	HPA	IFNLR1	0.2439139641	1000000
+enteric stem cells	HPA	IL10RB	1.182195006	1000000
+enteric stem cells	HPA	ISG15	-0.2427053806	1000000
+enteric stem cells	HPA	MX1	-0.2941664411	1000000
+enteric transient amplifying cells	HPA	IFNAR1	-0.5306175585	1000000
+enteric transient amplifying cells	HPA	IFNAR2	-0.3744029818	1000000
+enteric transient amplifying cells	HPA	IFNLR1	0.4663361822	1000000
+enteric transient amplifying cells	HPA	IL10RB	1.199028972	1000000
+enteric transient amplifying cells	HPA	ISG15	0.1267767929	1000000
+enteric transient amplifying cells	HPA	MX1	-0.1459518201	1000000
+enterocytes	HPA	IFNAR1	-0.1540487087	1000000
+enterocytes	HPA	IFNAR2	0.6113626091	1000000
+enterocytes	HPA	IFNLR1	1.980483327	1000000
+enterocytes	HPA	IL10RB	2.241345916	1000000
+enterocytes	HPA	ISG15	2.211645122	1000000
+enterocytes	HPA	MX1	0.8114634023	1000000
+ependymal cells	HPA	IFNAR1	-1.246668226	1000000
+ependymal cells	HPA	IFNAR2	1.527559725	1000000
+ependymal cells	HPA	IFNLR1	0.7153902963	1000000
+ependymal cells	HPA	IL10RB	0.7298379816	1000000
+ependymal cells	HPA	ISG15	-0.9845373157	1000000
+ependymal cells	HPA	MX1	0.4002496354	1000000
+epicardial cells	HPA	IFNAR1	-0.9200348774	1000000
+epicardial cells	HPA	IFNAR2	1.355680399	1000000
+epicardial cells	HPA	IFNLR1	0.1045510711	1000000
+epicardial cells	HPA	IL10RB	-1.893264532	1000000
+epicardial cells	HPA	ISG15	-2.141215737	1000000
+epicardial cells	HPA	MX1	-0.3612310665	1000000
+epididymal basal cells	HPA	IFNAR1	-0.5747337344	1000000
+epididymal basal cells	HPA	IFNAR2	0.6852531737	1000000
+epididymal basal cells	HPA	IFNLR1	1.618526884	1000000
+epididymal basal cells	HPA	IL10RB	0.5705503494	1000000
+epididymal basal cells	HPA	ISG15	1.065156621	1000000
+epididymal basal cells	HPA	MX1	0.8670949041	1000000
+epididymal clear cells	HPA	IFNAR1	-0.2499611788	1000000
+epididymal clear cells	HPA	IFNAR2	-0.4623875491	1000000
+epididymal clear cells	HPA	IFNLR1	1.026748721	1000000
+epididymal clear cells	HPA	IL10RB	0.6485193783	1000000
+epididymal clear cells	HPA	ISG15	-0.4260390847	1000000
+epididymal clear cells	HPA	MX1	0.2130457071	1000000
+epididymal efferent duct absorptive cells	HPA	IFNAR1	-0.2093449713	1000000
+epididymal efferent duct absorptive cells	HPA	IFNAR2	-0.4321179769	1000000
+epididymal efferent duct absorptive cells	HPA	IFNLR1	1.710329405	1000000
+epididymal efferent duct absorptive cells	HPA	IL10RB	-0.1190034779	1000000
+epididymal efferent duct absorptive cells	HPA	ISG15	1.481592803	1000000
+epididymal efferent duct absorptive cells	HPA	MX1	0.5263937163	1000000
+epididymal efferent duct ciliated cells	HPA	IFNAR1	-1.16774896	1000000
+epididymal efferent duct ciliated cells	HPA	IFNAR2	0.7115053478	1000000
+epididymal efferent duct ciliated cells	HPA	IFNLR1	1.895124094	1000000
+epididymal efferent duct ciliated cells	HPA	IL10RB	-0.008153634742	1000000
+epididymal efferent duct ciliated cells	HPA	ISG15	1.741728641	1000000
+epididymal efferent duct ciliated cells	HPA	MX1	0.9630194119	1000000
+epididymal principal cells	HPA	IFNAR1	0.2768418893	1000000
+epididymal principal cells	HPA	IFNAR2	0.04538181005	1000000
+epididymal principal cells	HPA	IFNLR1	0.314824311	1000000
+epididymal principal cells	HPA	IL10RB	0.107943603	1000000
+epididymal principal cells	HPA	ISG15	0.7500105971	1000000
+epididymal principal cells	HPA	MX1	1.026422062	1000000
+erythrocyte progenitors	HPA	IFNAR1	-0.3042398424	1000000
+erythrocyte progenitors	HPA	IFNAR2	0.009175630601	1000000
+erythrocyte progenitors	HPA	IFNLR1	-1.765143973	1000000
+erythrocyte progenitors	HPA	IL10RB	-1.217969786	1000000
+erythrocyte progenitors	HPA	ISG15	-0.7107364506	1000000
+erythrocyte progenitors	HPA	MX1	-2.235387339	1000000
+erythrocytes	HPA	IFNAR1	-4.197568693	1000000
+erythrocytes	HPA	IFNAR2	-1.476559666	1000000
+erythrocytes	HPA	IFNLR1	-1.765143973	1000000
+erythrocytes	HPA	IL10RB	-0.8879705354	1000000
+erythrocytes	HPA	ISG15	-1.581450869	1000000
+erythrocytes	HPA	MX1	-2.311939708	1000000
+esophageal apical cells	HPA	IFNAR1	2.331279873	1000000
+esophageal apical cells	HPA	IFNAR2	0.7618708872	1000000
+esophageal apical cells	HPA	IFNLR1	0.9084884457	1000000
+esophageal apical cells	HPA	IL10RB	1.709403658	1000000
+esophageal apical cells	HPA	ISG15	1.64953045	1000000
+esophageal apical cells	HPA	MX1	0.9707200933	1000000
+esophageal basal cells	HPA	IFNAR1	0.01955821151	1000000
+esophageal basal cells	HPA	IFNAR2	-0.1300548977	1000000
+esophageal basal cells	HPA	IFNLR1	0.5207515046	1000000
+esophageal basal cells	HPA	IL10RB	0.09212224582	1000000
+esophageal basal cells	HPA	ISG15	0.1718681002	1000000
+esophageal basal cells	HPA	MX1	1.061689198	1000000
+esophageal suprabasal cells	HPA	IFNAR1	0.2494023175	1000000
+esophageal suprabasal cells	HPA	IFNAR2	-0.4028095075	1000000
+esophageal suprabasal cells	HPA	IFNLR1	0.5627006218	1000000
+esophageal suprabasal cells	HPA	IL10RB	0.2678799191	1000000
+esophageal suprabasal cells	HPA	ISG15	0.2898376428	1000000
+esophageal suprabasal cells	HPA	MX1	1.559207845	1000000
+extravillous trophoblasts	HPA	IFNAR1	1.894027755	1000000
+extravillous trophoblasts	HPA	IFNAR2	2.422697199	1000000
+extravillous trophoblasts	HPA	IFNLR1	-0.3439081282	1000000
+extravillous trophoblasts	HPA	IL10RB	2.168610833	1000000
+extravillous trophoblasts	HPA	ISG15	2.594511142	1000000
+extravillous trophoblasts	HPA	MX1	1.910023613	1000000
+fallopian secretory cells	HPA	IFNAR1	1.294363146	1000000
+fallopian secretory cells	HPA	IFNAR2	0.7860593254	1000000
+fallopian secretory cells	HPA	IFNLR1	0.5062704418	1000000
+fallopian secretory cells	HPA	IL10RB	0.7556049941	1000000
+fallopian secretory cells	HPA	ISG15	0.3214966852	1000000
+fallopian secretory cells	HPA	MX1	0.5545246211	1000000
+fallopian tube ciliated cells	HPA	IFNAR1	0.882329819	1000000
+fallopian tube ciliated cells	HPA	IFNAR2	0.6582325351	1000000
+fallopian tube ciliated cells	HPA	IFNLR1	0.2165044107	1000000
+fallopian tube ciliated cells	HPA	IL10RB	0.6485193783	1000000
+fallopian tube ciliated cells	HPA	ISG15	0.1853913557	1000000
+fallopian tube ciliated cells	HPA	MX1	0.9934257983	1000000
+fibro-adipogenic progenitors	HPA	IFNAR1	-0.1462925531	1000000
+fibro-adipogenic progenitors	HPA	IFNAR2	-1.16594894	1000000
+fibro-adipogenic progenitors	HPA	IFNLR1	-1.617736194	1000000
+fibro-adipogenic progenitors	HPA	IL10RB	-0.2429230596	1000000
+fibro-adipogenic progenitors	HPA	ISG15	-1.385324937	1000000
+fibro-adipogenic progenitors	HPA	MX1	-0.4244231492	1000000
+fibroblasts	HPA	IFNAR1	0.390928796	1000000
+fibroblasts	HPA	IFNAR2	0.4545221409	1000000
+fibroblasts	HPA	IFNLR1	-1.246202288	1000000
+fibroblasts	HPA	IL10RB	0.2945167956	1000000
+fibroblasts	HPA	ISG15	0.5581598309	1000000
+fibroblasts	HPA	MX1	0.1712532849	1000000
+foveolar cells	HPA	IFNAR1	-0.7634827564	1000000
+foveolar cells	HPA	IFNAR2	-0.1517768232	1000000
+foveolar cells	HPA	IFNLR1	0.6025801547	1000000
+foveolar cells	HPA	IL10RB	0.77243896	1000000
+foveolar cells	HPA	ISG15	1.500332809	1000000
+foveolar cells	HPA	MX1	1.212245539	1000000
+gastric chief cells	HPA	IFNAR1	0.3392129512	1000000
+gastric chief cells	HPA	IFNAR2	-0.4028095075	1000000
+gastric chief cells	HPA	IFNLR1	0.2371481975	1000000
+gastric chief cells	HPA	IL10RB	0.3706053943	1000000
+gastric chief cells	HPA	ISG15	0.4431523815	1000000
+gastric chief cells	HPA	MX1	0.1712532849	1000000
+gastric progenitor cells	HPA	IFNAR1	-1.72628063	1000000
+gastric progenitor cells	HPA	IFNAR2	0.1927426618	1000000
+gastric progenitor cells	HPA	IFNLR1	0.7153902963	1000000
+gastric progenitor cells	HPA	IL10RB	0.2124934248	1000000
+gastric progenitor cells	HPA	ISG15	2.066980659	1000000
+gastric progenitor cells	HPA	MX1	0.5327232201	1000000
+goblet cells	HPA	IFNAR1	-0.3000031311	1000000
+goblet cells	HPA	IFNAR2	-0.7076685684	1000000
+goblet cells	HPA	IFNLR1	0.8176905163	1000000
+goblet cells	HPA	IL10RB	1.9930545	1000000
+goblet cells	HPA	ISG15	1.329081726	1000000
+goblet cells	HPA	MX1	0.6696949803	1000000
+gonadotrophs	HPA	IFNAR1	-0.6251181537	1000000
+gonadotrophs	HPA	IFNAR2	-1.234360917	1000000
+gonadotrophs	HPA	IFNLR1	1.031849712	1000000
+gonadotrophs	HPA	IL10RB	-0.8100015065	1000000
+gonadotrophs	HPA	ISG15	-0.8574221227	1000000
+gonadotrophs	HPA	MX1	1.131445499	1000000
+granulosa cells	HPA	IFNAR1	0.2555379867	1000000
+granulosa cells	HPA	IFNAR2	0.6397691348	1000000
+granulosa cells	HPA	IFNLR1	0.3685454656	1000000
+granulosa cells	HPA	IL10RB	0.107943603	1000000
+granulosa cells	HPA	ISG15	1.145059827	1000000
+granulosa cells	HPA	MX1	0.9173827186	1000000
+hematopoietic stem cells	HPA	IFNAR1	-0.6560736859	1000000
+hematopoietic stem cells	HPA	IFNAR2	-0.2201888006	1000000
+hematopoietic stem cells	HPA	IFNLR1	-1.437323653	1000000
+hematopoietic stem cells	HPA	IL10RB	-0.6057298814	1000000
+hematopoietic stem cells	HPA	ISG15	-0.5972519537	1000000
+hematopoietic stem cells	HPA	MX1	-0.3967832666	1000000
+hepatic stellate cells	HPA	IFNAR1	-1.013596229	1000000
+hepatic stellate cells	HPA	IFNAR2	-1.476559666	1000000
+hepatic stellate cells	HPA	IFNLR1	-1.765143973	1000000
+hepatic stellate cells	HPA	IL10RB	0.2266157902	1000000
+hepatic stellate cells	HPA	ISG15	0.6721123829	1000000
+hepatic stellate cells	HPA	MX1	-0.08026481348	1000000
+hepatocytes	HPA	IFNAR1	1.199802806	1000000
+hepatocytes	HPA	IFNAR2	0.3710850668	1000000
+hepatocytes	HPA	IFNLR1	1.209205522	1000000
+hepatocytes	HPA	IL10RB	-0.287700048	1000000
+hepatocytes	HPA	ISG15	0.7241466122	1000000
+hepatocytes	HPA	MX1	-0.4151130387	1000000
+hofbauer cells	HPA	IFNAR1	1.332413491	1000000
+hofbauer cells	HPA	IFNAR2	1.405817927	1000000
+hofbauer cells	HPA	IFNLR1	-1.617736194	1000000
+hofbauer cells	HPA	IL10RB	1.489099247	1000000
+hofbauer cells	HPA	ISG15	2.034854271	1000000
+hofbauer cells	HPA	MX1	1.467166322	1000000
+innate lymphoid cells	HPA	IFNAR1	0.4629839126	1000000
+innate lymphoid cells	HPA	IFNAR2	0.6209289045	1000000
+innate lymphoid cells	HPA	IFNLR1	-0.7757161632	1000000
+innate lymphoid cells	HPA	IL10RB	0.07605933192	1000000
+innate lymphoid cells	HPA	ISG15	0.8102708468	1000000
+innate lymphoid cells	HPA	MX1	0.1223630835	1000000
+kupffer cells	HPA	IFNAR1	1.660572489	1000000
+kupffer cells	HPA	IFNAR2	1.552178231	1000000
+kupffer cells	HPA	IFNLR1	-1.204731434	1000000
+kupffer cells	HPA	IL10RB	2.088082986	1000000
+kupffer cells	HPA	ISG15	0.9408200988	1000000
+kupffer cells	HPA	MX1	1.049505856	1000000
+lacrimal acinar cells	HPA	IFNAR1	0.7816292316	1000000
+lacrimal acinar cells	HPA	IFNAR2	0.2370618561	1000000
+lacrimal acinar cells	HPA	IFNLR1	0.3510320504	1000000
+lacrimal acinar cells	HPA	IL10RB	0.0597473707	1000000
+lacrimal acinar cells	HPA	ISG15	-0.2378259838	1000000
+lacrimal acinar cells	HPA	MX1	0.6723896141	1000000
+lactotrophs	HPA	IFNAR1	-0.08547255362	1000000
+lactotrophs	HPA	IFNAR2	-1.042680871	1000000
+lactotrophs	HPA	IFNLR1	1.111677264	1000000
+lactotrophs	HPA	IL10RB	-1.112671937	1000000
+lactotrophs	HPA	ISG15	-1.012939081	1000000
+lactotrophs	HPA	MX1	0.4841032681	1000000
+late primary spermatocytes	HPA	IFNAR1	0.7266490017	1000000
+late primary spermatocytes	HPA	IFNAR2	-1.308251482	1000000
+late primary spermatocytes	HPA	IFNLR1	-1.289915874	1000000
+late primary spermatocytes	HPA	IL10RB	-1.274853932	1000000
+late primary spermatocytes	HPA	ISG15	-1.614477729	1000000
+late primary spermatocytes	HPA	MX1	-1.928948072	1000000
+late spermatids	HPA	IFNAR1	-2.129160802	1000000
+late spermatids	HPA	IFNAR2	-0.4028095075	1000000
+late spermatids	HPA	IFNLR1	-0.1469386047	1000000
+late spermatids	HPA	IL10RB	0.4972400754	1000000
+late spermatids	HPA	ISG15	-0.08919790425	1000000
+late spermatids	HPA	MX1	-1.982285447	1000000
+leydig cells	HPA	IFNAR1	-0.4502569547	1000000
+leydig cells	HPA	IFNAR2	-0.7916481869	1000000
+leydig cells	HPA	IFNLR1	-0.5858473226	1000000
+leydig cells	HPA	IL10RB	-0.2650733604	1000000
+leydig cells	HPA	ISG15	0.05648787601	1000000
+leydig cells	HPA	MX1	-0.09946115107	1000000
+loop of henle epithelial cells	HPA	IFNAR1	-0.3428478842	1000000
+loop of henle epithelial cells	HPA	IFNAR2	-1.476559666	1000000
+loop of henle epithelial cells	HPA	IFNLR1	0.865925756	1000000
+loop of henle epithelial cells	HPA	IL10RB	-0.5167670176	1000000
+loop of henle epithelial cells	HPA	ISG15	-1.012939081	1000000
+loop of henle epithelial cells	HPA	MX1	-0.2470231694	1000000
+lymphatic endothelial cells	HPA	IFNAR1	0.6235149286	1000000
+lymphatic endothelial cells	HPA	IFNAR2	0.1461879618	1000000
+lymphatic endothelial cells	HPA	IFNLR1	-0.799852415	1000000
+lymphatic endothelial cells	HPA	IL10RB	-0.1190034779	1000000
+lymphatic endothelial cells	HPA	ISG15	0.8523302637	1000000
+lymphatic endothelial cells	HPA	MX1	0.4183904273	1000000
+macrophages	HPA	IFNAR1	1.194492182	1000000
+macrophages	HPA	IFNAR2	1.023347747	1000000
+macrophages	HPA	IFNLR1	0.5850982976	1000000
+macrophages	HPA	IL10RB	0.8757468324	1000000
+macrophages	HPA	ISG15	0.9950818347	1000000
+macrophages	HPA	MX1	1.01556023	1000000
+mast cells	HPA	IFNAR1	0.1868093996	1000000
+mast cells	HPA	IFNAR2	0.1619685041	1000000
+mast cells	HPA	IFNLR1	-0.9620955534	1000000
+mast cells	HPA	IL10RB	0.1981789125	1000000
+mast cells	HPA	ISG15	0.6431870663	1000000
+mast cells	HPA	MX1	-0.8492348035	1000000
+medullary thymic epithelial cells	HPA	IFNAR1	0.02306788701	1000000
+medullary thymic epithelial cells	HPA	IFNAR2	-1.476559666	1000000
+medullary thymic epithelial cells	HPA	IFNLR1	0.9793309678	1000000
+medullary thymic epithelial cells	HPA	IL10RB	0.3204959038	1000000
+medullary thymic epithelial cells	HPA	ISG15	-0.4651287431	1000000
+medullary thymic epithelial cells	HPA	MX1	-0.5445819275	1000000
+megakaryocyte progenitors	HPA	IFNAR1	-1.516398399	1000000
+megakaryocyte progenitors	HPA	IFNAR2	-0.06779720476	1000000
+megakaryocyte progenitors	HPA	IFNLR1	-1.765143973	1000000
+megakaryocyte progenitors	HPA	IL10RB	-0.3834114944	1000000
+megakaryocyte progenitors	HPA	ISG15	0.02024128571	1000000
+megakaryocyte progenitors	HPA	MX1	-1.221263092	1000000
+megakaryocyte-erythroid progenitors	HPA	IFNAR1	-0.6929078654	1000000
+megakaryocyte-erythroid progenitors	HPA	IFNAR2	-0.009474281341	1000000
+megakaryocyte-erythroid progenitors	HPA	IFNLR1	-1.765143973	1000000
+megakaryocyte-erythroid progenitors	HPA	IL10RB	-1.01696049	1000000
+megakaryocyte-erythroid progenitors	HPA	ISG15	-0.2829970114	1000000
+megakaryocyte-erythroid progenitors	HPA	MX1	-1.743038916	1000000
+megakaryocytes	HPA	IFNAR1	-2.204413075	1000000
+megakaryocytes	HPA	IFNAR2	0.3457919985	1000000
+megakaryocytes	HPA	IFNLR1	-1.765143973	1000000
+megakaryocytes	HPA	IL10RB	0.1836669524	1000000
+megakaryocytes	HPA	ISG15	0.6431870663	1000000
+megakaryocytes	HPA	MX1	-2.395793341	1000000
+melanocytes	HPA	IFNAR1	0.3450366366	1000000
+melanocytes	HPA	IFNAR2	-0.1300548977	1000000
+melanocytes	HPA	IFNLR1	-0.239439876	1000000
+melanocytes	HPA	IL10RB	-0.3586550481	1000000
+melanocytes	HPA	ISG15	-0.04337881684	1000000
+melanocytes	HPA	MX1	0.4147920696	1000000
+mesothelial cells	HPA	IFNAR1	0.2026727215	1000000
+mesothelial cells	HPA	IFNAR2	-0.630695733	1000000
+mesothelial cells	HPA	IFNLR1	0.1661812307	1000000
+mesothelial cells	HPA	IL10RB	-0.02583641104	1000000
+mesothelial cells	HPA	ISG15	-0.1639985441	1000000
+mesothelial cells	HPA	MX1	0.6197246102	1000000
+microglia	HPA	IFNAR1	0.3008700511	1000000
+microglia	HPA	IFNAR2	2.10284957	1000000
+microglia	HPA	IFNLR1	0.3856875436	1000000
+microglia	HPA	IL10RB	1.829126279	1000000
+microglia	HPA	ISG15	-1.07339682	1000000
+microglia	HPA	MX1	1.011909613	1000000
+migrating cytotrophoblasts	HPA	IFNAR1	0.2089772627	1000000
+migrating cytotrophoblasts	HPA	IFNAR2	1.127965904	1000000
+migrating cytotrophoblasts	HPA	IFNLR1	-0.02543478367	1000000
+migrating cytotrophoblasts	HPA	IL10RB	1.616300053	1000000
+migrating cytotrophoblasts	HPA	ISG15	1.345998671	1000000
+migrating cytotrophoblasts	HPA	MX1	0.2785695678	1000000
+monocyte progenitors	HPA	IFNAR1	0.9490560917	1000000
+monocyte progenitors	HPA	IFNAR2	0.3710850668	1000000
+monocyte progenitors	HPA	IFNLR1	-1.765143973	1000000
+monocyte progenitors	HPA	IL10RB	1.043321461	1000000
+monocyte progenitors	HPA	ISG15	-0.5136319526	1000000
+monocyte progenitors	HPA	MX1	-0.433832835	1000000
+monocytes	HPA	IFNAR1	1.608425154	1000000
+monocytes	HPA	IFNAR2	1.696461759	1000000
+monocytes	HPA	IFNLR1	-0.9926087742	1000000
+monocytes	HPA	IL10RB	1.702527161	1000000
+monocytes	HPA	ISG15	1.373662539	1000000
+monocytes	HPA	MX1	0.6225764676	1000000
+mucous neck cells	HPA	IFNAR1	-0.2053356683	1000000
+mucous neck cells	HPA	IFNAR2	-0.3744029818	1000000
+mucous neck cells	HPA	IFNLR1	0.5717342844	1000000
+mucous neck cells	HPA	IL10RB	1.253272965	1000000
+mucous neck cells	HPA	ISG15	0.2039013283	1000000
+mucous neck cells	HPA	MX1	-0.1596989316	1000000
+myonuclei	HPA	IFNAR1	-0.08547255362	1000000
+myonuclei	HPA	IFNAR2	-1.308251482	1000000
+myonuclei	HPA	IFNLR1	0.9202487169	1000000
+myonuclei	HPA	IL10RB	-0.4613805233	1000000
+myonuclei	HPA	ISG15	-1.089351411	1000000
+myonuclei	HPA	MX1	-2.235387339	1000000
+myosatellite cells	HPA	IFNAR1	0.2768418893	1000000
+myosatellite cells	HPA	IFNAR2	-1.476559666	1000000
+myosatellite cells	HPA	IFNLR1	-1.765143973	1000000
+myosatellite cells	HPA	IL10RB	-0.3344677662	1000000
+myosatellite cells	HPA	ISG15	-0.01795591568	1000000
+myosatellite cells	HPA	MX1	-0.533917588	1000000
+müller glia	HPA	IFNAR1	-0.6405261992	1000000
+müller glia	HPA	IFNAR2	-0.5596499758	1000000
+müller glia	HPA	IFNLR1	0.4350353291	1000000
+müller glia	HPA	IL10RB	-0.773081914	1000000
+müller glia	HPA	ISG15	0.3747412267	1000000
+müller glia	HPA	MX1	-0.7092901248	1000000
+neuroendocrine cells	HPA	IFNAR1	-1.072280758	1000000
+neuroendocrine cells	HPA	IFNAR2	-0.4936834018	1000000
+neuroendocrine cells	HPA	IFNLR1	0.5302634306	1000000
+neuroendocrine cells	HPA	IL10RB	0.464187082	1000000
+neuroendocrine cells	HPA	ISG15	0.8385854668	1000000
+neuroendocrine cells	HPA	MX1	-0.2470231694	1000000
+neutrophil progenitors	HPA	IFNAR1	0.9408556678	1000000
+neutrophil progenitors	HPA	IFNAR2	-0.1300548977	1000000
+neutrophil progenitors	HPA	IFNLR1	-1.553021313	1000000
+neutrophil progenitors	HPA	IL10RB	1.329730356	1000000
+neutrophil progenitors	HPA	ISG15	-0.5208396231	1000000
+neutrophil progenitors	HPA	MX1	-0.7355546792	1000000
+neutrophils	HPA	IFNAR1	3.76720991	1000000
+neutrophils	HPA	IFNAR2	0.9396611423	1000000
+neutrophils	HPA	IFNLR1	-0.5858473226	1000000
+neutrophils	HPA	IL10RB	2.613498705	1000000
+neutrophils	HPA	ISG15	0.2065066503	1000000
+neutrophils	HPA	MX1	0.2615681259	1000000
+nk-cells	HPA	IFNAR1	-0.3515465639	1000000
+nk-cells	HPA	IFNAR2	1.355680399	1000000
+nk-cells	HPA	IFNLR1	-1.09173329	1000000
+nk-cells	HPA	IL10RB	0.3947926761	1000000
+nk-cells	HPA	ISG15	1.137392159	1000000
+nk-cells	HPA	MX1	0.2039285557	1000000
+ocular epithelial cells	HPA	IFNAR1	0.5809697762	1000000
+ocular epithelial cells	HPA	IFNAR2	-0.3744029818	1000000
+ocular epithelial cells	HPA	IFNLR1	2.067631586	1000000
+ocular epithelial cells	HPA	IL10RB	-0.158710093	1000000
+ocular epithelial cells	HPA	ISG15	0.6694078103	1000000
+ocular epithelial cells	HPA	MX1	0.6394961667	1000000
+oligodendrocyte progenitor cells	HPA	IFNAR1	0.1868093996	1000000
+oligodendrocyte progenitor cells	HPA	IFNAR2	2.172762033	1000000
+oligodendrocyte progenitor cells	HPA	IFNLR1	-1.493104692	1000000
+oligodendrocyte progenitor cells	HPA	IL10RB	1.017180975	1000000
+oligodendrocyte progenitor cells	HPA	ISG15	-0.3950319975	1000000
+oligodendrocyte progenitor cells	HPA	MX1	-0.6964461414	1000000
+oligodendrocytes	HPA	IFNAR1	-0.09671350251	1000000
+oligodendrocytes	HPA	IFNAR2	1.921840083	1000000
+oligodendrocytes	HPA	IFNLR1	-1.493104692	1000000
+oligodendrocytes	HPA	IL10RB	1.2479727	1000000
+oligodendrocytes	HPA	ISG15	-1.272397045	1000000
+oligodendrocytes	HPA	MX1	-1.702110734	1000000
+oocytes	HPA	IFNAR1	-0.9019188688	1000000
+oocytes	HPA	IFNAR2	1.260800268	1000000
+oocytes	HPA	IFNLR1	-1.765143973	1000000
+oocytes	HPA	IL10RB	-1.893264532	1000000
+oocytes	HPA	ISG15	0.1150418241	1000000
+oocytes	HPA	MX1	-2.395793341	1000000
+other brain neurons	HPA	IFNAR1	-0.2957768422	1000000
+other brain neurons	HPA	IFNAR2	1.714101899	1000000
+other brain neurons	HPA	IFNLR1	0.03783246112	1000000
+other brain neurons	HPA	IL10RB	0.7384972932	1000000
+other brain neurons	HPA	ISG15	-0.5580182455	1000000
+other brain neurons	HPA	MX1	0.5038748246	1000000
+ovarian stromal cells	HPA	IFNAR1	-0.1270539919	1000000
+ovarian stromal cells	HPA	IFNAR2	0.1927426618	1000000
+ovarian stromal cells	HPA	IFNLR1	-0.7073511437	1000000
+ovarian stromal cells	HPA	IL10RB	-0.138669479	1000000
+ovarian stromal cells	HPA	ISG15	1.056569992	1000000
+ovarian stromal cells	HPA	MX1	0.8692486316	1000000
+pancreatic acinar cells	HPA	IFNAR1	1.127607916	1000000
+pancreatic acinar cells	HPA	IFNAR2	-0.2201888006	1000000
+pancreatic acinar cells	HPA	IFNLR1	0.501385204	1000000
+pancreatic acinar cells	HPA	IL10RB	-0.2212294988	1000000
+pancreatic acinar cells	HPA	ISG15	0.5967116166	1000000
+pancreatic acinar cells	HPA	MX1	0.4940445856	1000000
+pancreatic duct cells	HPA	IFNAR1	1.306033156	1000000
+pancreatic duct cells	HPA	IFNAR2	1.082925789	1000000
+pancreatic duct cells	HPA	IFNLR1	0.8405588316	1000000
+pancreatic duct cells	HPA	IL10RB	-0.0621193315	1000000
+pancreatic duct cells	HPA	ISG15	0.4900188496	1000000
+pancreatic duct cells	HPA	MX1	0.593633159	1000000
+pancreatic islet cells	HPA	IFNAR1	0.1611194172	1000000
+pancreatic islet cells	HPA	IFNAR2	0.009175630601	1000000
+pancreatic islet cells	HPA	IFNLR1	0.1512084993	1000000
+pancreatic islet cells	HPA	IL10RB	-0.158710093	1000000
+pancreatic islet cells	HPA	ISG15	0.461545883	1000000
+pancreatic islet cells	HPA	MX1	0.3075537449	1000000
+paneth cells	HPA	IFNAR1	-0.3385150053	1000000
+paneth cells	HPA	IFNAR2	-0.009474281341	1000000
+paneth cells	HPA	IFNLR1	-0.016087808	1000000
+paneth cells	HPA	IL10RB	1.274210978	1000000
+paneth cells	HPA	ISG15	0.4723575048	1000000
+paneth cells	HPA	MX1	0.07059537417	1000000
+papillary tip epithelial cells	HPA	IFNAR1	0.2152587526	1000000
+papillary tip epithelial cells	HPA	IFNAR2	-1.476559666	1000000
+papillary tip epithelial cells	HPA	IFNLR1	0.6025801547	1000000
+papillary tip epithelial cells	HPA	IL10RB	0.2543042414	1000000
+papillary tip epithelial cells	HPA	ISG15	-0.5504251309	1000000
+papillary tip epithelial cells	HPA	MX1	0.4183904273	1000000
+parietal cells	HPA	IFNAR1	-0.04852520362	1000000
+parietal cells	HPA	IFNAR2	0.4545221409	1000000
+parietal cells	HPA	IFNLR1	0.2165044107	1000000
+parietal cells	HPA	IL10RB	0.9628669587	1000000
+parietal cells	HPA	ISG15	0.1663858378	1000000
+parietal cells	HPA	MX1	-0.555377121	1000000
+pdcs	HPA	IFNAR1	1.345453292	1000000
+pdcs	HPA	IFNAR2	1.864275095	1000000
+pdcs	HPA	IFNLR1	2.045440166	1000000
+pdcs	HPA	IL10RB	0.5806183729	1000000
+pdcs	HPA	ISG15	0.705077889	1000000
+pdcs	HPA	MX1	1.943007747	1000000
+pericytes	HPA	IFNAR1	0.2463262458	1000000
+pericytes	HPA	IFNAR2	0.1927426618	1000000
+pericytes	HPA	IFNLR1	-0.9043206672	1000000
+pericytes	HPA	IL10RB	-0.2212294988	1000000
+pericytes	HPA	ISG15	1.475524822	1000000
+pericytes	HPA	MX1	0.6533515276	1000000
+peritubular myoid cells	HPA	IFNAR1	-0.2376751749	1000000
+peritubular myoid cells	HPA	IFNAR2	-0.02850875452	1000000
+peritubular myoid cells	HPA	IFNLR1	-0.5490907936	1000000
+peritubular myoid cells	HPA	IL10RB	-0.3344677662	1000000
+peritubular myoid cells	HPA	ISG15	0.4009267277	1000000
+peritubular myoid cells	HPA	MX1	0.3316592867	1000000
+pituicytes/fscs	HPA	IFNAR1	-0.4410452138	1000000
+pituicytes/fscs	HPA	IFNAR2	-0.884039155	1000000
+pituicytes/fscs	HPA	IFNLR1	-0.1360860338	1000000
+pituicytes/fscs	HPA	IL10RB	-0.773081914	1000000
+pituicytes/fscs	HPA	ISG15	-0.07746293547	1000000
+pituicytes/fscs	HPA	MX1	1.516969467	1000000
+pituitary stem cells	HPA	IFNAR1	-0.8545231579	1000000
+pituitary stem cells	HPA	IFNAR2	-1.16594894	1000000
+pituitary stem cells	HPA	IFNLR1	0.8242905888	1000000
+pituitary stem cells	HPA	IL10RB	-1.164004089	1000000
+pituitary stem cells	HPA	ISG15	-0.8345185414	1000000
+pituitary stem cells	HPA	MX1	0.6225764676	1000000
+plasma cells	HPA	IFNAR1	2.173291925	1000000
+plasma cells	HPA	IFNAR2	2.500426617	1000000
+plasma cells	HPA	IFNLR1	1.359670032	1000000
+plasma cells	HPA	IL10RB	0.4972400754	1000000
+plasma cells	HPA	ISG15	0.9028458365	1000000
+plasma cells	HPA	MX1	0.7905425351	1000000
+platelets	HPA	IFNAR1	-1.577605376	1000000
+platelets	HPA	IFNAR2	0.5919273809	1000000
+platelets	HPA	IFNLR1	-1.765143973	1000000
+platelets	HPA	IL10RB	-1.893264532	1000000
+platelets	HPA	ISG15	-0.4518582736	1000000
+platelets	HPA	MX1	-1.221263092	1000000
+podocytes	HPA	IFNAR1	0.508513864	1000000
+podocytes	HPA	IFNAR2	-1.476559666	1000000
+podocytes	HPA	IFNLR1	0.5982450001	1000000
+podocytes	HPA	IL10RB	0.0597473707	1000000
+podocytes	HPA	ISG15	-1.057792907	1000000
+podocytes	HPA	MX1	-0.7905599165	1000000
+prostatic club cells	HPA	IFNAR1	1.77937156	1000000
+prostatic club cells	HPA	IFNAR2	0.3710850668	1000000
+prostatic club cells	HPA	IFNLR1	0.544324731	1000000
+prostatic club cells	HPA	IL10RB	0.8832888032	1000000
+prostatic club cells	HPA	ISG15	0.1853913557	1000000
+prostatic club cells	HPA	MX1	1.191612833	1000000
+prostatic glandular cells	HPA	IFNAR1	1.054170504	1000000
+prostatic glandular cells	HPA	IFNAR2	-0.7076685684	1000000
+prostatic glandular cells	HPA	IFNLR1	1.132146823	1000000
+prostatic glandular cells	HPA	IL10RB	-0.04382147163	1000000
+prostatic glandular cells	HPA	ISG15	-0.4584625021	1000000
+prostatic glandular cells	HPA	MX1	-0.1324162111	1000000
+prostatic hillock cells	HPA	IFNAR1	1.260576697	1000000
+prostatic hillock cells	HPA	IFNAR2	-0.02850875452	1000000
+prostatic hillock cells	HPA	IFNLR1	0.2704246799	1000000
+prostatic hillock cells	HPA	IL10RB	0.7807560028	1000000
+prostatic hillock cells	HPA	ISG15	0.2444809126	1000000
+prostatic hillock cells	HPA	MX1	0.9275070793	1000000
+proximal tubule cells	HPA	IFNAR1	-0.6717631608	1000000
+proximal tubule cells	HPA	IFNAR2	-1.476559666	1000000
+proximal tubule cells	HPA	IFNLR1	0.8965545849	1000000
+proximal tubule cells	HPA	IL10RB	-0.773081914	1000000
+proximal tubule cells	HPA	ISG15	-1.361256549	1000000
+proximal tubule cells	HPA	MX1	-0.5445819275	1000000
+renal collecting duct intercalated cells	HPA	IFNAR1	0.3216225017	1000000
+renal collecting duct intercalated cells	HPA	IFNAR2	-1.476559666	1000000
+renal collecting duct intercalated cells	HPA	IFNLR1	0.8501649374	1000000
+renal collecting duct intercalated cells	HPA	IL10RB	-0.6371381966	1000000
+renal collecting duct intercalated cells	HPA	ISG15	-1.089351411	1000000
+renal collecting duct intercalated cells	HPA	MX1	0.1759961386	1000000
+renal collecting duct principal cells	HPA	IFNAR1	0.2277532481	1000000
+renal collecting duct principal cells	HPA	IFNAR2	-1.476559666	1000000
+renal collecting duct principal cells	HPA	IFNLR1	0.7521468254	1000000
+renal collecting duct principal cells	HPA	IL10RB	-0.1190034779	1000000
+renal collecting duct principal cells	HPA	ISG15	-0.4651287431	1000000
+renal collecting duct principal cells	HPA	MX1	0.358972259	1000000
+renal connecting tubule cells	HPA	IFNAR1	-0.4182296652	1000000
+renal connecting tubule cells	HPA	IFNAR2	-1.476559666	1000000
+renal connecting tubule cells	HPA	IFNLR1	0.6487929832	1000000
+renal connecting tubule cells	HPA	IL10RB	-0.8879705354	1000000
+renal connecting tubule cells	HPA	ISG15	-0.6135733494	1000000
+renal connecting tubule cells	HPA	MX1	-0.1257257055	1000000
+respiratory basal cells	HPA	IFNAR1	-0.05218438617	1000000
+respiratory basal cells	HPA	IFNAR2	-0.4623875491	1000000
+respiratory basal cells	HPA	IFNLR1	0.4815436097	1000000
+respiratory basal cells	HPA	IL10RB	-0.1190034779	1000000
+respiratory basal cells	HPA	ISG15	-0.1132662921	1000000
+respiratory basal cells	HPA	MX1	0.6669920681	1000000
+respiratory ciliated cells	HPA	IFNAR1	0.5321381783	1000000
+respiratory ciliated cells	HPA	IFNAR2	0.6582325351	1000000
+respiratory ciliated cells	HPA	IFNLR1	0.6569187239	1000000
+respiratory ciliated cells	HPA	IL10RB	0.1388899641	1000000
+respiratory ciliated cells	HPA	ISG15	0.9038203726	1000000
+respiratory ciliated cells	HPA	MX1	0.5421329059	1000000
+respiratory deuterosomal cells	HPA	IFNAR1	0.5425344918	1000000
+respiratory deuterosomal cells	HPA	IFNAR2	-0.8366883021	1000000
+respiratory deuterosomal cells	HPA	IFNLR1	0.1204046063	1000000
+respiratory deuterosomal cells	HPA	IL10RB	-1.893264532	1000000
+respiratory deuterosomal cells	HPA	ISG15	-0.06591878766	1000000
+respiratory deuterosomal cells	HPA	MX1	0.5965707151	1000000
+respiratory ionocytes	HPA	IFNAR1	0.6866118854	1000000
+respiratory ionocytes	HPA	IFNAR2	-1.476559666	1000000
+respiratory ionocytes	HPA	IFNLR1	0.1881329246	1000000
+respiratory ionocytes	HPA	IL10RB	-1.893264532	1000000
+respiratory ionocytes	HPA	ISG15	0.03031165948	1000000
+respiratory ionocytes	HPA	MX1	0.4841032681	1000000
+respiratory secretory cells	HPA	IFNAR1	0.7771141552	1000000
+respiratory secretory cells	HPA	IFNAR2	0.1461879618	1000000
+respiratory secretory cells	HPA	IFNLR1	0.1045510711	1000000
+respiratory secretory cells	HPA	IL10RB	0.09212224582	1000000
+respiratory secretory cells	HPA	ISG15	0.3518040073	1000000
+respiratory secretory cells	HPA	MX1	0.9071404931	1000000
+retinal amacrine cells	HPA	IFNAR1	-0.3957131494	1000000
+retinal amacrine cells	HPA	IFNAR2	-0.4321179769	1000000
+retinal amacrine cells	HPA	IFNLR1	-0.8504003981	1000000
+retinal amacrine cells	HPA	IL10RB	0.1540283608	1000000
+retinal amacrine cells	HPA	ISG15	-1.193432467	1000000
+retinal amacrine cells	HPA	MX1	-1.133209942	1000000
+retinal bipolar cells	HPA	IFNAR1	-0.001651756148	1000000
+retinal bipolar cells	HPA	IFNAR2	-0.6683801181	1000000
+retinal bipolar cells	HPA	IFNLR1	-0.1803987337	1000000
+retinal bipolar cells	HPA	IL10RB	-1.164004089	1000000
+retinal bipolar cells	HPA	ISG15	-1.51967719	1000000
+retinal bipolar cells	HPA	MX1	-0.9285494894	1000000
+retinal ganglion cells	HPA	IFNAR1	-3.932740052	1000000
+retinal ganglion cells	HPA	IFNAR2	-1.476559666	1000000
+retinal ganglion cells	HPA	IFNLR1	0.501385204	1000000
+retinal ganglion cells	HPA	IL10RB	-1.893264532	1000000
+retinal ganglion cells	HPA	ISG15	-1.012939081	1000000
+retinal ganglion cells	HPA	MX1	0.07059537417	1000000
+retinal horizontal cells	HPA	IFNAR1	-0.04487379829	1000000
+retinal horizontal cells	HPA	IFNAR2	-1.476559666	1000000
+retinal horizontal cells	HPA	IFNLR1	-0.8769111138	1000000
+retinal horizontal cells	HPA	IL10RB	0.4184363773	1000000
+retinal horizontal cells	HPA	ISG15	-2.141215737	1000000
+retinal horizontal cells	HPA	MX1	-1.429237286	1000000
+retinal pigment epithelial cells	HPA	IFNAR1	-0.3515465639	1000000
+retinal pigment epithelial cells	HPA	IFNAR2	-1.476559666	1000000
+retinal pigment epithelial cells	HPA	IFNLR1	0.05503533119	1000000
+retinal pigment epithelial cells	HPA	IL10RB	-1.893264532	1000000
+retinal pigment epithelial cells	HPA	ISG15	-0.08526465626	1000000
+retinal pigment epithelial cells	HPA	MX1	-2.395793341	1000000
+rod photoreceptor cells	HPA	IFNAR1	-0.3170130281	1000000
+rod photoreceptor cells	HPA	IFNAR2	-0.9339507288	1000000
+rod photoreceptor cells	HPA	IFNLR1	-0.1690907956	1000000
+rod photoreceptor cells	HPA	IL10RB	-1.112671937	1000000
+rod photoreceptor cells	HPA	ISG15	-1.723916919	1000000
+rod photoreceptor cells	HPA	MX1	-1.743038916	1000000
+salivary acinar cells	HPA	IFNAR1	1.262281893	1000000
+salivary acinar cells	HPA	IFNAR2	0.1461879618	1000000
+salivary acinar cells	HPA	IFNLR1	0.2897523984	1000000
+salivary acinar cells	HPA	IL10RB	-0.1999742219	1000000
+salivary acinar cells	HPA	ISG15	-0.3424190836	1000000
+salivary acinar cells	HPA	MX1	0.4672806287	1000000
+salivary basal cells	HPA	IFNAR1	0.01604135141	1000000
+salivary basal cells	HPA	IFNAR2	-0.5260775762	1000000
+salivary basal cells	HPA	IFNLR1	0.6322923209	1000000
+salivary basal cells	HPA	IL10RB	-0.3108240651	1000000
+salivary basal cells	HPA	ISG15	-0.133965993	1000000
+salivary basal cells	HPA	MX1	0.4706709884	1000000
+salivary duct cells	HPA	IFNAR1	1.099733012	1000000
+salivary duct cells	HPA	IFNAR2	-0.1968169385	1000000
+salivary duct cells	HPA	IFNLR1	1.285149811	1000000
+salivary duct cells	HPA	IL10RB	0.2945167956	1000000
+salivary duct cells	HPA	ISG15	0.2591195642	1000000
+salivary duct cells	HPA	MX1	0.9493788714	1000000
+salivary ionocytes	HPA	IFNAR1	0.7906239409	1000000
+salivary ionocytes	HPA	IFNAR2	-0.5260775762	1000000
+salivary ionocytes	HPA	IFNLR1	0.5396647504	1000000
+salivary ionocytes	HPA	IL10RB	0.2266157902	1000000
+salivary ionocytes	HPA	ISG15	-0.133965993	1000000
+salivary ionocytes	HPA	MX1	0.5847611789	1000000
+salivary myoepithelial cells	HPA	IFNAR1	-0.05218438617	1000000
+salivary myoepithelial cells	HPA	IFNAR2	-0.4936834018	1000000
+salivary myoepithelial cells	HPA	IFNLR1	0.7449279882	1000000
+salivary myoepithelial cells	HPA	IL10RB	-0.6371381966	1000000
+salivary myoepithelial cells	HPA	ISG15	-0.5972519537	1000000
+salivary myoepithelial cells	HPA	MX1	0.6615612037	1000000
+schwann cells	HPA	IFNAR1	1.019187689	1000000
+schwann cells	HPA	IFNAR2	0.4770388484	1000000
+schwann cells	HPA	IFNLR1	-1.204731434	1000000
+schwann cells	HPA	IL10RB	-0.3108240651	1000000
+schwann cells	HPA	ISG15	0.9993509362	1000000
+schwann cells	HPA	MX1	1.276821042	1000000
+sertoli cells	HPA	IFNAR1	-0.2499611788	1000000
+sertoli cells	HPA	IFNAR2	-1.042680871	1000000
+sertoli cells	HPA	IFNLR1	-0.9620955534	1000000
+sertoli cells	HPA	IL10RB	-1.063728209	1000000
+sertoli cells	HPA	ISG15	0.2370468191	1000000
+sertoli cells	HPA	MX1	-0.9798143138	1000000
+smooth muscle cells	HPA	IFNAR1	0.04050951458	1000000
+smooth muscle cells	HPA	IFNAR2	-0.5944895536	1000000
+smooth muscle cells	HPA	IFNLR1	-0.6243548094	1000000
+smooth muscle cells	HPA	IL10RB	-0.8879705354	1000000
+smooth muscle cells	HPA	ISG15	0.1031096198	1000000
+smooth muscle cells	HPA	MX1	-0.270279076	1000000
+somatotrophs	HPA	IFNAR1	0.2058278841	1000000
+somatotrophs	HPA	IFNAR2	-1.102258913	1000000
+somatotrophs	HPA	IFNLR1	1.221363712	1000000
+somatotrophs	HPA	IL10RB	-0.972183502	1000000
+somatotrophs	HPA	ISG15	-0.1953578762	1000000
+somatotrophs	HPA	MX1	0.5575954698	1000000
+submucosal glandular cells	HPA	IFNAR1	0.4078271509	1000000
+submucosal glandular cells	HPA	IFNAR2	0.4658491449	1000000
+submucosal glandular cells	HPA	IFNLR1	0.4243265052	1000000
+submucosal glandular cells	HPA	IL10RB	-0.02583641104	1000000
+submucosal glandular cells	HPA	ISG15	0.3685587541	1000000
+submucosal glandular cells	HPA	MX1	0.8518693556	1000000
+suprabasal keratinocytes	HPA	IFNAR1	0.1931723163	1000000
+suprabasal keratinocytes	HPA	IFNAR2	-0.2201888006	1000000
+suprabasal keratinocytes	HPA	IFNLR1	1.209205522	1000000
+suprabasal keratinocytes	HPA	IL10RB	-0.6371381966	1000000
+suprabasal keratinocytes	HPA	ISG15	-0.8691570915	1000000
+suprabasal keratinocytes	HPA	MX1	1.095596949	1000000
+syncytiotrophoblasts	HPA	IFNAR1	-0.8839919003	1000000
+syncytiotrophoblasts	HPA	IFNAR2	1.01717288	1000000
+syncytiotrophoblasts	HPA	IFNLR1	-0.9926087742	1000000
+syncytiotrophoblasts	HPA	IL10RB	2.614948878	1000000
+syncytiotrophoblasts	HPA	ISG15	0.1000949679	1000000
+syncytiotrophoblasts	HPA	MX1	-1.221263092	1000000
+t-cells	HPA	IFNAR1	-0.134723583	1000000
+t-cells	HPA	IFNAR2	0.9596577201	1000000
+t-cells	HPA	IFNLR1	0.002288082795	1000000
+t-cells	HPA	IL10RB	0.107943603	1000000
+t-cells	HPA	ISG15	1.398350334	1000000
+t-cells	HPA	MX1	0.8137575294	1000000
+thymic myoid cells	HPA	IFNAR1	-0.2499611788	1000000
+thymic myoid cells	HPA	IFNAR2	-1.476559666	1000000
+thymic myoid cells	HPA	IFNLR1	-1.765143973	1000000
+thymic myoid cells	HPA	IL10RB	-1.893264532	1000000
+thymic myoid cells	HPA	ISG15	-1.212365574	1000000
+thymic myoid cells	HPA	MX1	-0.962392017	1000000
+thymocytes	HPA	IFNAR1	0.2277532481	1000000
+thymocytes	HPA	IFNAR2	-0.1088323712	1000000
+thymocytes	HPA	IFNLR1	0.3023855366	1000000
+thymocytes	HPA	IL10RB	0.4753205237	1000000
+thymocytes	HPA	ISG15	0.6841570545	1000000
+thymocytes	HPA	MX1	1.537336053	1000000
+thyrotrophs	HPA	IFNAR1	-0.134723583	1000000
+thyrotrophs	HPA	IFNAR2	-0.7916481869	1000000
+thyrotrophs	HPA	IFNLR1	1.618526884	1000000
+thyrotrophs	HPA	IL10RB	-1.617230978	1000000
+thyrotrophs	HPA	ISG15	-1.361256549	1000000
+thyrotrophs	HPA	MX1	0.4002496354	1000000
+transitional alveolar cells	HPA	IFNAR1	0.4899121372	1000000
+transitional alveolar cells	HPA	IFNAR2	-0.06779720476	1000000
+transitional alveolar cells	HPA	IFNLR1	-0.104375915	1000000
+transitional alveolar cells	HPA	IL10RB	-0.1791398693	1000000
+transitional alveolar cells	HPA	ISG15	0.06288386023	1000000
+transitional alveolar cells	HPA	MX1	0.3817269042	1000000
+tuft cells	HPA	IFNAR1	-0.04487379829	1000000
+tuft cells	HPA	IFNAR2	0.8550395633	1000000
+tuft cells	HPA	IFNLR1	0.2769187259	1000000
+tuft cells	HPA	IL10RB	0.7640556454	1000000
+tuft cells	HPA	ISG15	0.7488001118	1000000
+tuft cells	HPA	MX1	-2.395793341	1000000
+undifferentiated spermatogonia	HPA	IFNAR1	-2.178960972	1000000
+undifferentiated spermatogonia	HPA	IFNAR2	0.9123068671	1000000
+undifferentiated spermatogonia	HPA	IFNLR1	-0.8769111138	1000000
+undifferentiated spermatogonia	HPA	IL10RB	-1.274853932	1000000
+undifferentiated spermatogonia	HPA	ISG15	-0.1772690136	1000000
+undifferentiated spermatogonia	HPA	MX1	-0.1459518201	1000000
+urothelial cells	HPA	IFNAR1	1.319273958	1000000
+urothelial cells	HPA	IFNAR2	0.4658491449	1000000
+urothelial cells	HPA	IFNLR1	1.985970047	1000000
+urothelial cells	HPA	IL10RB	0.6004699132	1000000
+urothelial cells	HPA	ISG15	0.813596143	1000000
+urothelial cells	HPA	MX1	1.600448399	1000000
+vascular endothelial cells	HPA	IFNAR1	0.9305497847	1000000
+vascular endothelial cells	HPA	IFNAR2	1.441711231	1000000
+vascular endothelial cells	HPA	IFNLR1	-1.204731434	1000000
+vascular endothelial cells	HPA	IL10RB	0.2405510988	1000000
+vascular endothelial cells	HPA	ISG15	1.348085225	1000000
+vascular endothelial cells	HPA	MX1	1.595751125	1000000
+vascular smooth muscle cells	HPA	IFNAR1	0.1052183046	1000000
+vascular smooth muscle cells	HPA	IFNAR2	-0.1968169385	1000000
+vascular smooth muscle cells	HPA	IFNLR1	-1.385143975	1000000
+vascular smooth muscle cells	HPA	IL10RB	-0.3344677662	1000000
+vascular smooth muscle cells	HPA	ISG15	1.235426699	1000000
+vascular smooth muscle cells	HPA	MX1	0.0324557761	1000000
+nk-cells	TS_bone_marrow.h5ad	IFNAR1	-0.2415536883	1099
+nk-cells	TS_bone_marrow.h5ad	IFNAR2	0.06977505855	1099
+nk-cells	TS_bone_marrow.h5ad	IFNLR1	-0.8683638477	1099
+nk-cells	TS_bone_marrow.h5ad	IL10RB	-0.290060051	1099
+nk-cells	TS_bone_marrow.h5ad	ISG15	1.099168705	1099
+nk-cells	TS_bone_marrow.h5ad	MX1	0.06275622768	1099
+nk-cells	Krasnow_lung_10X.h5ad	IFNAR1	-1.165737661	4769
+nk-cells	Krasnow_lung_10X.h5ad	IFNAR2	0.6333507323	4769
+nk-cells	Krasnow_lung_10X.h5ad	IFNLR1	-0.7099297576	4769
+nk-cells	Krasnow_lung_10X.h5ad	IL10RB	0.01104091133	4769
+nk-cells	Krasnow_lung_10X.h5ad	ISG15	0.2411810016	4769
+nk-cells	Krasnow_lung_10X.h5ad	MX1	-0.8994344329	4769
+nk-cells	TS_Vasculature_cellxgene_source.h5ad	IFNAR1	0.9301037737	242
+nk-cells	TS_Vasculature_cellxgene_source.h5ad	IFNAR2	0.1214953049	242
+nk-cells	TS_Vasculature_cellxgene_source.h5ad	IFNLR1	-0.8720344603	242
+nk-cells	TS_Vasculature_cellxgene_source.h5ad	IL10RB	1.00993704	242
+nk-cells	TS_Vasculature_cellxgene_source.h5ad	ISG15	1.270642386	242
+nk-cells	TS_Vasculature_cellxgene_source.h5ad	MX1	-0.2933810233	242
+nk-cells	TS_skin.h5ad	IFNAR1	-0.8363135861	64
+nk-cells	TS_skin.h5ad	IFNAR2	-0.2829973065	64
+nk-cells	TS_skin.h5ad	IFNLR1	-0.6550036849	64
+nk-cells	TS_skin.h5ad	IL10RB	-0.8827822137	64
+nk-cells	TS_skin.h5ad	ISG15	0.85414897	64
+nk-cells	TS_skin.h5ad	MX1	0.116063972	64
+nk-cells	TS_small_intestine.h5ad	IFNAR1	-0.9975803244	161
+nk-cells	TS_small_intestine.h5ad	IFNAR2	1.906783473	161
+nk-cells	TS_small_intestine.h5ad	IFNLR1	-0.4171133311	161
+nk-cells	TS_small_intestine.h5ad	IL10RB	-0.5972472846	161
+nk-cells	TS_small_intestine.h5ad	ISG15	1.228484747	161
+nk-cells	TS_small_intestine.h5ad	MX1	-0.752639908	161
+nk-cells	TS_uterus.h5ad	IFNAR1	1.646048451	92
+nk-cells	TS_uterus.h5ad	IFNAR2	-0.1103950028	92
+nk-cells	TS_uterus.h5ad	IFNLR1	-0.7353927253	92
+nk-cells	TS_uterus.h5ad	IL10RB	0.1733570491	92
+nk-cells	TS_uterus.h5ad	ISG15	0.1864041188	92
+nk-cells	TS_uterus.h5ad	MX1	0.4700181928	92
+nk-cells	TS_muscle.h5ad	IFNAR1	0.2270065903	91
+nk-cells	TS_muscle.h5ad	IFNAR2	0.8117573293	91
+nk-cells	TS_muscle.h5ad	IFNLR1	1.558746862	91
+nk-cells	TS_muscle.h5ad	IL10RB	-0.06895171436	91
+nk-cells	TS_muscle.h5ad	ISG15	0.07705738908	91
+nk-cells	TS_muscle.h5ad	MX1	-0.2765889055	91
+nk-cells	TS_kidney.h5ad	IFNAR1	-0.7793921869	201
+nk-cells	TS_kidney.h5ad	IFNAR2	-0.4462449268	201
+nk-cells	TS_kidney.h5ad	IFNLR1	-0.9375120434	201
+nk-cells	TS_kidney.h5ad	IL10RB	1.163617654	201
+nk-cells	TS_kidney.h5ad	ISG15	0.5295486633	201
+nk-cells	TS_kidney.h5ad	MX1	1.258331087	201
+nk-cells	synovium_RA.h5ad	IFNAR1	-0.9698002841	9698
+nk-cells	synovium_RA.h5ad	IFNAR2	0.2458170981	9698
+nk-cells	synovium_RA.h5ad	IFNLR1	-0.7936889066	9698
+nk-cells	synovium_RA.h5ad	IL10RB	-0.6338935582	9698
+nk-cells	synovium_RA.h5ad	ISG15	0.7383814078	9698
+nk-cells	synovium_RA.h5ad	MX1	-0.2923035056	9698
+macrophages	TS_bone_marrow.h5ad	IFNAR1	0.3335373562	358
+macrophages	TS_bone_marrow.h5ad	IFNAR2	0.7999899452	358
+macrophages	TS_bone_marrow.h5ad	IFNLR1	-0.5038213932	358
+macrophages	TS_bone_marrow.h5ad	IL10RB	1.33734863	358
+macrophages	TS_bone_marrow.h5ad	ISG15	0.8731076653	358
+macrophages	TS_bone_marrow.h5ad	MX1	0.4649033139	358
+macrophages	Krasnow_lung_10X.h5ad	IFNAR1	-0.5795284645	14960
+macrophages	Krasnow_lung_10X.h5ad	IFNAR2	-1.251858003	14960
+macrophages	Krasnow_lung_10X.h5ad	IFNLR1	1.654815698	14960
+macrophages	Krasnow_lung_10X.h5ad	IL10RB	0.7179731369	14960
+macrophages	Krasnow_lung_10X.h5ad	ISG15	1.300467289	14960
+macrophages	Krasnow_lung_10X.h5ad	MX1	1.177890271	14960
+macrophages	TS_Vasculature_cellxgene_source.h5ad	IFNAR1	0.4852177114	7518
+macrophages	TS_Vasculature_cellxgene_source.h5ad	IFNAR2	0.3624353648	7518
+macrophages	TS_Vasculature_cellxgene_source.h5ad	IFNLR1	0.9740169287	7518
+macrophages	TS_Vasculature_cellxgene_source.h5ad	IL10RB	1.279149314	7518
+macrophages	TS_Vasculature_cellxgene_source.h5ad	ISG15	0.1838860137	7518
+macrophages	TS_Vasculature_cellxgene_source.h5ad	MX1	1.088878071	7518
+macrophages	TS_large_intestine.h5ad	IFNAR1	0.08895346295	328
+macrophages	TS_large_intestine.h5ad	IFNAR2	0.8527502015	328
+macrophages	TS_large_intestine.h5ad	IFNLR1	1.533865359	328
+macrophages	TS_large_intestine.h5ad	IL10RB	0.5286837749	328
+macrophages	TS_large_intestine.h5ad	ISG15	0.7230455041	328
+macrophages	TS_large_intestine.h5ad	MX1	0.05522315794	328
+macrophages	TS_prostate.h5ad	IFNAR1	0.6254592684	1022
+macrophages	TS_prostate.h5ad	IFNAR2	1.227163214	1022
+macrophages	TS_prostate.h5ad	IFNLR1	1.997589337	1022
+macrophages	TS_prostate.h5ad	IL10RB	0.8788241114	1022
+macrophages	TS_prostate.h5ad	ISG15	0.5576335979	1022
+macrophages	TS_prostate.h5ad	MX1	0.3665573298	1022
+macrophages	TS_skin.h5ad	IFNAR1	0.771268674	3321
+macrophages	TS_skin.h5ad	IFNAR2	1.677437323	3321
+macrophages	TS_skin.h5ad	IFNLR1	0.5396509188	3321
+macrophages	TS_skin.h5ad	IL10RB	1.183691845	3321
+macrophages	TS_skin.h5ad	ISG15	1.154942228	3321
+macrophages	TS_skin.h5ad	MX1	0.2778354986	3321
+macrophages	TS_small_intestine.h5ad	IFNAR1	0.9519688333	366
+macrophages	TS_small_intestine.h5ad	IFNAR2	1.955149631	366
+macrophages	TS_small_intestine.h5ad	IFNLR1	-1.281035222	366
+macrophages	TS_small_intestine.h5ad	IL10RB	1.595576604	366
+macrophages	TS_small_intestine.h5ad	ISG15	0.9089618062	366
+macrophages	TS_small_intestine.h5ad	MX1	-1.191319911	366
+macrophages	TS_uterus.h5ad	IFNAR1	0.3624067979	929
+macrophages	TS_uterus.h5ad	IFNAR2	-0.2729086083	929
+macrophages	TS_uterus.h5ad	IFNLR1	0.2669531199	929
+macrophages	TS_uterus.h5ad	IL10RB	0.9623572458	929
+macrophages	TS_uterus.h5ad	ISG15	2.027947097	929
+macrophages	TS_uterus.h5ad	MX1	1.252648949	929
+macrophages	TS_muscle.h5ad	IFNAR1	0.02724319288	2729
+macrophages	TS_muscle.h5ad	IFNAR2	0.8243317864	2729
+macrophages	TS_muscle.h5ad	IFNLR1	2.328877311	2729
+macrophages	TS_muscle.h5ad	IL10RB	1.926019535	2729
+macrophages	TS_muscle.h5ad	ISG15	0.9138638068	2729
+macrophages	TS_muscle.h5ad	MX1	0.412675934	2729
+macrophages	HLiCA_myeloid.h5ad	IFNAR1	0.1720633284	1686
+macrophages	HLiCA_myeloid.h5ad	IFNAR2	0.1323045229	1686
+macrophages	HLiCA_myeloid.h5ad	IFNLR1	0.6964380708	1686
+macrophages	HLiCA_myeloid.h5ad	IL10RB	0.1300748143	1686
+macrophages	HLiCA_myeloid.h5ad	ISG15	-0.6937021321	1686
+macrophages	HLiCA_myeloid.h5ad	MX1	-0.644176686	1686
+macrophages	TS_kidney.h5ad	IFNAR1	0.1307478405	339
+macrophages	TS_kidney.h5ad	IFNAR2	0.8342399429	339
+macrophages	TS_kidney.h5ad	IFNLR1	0.3138703613	339
+macrophages	TS_kidney.h5ad	IL10RB	-0.1634157893	339
+macrophages	TS_kidney.h5ad	ISG15	-0.6431620676	339
+macrophages	TS_kidney.h5ad	MX1	-0.309334959	339
+vascular endothelial cells	TS_testis.h5ad	IFNAR1	0.8809673475	53
+vascular endothelial cells	TS_testis.h5ad	IFNAR2	0.9877797811	53
+vascular endothelial cells	TS_testis.h5ad	IFNLR1	-1.45402877	53
+vascular endothelial cells	TS_testis.h5ad	IL10RB	1.914351899	53
+vascular endothelial cells	TS_testis.h5ad	ISG15	0.8583599746	53
+vascular endothelial cells	TS_testis.h5ad	MX1	1.232036598	53
+vascular endothelial cells	Krasnow_lung_10X.h5ad	IFNAR1	1.323023828	15009
+vascular endothelial cells	Krasnow_lung_10X.h5ad	IFNAR2	0.779184948	15009
+vascular endothelial cells	Krasnow_lung_10X.h5ad	IFNLR1	-1.044258182	15009
+vascular endothelial cells	Krasnow_lung_10X.h5ad	IL10RB	0.5402012272	15009
+vascular endothelial cells	Krasnow_lung_10X.h5ad	ISG15	1.324814223	15009
+vascular endothelial cells	Krasnow_lung_10X.h5ad	MX1	1.553105594	15009
+vascular endothelial cells	TS_Vasculature_cellxgene_source.h5ad	IFNAR1	0.3675766034	5369
+vascular endothelial cells	TS_Vasculature_cellxgene_source.h5ad	IFNAR2	0.7802707854	5369
+vascular endothelial cells	TS_Vasculature_cellxgene_source.h5ad	IFNLR1	-0.4122542195	5369
+vascular endothelial cells	TS_Vasculature_cellxgene_source.h5ad	IL10RB	-0.3630304151	5369
+vascular endothelial cells	TS_Vasculature_cellxgene_source.h5ad	ISG15	0.3299420048	5369
+vascular endothelial cells	TS_Vasculature_cellxgene_source.h5ad	MX1	1.271573922	5369
+vascular endothelial cells	TS_large_intestine.h5ad	IFNAR1	1.179587737	348
+vascular endothelial cells	TS_large_intestine.h5ad	IFNAR2	0.6400507033	348
+vascular endothelial cells	TS_large_intestine.h5ad	IFNLR1	-1.615378326	348
+vascular endothelial cells	TS_large_intestine.h5ad	IL10RB	-0.8660163186	348
+vascular endothelial cells	TS_large_intestine.h5ad	ISG15	1.042853705	348
+vascular endothelial cells	TS_large_intestine.h5ad	MX1	1.891607499	348
+vascular endothelial cells	TS_prostate.h5ad	IFNAR1	0.002874760496	1205
+vascular endothelial cells	TS_prostate.h5ad	IFNAR2	0.659446579	1205
+vascular endothelial cells	TS_prostate.h5ad	IFNLR1	-0.6088769688	1205
+vascular endothelial cells	TS_prostate.h5ad	IL10RB	-0.1521076953	1205
+vascular endothelial cells	TS_prostate.h5ad	ISG15	0.4416839535	1205
+vascular endothelial cells	TS_prostate.h5ad	MX1	0.7682059639	1205
+vascular endothelial cells	TS_skin.h5ad	IFNAR1	1.233671636	2076
+vascular endothelial cells	TS_skin.h5ad	IFNAR2	0.3355979609	2076
+vascular endothelial cells	TS_skin.h5ad	IFNLR1	-0.6316248974	2076
+vascular endothelial cells	TS_skin.h5ad	IL10RB	-0.1301986413	2076
+vascular endothelial cells	TS_skin.h5ad	ISG15	0.1403175086	2076
+vascular endothelial cells	TS_skin.h5ad	MX1	0.9510958387	2076
+vascular endothelial cells	TS_small_intestine.h5ad	IFNAR1	2.800153297	52
+vascular endothelial cells	TS_small_intestine.h5ad	IFNAR2	0.185964034	52
+vascular endothelial cells	TS_small_intestine.h5ad	IFNLR1	-1.082640098	52
+vascular endothelial cells	TS_small_intestine.h5ad	IL10RB	-0.8239701562	52
+vascular endothelial cells	TS_small_intestine.h5ad	ISG15	0.878732259	52
+vascular endothelial cells	TS_small_intestine.h5ad	MX1	2.570147342	52
+vascular endothelial cells	TS_uterus.h5ad	IFNAR1	1.092922166	4697
+vascular endothelial cells	TS_uterus.h5ad	IFNAR2	1.203805503	4697
+vascular endothelial cells	TS_uterus.h5ad	IFNLR1	-0.3414017711	4697
+vascular endothelial cells	TS_uterus.h5ad	IL10RB	0.1327005498	4697
+vascular endothelial cells	TS_uterus.h5ad	ISG15	0.8115073789	4697
+vascular endothelial cells	TS_uterus.h5ad	MX1	1.323417025	4697
+vascular endothelial cells	TS_muscle.h5ad	IFNAR1	0.7942629156	7721
+vascular endothelial cells	TS_muscle.h5ad	IFNAR2	0.5368109691	7721
+vascular endothelial cells	TS_muscle.h5ad	IFNLR1	-0.5914898259	7721
+vascular endothelial cells	TS_muscle.h5ad	IL10RB	0.6124415589	7721
+vascular endothelial cells	TS_muscle.h5ad	ISG15	0.7578831154	7721
+vascular endothelial cells	TS_muscle.h5ad	MX1	1.551398223	7721
+vascular endothelial cells	HLiCA_endothelial.h5ad	IFNAR1	0.2589014733	80409
+vascular endothelial cells	HLiCA_endothelial.h5ad	IFNAR2	0.4131287244	80409
+vascular endothelial cells	HLiCA_endothelial.h5ad	IFNLR1	-0.7466265177	80409
+vascular endothelial cells	HLiCA_endothelial.h5ad	IL10RB	0.2493525987	80409
+vascular endothelial cells	HLiCA_endothelial.h5ad	ISG15	-0.107730048	80409
+vascular endothelial cells	HLiCA_endothelial.h5ad	MX1	0.6427646264	80409
+vascular endothelial cells	HBCA_vascular.h5ad	IFNAR1	1.327715996	5165
+vascular endothelial cells	HBCA_vascular.h5ad	IFNAR2	1.414213539	5165
+vascular endothelial cells	HBCA_vascular.h5ad	IFNLR1	0.6272681392	5165
+vascular endothelial cells	HBCA_vascular.h5ad	IL10RB	1.365715255	5165
+vascular endothelial cells	HBCA_vascular.h5ad	ISG15	1.13360275	5165
+vascular endothelial cells	HBCA_vascular.h5ad	MX1	1.411482461	5165
+vascular endothelial cells	TS_kidney.h5ad	IFNAR1	0.6650669582	101
+vascular endothelial cells	TS_kidney.h5ad	IFNAR2	1.023766087	101
+vascular endothelial cells	TS_kidney.h5ad	IFNLR1	-0.08500497512	101
+vascular endothelial cells	TS_kidney.h5ad	IL10RB	-0.4243413664	101
+vascular endothelial cells	TS_kidney.h5ad	ISG15	1.778310701	101
+vascular endothelial cells	TS_kidney.h5ad	MX1	-0.2500978285	101
+b-cells	TS_bone_marrow.h5ad	IFNAR1	1.215776722	1819
+b-cells	TS_bone_marrow.h5ad	IFNAR2	-1.270072039	1819
+b-cells	TS_bone_marrow.h5ad	IFNLR1	2.800105189	1819
+b-cells	TS_bone_marrow.h5ad	IL10RB	-0.7635399918	1819
+b-cells	TS_bone_marrow.h5ad	ISG15	0.281388044	1819
+b-cells	TS_bone_marrow.h5ad	MX1	1.518580273	1819
+b-cells	Krasnow_lung_10X.h5ad	IFNAR1	-0.5509642482	725
+b-cells	Krasnow_lung_10X.h5ad	IFNAR2	-0.06885944088	725
+b-cells	Krasnow_lung_10X.h5ad	IFNLR1	1.499979383	725
+b-cells	Krasnow_lung_10X.h5ad	IL10RB	-0.6520825192	725
+b-cells	Krasnow_lung_10X.h5ad	ISG15	-0.7144206302	725
+b-cells	Krasnow_lung_10X.h5ad	MX1	0.1553193115	725
+b-cells	TS_Vasculature_cellxgene_source.h5ad	IFNAR1	0.9263588939	148
+b-cells	TS_Vasculature_cellxgene_source.h5ad	IFNAR2	-1.225299382	148
+b-cells	TS_Vasculature_cellxgene_source.h5ad	IFNLR1	2.834029872	148
+b-cells	TS_Vasculature_cellxgene_source.h5ad	IL10RB	-1.161204521	148
+b-cells	TS_Vasculature_cellxgene_source.h5ad	ISG15	0.6937934596	148
+b-cells	TS_Vasculature_cellxgene_source.h5ad	MX1	-0.6719921408	148
+b-cells	TS_large_intestine.h5ad	IFNAR1	2.393066651	2069
+b-cells	TS_large_intestine.h5ad	IFNAR2	1.415007672	2069
+b-cells	TS_large_intestine.h5ad	IFNLR1	2.084008594	2069
+b-cells	TS_large_intestine.h5ad	IL10RB	0.01616110313	2069
+b-cells	TS_large_intestine.h5ad	ISG15	-0.5167565542	2069
+b-cells	TS_large_intestine.h5ad	MX1	-0.355636629	2069
+b-cells	TS_prostate.h5ad	IFNAR1	-0.099408253	101
+b-cells	TS_prostate.h5ad	IFNAR2	0.558611209	101
+b-cells	TS_prostate.h5ad	IFNLR1	1.072319079	101
+b-cells	TS_prostate.h5ad	IL10RB	1.155404141	101
+b-cells	TS_prostate.h5ad	ISG15	0.7644049496	101
+b-cells	TS_prostate.h5ad	MX1	-1.539720541	101
+b-cells	TS_small_intestine.h5ad	IFNAR1	-0.2733805049	773
+b-cells	TS_small_intestine.h5ad	IFNAR2	-0.2370309959	773
+b-cells	TS_small_intestine.h5ad	IFNLR1	0.06205921292	773
+b-cells	TS_small_intestine.h5ad	IL10RB	-0.5963305168	773
+b-cells	TS_small_intestine.h5ad	ISG15	0.3569070321	773
+b-cells	TS_small_intestine.h5ad	MX1	-0.6736230387	773
+b-cells	TS_uterus.h5ad	IFNAR1	-2.114743155	50
+b-cells	TS_uterus.h5ad	IFNAR2	-2.567860869	50
+b-cells	TS_uterus.h5ad	IFNLR1	-0.09502415665	50
+b-cells	TS_uterus.h5ad	IL10RB	-1.865215704	50
+b-cells	TS_uterus.h5ad	ISG15	-2.444806157	50
+b-cells	TS_uterus.h5ad	MX1	-1.911412703	50
+b-cells	TS_kidney.h5ad	IFNAR1	1.92055113	494
+b-cells	TS_kidney.h5ad	IFNAR2	-1.018276312	494
+b-cells	TS_kidney.h5ad	IFNLR1	1.740075248	494
+b-cells	TS_kidney.h5ad	IL10RB	0.9814855441	494
+b-cells	TS_kidney.h5ad	ISG15	-0.5442229044	494
+b-cells	TS_kidney.h5ad	MX1	0.9626963807	494
+fibroblasts	Krasnow_lung_10X.h5ad	IFNAR1	0.2316577478	1951
+fibroblasts	Krasnow_lung_10X.h5ad	IFNAR2	-0.9368448825	1951
+fibroblasts	Krasnow_lung_10X.h5ad	IFNLR1	-0.4336348702	1951
+fibroblasts	Krasnow_lung_10X.h5ad	IL10RB	-0.01230626963	1951
+fibroblasts	Krasnow_lung_10X.h5ad	ISG15	-1.432152241	1951
+fibroblasts	Krasnow_lung_10X.h5ad	MX1	-0.2820066705	1951
+fibroblasts	TS_Vasculature_cellxgene_source.h5ad	IFNAR1	0.3732126653	12698
+fibroblasts	TS_Vasculature_cellxgene_source.h5ad	IFNAR2	-0.6655838117	12698
+fibroblasts	TS_Vasculature_cellxgene_source.h5ad	IFNLR1	-0.7411147036	12698
+fibroblasts	TS_Vasculature_cellxgene_source.h5ad	IL10RB	0.2137779495	12698
+fibroblasts	TS_Vasculature_cellxgene_source.h5ad	ISG15	-0.4537331094	12698
+fibroblasts	TS_Vasculature_cellxgene_source.h5ad	MX1	0.2170099634	12698
+fibroblasts	TS_large_intestine.h5ad	IFNAR1	0.6356494093	2597
+fibroblasts	TS_large_intestine.h5ad	IFNAR2	-0.5425717053	2597
+fibroblasts	TS_large_intestine.h5ad	IFNLR1	-0.5946407302	2597
+fibroblasts	TS_large_intestine.h5ad	IL10RB	0.37601959	2597
+fibroblasts	TS_large_intestine.h5ad	ISG15	0.3081236462	2597
+fibroblasts	TS_large_intestine.h5ad	MX1	-0.4197588561	2597
+fibroblasts	TS_prostate.h5ad	IFNAR1	-0.5571386415	519
+fibroblasts	TS_prostate.h5ad	IFNAR2	-0.4563367811	519
+fibroblasts	TS_prostate.h5ad	IFNLR1	-0.8482567085	519
+fibroblasts	TS_prostate.h5ad	IL10RB	1.416007407	519
+fibroblasts	TS_prostate.h5ad	ISG15	0.898409023	519
+fibroblasts	TS_prostate.h5ad	MX1	-0.3038347549	519
+fibroblasts	TS_skin.h5ad	IFNAR1	-0.1711415079	4133
+fibroblasts	TS_skin.h5ad	IFNAR2	-0.005116463927	4133
+fibroblasts	TS_skin.h5ad	IFNLR1	-0.5528087711	4133
+fibroblasts	TS_skin.h5ad	IL10RB	0.6602894052	4133
+fibroblasts	TS_skin.h5ad	ISG15	0.0327536281	4133
+fibroblasts	TS_skin.h5ad	MX1	0.4475261613	4133
+fibroblasts	TS_small_intestine.h5ad	IFNAR1	0.8148134595	493
+fibroblasts	TS_small_intestine.h5ad	IFNAR2	-0.5881808467	493
+fibroblasts	TS_small_intestine.h5ad	IFNLR1	-1.250723796	493
+fibroblasts	TS_small_intestine.h5ad	IL10RB	0.5897735922	493
+fibroblasts	TS_small_intestine.h5ad	ISG15	-0.5866803704	493
+fibroblasts	TS_small_intestine.h5ad	MX1	-0.4346931446	493
+fibroblasts	TS_uterus.h5ad	IFNAR1	0.5041184627	6593
+fibroblasts	TS_uterus.h5ad	IFNAR2	0.06879834076	6593
+fibroblasts	TS_uterus.h5ad	IFNLR1	-0.6308659283	6593
+fibroblasts	TS_uterus.h5ad	IL10RB	0.5720918209	6593
+fibroblasts	TS_uterus.h5ad	ISG15	1.09207083	6593
+fibroblasts	TS_uterus.h5ad	MX1	0.6830896524	6593
+fibroblasts	TS_muscle.h5ad	IFNAR1	0.7657710307	420
+fibroblasts	TS_muscle.h5ad	IFNAR2	0.02702206091	420
+fibroblasts	TS_muscle.h5ad	IFNLR1	-0.5921089216	420
+fibroblasts	TS_muscle.h5ad	IL10RB	1.164241666	420
+fibroblasts	TS_muscle.h5ad	ISG15	0.287598256	420
+fibroblasts	TS_muscle.h5ad	MX1	0.961803807	420
+monocytes	TS_bone_marrow.h5ad	IFNAR1	1.158203355	2264
+monocytes	TS_bone_marrow.h5ad	IFNAR2	0.2508090381	2264
+monocytes	TS_bone_marrow.h5ad	IFNLR1	1.803678685	2264
+monocytes	TS_bone_marrow.h5ad	IL10RB	1.185423351	2264
+monocytes	TS_bone_marrow.h5ad	ISG15	0.8670955348	2264
+monocytes	TS_bone_marrow.h5ad	MX1	1.015924769	2264
+monocytes	Krasnow_lung_10X.h5ad	IFNAR1	1.644168912	395
+monocytes	Krasnow_lung_10X.h5ad	IFNAR2	0.661381374	395
+monocytes	Krasnow_lung_10X.h5ad	IFNLR1	-1.025779938	395
+monocytes	Krasnow_lung_10X.h5ad	IL10RB	1.93121785	395
+monocytes	Krasnow_lung_10X.h5ad	ISG15	1.357716939	395
+monocytes	Krasnow_lung_10X.h5ad	MX1	0.6296216416	395
+monocytes	TS_Vasculature_cellxgene_source.h5ad	IFNAR1	0.4841298987	427
+monocytes	TS_Vasculature_cellxgene_source.h5ad	IFNAR2	1.099117289	427
+monocytes	TS_Vasculature_cellxgene_source.h5ad	IFNLR1	0.7388951946	427
+monocytes	TS_Vasculature_cellxgene_source.h5ad	IL10RB	1.685484955	427
+monocytes	TS_Vasculature_cellxgene_source.h5ad	ISG15	-0.7880178891	427
+monocytes	TS_Vasculature_cellxgene_source.h5ad	MX1	-0.05244790489	427
+monocytes	TS_large_intestine.h5ad	IFNAR1	-0.4078312693	66
+monocytes	TS_large_intestine.h5ad	IFNAR2	1.053055912	66
+monocytes	TS_large_intestine.h5ad	IFNLR1	-0.7485242776	66
+monocytes	TS_large_intestine.h5ad	IL10RB	2.214456531	66
+monocytes	TS_large_intestine.h5ad	ISG15	0.7422145067	66
+monocytes	TS_large_intestine.h5ad	MX1	-1.816606086	66
+monocytes	TS_small_intestine.h5ad	IFNAR1	0.7222569862	78
+monocytes	TS_small_intestine.h5ad	IFNAR2	1.804654303	78
+monocytes	TS_small_intestine.h5ad	IFNLR1	0.192630322	78
+monocytes	TS_small_intestine.h5ad	IL10RB	1.016894606	78
+monocytes	TS_small_intestine.h5ad	ISG15	-0.321855405	78
+monocytes	TS_small_intestine.h5ad	MX1	-0.3344119266	78
+monocytes	HLiCA_myeloid.h5ad	IFNAR1	-0.1171349648	5200
+monocytes	HLiCA_myeloid.h5ad	IFNAR2	0.03007395492	5200
+monocytes	HLiCA_myeloid.h5ad	IFNLR1	-0.4853393314	5200
+monocytes	HLiCA_myeloid.h5ad	IL10RB	0.1289820265	5200
+monocytes	HLiCA_myeloid.h5ad	ISG15	0.06976391334	5200
+monocytes	HLiCA_myeloid.h5ad	MX1	-0.3619366206	5200
+monocytes	TS_kidney.h5ad	IFNAR1	0.6759561934	54
+monocytes	TS_kidney.h5ad	IFNAR2	1.741037942	54
+monocytes	TS_kidney.h5ad	IFNLR1	-1.001757991	54
+monocytes	TS_kidney.h5ad	IL10RB	0.3821072078	54
+monocytes	TS_kidney.h5ad	ISG15	0.287284752	54
+monocytes	TS_kidney.h5ad	MX1	-0.7513650353	54
+neutrophil progenitors	TS_bone_marrow.h5ad	IFNAR1	1.251808339	8677
+neutrophil progenitors	TS_bone_marrow.h5ad	IFNAR2	0.03689230597	8677
+neutrophil progenitors	TS_bone_marrow.h5ad	IFNLR1	-0.4608051729	8677
+neutrophil progenitors	TS_bone_marrow.h5ad	IL10RB	1.097882367	8677
+neutrophil progenitors	TS_bone_marrow.h5ad	ISG15	-1.886322512	8677
+neutrophil progenitors	TS_bone_marrow.h5ad	MX1	-1.004372365	8677
+neutrophil progenitors	TS_Vasculature_cellxgene_source.h5ad	IFNAR1	0.9109619745	1440
+neutrophil progenitors	TS_Vasculature_cellxgene_source.h5ad	IFNAR2	1.275269426	1440
+neutrophil progenitors	TS_Vasculature_cellxgene_source.h5ad	IFNLR1	-0.6327703242	1440
+neutrophil progenitors	TS_Vasculature_cellxgene_source.h5ad	IL10RB	2.174873175	1440
+neutrophil progenitors	TS_Vasculature_cellxgene_source.h5ad	ISG15	-1.715589705	1440
+neutrophil progenitors	TS_Vasculature_cellxgene_source.h5ad	MX1	-0.8999949899	1440
+neutrophil progenitors	TS_prostate.h5ad	IFNAR1	0.797528605	261
+neutrophil progenitors	TS_prostate.h5ad	IFNAR2	0.909799349	261
+neutrophil progenitors	TS_prostate.h5ad	IFNLR1	-1.300770294	261
+neutrophil progenitors	TS_prostate.h5ad	IL10RB	1.431919838	261
+neutrophil progenitors	TS_prostate.h5ad	ISG15	-1.279379862	261
+neutrophil progenitors	TS_prostate.h5ad	MX1	-1.047108469	261
+neutrophil progenitors	TS_skin.h5ad	IFNAR1	1.718257024	290
+neutrophil progenitors	TS_skin.h5ad	IFNAR2	1.913228282	290
+neutrophil progenitors	TS_skin.h5ad	IFNLR1	0.2268627079	290
+neutrophil progenitors	TS_skin.h5ad	IL10RB	1.369814412	290
+neutrophil progenitors	TS_skin.h5ad	ISG15	-1.191852983	290
+neutrophil progenitors	TS_skin.h5ad	MX1	-0.7850693948	290
+neutrophil progenitors	TS_small_intestine.h5ad	IFNAR1	-0.5438044763	77
+neutrophil progenitors	TS_small_intestine.h5ad	IFNAR2	-0.2031391344	77
+neutrophil progenitors	TS_small_intestine.h5ad	IFNLR1	-1.034644932	77
+neutrophil progenitors	TS_small_intestine.h5ad	IL10RB	2.617750994	77
+neutrophil progenitors	TS_small_intestine.h5ad	ISG15	-1.466148317	77
+neutrophil progenitors	TS_small_intestine.h5ad	MX1	-1.632087546	77
+neutrophil progenitors	TS_uterus.h5ad	IFNAR1	0.5600220153	103
+neutrophil progenitors	TS_uterus.h5ad	IFNAR2	1.506323935	103
+neutrophil progenitors	TS_uterus.h5ad	IFNLR1	-0.7353927253	103
+neutrophil progenitors	TS_uterus.h5ad	IL10RB	1.750588261	103
+neutrophil progenitors	TS_uterus.h5ad	ISG15	-0.4074533405	103
+neutrophil progenitors	TS_uterus.h5ad	MX1	-0.3690184548	103
+neutrophil progenitors	TS_muscle.h5ad	IFNAR1	0.370003657	174
+neutrophil progenitors	TS_muscle.h5ad	IFNAR2	1.174837063	174
+neutrophil progenitors	TS_muscle.h5ad	IFNLR1	-0.6175919718	174
+neutrophil progenitors	TS_muscle.h5ad	IL10RB	1.601990051	174
+neutrophil progenitors	TS_muscle.h5ad	ISG15	-1.253117806	174
+neutrophil progenitors	TS_muscle.h5ad	MX1	-0.4713699633	174
+neutrophils	TS_bone_marrow.h5ad	IFNAR1	1.251808339	8677
+neutrophils	TS_bone_marrow.h5ad	IFNAR2	0.03689230597	8677
+neutrophils	TS_bone_marrow.h5ad	IFNLR1	-0.4608051729	8677
+neutrophils	TS_bone_marrow.h5ad	IL10RB	1.097882367	8677
+neutrophils	TS_bone_marrow.h5ad	ISG15	-1.886322512	8677
+neutrophils	TS_bone_marrow.h5ad	MX1	-1.004372365	8677
+neutrophils	TS_Vasculature_cellxgene_source.h5ad	IFNAR1	0.9109619745	1440
+neutrophils	TS_Vasculature_cellxgene_source.h5ad	IFNAR2	1.275269426	1440
+neutrophils	TS_Vasculature_cellxgene_source.h5ad	IFNLR1	-0.6327703242	1440
+neutrophils	TS_Vasculature_cellxgene_source.h5ad	IL10RB	2.174873175	1440
+neutrophils	TS_Vasculature_cellxgene_source.h5ad	ISG15	-1.715589705	1440
+neutrophils	TS_Vasculature_cellxgene_source.h5ad	MX1	-0.8999949899	1440
+neutrophils	TS_prostate.h5ad	IFNAR1	0.797528605	261
+neutrophils	TS_prostate.h5ad	IFNAR2	0.909799349	261
+neutrophils	TS_prostate.h5ad	IFNLR1	-1.300770294	261
+neutrophils	TS_prostate.h5ad	IL10RB	1.431919838	261
+neutrophils	TS_prostate.h5ad	ISG15	-1.279379862	261
+neutrophils	TS_prostate.h5ad	MX1	-1.047108469	261
+neutrophils	TS_skin.h5ad	IFNAR1	1.718257024	290
+neutrophils	TS_skin.h5ad	IFNAR2	1.913228282	290
+neutrophils	TS_skin.h5ad	IFNLR1	0.2268627079	290
+neutrophils	TS_skin.h5ad	IL10RB	1.369814412	290
+neutrophils	TS_skin.h5ad	ISG15	-1.191852983	290
+neutrophils	TS_skin.h5ad	MX1	-0.7850693948	290
+neutrophils	TS_small_intestine.h5ad	IFNAR1	-0.5438044763	77
+neutrophils	TS_small_intestine.h5ad	IFNAR2	-0.2031391344	77
+neutrophils	TS_small_intestine.h5ad	IFNLR1	-1.034644932	77
+neutrophils	TS_small_intestine.h5ad	IL10RB	2.617750994	77
+neutrophils	TS_small_intestine.h5ad	ISG15	-1.466148317	77
+neutrophils	TS_small_intestine.h5ad	MX1	-1.632087546	77
+neutrophils	TS_uterus.h5ad	IFNAR1	0.5600220153	103
+neutrophils	TS_uterus.h5ad	IFNAR2	1.506323935	103
+neutrophils	TS_uterus.h5ad	IFNLR1	-0.7353927253	103
+neutrophils	TS_uterus.h5ad	IL10RB	1.750588261	103
+neutrophils	TS_uterus.h5ad	ISG15	-0.4074533405	103
+neutrophils	TS_uterus.h5ad	MX1	-0.3690184548	103
+neutrophils	TS_muscle.h5ad	IFNAR1	0.370003657	174
+neutrophils	TS_muscle.h5ad	IFNAR2	1.174837063	174
+neutrophils	TS_muscle.h5ad	IFNLR1	-0.6175919718	174
+neutrophils	TS_muscle.h5ad	IL10RB	1.601990051	174
+neutrophils	TS_muscle.h5ad	ISG15	-1.253117806	174
+neutrophils	TS_muscle.h5ad	MX1	-0.4713699633	174
+mast cells	TS_Vasculature_cellxgene_source.h5ad	IFNAR1	-0.8866957399	159
+mast cells	TS_Vasculature_cellxgene_source.h5ad	IFNAR2	-1.680252261	159
+mast cells	TS_Vasculature_cellxgene_source.h5ad	IFNLR1	-0.8047308069	159
+mast cells	TS_Vasculature_cellxgene_source.h5ad	IL10RB	-0.7295328698	159
+mast cells	TS_Vasculature_cellxgene_source.h5ad	ISG15	-0.3899208295	159
+mast cells	TS_Vasculature_cellxgene_source.h5ad	MX1	-2.107188157	159
+mast cells	TS_large_intestine.h5ad	IFNAR1	-0.1635878746	393
+mast cells	TS_large_intestine.h5ad	IFNAR2	-0.04388731139	393
+mast cells	TS_large_intestine.h5ad	IFNLR1	-0.6650727991	393
+mast cells	TS_large_intestine.h5ad	IL10RB	-0.04708655172	393
+mast cells	TS_large_intestine.h5ad	ISG15	0.0608425034	393
+mast cells	TS_large_intestine.h5ad	MX1	-1.620716445	393
+mast cells	TS_skin.h5ad	IFNAR1	0.2456341201	2001
+mast cells	TS_skin.h5ad	IFNAR2	-0.9253241757	2001
+mast cells	TS_skin.h5ad	IFNLR1	-0.6484611358	2001
+mast cells	TS_skin.h5ad	IL10RB	0.9005889895	2001
+mast cells	TS_skin.h5ad	ISG15	-0.2042199323	2001
+mast cells	TS_skin.h5ad	MX1	-1.151984581	2001
+mast cells	TS_small_intestine.h5ad	IFNAR1	-1.932328688	250
+mast cells	TS_small_intestine.h5ad	IFNAR2	-1.216576542	250
+mast cells	TS_small_intestine.h5ad	IFNLR1	-1.127349499	250
+mast cells	TS_small_intestine.h5ad	IL10RB	-1.712764078	250
+mast cells	TS_small_intestine.h5ad	ISG15	-1.770444948	250
+mast cells	TS_small_intestine.h5ad	MX1	-2.085180619	250
+mast cells	TS_uterus.h5ad	IFNAR1	-0.4058991098	65
+mast cells	TS_uterus.h5ad	IFNAR2	0.9316641065	65
+mast cells	TS_uterus.h5ad	IFNLR1	-0.7353927253	65
+mast cells	TS_uterus.h5ad	IL10RB	1.262052707	65
+mast cells	TS_uterus.h5ad	ISG15	-0.2868827167	65
+mast cells	TS_uterus.h5ad	MX1	-1.380333549	65
+mast cells	TS_muscle.h5ad	IFNAR1	-0.07803523921	66
+mast cells	TS_muscle.h5ad	IFNAR2	-1.686706949	66
+mast cells	TS_muscle.h5ad	IFNLR1	-0.6175919718	66
+mast cells	TS_muscle.h5ad	IL10RB	-0.5017790283	66
+mast cells	TS_muscle.h5ad	ISG15	0.9753038868	66
+mast cells	TS_muscle.h5ad	MX1	-0.9728559217	66
+plasma cells	TS_bone_marrow.h5ad	IFNAR1	0.4262839965	1448
+plasma cells	TS_bone_marrow.h5ad	IFNAR2	0.7448827253	1448
+plasma cells	TS_bone_marrow.h5ad	IFNLR1	0.950034121	1448
+plasma cells	TS_bone_marrow.h5ad	IL10RB	-1.449904839	1448
+plasma cells	TS_bone_marrow.h5ad	ISG15	0.1059052079	1448
+plasma cells	TS_bone_marrow.h5ad	MX1	0.007757014496	1448
+plasma cells	Krasnow_lung_10X.h5ad	IFNAR1	2.100709253	187
+plasma cells	Krasnow_lung_10X.h5ad	IFNAR2	2.296835493	187
+plasma cells	Krasnow_lung_10X.h5ad	IFNLR1	0.7768302189	187
+plasma cells	Krasnow_lung_10X.h5ad	IL10RB	-1.42697232	187
+plasma cells	Krasnow_lung_10X.h5ad	ISG15	-0.9618057599	187
+plasma cells	Krasnow_lung_10X.h5ad	MX1	-0.7281121624	187
+plasma cells	TS_Vasculature_cellxgene_source.h5ad	IFNAR1	-1.652952232	68
+plasma cells	TS_Vasculature_cellxgene_source.h5ad	IFNAR2	0.2908006152	68
+plasma cells	TS_Vasculature_cellxgene_source.h5ad	IFNLR1	0.7294275692	68
+plasma cells	TS_Vasculature_cellxgene_source.h5ad	IL10RB	-0.6417633919	68
+plasma cells	TS_Vasculature_cellxgene_source.h5ad	ISG15	-1.214957343	68
+plasma cells	TS_Vasculature_cellxgene_source.h5ad	MX1	0.05785610739	68
+plasma cells	TS_large_intestine.h5ad	IFNAR1	0.8923286175	3308
+plasma cells	TS_large_intestine.h5ad	IFNAR2	1.133500857	3308
+plasma cells	TS_large_intestine.h5ad	IFNLR1	0.4202014447	3308
+plasma cells	TS_large_intestine.h5ad	IL10RB	0.1340157178	3308
+plasma cells	TS_large_intestine.h5ad	ISG15	-0.5934646717	3308
+plasma cells	TS_large_intestine.h5ad	MX1	-1.179499026	3308
+plasma cells	TS_skin.h5ad	IFNAR1	-1.731782157	86
+plasma cells	TS_skin.h5ad	IFNAR2	1.110483847	86
+plasma cells	TS_skin.h5ad	IFNLR1	3.233933208	86
+plasma cells	TS_skin.h5ad	IL10RB	1.609780892	86
+plasma cells	TS_skin.h5ad	ISG15	-1.176790981	86
+plasma cells	TS_skin.h5ad	MX1	-0.4099899249	86
+plasma cells	TS_small_intestine.h5ad	IFNAR1	0.6765055481	822
+plasma cells	TS_small_intestine.h5ad	IFNAR2	0.9871039229	822
+plasma cells	TS_small_intestine.h5ad	IFNLR1	0.2974875373	822
+plasma cells	TS_small_intestine.h5ad	IL10RB	-0.3012057207	822
+plasma cells	TS_small_intestine.h5ad	ISG15	-1.38227917	822
+plasma cells	TS_small_intestine.h5ad	MX1	-0.431156202	822
+lymphatic endothelial cells	Krasnow_lung_10X.h5ad	IFNAR1	0.6670559837	467
+lymphatic endothelial cells	Krasnow_lung_10X.h5ad	IFNAR2	-0.2308901462	467
+lymphatic endothelial cells	Krasnow_lung_10X.h5ad	IFNLR1	-0.330581519	467
+lymphatic endothelial cells	Krasnow_lung_10X.h5ad	IL10RB	0.3154899542	467
+lymphatic endothelial cells	Krasnow_lung_10X.h5ad	ISG15	0.2235315082	467
+lymphatic endothelial cells	Krasnow_lung_10X.h5ad	MX1	0.580422585	467
+lymphatic endothelial cells	TS_Vasculature_cellxgene_source.h5ad	IFNAR1	0.03751100893	198
+lymphatic endothelial cells	TS_Vasculature_cellxgene_source.h5ad	IFNAR2	-0.07688823946	198
+lymphatic endothelial cells	TS_Vasculature_cellxgene_source.h5ad	IFNLR1	2.040625415	198
+lymphatic endothelial cells	TS_Vasculature_cellxgene_source.h5ad	IL10RB	-0.2278938635	198
+lymphatic endothelial cells	TS_Vasculature_cellxgene_source.h5ad	ISG15	-0.8006420595	198
+lymphatic endothelial cells	TS_Vasculature_cellxgene_source.h5ad	MX1	-0.39641862	198
+lymphatic endothelial cells	TS_small_intestine.h5ad	IFNAR1	0.07774868737	73
+lymphatic endothelial cells	TS_small_intestine.h5ad	IFNAR2	-0.1616407382	73
+lymphatic endothelial cells	TS_small_intestine.h5ad	IFNLR1	-1.414971497	73
+lymphatic endothelial cells	TS_small_intestine.h5ad	IL10RB	-0.2490014304	73
+lymphatic endothelial cells	TS_small_intestine.h5ad	ISG15	-0.5690777399	73
+lymphatic endothelial cells	TS_small_intestine.h5ad	MX1	-0.5160154268	73
+lymphatic endothelial cells	TS_muscle.h5ad	IFNAR1	0.995949534	155
+lymphatic endothelial cells	TS_muscle.h5ad	IFNAR2	-0.8617117227	155
+lymphatic endothelial cells	TS_muscle.h5ad	IFNLR1	2.324111847	155
+lymphatic endothelial cells	TS_muscle.h5ad	IL10RB	0.1112777517	155
+lymphatic endothelial cells	TS_muscle.h5ad	ISG15	0.7011950907	155
+lymphatic endothelial cells	TS_muscle.h5ad	MX1	0.5763184393	155
+lymphatic endothelial cells	HLiCA_endothelial.h5ad	IFNAR1	-1.225986198	628
+lymphatic endothelial cells	HLiCA_endothelial.h5ad	IFNAR2	-1.896776152	628
+lymphatic endothelial cells	HLiCA_endothelial.h5ad	IFNLR1	1.562687354	628
+lymphatic endothelial cells	HLiCA_endothelial.h5ad	IL10RB	-1.083664128	628
+lymphatic endothelial cells	HLiCA_endothelial.h5ad	ISG15	-1.053671117	628
+lymphatic endothelial cells	HLiCA_endothelial.h5ad	MX1	-2.067208125	628
+pericytes	Krasnow_lung_10X.h5ad	IFNAR1	0.2947688619	1608
+pericytes	Krasnow_lung_10X.h5ad	IFNAR2	-0.6205135408	1608
+pericytes	Krasnow_lung_10X.h5ad	IFNLR1	-0.1712380674	1608
+pericytes	Krasnow_lung_10X.h5ad	IL10RB	-0.1134576574	1608
+pericytes	Krasnow_lung_10X.h5ad	ISG15	0.8324633193	1608
+pericytes	Krasnow_lung_10X.h5ad	MX1	-0.1532904493	1608
+pericytes	TS_Vasculature_cellxgene_source.h5ad	IFNAR1	0.0167141224	1771
+pericytes	TS_Vasculature_cellxgene_source.h5ad	IFNAR2	-1.094353385	1771
+pericytes	TS_Vasculature_cellxgene_source.h5ad	IFNLR1	-0.8035665505	1771
+pericytes	TS_Vasculature_cellxgene_source.h5ad	IL10RB	-0.8070304853	1771
+pericytes	TS_Vasculature_cellxgene_source.h5ad	ISG15	0.8341884154	1771
+pericytes	TS_Vasculature_cellxgene_source.h5ad	MX1	-0.6974799664	1771
+pericytes	TS_uterus.h5ad	IFNAR1	-0.8646310311	1033
+pericytes	TS_uterus.h5ad	IFNAR2	-1.001733142	1033
+pericytes	TS_uterus.h5ad	IFNLR1	-0.7353927253	1033
+pericytes	TS_uterus.h5ad	IL10RB	-1.368661095	1033
+pericytes	TS_uterus.h5ad	ISG15	-0.604210359	1033
+pericytes	TS_uterus.h5ad	MX1	-1.201138893	1033
+pericytes	TS_muscle.h5ad	IFNAR1	0.6441367604	2390
+pericytes	TS_muscle.h5ad	IFNAR2	-0.4524790223	2390
+pericytes	TS_muscle.h5ad	IFNLR1	-0.593775043	2390
+pericytes	TS_muscle.h5ad	IL10RB	0.2864364002	2390
+pericytes	TS_muscle.h5ad	ISG15	0.9747477205	2390
+pericytes	TS_muscle.h5ad	MX1	0.5842112211	2390
+pericytes	HBCA_vascular.h5ad	IFNAR1	-0.242102529	3693
+pericytes	HBCA_vascular.h5ad	IFNAR2	-0.7068824573	3693
+pericytes	HBCA_vascular.h5ad	IFNLR1	0.7840457613	3693
+pericytes	HBCA_vascular.h5ad	IL10RB	-0.3648696079	3693
+pericytes	HBCA_vascular.h5ad	ISG15	0.1654612854	3693
+pericytes	HBCA_vascular.h5ad	MX1	-0.7818197908	3693
+erythrocytes	TS_bone_marrow.h5ad	IFNAR1	-2.712725714	453
+erythrocytes	TS_bone_marrow.h5ad	IFNAR2	-2.575371787	453
+erythrocytes	TS_bone_marrow.h5ad	IFNLR1	-0.8499646973	453
+erythrocytes	TS_bone_marrow.h5ad	IL10RB	-2.209801261	453
+erythrocytes	TS_bone_marrow.h5ad	ISG15	-2.151997677	453
+erythrocytes	TS_bone_marrow.h5ad	MX1	-1.915970056	453
+erythrocytes	TS_Vasculature_cellxgene_source.h5ad	IFNAR1	-3.101171881	83
+erythrocytes	TS_Vasculature_cellxgene_source.h5ad	IFNAR2	-2.222964536	83
+erythrocytes	TS_Vasculature_cellxgene_source.h5ad	IFNLR1	-0.8720344603	83
+erythrocytes	TS_Vasculature_cellxgene_source.h5ad	IL10RB	-2.165746979	83
+erythrocytes	TS_Vasculature_cellxgene_source.h5ad	ISG15	-2.61371188	83
+erythrocytes	TS_Vasculature_cellxgene_source.h5ad	MX1	-1.867071405	83
+erythrocytes	TS_prostate.h5ad	IFNAR1	-2.973968324	139
+erythrocytes	TS_prostate.h5ad	IFNAR2	-2.047209654	139
+erythrocytes	TS_prostate.h5ad	IFNLR1	-1.21936208	139
+erythrocytes	TS_prostate.h5ad	IL10RB	-1.734916448	139
+erythrocytes	TS_prostate.h5ad	ISG15	-2.09110574	139
+erythrocytes	TS_prostate.h5ad	MX1	-1.393877777	139
+erythrocytes	TS_muscle.h5ad	IFNAR1	-2.083346894	124
+erythrocytes	TS_muscle.h5ad	IFNAR2	-0.5473385375	124
+erythrocytes	TS_muscle.h5ad	IFNLR1	-0.6175919718	124
+erythrocytes	TS_muscle.h5ad	IL10RB	-1.340968909	124
+erythrocytes	TS_muscle.h5ad	ISG15	-1.560356423	124
+erythrocytes	TS_muscle.h5ad	MX1	-0.6525229853	124
+innate lymphoid cells	TS_bone_marrow.h5ad	IFNAR1	-0.2415536883	1099
+innate lymphoid cells	TS_bone_marrow.h5ad	IFNAR2	0.06977505855	1099
+innate lymphoid cells	TS_bone_marrow.h5ad	IFNLR1	-0.8683638477	1099
+innate lymphoid cells	TS_bone_marrow.h5ad	IL10RB	-0.290060051	1099
+innate lymphoid cells	TS_bone_marrow.h5ad	ISG15	1.099168705	1099
+innate lymphoid cells	TS_bone_marrow.h5ad	MX1	0.06275622768	1099
+innate lymphoid cells	Krasnow_lung_10X.h5ad	IFNAR1	-1.165737661	4769
+innate lymphoid cells	Krasnow_lung_10X.h5ad	IFNAR2	0.6333507323	4769
+innate lymphoid cells	Krasnow_lung_10X.h5ad	IFNLR1	-0.7099297576	4769
+innate lymphoid cells	Krasnow_lung_10X.h5ad	IL10RB	0.01104091133	4769
+innate lymphoid cells	Krasnow_lung_10X.h5ad	ISG15	0.2411810016	4769
+innate lymphoid cells	Krasnow_lung_10X.h5ad	MX1	-0.8994344329	4769
+innate lymphoid cells	TS_Vasculature_cellxgene_source.h5ad	IFNAR1	0.9301037737	242
+innate lymphoid cells	TS_Vasculature_cellxgene_source.h5ad	IFNAR2	0.1214953049	242
+innate lymphoid cells	TS_Vasculature_cellxgene_source.h5ad	IFNLR1	-0.8720344603	242
+innate lymphoid cells	TS_Vasculature_cellxgene_source.h5ad	IL10RB	1.00993704	242
+innate lymphoid cells	TS_Vasculature_cellxgene_source.h5ad	ISG15	1.270642386	242
+innate lymphoid cells	TS_Vasculature_cellxgene_source.h5ad	MX1	-0.2933810233	242
+innate lymphoid cells	TS_skin.h5ad	IFNAR1	-0.8363135861	64
+innate lymphoid cells	TS_skin.h5ad	IFNAR2	-0.2829973065	64
+innate lymphoid cells	TS_skin.h5ad	IFNLR1	-0.6550036849	64
+innate lymphoid cells	TS_skin.h5ad	IL10RB	-0.8827822137	64
+innate lymphoid cells	TS_skin.h5ad	ISG15	0.85414897	64
+innate lymphoid cells	TS_skin.h5ad	MX1	0.116063972	64
+innate lymphoid cells	TS_small_intestine.h5ad	IFNAR1	-0.9975803244	161
+innate lymphoid cells	TS_small_intestine.h5ad	IFNAR2	1.906783473	161
+innate lymphoid cells	TS_small_intestine.h5ad	IFNLR1	-0.4171133311	161
+innate lymphoid cells	TS_small_intestine.h5ad	IL10RB	-0.5972472846	161
+innate lymphoid cells	TS_small_intestine.h5ad	ISG15	1.228484747	161
+innate lymphoid cells	TS_small_intestine.h5ad	MX1	-0.752639908	161
+innate lymphoid cells	TS_uterus.h5ad	IFNAR1	1.646048451	92
+innate lymphoid cells	TS_uterus.h5ad	IFNAR2	-0.1103950028	92
+innate lymphoid cells	TS_uterus.h5ad	IFNLR1	-0.7353927253	92
+innate lymphoid cells	TS_uterus.h5ad	IL10RB	0.1733570491	92
+innate lymphoid cells	TS_uterus.h5ad	ISG15	0.1864041188	92
+innate lymphoid cells	TS_uterus.h5ad	MX1	0.4700181928	92
+innate lymphoid cells	TS_muscle.h5ad	IFNAR1	0.2270065903	91
+innate lymphoid cells	TS_muscle.h5ad	IFNAR2	0.8117573293	91
+innate lymphoid cells	TS_muscle.h5ad	IFNLR1	1.558746862	91
+innate lymphoid cells	TS_muscle.h5ad	IL10RB	-0.06895171436	91
+innate lymphoid cells	TS_muscle.h5ad	ISG15	0.07705738908	91
+innate lymphoid cells	TS_muscle.h5ad	MX1	-0.2765889055	91
+innate lymphoid cells	TS_kidney.h5ad	IFNAR1	-0.7793921869	201
+innate lymphoid cells	TS_kidney.h5ad	IFNAR2	-0.4462449268	201
+innate lymphoid cells	TS_kidney.h5ad	IFNLR1	-0.9375120434	201
+innate lymphoid cells	TS_kidney.h5ad	IL10RB	1.163617654	201
+innate lymphoid cells	TS_kidney.h5ad	ISG15	0.5295486633	201
+innate lymphoid cells	TS_kidney.h5ad	MX1	1.258331087	201
+innate lymphoid cells	synovium_RA.h5ad	IFNAR1	-0.9698002841	9698
+innate lymphoid cells	synovium_RA.h5ad	IFNAR2	0.2458170981	9698
+innate lymphoid cells	synovium_RA.h5ad	IFNLR1	-0.7936889066	9698
+innate lymphoid cells	synovium_RA.h5ad	IL10RB	-0.6338935582	9698
+innate lymphoid cells	synovium_RA.h5ad	ISG15	0.7383814078	9698
+innate lymphoid cells	synovium_RA.h5ad	MX1	-0.2923035056	9698
+pdcs	Krasnow_lung_10X.h5ad	IFNAR1	0.5375545354	137
+pdcs	Krasnow_lung_10X.h5ad	IFNAR2	2.166190595	137
+pdcs	Krasnow_lung_10X.h5ad	IFNLR1	3.12354032	137
+pdcs	Krasnow_lung_10X.h5ad	IL10RB	0.6446703997	137
+pdcs	Krasnow_lung_10X.h5ad	ISG15	-0.7105747856	137
+pdcs	Krasnow_lung_10X.h5ad	MX1	1.601176783	137
+respiratory ciliated cells	Krasnow_lung_10X.h5ad	IFNAR1	1.215191575	1321
+respiratory ciliated cells	Krasnow_lung_10X.h5ad	IFNAR2	1.05667283	1321
+respiratory ciliated cells	Krasnow_lung_10X.h5ad	IFNLR1	1.296030989	1321
+respiratory ciliated cells	Krasnow_lung_10X.h5ad	IL10RB	-0.1247107568	1321
+respiratory ciliated cells	Krasnow_lung_10X.h5ad	ISG15	0.3871954619	1321
+respiratory ciliated cells	Krasnow_lung_10X.h5ad	MX1	-0.03201854862	1321
+smooth muscle cells	Krasnow_lung_10X.h5ad	IFNAR1	-0.1111283829	693
+smooth muscle cells	Krasnow_lung_10X.h5ad	IFNAR2	-1.32398886	693
+smooth muscle cells	Krasnow_lung_10X.h5ad	IFNLR1	-1.111505361	693
+smooth muscle cells	Krasnow_lung_10X.h5ad	IL10RB	-1.171920814	693
+smooth muscle cells	Krasnow_lung_10X.h5ad	ISG15	-0.1589669787	693
+smooth muscle cells	Krasnow_lung_10X.h5ad	MX1	-0.3896338796	693
+smooth muscle cells	TS_Vasculature_cellxgene_source.h5ad	IFNAR1	0.5002291316	8587
+smooth muscle cells	TS_Vasculature_cellxgene_source.h5ad	IFNAR2	-0.6398354691	8587
+smooth muscle cells	TS_Vasculature_cellxgene_source.h5ad	IFNLR1	-0.4770226924	8587
+smooth muscle cells	TS_Vasculature_cellxgene_source.h5ad	IL10RB	-0.8795271976	8587
+smooth muscle cells	TS_Vasculature_cellxgene_source.h5ad	ISG15	0.7313491279	8587
+smooth muscle cells	TS_Vasculature_cellxgene_source.h5ad	MX1	0.2929400894	8587
+smooth muscle cells	TS_prostate.h5ad	IFNAR1	0.9233111025	477
+smooth muscle cells	TS_prostate.h5ad	IFNAR2	-1.347791308	477
+smooth muscle cells	TS_prostate.h5ad	IFNLR1	-1.155772347	477
+smooth muscle cells	TS_prostate.h5ad	IL10RB	-0.9652028788	477
+smooth muscle cells	TS_prostate.h5ad	ISG15	-0.4017244281	477
+smooth muscle cells	TS_prostate.h5ad	MX1	-1.025267736	477
+smooth muscle cells	TS_skin.h5ad	IFNAR1	-0.4445999558	504
+smooth muscle cells	TS_skin.h5ad	IFNAR2	-0.527231256	504
+smooth muscle cells	TS_skin.h5ad	IFNLR1	-0.6493921649	504
+smooth muscle cells	TS_skin.h5ad	IL10RB	-0.946653499	504
+smooth muscle cells	TS_skin.h5ad	ISG15	1.774345591	504
+smooth muscle cells	TS_skin.h5ad	MX1	0.1608093705	504
+smooth muscle cells	TS_muscle.h5ad	IFNAR1	-1.47121208	218
+smooth muscle cells	TS_muscle.h5ad	IFNAR2	-1.443988462	218
+smooth muscle cells	TS_muscle.h5ad	IFNLR1	-0.5659871835	218
+smooth muscle cells	TS_muscle.h5ad	IL10RB	0.09760723744	218
+smooth muscle cells	TS_muscle.h5ad	ISG15	0.6743287199	218
+smooth muscle cells	TS_muscle.h5ad	MX1	-1.544661923	218
+alveolar cells type 1	Krasnow_lung_10X.h5ad	IFNAR1	1.295328283	972
+alveolar cells type 1	Krasnow_lung_10X.h5ad	IFNAR2	1.168956996	972
+alveolar cells type 1	Krasnow_lung_10X.h5ad	IFNLR1	1.544057387	972
+alveolar cells type 1	Krasnow_lung_10X.h5ad	IL10RB	1.224424737	972
+alveolar cells type 1	Krasnow_lung_10X.h5ad	ISG15	0.02891240732	972
+alveolar cells type 1	Krasnow_lung_10X.h5ad	MX1	0.04042805215	972
+alveolar cells type 2	Krasnow_lung_10X.h5ad	IFNAR1	-1.633864377	3814
+alveolar cells type 2	Krasnow_lung_10X.h5ad	IFNAR2	-1.450562637	3814
+alveolar cells type 2	Krasnow_lung_10X.h5ad	IFNLR1	0.4911934767	3814
+alveolar cells type 2	Krasnow_lung_10X.h5ad	IL10RB	-1.605889728	3814
+alveolar cells type 2	Krasnow_lung_10X.h5ad	ISG15	-2.197789835	3814
+alveolar cells type 2	Krasnow_lung_10X.h5ad	MX1	-2.017225153	3814
+goblet cells	Krasnow_lung_10X.h5ad	IFNAR1	0.06630271628	159
+goblet cells	Krasnow_lung_10X.h5ad	IFNAR2	-0.8528903618	159
+goblet cells	Krasnow_lung_10X.h5ad	IFNLR1	-0.4674653704	159
+goblet cells	Krasnow_lung_10X.h5ad	IL10RB	0.70423878	159
+goblet cells	Krasnow_lung_10X.h5ad	ISG15	-0.5997549615	159
+goblet cells	Krasnow_lung_10X.h5ad	MX1	-0.2887402042	159
+goblet cells	TS_large_intestine.h5ad	IFNAR1	-0.6462817017	1557
+goblet cells	TS_large_intestine.h5ad	IFNAR2	-0.5543475724	1557
+goblet cells	TS_large_intestine.h5ad	IFNLR1	1.02365	1557
+goblet cells	TS_large_intestine.h5ad	IL10RB	0.05278083916	1557
+goblet cells	TS_large_intestine.h5ad	ISG15	-0.0008111624696	1557
+goblet cells	TS_large_intestine.h5ad	MX1	1.533957094	1557
+goblet cells	TS_small_intestine.h5ad	IFNAR1	-0.2661790296	2044
+goblet cells	TS_small_intestine.h5ad	IFNAR2	-1.142518275	2044
+goblet cells	TS_small_intestine.h5ad	IFNLR1	1.294454144	2044
+goblet cells	TS_small_intestine.h5ad	IL10RB	0.6616886958	2044
+goblet cells	TS_small_intestine.h5ad	ISG15	0.01206002344	2044
+goblet cells	TS_small_intestine.h5ad	MX1	1.356279997	2044
+hepatocytes	HLiCA_hepatocyte.h5ad	IFNAR1	-0.4244542678	227189
+hepatocytes	HLiCA_hepatocyte.h5ad	IFNAR2	-0.4603087565	227189
+hepatocytes	HLiCA_hepatocyte.h5ad	IFNLR1	0.3562866414	227189
+hepatocytes	HLiCA_hepatocyte.h5ad	IL10RB	-0.4634883917	227189
+hepatocytes	HLiCA_hepatocyte.h5ad	ISG15	0.1274338496	227189
+hepatocytes	HLiCA_hepatocyte.h5ad	MX1	0.05273468746	227189
+peritubular myoid cells	TS_testis.h5ad	IFNAR1	-0.2341870683	67
+peritubular myoid cells	TS_testis.h5ad	IFNAR2	-0.1258044493	67
+peritubular myoid cells	TS_testis.h5ad	IFNLR1	-1.45402877	67
+peritubular myoid cells	TS_testis.h5ad	IL10RB	0.3806350526	67
+peritubular myoid cells	TS_testis.h5ad	ISG15	1.041752378	67
+peritubular myoid cells	TS_testis.h5ad	MX1	0.7258518127	67
+t-cells	TS_bone_marrow.h5ad	IFNAR1	-0.4545448449	98
+t-cells	TS_bone_marrow.h5ad	IFNAR2	0.5137913074	98
+t-cells	TS_bone_marrow.h5ad	IFNLR1	0.9404792427	98
+t-cells	TS_bone_marrow.h5ad	IL10RB	0.3040129684	98
+t-cells	TS_bone_marrow.h5ad	ISG15	-1.501154171	98
+t-cells	TS_bone_marrow.h5ad	MX1	0.6568818606	98
+t-cells	TS_skin.h5ad	IFNAR1	0.2096025728	2636
+t-cells	TS_skin.h5ad	IFNAR2	-0.3619756911	2636
+t-cells	TS_skin.h5ad	IFNLR1	-0.4750237397	2636
+t-cells	TS_skin.h5ad	IL10RB	-0.9522782419	2636
+t-cells	TS_skin.h5ad	ISG15	0.3440514596	2636
+t-cells	TS_skin.h5ad	MX1	-0.2126294311	2636
+t-cells	TS_muscle.h5ad	IFNAR1	-1.525898938	108
+t-cells	TS_muscle.h5ad	IFNAR2	-0.1228786281	108
+t-cells	TS_muscle.h5ad	IFNLR1	1.802738985	108
+t-cells	TS_muscle.h5ad	IL10RB	-1.366540847	108
+t-cells	TS_muscle.h5ad	ISG15	0.6690000755	108
+t-cells	TS_muscle.h5ad	MX1	1.055170086	108
+vascular smooth muscle cells	Krasnow_lung_10X.h5ad	IFNAR1	-1.011021621	469
+vascular smooth muscle cells	Krasnow_lung_10X.h5ad	IFNAR2	-1.469518596	469
+vascular smooth muscle cells	Krasnow_lung_10X.h5ad	IFNLR1	-0.1111086779	469
+vascular smooth muscle cells	Krasnow_lung_10X.h5ad	IL10RB	-1.004141478	469
+vascular smooth muscle cells	Krasnow_lung_10X.h5ad	ISG15	0.08804073677	469
+vascular smooth muscle cells	Krasnow_lung_10X.h5ad	MX1	0.2501502988	469
+vascular smooth muscle cells	TS_uterus.h5ad	IFNAR1	0.6678452751	3595
+vascular smooth muscle cells	TS_uterus.h5ad	IFNAR2	-0.2439314293	3595
+vascular smooth muscle cells	TS_uterus.h5ad	IFNLR1	-0.456495716	3595
+vascular smooth muscle cells	TS_uterus.h5ad	IL10RB	-0.9435416446	3595
+vascular smooth muscle cells	TS_uterus.h5ad	ISG15	-0.3224949644	3595
+vascular smooth muscle cells	TS_uterus.h5ad	MX1	-0.5138582693	3595
+vascular smooth muscle cells	HBCA_vascular.h5ad	IFNAR1	-1.085613467	1074
+vascular smooth muscle cells	HBCA_vascular.h5ad	IFNAR2	-0.7073310814	1074
+vascular smooth muscle cells	HBCA_vascular.h5ad	IFNLR1	-1.4113139	1074
+vascular smooth muscle cells	HBCA_vascular.h5ad	IL10RB	-1.000845648	1074
+vascular smooth muscle cells	HBCA_vascular.h5ad	ISG15	-1.299064035	1074
+vascular smooth muscle cells	HBCA_vascular.h5ad	MX1	-0.6296626699	1074
+differentiating spermatogonia	TS_testis.h5ad	IFNAR1	0.410512595	64
+differentiating spermatogonia	TS_testis.h5ad	IFNAR2	0.008251100165	64
+differentiating spermatogonia	TS_testis.h5ad	IFNLR1	0.5766604577	64
+differentiating spermatogonia	TS_testis.h5ad	IL10RB	-0.3566404237	64
+differentiating spermatogonia	TS_testis.h5ad	ISG15	-0.8195912118	64
+differentiating spermatogonia	TS_testis.h5ad	MX1	-1.408181778	64
+enterocytes	TS_large_intestine.h5ad	IFNAR1	-1.963918818	5657
+enterocytes	TS_large_intestine.h5ad	IFNAR2	-1.214027267	5657
+enterocytes	TS_large_intestine.h5ad	IFNLR1	-0.07152506442	5657
+enterocytes	TS_large_intestine.h5ad	IL10RB	0.7088411593	5657
+enterocytes	TS_large_intestine.h5ad	ISG15	-0.7369258137	5657
+enterocytes	TS_large_intestine.h5ad	MX1	0.2789020927	5657
+enterocytes	TS_small_intestine.h5ad	IFNAR1	1.426447928	880
+enterocytes	TS_small_intestine.h5ad	IFNAR2	-0.4531008922	880
+enterocytes	TS_small_intestine.h5ad	IFNLR1	0.953281676	880
+enterocytes	TS_small_intestine.h5ad	IL10RB	0.01938796903	880
+enterocytes	TS_small_intestine.h5ad	ISG15	-0.5211318309	880
+enterocytes	TS_small_intestine.h5ad	MX1	0.1679937089	880
+hematopoietic stem cells	TS_bone_marrow.h5ad	IFNAR1	0.1995666431	792
+hematopoietic stem cells	TS_bone_marrow.h5ad	IFNAR2	-0.1308088401	792
+hematopoietic stem cells	TS_bone_marrow.h5ad	IFNLR1	-0.8538153641	792
+hematopoietic stem cells	TS_bone_marrow.h5ad	IL10RB	-0.7751086065	792
+hematopoietic stem cells	TS_bone_marrow.h5ad	ISG15	0.5207080027	792
+hematopoietic stem cells	TS_bone_marrow.h5ad	MX1	0.2418785509	792
+microglia	HBCA_microglia.h5ad	IFNAR1	-1	88494
+microglia	HBCA_microglia.h5ad	IFNAR2	-1	88494
+microglia	HBCA_microglia.h5ad	IFNLR1	1	88494
+microglia	HBCA_microglia.h5ad	IL10RB	-1	88494
+microglia	HBCA_microglia.h5ad	ISG15	-1	88494
+microglia	HBCA_microglia.h5ad	MX1	-1	88494
+paneth cells	TS_large_intestine.h5ad	IFNAR1	-0.09292599782	217
+paneth cells	TS_large_intestine.h5ad	IFNAR2	-1.346240711	217
+paneth cells	TS_large_intestine.h5ad	IFNLR1	1.301947071	217
+paneth cells	TS_large_intestine.h5ad	IL10RB	0.9611581388	217
+paneth cells	TS_large_intestine.h5ad	ISG15	-1.316053192	217
+paneth cells	TS_large_intestine.h5ad	MX1	0.1634865734	217
+respiratory basal cells	Krasnow_lung_10X.h5ad	IFNAR1	-0.0339578675	593
+respiratory basal cells	Krasnow_lung_10X.h5ad	IFNAR2	-0.1780141171	593
+respiratory basal cells	Krasnow_lung_10X.h5ad	IFNLR1	0.6048699473	593
+respiratory basal cells	Krasnow_lung_10X.h5ad	IL10RB	0.01009993762	593
+respiratory basal cells	Krasnow_lung_10X.h5ad	ISG15	-1.580274515	593
+respiratory basal cells	Krasnow_lung_10X.h5ad	MX1	-0.6301757107	593
+tuft cells	TS_large_intestine.h5ad	IFNAR1	-2.219390358	178
+tuft cells	TS_large_intestine.h5ad	IFNAR2	-1.445739902	178
+tuft cells	TS_large_intestine.h5ad	IFNLR1	1.313108547	178
+tuft cells	TS_large_intestine.h5ad	IL10RB	-1.804954302	178
+tuft cells	TS_large_intestine.h5ad	ISG15	-2.030467336	178
+tuft cells	TS_large_intestine.h5ad	MX1	-1.885168211	178
+tuft cells	TS_small_intestine.h5ad	IFNAR1	-1.151474695	448
+tuft cells	TS_small_intestine.h5ad	IFNAR2	-0.9663954625	448
+tuft cells	TS_small_intestine.h5ad	IFNLR1	0.03281026391	448
+tuft cells	TS_small_intestine.h5ad	IL10RB	0.957945218	448
+tuft cells	TS_small_intestine.h5ad	ISG15	0.5301093972	448
+tuft cells	TS_small_intestine.h5ad	MX1	1.539504868	448
+undifferentiated spermatogonia	TS_testis.h5ad	IFNAR1	0.410512595	64
+undifferentiated spermatogonia	TS_testis.h5ad	IFNAR2	0.008251100165	64
+undifferentiated spermatogonia	TS_testis.h5ad	IFNLR1	0.5766604577	64
+undifferentiated spermatogonia	TS_testis.h5ad	IL10RB	-0.3566404237	64
+undifferentiated spermatogonia	TS_testis.h5ad	ISG15	-0.8195912118	64
+undifferentiated spermatogonia	TS_testis.h5ad	MX1	-1.408181778	64
+cdc	HLiCA_myeloid.h5ad	IFNAR1	-1.061435366	11592
+cdc	HLiCA_myeloid.h5ad	IFNAR2	-0.7195354904	11592
+cdc	HLiCA_myeloid.h5ad	IFNLR1	0.4382632153	11592
+cdc	HLiCA_myeloid.h5ad	IL10RB	-1.397066208	11592
+cdc	HLiCA_myeloid.h5ad	ISG15	-0.6956622694	11592
+cdc	HLiCA_myeloid.h5ad	MX1	0.01482927402	11592
+cholangiocytes	HLiCA_cholangiocyte.h5ad	IFNAR1	-0.4980287342	5825
+cholangiocytes	HLiCA_cholangiocyte.h5ad	IFNAR2	0.02374914671	5825
+cholangiocytes	HLiCA_cholangiocyte.h5ad	IFNLR1	0.5388802899	5825
+cholangiocytes	HLiCA_cholangiocyte.h5ad	IL10RB	-0.4243579861	5825
+cholangiocytes	HLiCA_cholangiocyte.h5ad	ISG15	-0.1935076527	5825
+cholangiocytes	HLiCA_cholangiocyte.h5ad	MX1	0.06633643353	5825
+erythrocyte progenitors	TS_bone_marrow.h5ad	IFNAR1	-0.7009983059	971
+erythrocyte progenitors	TS_bone_marrow.h5ad	IFNAR2	-1.368962276	971
+erythrocyte progenitors	TS_bone_marrow.h5ad	IFNLR1	-0.8579199685	971
+erythrocyte progenitors	TS_bone_marrow.h5ad	IL10RB	-1.193948423	971
+erythrocyte progenitors	TS_bone_marrow.h5ad	ISG15	0.108752564	971
+erythrocyte progenitors	TS_bone_marrow.h5ad	MX1	-1.89776237	971
+kupffer cells	HLiCA_myeloid.h5ad	IFNAR1	1.141307409	12469
+kupffer cells	HLiCA_myeloid.h5ad	IFNAR2	1.788745639	12469
+kupffer cells	HLiCA_myeloid.h5ad	IFNLR1	-0.6058953592	12469
+kupffer cells	HLiCA_myeloid.h5ad	IL10RB	-0.28844285	12469
+kupffer cells	HLiCA_myeloid.h5ad	ISG15	-0.04161799934	12469
+kupffer cells	HLiCA_myeloid.h5ad	MX1	0.9763961083	12469
+megakaryocyte-erythroid progenitors	TS_bone_marrow.h5ad	IFNAR1	-0.7009983059	971
+megakaryocyte-erythroid progenitors	TS_bone_marrow.h5ad	IFNAR2	-1.368962276	971
+megakaryocyte-erythroid progenitors	TS_bone_marrow.h5ad	IFNLR1	-0.8579199685	971
+megakaryocyte-erythroid progenitors	TS_bone_marrow.h5ad	IL10RB	-1.193948423	971
+megakaryocyte-erythroid progenitors	TS_bone_marrow.h5ad	ISG15	0.108752564	971
+megakaryocyte-erythroid progenitors	TS_bone_marrow.h5ad	MX1	-1.89776237	971
+melanocytes	TS_skin.h5ad	IFNAR1	-0.1049490425	106
+melanocytes	TS_skin.h5ad	IFNAR2	-2.067247223	106
+melanocytes	TS_skin.h5ad	IFNLR1	-0.6199724535	106
+melanocytes	TS_skin.h5ad	IL10RB	-1.053171023	106
+melanocytes	TS_skin.h5ad	ISG15	-1.084994886	106
+melanocytes	TS_skin.h5ad	MX1	0.5676738356	106
+astrocytes	090da8ea_HBCA_choroid.h5ad	IFNAR1	-1.755125533	2435
+astrocytes	090da8ea_HBCA_choroid.h5ad	IFNAR2	-0.6429173934	2435
+astrocytes	090da8ea_HBCA_choroid.h5ad	IFNLR1	0.3515757611	2435
+astrocytes	090da8ea_HBCA_choroid.h5ad	IL10RB	-0.24586499	2435
+astrocytes	090da8ea_HBCA_choroid.h5ad	ISG15	-0.4192683357	2435
+astrocytes	090da8ea_HBCA_choroid.h5ad	MX1	-0.1036447132	2435
+ependymal cells	090da8ea_HBCA_choroid.h5ad	IFNAR1	-1.092291492	147
+ependymal cells	090da8ea_HBCA_choroid.h5ad	IFNAR2	-1.372269212	147
+ependymal cells	090da8ea_HBCA_choroid.h5ad	IFNLR1	1.06978013	147
+ependymal cells	090da8ea_HBCA_choroid.h5ad	IL10RB	-1.36388104	147
+ependymal cells	090da8ea_HBCA_choroid.h5ad	ISG15	0.01384281042	147
+ependymal cells	090da8ea_HBCA_choroid.h5ad	MX1	0.8120196962	147
+fibroblasts	090da8ea_HBCA_choroid.h5ad	IFNAR1	-0.1893579283	68
+fibroblasts	090da8ea_HBCA_choroid.h5ad	IFNAR2	-0.5166200902	68
+fibroblasts	090da8ea_HBCA_choroid.h5ad	IFNLR1	-1.149178862	68
+fibroblasts	090da8ea_HBCA_choroid.h5ad	IL10RB	-0.3304554217	68
+fibroblasts	090da8ea_HBCA_choroid.h5ad	ISG15	0.07364339964	68
+fibroblasts	090da8ea_HBCA_choroid.h5ad	MX1	-0.2659458459	68
+macrophages	090da8ea_HBCA_choroid.h5ad	IFNAR1	0.462464363	1647
+macrophages	090da8ea_HBCA_choroid.h5ad	IFNAR2	0.1179076826	1647
+macrophages	090da8ea_HBCA_choroid.h5ad	IFNLR1	1.410172713	1647
+macrophages	090da8ea_HBCA_choroid.h5ad	IL10RB	1.32539789	1647
+macrophages	090da8ea_HBCA_choroid.h5ad	ISG15	-0.3706084231	1647
+macrophages	090da8ea_HBCA_choroid.h5ad	MX1	1.043352856	1647
+microglia	090da8ea_HBCA_choroid.h5ad	IFNAR1	0.462464363	1647
+microglia	090da8ea_HBCA_choroid.h5ad	IFNAR2	0.1179076826	1647
+microglia	090da8ea_HBCA_choroid.h5ad	IFNLR1	1.410172713	1647
+microglia	090da8ea_HBCA_choroid.h5ad	IL10RB	1.32539789	1647
+microglia	090da8ea_HBCA_choroid.h5ad	ISG15	-0.3706084231	1647
+microglia	090da8ea_HBCA_choroid.h5ad	MX1	1.043352856	1647
+oligodendrocytes	090da8ea_HBCA_choroid.h5ad	IFNAR1	-0.5671988064	11503
+oligodendrocytes	090da8ea_HBCA_choroid.h5ad	IFNAR2	-0.4985862934	11503
+oligodendrocytes	090da8ea_HBCA_choroid.h5ad	IFNLR1	-0.9271724565	11503
+oligodendrocytes	090da8ea_HBCA_choroid.h5ad	IL10RB	0.37163868	11503
+oligodendrocytes	090da8ea_HBCA_choroid.h5ad	ISG15	-1.677232127	11503
+oligodendrocytes	090da8ea_HBCA_choroid.h5ad	MX1	-1.819956934	11503
+pericytes	090da8ea_HBCA_choroid.h5ad	IFNAR1	1.137974559	78
+pericytes	090da8ea_HBCA_choroid.h5ad	IFNAR2	0.2274043389	78
+pericytes	090da8ea_HBCA_choroid.h5ad	IFNLR1	-1.149178862	78
+pericytes	090da8ea_HBCA_choroid.h5ad	IL10RB	0.3372719831	78
+pericytes	090da8ea_HBCA_choroid.h5ad	ISG15	2.030610176	78
+pericytes	090da8ea_HBCA_choroid.h5ad	MX1	0.01934837791	78
+t-cells	090da8ea_HBCA_choroid.h5ad	IFNAR1	0.5361323693	202
+t-cells	090da8ea_HBCA_choroid.h5ad	IFNAR2	1.21804103	202
+t-cells	090da8ea_HBCA_choroid.h5ad	IFNLR1	0.847077137	202
+t-cells	090da8ea_HBCA_choroid.h5ad	IL10RB	1.733035567	202
+t-cells	090da8ea_HBCA_choroid.h5ad	ISG15	-0.04914635707	202
+t-cells	090da8ea_HBCA_choroid.h5ad	MX1	0.4911845776	202
+vascular endothelial cells	090da8ea_HBCA_choroid.h5ad	IFNAR1	2.09899483	215
+vascular endothelial cells	090da8ea_HBCA_choroid.h5ad	IFNAR2	2.461106458	215
+vascular endothelial cells	090da8ea_HBCA_choroid.h5ad	IFNLR1	-1.149178862	215
+vascular endothelial cells	090da8ea_HBCA_choroid.h5ad	IL10RB	0.6877682212	215
+vascular endothelial cells	090da8ea_HBCA_choroid.h5ad	ISG15	1.347019287	215
+vascular endothelial cells	090da8ea_HBCA_choroid.h5ad	MX1	1.657456687	215
+astrocytes	0ee5ae70_HBCA_choroid.h5ad	IFNAR1	-1.345333033	350
+astrocytes	0ee5ae70_HBCA_choroid.h5ad	IFNAR2	-1.205853548	350
+astrocytes	0ee5ae70_HBCA_choroid.h5ad	IFNLR1	-0.962451469	350
+astrocytes	0ee5ae70_HBCA_choroid.h5ad	IL10RB	-0.2712474003	350
+astrocytes	0ee5ae70_HBCA_choroid.h5ad	ISG15	-0.3139787823	350
+astrocytes	0ee5ae70_HBCA_choroid.h5ad	MX1	-0.3901235316	350
+choroid plexus epithelial cells	0ee5ae70_HBCA_choroid.h5ad	IFNAR1	-1.358466448	341
+choroid plexus epithelial cells	0ee5ae70_HBCA_choroid.h5ad	IFNAR2	-0.8746091709	341
+choroid plexus epithelial cells	0ee5ae70_HBCA_choroid.h5ad	IFNLR1	0.4825107268	341
+choroid plexus epithelial cells	0ee5ae70_HBCA_choroid.h5ad	IL10RB	-1.183059006	341
+choroid plexus epithelial cells	0ee5ae70_HBCA_choroid.h5ad	ISG15	-1.337368453	341
+choroid plexus epithelial cells	0ee5ae70_HBCA_choroid.h5ad	MX1	-0.4590892609	341
+ependymal cells	0ee5ae70_HBCA_choroid.h5ad	IFNAR1	-0.395678192	584
+ependymal cells	0ee5ae70_HBCA_choroid.h5ad	IFNAR2	-0.9231616154	584
+ependymal cells	0ee5ae70_HBCA_choroid.h5ad	IFNLR1	0.7555699981	584
+ependymal cells	0ee5ae70_HBCA_choroid.h5ad	IL10RB	-0.9027314026	584
+ependymal cells	0ee5ae70_HBCA_choroid.h5ad	ISG15	-0.1995896306	584
+ependymal cells	0ee5ae70_HBCA_choroid.h5ad	MX1	0.1704358593	584
+fibroblasts	0ee5ae70_HBCA_choroid.h5ad	IFNAR1	0.1083330855	107
+fibroblasts	0ee5ae70_HBCA_choroid.h5ad	IFNAR2	-0.02599951247	107
+fibroblasts	0ee5ae70_HBCA_choroid.h5ad	IFNLR1	-0.962451469	107
+fibroblasts	0ee5ae70_HBCA_choroid.h5ad	IL10RB	-0.1523408059	107
+fibroblasts	0ee5ae70_HBCA_choroid.h5ad	ISG15	0.6617144732	107
+fibroblasts	0ee5ae70_HBCA_choroid.h5ad	MX1	-0.02318933094	107
+macrophages	0ee5ae70_HBCA_choroid.h5ad	IFNAR1	0.005175884853	69
+macrophages	0ee5ae70_HBCA_choroid.h5ad	IFNAR2	0.9628896614	69
+macrophages	0ee5ae70_HBCA_choroid.h5ad	IFNLR1	1.95646532	69
+macrophages	0ee5ae70_HBCA_choroid.h5ad	IL10RB	1.809439299	69
+macrophages	0ee5ae70_HBCA_choroid.h5ad	ISG15	0.1897091693	69
+macrophages	0ee5ae70_HBCA_choroid.h5ad	MX1	1.187151922	69
+microglia	0ee5ae70_HBCA_choroid.h5ad	IFNAR1	0.005175884853	69
+microglia	0ee5ae70_HBCA_choroid.h5ad	IFNAR2	0.9628896614	69
+microglia	0ee5ae70_HBCA_choroid.h5ad	IFNLR1	1.95646532	69
+microglia	0ee5ae70_HBCA_choroid.h5ad	IL10RB	1.809439299	69
+microglia	0ee5ae70_HBCA_choroid.h5ad	ISG15	0.1897091693	69
+microglia	0ee5ae70_HBCA_choroid.h5ad	MX1	1.187151922	69
+oligodendrocytes	0ee5ae70_HBCA_choroid.h5ad	IFNAR1	0.1676138965	4959
+oligodendrocytes	0ee5ae70_HBCA_choroid.h5ad	IFNAR2	-0.3718265024	4959
+oligodendrocytes	0ee5ae70_HBCA_choroid.h5ad	IFNLR1	-0.6994298055	4959
+oligodendrocytes	0ee5ae70_HBCA_choroid.h5ad	IL10RB	0.177431563	4959
+oligodendrocytes	0ee5ae70_HBCA_choroid.h5ad	ISG15	-0.51180133	4959
+oligodendrocytes	0ee5ae70_HBCA_choroid.h5ad	MX1	-1.536593322	4959
+vascular endothelial cells	0ee5ae70_HBCA_choroid.h5ad	IFNAR1	2.579603438	66
+vascular endothelial cells	0ee5ae70_HBCA_choroid.h5ad	IFNAR2	2.458667963	66
+vascular endothelial cells	0ee5ae70_HBCA_choroid.h5ad	IFNLR1	-0.962451469	66
+vascular endothelial cells	0ee5ae70_HBCA_choroid.h5ad	IL10RB	1.597822654	66
+vascular endothelial cells	0ee5ae70_HBCA_choroid.h5ad	ISG15	2.442928233	66
+vascular endothelial cells	0ee5ae70_HBCA_choroid.h5ad	MX1	2.030035196	66
+alveolar cells type 2	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	0.2170259378	7403
+alveolar cells type 2	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	0.6114861132	7403
+alveolar cells type 2	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	0.5648379665	7403
+alveolar cells type 2	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	0.2680821005	7403
+alveolar cells type 2	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	-0.56638708	7403
+alveolar cells type 2	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	0.6900632641	7403
+astrocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	-0.1401098585	3349
+astrocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	-0.155201484	3349
+astrocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	-0.05514194904	3349
+astrocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	-0.2611179977	3349
+astrocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	0.5877399572	3349
+astrocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	0.3785842125	3349
+b-cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	0.4488681075	7036
+b-cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	1.259713099	7036
+b-cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	1.284640066	7036
+b-cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	0.8985206121	7036
+b-cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	1.190757693	7036
+b-cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	1.266711484	7036
+cardiomyocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	-0.6103296829	3007
+cardiomyocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	-0.530228698	3007
+cardiomyocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	-1.360863642	3007
+cardiomyocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	-0.7306320514	3007
+cardiomyocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	-0.3541074037	3007
+cardiomyocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	-1.226651286	3007
+enterocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	-0.4964627924	36440
+enterocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	-0.2440303296	36440
+enterocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	1.092348934	36440
+enterocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	0.5027530287	36440
+enterocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	-0.1836447926	36440
+enterocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	0.1960508886	36440
+erythrocyte progenitors	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	-1.071256467	12049
+erythrocyte progenitors	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	0.3340937313	12049
+erythrocyte progenitors	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	-1.360863642	12049
+erythrocyte progenitors	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	-1.469909445	12049
+erythrocyte progenitors	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	-0.2439083016	12049
+erythrocyte progenitors	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	-0.9907513097	12049
+fibroblasts	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	0.8144634186	53467
+fibroblasts	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	-0.3978273834	53467
+fibroblasts	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	-0.2387975339	53467
+fibroblasts	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	0.6039009537	53467
+fibroblasts	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	0.9141850493	53467
+fibroblasts	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	0.5307755258	53467
+gastric chief cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	-0.9480753414	4973
+gastric chief cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	-1.930415598	4973
+gastric chief cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	0.3048089889	4973
+gastric chief cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	-0.6839211963	4973
+gastric chief cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	-0.7045851858	4973
+gastric chief cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	0.1150504142	4973
+goblet cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	0.08723627186	7191
+goblet cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	-0.2817719817	7191
+goblet cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	1.150258351	7191
+goblet cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	0.6749977622	7191
+goblet cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	0.1608552122	7191
+goblet cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	0.700848702	7191
+hematopoietic stem cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	-1.5045494	9056
+hematopoietic stem cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	1.201863078	9056
+hematopoietic stem cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	-1.360863642	9056
+hematopoietic stem cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	0.4492888279	9056
+hematopoietic stem cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	0.5639108397	9056
+hematopoietic stem cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	0.08695591291	9056
+macrophages	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	1.459419765	38708
+macrophages	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	1.139030042	38708
+macrophages	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	0.8407239435	38708
+macrophages	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	1.625435348	38708
+macrophages	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	1.311190423	38708
+macrophages	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	1.401586998	38708
+mast cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	-0.3046807178	1658
+mast cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	-0.3424188896	1658
+mast cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	0.3964983963	1658
+mast cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	0.8850048461	1658
+mast cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	0.4739395608	1658
+mast cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	0.311470257	1658
+megakaryocyte-erythroid progenitors	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	-1.071256467	12049
+megakaryocyte-erythroid progenitors	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	0.3340937313	12049
+megakaryocyte-erythroid progenitors	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	-1.360863642	12049
+megakaryocyte-erythroid progenitors	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	-1.469909445	12049
+megakaryocyte-erythroid progenitors	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	-0.2439083016	12049
+megakaryocyte-erythroid progenitors	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	-0.9907513097	12049
+mesothelial cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	0.9457766801	3855
+mesothelial cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	0.6847856113	3855
+mesothelial cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	0.7767821986	3855
+mesothelial cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	0.1482066568	3855
+mesothelial cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	0.09920523068	3855
+mesothelial cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	1.181396662	3855
+monocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	0.4831954613	19248
+monocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	1.664426287	19248
+monocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	-1.257313609	19248
+monocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	2.350679274	19248
+monocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	1.421235754	19248
+monocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	1.502531719	19248
+neutrophil progenitors	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	-0.4809036879	18545
+neutrophil progenitors	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	0.4326693125	18545
+neutrophil progenitors	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	-1.197179914	18545
+neutrophil progenitors	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	0.798589514	18545
+neutrophil progenitors	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	0.0791623924	18545
+neutrophil progenitors	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	0.02874871618	18545
+neutrophils	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	-0.4809036879	18545
+neutrophils	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	0.4326693125	18545
+neutrophils	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	-1.197179914	18545
+neutrophils	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	0.798589514	18545
+neutrophils	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	0.0791623924	18545
+neutrophils	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	0.02874871618	18545
+oligodendrocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	0.7745416798	7771
+oligodendrocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	-0.3565927348	7771
+oligodendrocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	-0.9863389778	7771
+oligodendrocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	-0.2604007658	7771
+oligodendrocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	-0.4534010311	7771
+oligodendrocytes	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	-0.2186744092	7771
+plasma cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	1.484098123	27737
+plasma cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	2.559455915	27737
+plasma cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	0.8491989036	27737
+plasma cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	-0.1938556538	27737
+plasma cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	0.01270787915	27737
+plasma cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	0.1856165441	27737
+proximal tubule cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	0.04484664298	2023
+proximal tubule cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	-2.285705206	2023
+proximal tubule cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	1.047012411	2023
+proximal tubule cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	-0.5639450697	2023
+proximal tubule cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	-1.891117499	2023
+proximal tubule cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	-1.271837138	2023
+sertoli cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	1.06723809	1192
+sertoli cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	1.649277441	1192
+sertoli cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	0.4320095236	1192
+sertoli cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	0.9089237826	1192
+sertoli cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	-2.055231437	1192
+sertoli cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	-1.095495132	1192
+smooth muscle cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	0.5063614933	22077
+smooth muscle cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	-0.06724631598	22077
+smooth muscle cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	-1.201209147	22077
+smooth muscle cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	-0.5127426539	22077
+smooth muscle cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	0.4979232901	22077
+smooth muscle cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	0.4186981188	22077
+t-cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	-0.04839638339	27547
+t-cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	1.305956607	27547
+t-cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	-0.06519545862	27547
+t-cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	0.7607853036	27547
+t-cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	1.889930115	27547
+t-cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	0.9630367005	27547
+vascular endothelial cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR1	1.73279085	33863
+vascular endothelial cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNAR2	1.231696136	33863
+vascular endothelial cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IFNLR1	-0.5615942188	33863
+vascular endothelial cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	IL10RB	0.1025622386	33863
+vascular endothelial cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	ISG15	0.8741725863	33863
+vascular endothelial cells	2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad	MX1	1.314088175	33863
+b-cells	3e524d45_Human_adult_ureter.h5ad	IFNAR1	-0.208728166	585
+b-cells	3e524d45_Human_adult_ureter.h5ad	IFNAR2	0.4496645047	585
+b-cells	3e524d45_Human_adult_ureter.h5ad	IFNLR1	1.269037562	585
+b-cells	3e524d45_Human_adult_ureter.h5ad	IL10RB	-0.9141904375	585
+b-cells	3e524d45_Human_adult_ureter.h5ad	ISG15	-1.382025689	585
+b-cells	3e524d45_Human_adult_ureter.h5ad	MX1	-0.9948282464	585
+fibroblasts	3e524d45_Human_adult_ureter.h5ad	IFNAR1	0.7742419092	2541
+fibroblasts	3e524d45_Human_adult_ureter.h5ad	IFNAR2	-1.856234412	2541
+fibroblasts	3e524d45_Human_adult_ureter.h5ad	IFNLR1	-0.9515199815	2541
+fibroblasts	3e524d45_Human_adult_ureter.h5ad	IL10RB	0.2113352896	2541
+fibroblasts	3e524d45_Human_adult_ureter.h5ad	ISG15	-0.5650622807	2541
+fibroblasts	3e524d45_Human_adult_ureter.h5ad	MX1	-1.464100905	2541
+mast cells	3e524d45_Human_adult_ureter.h5ad	IFNAR1	-0.8065139193	249
+mast cells	3e524d45_Human_adult_ureter.h5ad	IFNAR2	0.2150793974	249
+mast cells	3e524d45_Human_adult_ureter.h5ad	IFNLR1	-1.511804436	249
+mast cells	3e524d45_Human_adult_ureter.h5ad	IL10RB	0.3453232444	249
+mast cells	3e524d45_Human_adult_ureter.h5ad	ISG15	0.5000967139	249
+mast cells	3e524d45_Human_adult_ureter.h5ad	MX1	-1.05976368	249
+smooth muscle cells	3e524d45_Human_adult_ureter.h5ad	IFNAR1	0.5992959649	572
+smooth muscle cells	3e524d45_Human_adult_ureter.h5ad	IFNAR2	-1.746988627	572
+smooth muscle cells	3e524d45_Human_adult_ureter.h5ad	IFNLR1	-1.246260316	572
+smooth muscle cells	3e524d45_Human_adult_ureter.h5ad	IL10RB	-0.2544713884	572
+smooth muscle cells	3e524d45_Human_adult_ureter.h5ad	ISG15	-0.3268390173	572
+smooth muscle cells	3e524d45_Human_adult_ureter.h5ad	MX1	-1.117754501	572
+t-cells	3e524d45_Human_adult_ureter.h5ad	IFNAR1	-0.6405337529	7072
+t-cells	3e524d45_Human_adult_ureter.h5ad	IFNAR2	0.7881934914	7072
+t-cells	3e524d45_Human_adult_ureter.h5ad	IFNLR1	0.2751007875	7072
+t-cells	3e524d45_Human_adult_ureter.h5ad	IL10RB	-0.09318838566	7072
+t-cells	3e524d45_Human_adult_ureter.h5ad	ISG15	1.030701283	7072
+t-cells	3e524d45_Human_adult_ureter.h5ad	MX1	0.5381538398	7072
+urothelial cells	3e524d45_Human_adult_ureter.h5ad	IFNAR1	0.06806794425	14848
+urothelial cells	3e524d45_Human_adult_ureter.h5ad	IFNAR2	-0.08666472061	14848
+urothelial cells	3e524d45_Human_adult_ureter.h5ad	IFNLR1	0.8641777791	14848
+urothelial cells	3e524d45_Human_adult_ureter.h5ad	IL10RB	-0.5765122284	14848
+urothelial cells	3e524d45_Human_adult_ureter.h5ad	ISG15	-1.065021739	14848
+urothelial cells	3e524d45_Human_adult_ureter.h5ad	MX1	0.2886474185	14848
+vascular endothelial cells	3e524d45_Human_adult_ureter.h5ad	IFNAR1	0.2391548257	634
+vascular endothelial cells	3e524d45_Human_adult_ureter.h5ad	IFNAR2	0.7862265408	634
+vascular endothelial cells	3e524d45_Human_adult_ureter.h5ad	IFNLR1	-1.114115764	634
+vascular endothelial cells	3e524d45_Human_adult_ureter.h5ad	IL10RB	-0.3118131472	634
+vascular endothelial cells	3e524d45_Human_adult_ureter.h5ad	ISG15	1.058864549	634
+vascular endothelial cells	3e524d45_Human_adult_ureter.h5ad	MX1	2.318228828	634
+mesothelial cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	IFNAR1	-0.4439217767	6726
+mesothelial cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	IFNAR2	0.460091308	6726
+mesothelial cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	IFNLR1	0.9224826671	6726
+mesothelial cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	IL10RB	0.3045461194	6726
+mesothelial cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	ISG15	0.2075104001	6726
+mesothelial cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	MX1	-0.4472135955	6726
+sertoli cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	IFNAR1	-0.4439217767	6726
+sertoli cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	IFNAR2	0.460091308	6726
+sertoli cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	IFNLR1	0.9224826671	6726
+sertoli cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	IL10RB	0.3045461194	6726
+sertoli cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	ISG15	0.2075104001	6726
+sertoli cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	MX1	-0.4472135955	6726
+smooth muscle cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	IFNAR1	-0.3309658774	105
+smooth muscle cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	IFNAR2	-1.337940925	105
+smooth muscle cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	IFNLR1	-0.8081303775	105
+smooth muscle cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	IL10RB	-1.547280291	105
+smooth muscle cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	ISG15	0.2149477575	105
+smooth muscle cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	MX1	-0.4472135955	105
+vascular endothelial cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	IFNAR1	-0.5422547672	414
+vascular endothelial cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	IFNAR2	0.2255162	414
+vascular endothelial cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	IFNLR1	-0.8081303775	414
+vascular endothelial cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	IL10RB	1.414785941	414
+vascular endothelial cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	ISG15	1.255778444	414
+vascular endothelial cells	43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad	MX1	-0.4472135955	414
+astrocytes	77044335_HBCA_choroid.h5ad	IFNAR1	-0.9885743346	1237
+astrocytes	77044335_HBCA_choroid.h5ad	IFNAR2	-0.1264622856	1237
+astrocytes	77044335_HBCA_choroid.h5ad	IFNLR1	0.5275774914	1237
+astrocytes	77044335_HBCA_choroid.h5ad	IL10RB	0.6047559921	1237
+astrocytes	77044335_HBCA_choroid.h5ad	ISG15	-0.6894790583	1237
+astrocytes	77044335_HBCA_choroid.h5ad	MX1	0.08963294983	1237
+ependymal cells	77044335_HBCA_choroid.h5ad	IFNAR1	-1.455931325	223
+ependymal cells	77044335_HBCA_choroid.h5ad	IFNAR2	-0.5737605619	223
+ependymal cells	77044335_HBCA_choroid.h5ad	IFNLR1	0.9159929768	223
+ependymal cells	77044335_HBCA_choroid.h5ad	IL10RB	0.004278094112	223
+ependymal cells	77044335_HBCA_choroid.h5ad	ISG15	0.3082915503	223
+ependymal cells	77044335_HBCA_choroid.h5ad	MX1	0.777855431	223
+macrophages	77044335_HBCA_choroid.h5ad	IFNAR1	0.7359285955	799
+macrophages	77044335_HBCA_choroid.h5ad	IFNAR2	0.3277246299	799
+macrophages	77044335_HBCA_choroid.h5ad	IFNLR1	1.505254316	799
+macrophages	77044335_HBCA_choroid.h5ad	IL10RB	1.502984909	799
+macrophages	77044335_HBCA_choroid.h5ad	ISG15	-0.3950022816	799
+macrophages	77044335_HBCA_choroid.h5ad	MX1	0.9555292496	799
+microglia	77044335_HBCA_choroid.h5ad	IFNAR1	0.7359285955	799
+microglia	77044335_HBCA_choroid.h5ad	IFNAR2	0.3277246299	799
+microglia	77044335_HBCA_choroid.h5ad	IFNLR1	1.505254316	799
+microglia	77044335_HBCA_choroid.h5ad	IL10RB	1.502984909	799
+microglia	77044335_HBCA_choroid.h5ad	ISG15	-0.3950022816	799
+microglia	77044335_HBCA_choroid.h5ad	MX1	0.9555292496	799
+oligodendrocytes	77044335_HBCA_choroid.h5ad	IFNAR1	-0.3709138461	6413
+oligodendrocytes	77044335_HBCA_choroid.h5ad	IFNAR2	-0.2758310763	6413
+oligodendrocytes	77044335_HBCA_choroid.h5ad	IFNLR1	-1.203881917	6413
+oligodendrocytes	77044335_HBCA_choroid.h5ad	IL10RB	0.5805207875	6413
+oligodendrocytes	77044335_HBCA_choroid.h5ad	ISG15	-1.160775328	6413
+oligodendrocytes	77044335_HBCA_choroid.h5ad	MX1	-1.424496332	6413
+vascular endothelial cells	77044335_HBCA_choroid.h5ad	IFNAR1	2.615561423	55
+vascular endothelial cells	77044335_HBCA_choroid.h5ad	IFNAR2	2.87071286	55
+vascular endothelial cells	77044335_HBCA_choroid.h5ad	IFNLR1	-1.235848544	55
+vascular endothelial cells	77044335_HBCA_choroid.h5ad	IL10RB	1.626140765	55
+vascular endothelial cells	77044335_HBCA_choroid.h5ad	ISG15	2.576939988	55
+vascular endothelial cells	77044335_HBCA_choroid.h5ad	MX1	1.827652331	55
+astrocytes	b8681124_HBCA_choroid.h5ad	IFNAR1	-2.020772598	564
+astrocytes	b8681124_HBCA_choroid.h5ad	IFNAR2	-0.1286124103	564
+astrocytes	b8681124_HBCA_choroid.h5ad	IFNLR1	0.6481905121	564
+astrocytes	b8681124_HBCA_choroid.h5ad	IL10RB	1.169154308	564
+astrocytes	b8681124_HBCA_choroid.h5ad	ISG15	-0.7997439145	564
+astrocytes	b8681124_HBCA_choroid.h5ad	MX1	-0.7420487435	564
+fibroblasts	b8681124_HBCA_choroid.h5ad	IFNAR1	1.079604113	98
+fibroblasts	b8681124_HBCA_choroid.h5ad	IFNAR2	2.208978421	98
+fibroblasts	b8681124_HBCA_choroid.h5ad	IFNLR1	-1.201559357	98
+fibroblasts	b8681124_HBCA_choroid.h5ad	IL10RB	0.2011244145	98
+fibroblasts	b8681124_HBCA_choroid.h5ad	ISG15	0.995343175	98
+fibroblasts	b8681124_HBCA_choroid.h5ad	MX1	0.9882863806	98
+macrophages	b8681124_HBCA_choroid.h5ad	IFNAR1	1.113959768	444
+macrophages	b8681124_HBCA_choroid.h5ad	IFNAR2	1.017361575	444
+macrophages	b8681124_HBCA_choroid.h5ad	IFNLR1	1.407230581	444
+macrophages	b8681124_HBCA_choroid.h5ad	IL10RB	1.693932208	444
+macrophages	b8681124_HBCA_choroid.h5ad	ISG15	-1.322079942	444
+macrophages	b8681124_HBCA_choroid.h5ad	MX1	1.301288599	444
+microglia	b8681124_HBCA_choroid.h5ad	IFNAR1	1.113959768	444
+microglia	b8681124_HBCA_choroid.h5ad	IFNAR2	1.017361575	444
+microglia	b8681124_HBCA_choroid.h5ad	IFNLR1	1.407230581	444
+microglia	b8681124_HBCA_choroid.h5ad	IL10RB	1.693932208	444
+microglia	b8681124_HBCA_choroid.h5ad	ISG15	-1.322079942	444
+microglia	b8681124_HBCA_choroid.h5ad	MX1	1.301288599	444
+oligodendrocytes	b8681124_HBCA_choroid.h5ad	IFNAR1	0.06141748333	2798
+oligodendrocytes	b8681124_HBCA_choroid.h5ad	IFNAR2	-0.6258902874	2798
+oligodendrocytes	b8681124_HBCA_choroid.h5ad	IFNLR1	-0.945608273	2798
+oligodendrocytes	b8681124_HBCA_choroid.h5ad	IL10RB	0.7992126495	2798
+oligodendrocytes	b8681124_HBCA_choroid.h5ad	ISG15	-1.22363283	2798
+oligodendrocytes	b8681124_HBCA_choroid.h5ad	MX1	-1.948825376	2798
+pericytes	b8681124_HBCA_choroid.h5ad	IFNAR1	1.139713749	54
+pericytes	b8681124_HBCA_choroid.h5ad	IFNAR2	-0.9772800144	54
+pericytes	b8681124_HBCA_choroid.h5ad	IFNLR1	-1.201559357	54
+pericytes	b8681124_HBCA_choroid.h5ad	IL10RB	-0.5940706746	54
+pericytes	b8681124_HBCA_choroid.h5ad	ISG15	1.902723852	54
+pericytes	b8681124_HBCA_choroid.h5ad	MX1	0.9723506844	54
+astrocytes	e6dad530_All_cell_types_of_human_eye.h5ad	IFNAR1	-0.4342394042	574
+astrocytes	e6dad530_All_cell_types_of_human_eye.h5ad	IFNAR2	0.7636816773	574
+astrocytes	e6dad530_All_cell_types_of_human_eye.h5ad	IFNLR1	1.182694778	574
+astrocytes	e6dad530_All_cell_types_of_human_eye.h5ad	IL10RB	0.7587671383	574
+astrocytes	e6dad530_All_cell_types_of_human_eye.h5ad	ISG15	1.365824791	574
+astrocytes	e6dad530_All_cell_types_of_human_eye.h5ad	MX1	0.9482338276	574
+cone photoreceptor cells	e6dad530_All_cell_types_of_human_eye.h5ad	IFNAR1	-0.7452901131	1777
+cone photoreceptor cells	e6dad530_All_cell_types_of_human_eye.h5ad	IFNAR2	-1.012582554	1777
+cone photoreceptor cells	e6dad530_All_cell_types_of_human_eye.h5ad	IFNLR1	-0.4933011564	1777
+cone photoreceptor cells	e6dad530_All_cell_types_of_human_eye.h5ad	IL10RB	-1.003809051	1777
+cone photoreceptor cells	e6dad530_All_cell_types_of_human_eye.h5ad	ISG15	-0.1379395018	1777
+cone photoreceptor cells	e6dad530_All_cell_types_of_human_eye.h5ad	MX1	-0.8542283128	1777
+müller glia	e6dad530_All_cell_types_of_human_eye.h5ad	IFNAR1	0.3243314163	5114
+müller glia	e6dad530_All_cell_types_of_human_eye.h5ad	IFNAR2	-0.520408272	5114
+müller glia	e6dad530_All_cell_types_of_human_eye.h5ad	IFNLR1	1.230461214	5114
+müller glia	e6dad530_All_cell_types_of_human_eye.h5ad	IL10RB	-0.3680102274	5114
+müller glia	e6dad530_All_cell_types_of_human_eye.h5ad	ISG15	1.308190922	5114
+müller glia	e6dad530_All_cell_types_of_human_eye.h5ad	MX1	0.2345389188	5114
+retinal amacrine cells	e6dad530_All_cell_types_of_human_eye.h5ad	IFNAR1	0.6570732051	6317
+retinal amacrine cells	e6dad530_All_cell_types_of_human_eye.h5ad	IFNAR2	0.03106290509	6317
+retinal amacrine cells	e6dad530_All_cell_types_of_human_eye.h5ad	IFNLR1	-0.1637971702	6317
+retinal amacrine cells	e6dad530_All_cell_types_of_human_eye.h5ad	IL10RB	0.09637201576	6317
+retinal amacrine cells	e6dad530_All_cell_types_of_human_eye.h5ad	ISG15	0.152367116	6317
+retinal amacrine cells	e6dad530_All_cell_types_of_human_eye.h5ad	MX1	-0.3265154994	6317
+retinal bipolar cells	e6dad530_All_cell_types_of_human_eye.h5ad	IFNAR1	0.378303697	16695
+retinal bipolar cells	e6dad530_All_cell_types_of_human_eye.h5ad	IFNAR2	-0.711408594	16695
+retinal bipolar cells	e6dad530_All_cell_types_of_human_eye.h5ad	IFNLR1	-0.7746170357	16695
+retinal bipolar cells	e6dad530_All_cell_types_of_human_eye.h5ad	IL10RB	-0.9511877315	16695
+retinal bipolar cells	e6dad530_All_cell_types_of_human_eye.h5ad	ISG15	-1.006204646	16695
+retinal bipolar cells	e6dad530_All_cell_types_of_human_eye.h5ad	MX1	-0.4864890836	16695
+retinal ganglion cells	e6dad530_All_cell_types_of_human_eye.h5ad	IFNAR1	-1.110338115	2433
+retinal ganglion cells	e6dad530_All_cell_types_of_human_eye.h5ad	IFNAR2	-0.03089674694	2433
+retinal ganglion cells	e6dad530_All_cell_types_of_human_eye.h5ad	IFNLR1	0.9006966509	2433
+retinal ganglion cells	e6dad530_All_cell_types_of_human_eye.h5ad	IL10RB	-0.1192762028	2433
+retinal ganglion cells	e6dad530_All_cell_types_of_human_eye.h5ad	ISG15	0.6580885433	2433
+retinal ganglion cells	e6dad530_All_cell_types_of_human_eye.h5ad	MX1	0.4234167079	2433
+retinal horizontal cells	e6dad530_All_cell_types_of_human_eye.h5ad	IFNAR1	1.419564481	1913
+retinal horizontal cells	e6dad530_All_cell_types_of_human_eye.h5ad	IFNAR2	0.5461965386	1913
+retinal horizontal cells	e6dad530_All_cell_types_of_human_eye.h5ad	IFNLR1	-2.104888279	1913
+retinal horizontal cells	e6dad530_All_cell_types_of_human_eye.h5ad	IL10RB	0.8745053374	1913
+retinal horizontal cells	e6dad530_All_cell_types_of_human_eye.h5ad	ISG15	-1.283903635	1913
+retinal horizontal cells	e6dad530_All_cell_types_of_human_eye.h5ad	MX1	-0.1052160896	1913
+retinal pigment epithelial cells	e6dad530_All_cell_types_of_human_eye.h5ad	IFNAR1	-1.598744509	1704
+retinal pigment epithelial cells	e6dad530_All_cell_types_of_human_eye.h5ad	IFNAR2	-0.9369313113	1704
+retinal pigment epithelial cells	e6dad530_All_cell_types_of_human_eye.h5ad	IFNLR1	0.3472169521	1704
+retinal pigment epithelial cells	e6dad530_All_cell_types_of_human_eye.h5ad	IL10RB	-1.183552212	1704
+retinal pigment epithelial cells	e6dad530_All_cell_types_of_human_eye.h5ad	ISG15	-0.7517999867	1704
+retinal pigment epithelial cells	e6dad530_All_cell_types_of_human_eye.h5ad	MX1	-0.9099322075	1704
+rod photoreceptor cells	e6dad530_All_cell_types_of_human_eye.h5ad	IFNAR1	-0.4837459724	62523
+rod photoreceptor cells	e6dad530_All_cell_types_of_human_eye.h5ad	IFNAR2	-0.59497649	62523
+rod photoreceptor cells	e6dad530_All_cell_types_of_human_eye.h5ad	IFNLR1	-0.7129543242	62523
+rod photoreceptor cells	e6dad530_All_cell_types_of_human_eye.h5ad	IL10RB	-0.3537513672	62523
+rod photoreceptor cells	e6dad530_All_cell_types_of_human_eye.h5ad	ISG15	-1.308896915	62523
+rod photoreceptor cells	e6dad530_All_cell_types_of_human_eye.h5ad	MX1	-1.24732159	62523

@@ -1,0 +1,1795 @@
+{
+  "wp": "WP2.1-B",
+  "spec": "WP2_1_SPEC.md v1.0 (2026-12-20) section 3.2",
+  "script": "wp2_1_loao.py",
+  "run_utc": "2026-12-19T17:49:19Z",
+  "fold_definition": "leave out ALL observations of one atlas (all rows of that atlas in wp2_1_obs_long.tsv: 6 genes x n_pairs); HPA observations (all 154 cell types) and the other 17 atlases stay in training",
+  "estimation": {
+    "function": "wp2_1_model.fit_model (EM, unchanged shared module)",
+    "tol": 1e-07,
+    "n_iter_cap": 30000,
+    "theta_init": "frozen-Delta standardized over 154 HPA cell types (ddof=0), identical to wp2_1_run_model.py",
+    "theta_init_note": "all folds converged well below the 30000 iteration cap; per-fold n_iter in folds[*].n_iter",
+    "workers": 3
+  },
+  "heldout_scoring": {
+    "u_heldout_atlas": 0.0,
+    "v_g": "sigma2_g + delta2_g + tau2_g / n_cells(pair) + omega2_g (held-out atlas u set to 0; u variance omega2 included in v_g)",
+    "w_g": "lam_g / v_g",
+    "s_obs": "sum_g w_g * z_g / sum_g w_g (6 genes, z from the removed obs_long rows)",
+    "var_obs": "1 / sum_g (lam_g^2 / v_g)",
+    "theta_pred": "training theta_mean[cell]",
+    "pred_var": "theta_sd[cell]^2 + var_obs",
+    "covered": "|s_obs - theta_pred| <= 1.959964 * sqrt(theta_sd[cell]^2 + var_obs)",
+    "z_975_used": 1.959964,
+    "residual": "s_obs - theta_pred",
+    "z_residual": "residual / sqrt(theta_sd^2 + var_obs)"
+  },
+  "calibration": {
+    "pooled": "unweighted ordinary least squares of s_obs on predictor (slope, intercept, SEs, R2, RMSE), Pearson r, Spearman rho, phi p over the 140 pooled held-out pairs",
+    "per_fold": "same statistics computed per fold only when n_pairs_fold >= 3 (null + note otherwise; single-pair folds reported as coverage only)",
+    "pooled_ols": {
+      "model": "s_obs ~ theta_pred, unweighted ordinary least squares, pooled over 140 held-out pairs",
+      "n": 140,
+      "slope": 0.48179335960000136,
+      "intercept": -0.1409571758759742,
+      "slope_se": 0.0488699869493052,
+      "intercept_se": 0.04545919298135279,
+      "r2": 0.4132490639553964,
+      "rmse": 0.5156362903517544,
+      "mae": 0.3844384291012213,
+      "resid_sd": 0.5174877731143821
+    },
+    "pooled_spearman": {
+      "rho": 0.5261960941406242,
+      "p": 2.4418880118642468e-11,
+      "n": 140
+    },
+    "pooled_pearson": {
+      "r": 0.6428445099364204,
+      "p": 1.1018429380564576e-17,
+      "n": 140
+    }
+  },
+  "delta_control": {
+    "predictor": "frozen Delta standardized to z over the 154 HPA cell types (ddof=0): delta_pred = (delta_frozen - mean_154)/sd_154",
+    "source": "wp2_1_hpa_gene_z.tsv column delta_frozen",
+    "delta_mean_154": -5.844155844148712e-06,
+    "delta_sd_154_ddof0": 0.639417939175835,
+    "n": 140,
+    "spearman": {
+      "rho": 0.4788008189964119,
+      "p": 2.1787584220039836e-09
+    },
+    "pearson": {
+      "r": 0.5894416483355549,
+      "p": 1.8359951286520373e-14
+    },
+    "calibration_ols": {
+      "model": "s_obs ~ delta_pred, unweighted ordinary least squares, pooled over 140 held-out pairs",
+      "slope": 0.3797385965771209,
+      "intercept": -0.24659466304281485,
+      "slope_se": 0.044301060126665785,
+      "intercept_se": 0.0530557545776054,
+      "r2": 0.3474414567925359,
+      "rmse": 0.5437838680616088,
+      "mae": 0.4235732044688218
+    },
+    "coverage_fixed_predictor": {
+      "variance": "var_obs only (Delta treated as a fixed predictor with no posterior uncertainty)",
+      "count": 112,
+      "denominator": 140,
+      "fraction": 0.8
+    },
+    "coverage_same_interval_width": {
+      "variance": "theta_sd^2 + var_obs (same interval width as the hierarchical model)",
+      "count": 116,
+      "denominator": 140,
+      "fraction": 0.8285714285714286
+    },
+    "residual_summary": {
+      "mean": -0.6095846990391361,
+      "sd": 0.8490548757550578,
+      "rmse": 1.0427552172914878,
+      "mae": 0.8092596579546184
+    }
+  },
+  "comparison": [
+    {
+      "predictor": "hierarchical_model_theta_pred",
+      "n": 140,
+      "coverage_variance": "theta_sd^2 + var_obs",
+      "coverage_count": 133,
+      "coverage_denominator": 140,
+      "coverage_fraction": 0.95,
+      "spearman_rho": 0.5261960941406242,
+      "pearson_r": 0.6428445099364204,
+      "ols_slope": 0.48179335960000136,
+      "ols_intercept": -0.1409571758759742,
+      "rmse": 0.5156362903517544
+    },
+    {
+      "predictor": "frozen_delta_z",
+      "n": 140,
+      "coverage_variance_fixed": "var_obs only",
+      "coverage_count_fixed": 112,
+      "coverage_fraction_fixed": 0.8,
+      "coverage_variance_same_width": "theta_sd^2 + var_obs",
+      "coverage_count_same_width": 116,
+      "coverage_fraction_same_width": 0.8285714285714286,
+      "spearman_rho": 0.4788008189964119,
+      "pearson_r": 0.5894416483355549,
+      "ols_slope": 0.3797385965771209,
+      "ols_intercept": -0.24659466304281485,
+      "rmse": 0.5437838680616088
+    }
+  ],
+  "folds": [
+    {
+      "fold_id": 1,
+      "atlas": "HBCA_microglia.h5ad",
+      "n_pairs": 1,
+      "n_obs_train": 1758,
+      "n_atlases_train": 17,
+      "theta_init": "frozen_delta_standardized",
+      "n_iter": 5751,
+      "converged": true,
+      "dtheta_tail": [
+        1.0010067996724104e-07,
+        1.0006850859056726e-07,
+        1.0003635375621656e-07,
+        1.0000421224454215e-07,
+        9.997208960665915e-08
+      ],
+      "fit_seconds": 19.44,
+      "hyper": {
+        "lam": {
+          "IFNAR1": 0.5785043179006322,
+          "IFNAR2": 0.5534347936570394,
+          "IFNLR1": 0.252322709891,
+          "IL10RB": 0.5779457613106034,
+          "ISG15": 0.48096734929986523,
+          "MX1": 0.6126932953207864
+        },
+        "sigma2": {
+          "IFNAR1": 0.6836646615927813,
+          "IFNAR2": 0.7728324403856821,
+          "IFNLR1": 0.9244841485449483,
+          "IL10RB": 0.6701456439875428,
+          "ISG15": 0.6767305679726904,
+          "MX1": 0.5565876140259983
+        },
+        "delta2": {
+          "IFNAR1": 0.0,
+          "IFNAR2": 0.0,
+          "IFNLR1": 0.03750727721929506,
+          "IL10RB": 0.0,
+          "ISG15": 0.14419225302674155,
+          "MX1": 0.0
+        },
+        "tau2": {
+          "IFNAR1": 45.40494827792264,
+          "IFNAR2": 36.34364444852697,
+          "IFNLR1": 38.60221433073558,
+          "IL10RB": 56.10878979605881,
+          "ISG15": 23.511764945495532,
+          "MX1": 54.39516145371001
+        },
+        "omega2": {
+          "IFNAR1": 3.170228245480593e-05,
+          "IFNAR2": 2.9075409007721302e-05,
+          "IFNLR1": 0.00015845694614203504,
+          "IL10RB": 0.00010108044909124255,
+          "ISG15": 0.00036029267743572173,
+          "MX1": 0.041518819605632584
+        }
+      },
+      "theta_sd_min": 0.18904987806885695,
+      "theta_sd_median": 0.5368723755840944,
+      "theta_sd_max": 0.5368723755840944,
+      "coverage_count": 0,
+      "coverage_denominator": 1,
+      "coverage_fraction": 0.0,
+      "mean_abs_residual": 1.9715159787427776,
+      "rmse": 1.9715159787427776,
+      "correlation_computed": false,
+      "correlation_note": "per-fold correlation/OLS reported only when n_pairs>=3",
+      "spearman_rho": null,
+      "spearman_p": null,
+      "pearson_r": null,
+      "pearson_p": null,
+      "ols_slope": null,
+      "ols_intercept": null,
+      "delta_control": {
+        "spearman_rho": null,
+        "spearman_p": null,
+        "pearson_r": null,
+        "pearson_p": null,
+        "ols_slope": null,
+        "ols_intercept": null,
+        "coverage_fixed_count": 0,
+        "coverage_fixed_fraction": 0.0,
+        "coverage_same_width_count": 0,
+        "coverage_same_width_fraction": 0.0
+      }
+    },
+    {
+      "fold_id": 2,
+      "atlas": "HBCA_vascular.h5ad",
+      "n_pairs": 3,
+      "n_obs_train": 1746,
+      "n_atlases_train": 17,
+      "theta_init": "frozen_delta_standardized",
+      "n_iter": 4851,
+      "converged": true,
+      "dtheta_tail": [
+        1.0018007512435645e-07,
+        1.0012879092524685e-07,
+        1.0007754269736324e-07,
+        1.0002632677696965e-07,
+        9.997514449633371e-08
+      ],
+      "fit_seconds": 16.58,
+      "hyper": {
+        "lam": {
+          "IFNAR1": 0.575518178120135,
+          "IFNAR2": 0.5236800862991652,
+          "IFNLR1": 0.2613241455946549,
+          "IL10RB": 0.5492959701987723,
+          "ISG15": 0.5065521724026373,
+          "MX1": 0.6278981060322638
+        },
+        "sigma2": {
+          "IFNAR1": 0.6818403644506587,
+          "IFNAR2": 0.8048180462749718,
+          "IFNLR1": 0.9186774230196649,
+          "IL10RB": 0.7041094598445565,
+          "ISG15": 0.6459161585733773,
+          "MX1": 0.5360096308965809
+        },
+        "delta2": {
+          "IFNAR1": 0.0,
+          "IFNAR2": 0.0,
+          "IFNLR1": 0.04609495098367242,
+          "IL10RB": 0.0,
+          "ISG15": 0.17662468224234001,
+          "MX1": 0.0
+        },
+        "tau2": {
+          "IFNAR1": 44.24341859331455,
+          "IFNAR2": 34.748544227837684,
+          "IFNLR1": 37.80092938811649,
+          "IL10RB": 55.132501348834765,
+          "ISG15": 22.162160489857868,
+          "MX1": 52.74277728016305
+        },
+        "omega2": {
+          "IFNAR1": 3.9954688711273684e-05,
+          "IFNAR2": 3.598723585530863e-05,
+          "IFNLR1": 0.000225409347378474,
+          "IL10RB": 0.00013262596396764294,
+          "ISG15": 0.002715572971850147,
+          "MX1": 0.0511332026521633
+        }
+      },
+      "theta_sd_min": 0.19073985293310194,
+      "theta_sd_median": 0.537434217164942,
+      "theta_sd_max": 0.537434217164942,
+      "coverage_count": 3,
+      "coverage_denominator": 3,
+      "coverage_fraction": 1.0,
+      "mean_abs_residual": 0.2737702423812896,
+      "rmse": 0.3646480351277563,
+      "correlation_computed": true,
+      "correlation_note": "",
+      "spearman_rho": 1.0,
+      "spearman_p": 0.0,
+      "pearson_r": 0.9869246220410512,
+      "pearson_p": 0.10306153314241967,
+      "ols_slope": 1.3057078914895504,
+      "ols_intercept": -0.3233706837764289,
+      "delta_control": {
+        "spearman_rho": 1.0,
+        "spearman_p": 0.0,
+        "pearson_r": 0.9885064252032219,
+        "pearson_p": 0.09661388133176071,
+        "ols_slope": 1.7910655128213282,
+        "ols_intercept": -0.8178058687124188,
+        "coverage_fixed_count": 3,
+        "coverage_fixed_fraction": 1.0,
+        "coverage_same_width_count": 3,
+        "coverage_same_width_fraction": 1.0
+      }
+    },
+    {
+      "fold_id": 3,
+      "atlas": "HLiCA_cholangiocyte.h5ad",
+      "n_pairs": 1,
+      "n_obs_train": 1758,
+      "n_atlases_train": 17,
+      "theta_init": "frozen_delta_standardized",
+      "n_iter": 6616,
+      "converged": true,
+      "dtheta_tail": [
+        1.0008914608228281e-07,
+        1.0006459993938677e-07,
+        1.0004006256725262e-07,
+        1.0001553585325951e-07,
+        9.999101890922901e-08
+      ],
+      "fit_seconds": 22.43,
+      "hyper": {
+        "lam": {
+          "IFNAR1": 0.576991967833133,
+          "IFNAR2": 0.5315028873192914,
+          "IFNLR1": 0.2611628409778908,
+          "IL10RB": 0.5539122373303585,
+          "ISG15": 0.5008550890093073,
+          "MX1": 0.6259299561694871
+        },
+        "sigma2": {
+          "IFNAR1": 0.6831657964031628,
+          "IFNAR2": 0.8019925902909634,
+          "IFNLR1": 0.9185062357227287,
+          "IL10RB": 0.701562780765486,
+          "ISG15": 0.6541075226887914,
+          "MX1": 0.5418386745038876
+        },
+        "delta2": {
+          "IFNAR1": 0.0,
+          "IFNAR2": 0.0,
+          "IFNLR1": 0.04845850098743501,
+          "IL10RB": 0.0,
+          "ISG15": 0.17028384690033554,
+          "MX1": 0.0
+        },
+        "tau2": {
+          "IFNAR1": 43.825434864195294,
+          "IFNAR2": 35.491771104153834,
+          "IFNLR1": 38.2057912169676,
+          "IL10RB": 55.898988570342695,
+          "ISG15": 22.22485129770541,
+          "MX1": 52.77154228526662
+        },
+        "omega2": {
+          "IFNAR1": 2.8513916694386275e-05,
+          "IFNAR2": 2.5583846238752004e-05,
+          "IFNLR1": 0.00014105623697685936,
+          "IL10RB": 8.264502649087012e-05,
+          "ISG15": 0.0008400731555370959,
+          "MX1": 0.04752303317577731
+        }
+      },
+      "theta_sd_min": 0.18993931585528617,
+      "theta_sd_median": 0.5377793738491029,
+      "theta_sd_max": 0.5377793738491029,
+      "coverage_count": 1,
+      "coverage_denominator": 1,
+      "coverage_fraction": 1.0,
+      "mean_abs_residual": 0.1064163070173351,
+      "rmse": 0.1064163070173351,
+      "correlation_computed": false,
+      "correlation_note": "per-fold correlation/OLS reported only when n_pairs>=3",
+      "spearman_rho": null,
+      "spearman_p": null,
+      "pearson_r": null,
+      "pearson_p": null,
+      "ols_slope": null,
+      "ols_intercept": null,
+      "delta_control": {
+        "spearman_rho": null,
+        "spearman_p": null,
+        "pearson_r": null,
+        "pearson_p": null,
+        "ols_slope": null,
+        "ols_intercept": null,
+        "coverage_fixed_count": 1,
+        "coverage_fixed_fraction": 1.0,
+        "coverage_same_width_count": 1,
+        "coverage_same_width_fraction": 1.0
+      }
+    },
+    {
+      "fold_id": 4,
+      "atlas": "HLiCA_endothelial.h5ad",
+      "n_pairs": 2,
+      "n_obs_train": 1752,
+      "n_atlases_train": 17,
+      "theta_init": "frozen_delta_standardized",
+      "n_iter": 2974,
+      "converged": true,
+      "dtheta_tail": [
+        1.0031840969038086e-07,
+        1.0023854757346129e-07,
+        1.0015878604274775e-07,
+        1.0007912376597261e-07,
+        9.999956018802436e-08
+      ],
+      "fit_seconds": 10.4,
+      "hyper": {
+        "lam": {
+          "IFNAR1": 0.5807442961587821,
+          "IFNAR2": 0.5168582858358893,
+          "IFNLR1": 0.2764303293839202,
+          "IL10RB": 0.5397449346668013,
+          "ISG15": 0.512171997533059,
+          "MX1": 0.6417919882259548
+        },
+        "sigma2": {
+          "IFNAR1": 0.6802288657354332,
+          "IFNAR2": 0.8122570380725328,
+          "IFNLR1": 0.9131905493193991,
+          "IL10RB": 0.7154424564111599,
+          "ISG15": 0.6444342069244047,
+          "MX1": 0.5201519141275494
+        },
+        "delta2": {
+          "IFNAR1": 0.0,
+          "IFNAR2": 0.0,
+          "IFNLR1": 0.016291054729583893,
+          "IL10RB": 0.0,
+          "ISG15": 0.15601434009901677,
+          "MX1": 0.0
+        },
+        "tau2": {
+          "IFNAR1": 43.560988101486785,
+          "IFNAR2": 38.39917351110637,
+          "IFNLR1": 41.70706060160694,
+          "IL10RB": 57.36180342460207,
+          "ISG15": 23.38216160182454,
+          "MX1": 55.17513416083735
+        },
+        "omega2": {
+          "IFNAR1": 6.274198980540648e-05,
+          "IFNAR2": 5.6216034826457424e-05,
+          "IFNLR1": 0.00032425233174566064,
+          "IL10RB": 0.0001492997567322382,
+          "ISG15": 0.004733347091617955,
+          "MX1": 0.046436933598939564
+        }
+      },
+      "theta_sd_min": 0.18882506900016502,
+      "theta_sd_median": 0.5334183385667803,
+      "theta_sd_max": 0.5334183385667803,
+      "coverage_count": 1,
+      "coverage_denominator": 2,
+      "coverage_fraction": 0.5,
+      "mean_abs_residual": 1.3910798918702714,
+      "rmse": 1.4088227097885049,
+      "correlation_computed": false,
+      "correlation_note": "per-fold correlation/OLS reported only when n_pairs>=3",
+      "spearman_rho": null,
+      "spearman_p": null,
+      "pearson_r": null,
+      "pearson_p": null,
+      "ols_slope": null,
+      "ols_intercept": null,
+      "delta_control": {
+        "spearman_rho": null,
+        "spearman_p": null,
+        "pearson_r": null,
+        "pearson_p": null,
+        "ols_slope": null,
+        "ols_intercept": null,
+        "coverage_fixed_count": 1,
+        "coverage_fixed_fraction": 0.5,
+        "coverage_same_width_count": 1,
+        "coverage_same_width_fraction": 0.5
+      }
+    },
+    {
+      "fold_id": 5,
+      "atlas": "HLiCA_hepatocyte.h5ad",
+      "n_pairs": 1,
+      "n_obs_train": 1758,
+      "n_atlases_train": 17,
+      "theta_init": "frozen_delta_standardized",
+      "n_iter": 6542,
+      "converged": true,
+      "dtheta_tail": [
+        1.0008245243664504e-07,
+        1.0005766459819654e-07,
+        1.0003288508642072e-07,
+        1.0000811656585284e-07,
+        9.99833581483145e-08
+      ],
+      "fit_seconds": 22.01,
+      "hyper": {
+        "lam": {
+          "IFNAR1": 0.5799040883328382,
+          "IFNAR2": 0.5325578624752033,
+          "IFNLR1": 0.2610250601260914,
+          "IL10RB": 0.5545409318417444,
+          "ISG15": 0.5014460632733322,
+          "MX1": 0.6235639609374164
+        },
+        "sigma2": {
+          "IFNAR1": 0.679151929501678,
+          "IFNAR2": 0.8011657736443777,
+          "IFNLR1": 0.9181515404204271,
+          "IL10RB": 0.7020911549606996,
+          "ISG15": 0.6529141402341311,
+          "MX1": 0.5453448871393396
+        },
+        "delta2": {
+          "IFNAR1": 0.0,
+          "IFNAR2": 0.0,
+          "IFNLR1": 0.05181327888288034,
+          "IL10RB": 0.0,
+          "ISG15": 0.17264190342059132,
+          "MX1": 0.0
+        },
+        "tau2": {
+          "IFNAR1": 44.00163677084477,
+          "IFNAR2": 35.78385455911705,
+          "IFNLR1": 37.917444415296806,
+          "IL10RB": 55.97688268063667,
+          "ISG15": 22.206122326612174,
+          "MX1": 52.761763345372756
+        },
+        "omega2": {
+          "IFNAR1": 2.8820293767068507e-05,
+          "IFNAR2": 2.5817818955081315e-05,
+          "IFNLR1": 0.00014494511849356877,
+          "IL10RB": 8.230032371568385e-05,
+          "ISG15": 0.000851615081918374,
+          "MX1": 0.04701324994673761
+        }
+      },
+      "theta_sd_min": 0.18991626283149313,
+      "theta_sd_median": 0.5376427524532096,
+      "theta_sd_max": 0.5376427524532096,
+      "coverage_count": 1,
+      "coverage_denominator": 1,
+      "coverage_fraction": 1.0,
+      "mean_abs_residual": 0.6148454387697823,
+      "rmse": 0.6148454387697823,
+      "correlation_computed": false,
+      "correlation_note": "per-fold correlation/OLS reported only when n_pairs>=3",
+      "spearman_rho": null,
+      "spearman_p": null,
+      "pearson_r": null,
+      "pearson_p": null,
+      "ols_slope": null,
+      "ols_intercept": null,
+      "delta_control": {
+        "spearman_rho": null,
+        "spearman_p": null,
+        "pearson_r": null,
+        "pearson_p": null,
+        "ols_slope": null,
+        "ols_intercept": null,
+        "coverage_fixed_count": 1,
+        "coverage_fixed_fraction": 1.0,
+        "coverage_same_width_count": 1,
+        "coverage_same_width_fraction": 1.0
+      }
+    },
+    {
+      "fold_id": 6,
+      "atlas": "HLiCA_myeloid.h5ad",
+      "n_pairs": 4,
+      "n_obs_train": 1740,
+      "n_atlases_train": 17,
+      "theta_init": "frozen_delta_standardized",
+      "n_iter": 6104,
+      "converged": true,
+      "dtheta_tail": [
+        1.0009408646372009e-07,
+        1.0006803619067028e-07,
+        1.0004199646473921e-07,
+        1.000159682851276e-07,
+        9.998995109672393e-08
+      ],
+      "fit_seconds": 20.35,
+      "hyper": {
+        "lam": {
+          "IFNAR1": 0.5795473289607419,
+          "IFNAR2": 0.5407643380621981,
+          "IFNLR1": 0.2567326045159386,
+          "IL10RB": 0.581661580615895,
+          "ISG15": 0.5149391772936647,
+          "MX1": 0.6209114609078236
+        },
+        "sigma2": {
+          "IFNAR1": 0.68022935971157,
+          "IFNAR2": 0.7861737832293512,
+          "IFNLR1": 0.926665457462518,
+          "IL10RB": 0.6834252709734558,
+          "ISG15": 0.6410060157119625,
+          "MX1": 0.5528030242445275
+        },
+        "delta2": {
+          "IFNAR1": 0.0,
+          "IFNAR2": 0.0,
+          "IFNLR1": 0.052509699418053335,
+          "IL10RB": 0.0,
+          "ISG15": 0.1830576898826129,
+          "MX1": 0.0
+        },
+        "tau2": {
+          "IFNAR1": 45.17838806330489,
+          "IFNAR2": 33.6569597596944,
+          "IFNLR1": 37.949287614443165,
+          "IL10RB": 57.91728330413682,
+          "ISG15": 23.6079714217594,
+          "MX1": 57.85834163767353
+        },
+        "omega2": {
+          "IFNAR1": 2.8772728772835436e-05,
+          "IFNAR2": 2.994840784860349e-05,
+          "IFNLR1": 0.0001772741618073299,
+          "IL10RB": 5.25339272413113e-05,
+          "ISG15": 0.0007688765387049616,
+          "MX1": 0.04423465958168109
+        }
+      },
+      "theta_sd_min": 0.18745824826939314,
+      "theta_sd_median": 0.5312701149751523,
+      "theta_sd_max": 0.5312701149751523,
+      "coverage_count": 3,
+      "coverage_denominator": 4,
+      "coverage_fraction": 0.75,
+      "mean_abs_residual": 1.3533931726899184,
+      "rmse": 1.3708931674876617,
+      "correlation_computed": true,
+      "correlation_note": "",
+      "spearman_rho": 1.0,
+      "spearman_p": 0.0,
+      "pearson_r": 0.9780579921057129,
+      "pearson_p": 0.02194200789428713,
+      "ols_slope": 1.7441410913754873,
+      "ols_intercept": -2.3131141079376603,
+      "delta_control": {
+        "spearman_rho": 1.0,
+        "spearman_p": 0.0,
+        "pearson_r": 0.8100220361511072,
+        "pearson_p": 0.18997796384889276,
+        "ols_slope": 1.5686297140145553,
+        "ols_intercept": -2.27172080306391,
+        "coverage_fixed_count": 1,
+        "coverage_fixed_fraction": 0.25,
+        "coverage_same_width_count": 1,
+        "coverage_same_width_fraction": 0.25
+      }
+    },
+    {
+      "fold_id": 7,
+      "atlas": "Krasnow_lung_10X.h5ad",
+      "n_pairs": 18,
+      "n_obs_train": 1656,
+      "n_atlases_train": 17,
+      "theta_init": "frozen_delta_standardized",
+      "n_iter": 7400,
+      "converged": true,
+      "dtheta_tail": [
+        1.0006769157744344e-07,
+        1.0004586337153398e-07,
+        1.000240429371857e-07,
+        1.0000223060746549e-07,
+        9.998042460601653e-08
+      ],
+      "fit_seconds": 25.04,
+      "hyper": {
+        "lam": {
+          "IFNAR1": 0.5610959127349302,
+          "IFNAR2": 0.49044456053147095,
+          "IFNLR1": 0.26057407691844225,
+          "IL10RB": 0.5206381749408663,
+          "ISG15": 0.5305531462632611,
+          "MX1": 0.6628828042602753
+        },
+        "sigma2": {
+          "IFNAR1": 0.6925687957262847,
+          "IFNAR2": 0.8252421923838027,
+          "IFNLR1": 0.9076852036077832,
+          "IL10RB": 0.7280110736235933,
+          "ISG15": 0.6325149166860352,
+          "MX1": 0.4936148198445965
+        },
+        "delta2": {
+          "IFNAR1": 0.0,
+          "IFNAR2": 0.0,
+          "IFNLR1": 0.050157920835129655,
+          "IL10RB": 0.0,
+          "ISG15": 0.14996776861365252,
+          "MX1": 0.0
+        },
+        "tau2": {
+          "IFNAR1": 45.606287889453824,
+          "IFNAR2": 37.05299411218326,
+          "IFNLR1": 33.435000299429085,
+          "IL10RB": 55.73612600906098,
+          "ISG15": 21.023736749312054,
+          "MX1": 51.53689389944979
+        },
+        "omega2": {
+          "IFNAR1": 3.451865546435842e-05,
+          "IFNAR2": 2.5587204269777313e-05,
+          "IFNLR1": 0.0004765779425166467,
+          "IL10RB": 7.314608566105581e-05,
+          "ISG15": 0.001102884991072829,
+          "MX1": 0.06626351561239342
+        }
+      },
+      "theta_sd_min": 0.19639817708500695,
+      "theta_sd_median": 0.5323656995941701,
+      "theta_sd_max": 0.5323656995941701,
+      "coverage_count": 18,
+      "coverage_denominator": 18,
+      "coverage_fraction": 1.0,
+      "mean_abs_residual": 0.5289174055942295,
+      "rmse": 0.6552249616943587,
+      "correlation_computed": true,
+      "correlation_note": "",
+      "spearman_rho": 0.739287656599469,
+      "spearman_p": 0.0004552627030142624,
+      "pearson_r": 0.684882779018332,
+      "pearson_p": 0.0017122717773309217,
+      "ols_slope": 0.756272153502669,
+      "ols_intercept": -0.2925403987803693,
+      "delta_control": {
+        "spearman_rho": 0.8002066115427212,
+        "spearman_p": 6.674267421817335e-05,
+        "pearson_r": 0.7046145269301904,
+        "pearson_p": 0.0010947326952506634,
+        "ols_slope": 0.6350932948174093,
+        "ols_intercept": -0.43778506412096296,
+        "coverage_fixed_count": 15,
+        "coverage_fixed_fraction": 0.8333333333333334,
+        "coverage_same_width_count": 17,
+        "coverage_same_width_fraction": 0.9444444444444444
+      }
+    },
+    {
+      "fold_id": 8,
+      "atlas": "TS_Vasculature_cellxgene_source.h5ad",
+      "n_pairs": 15,
+      "n_obs_train": 1674,
+      "n_atlases_train": 17,
+      "theta_init": "frozen_delta_standardized",
+      "n_iter": 4399,
+      "converged": true,
+      "dtheta_tail": [
+        1.001776247511188e-07,
+        1.0012201367981532e-07,
+        1.0006644235449613e-07,
+        1.0001091121925043e-07,
+        9.995541883078829e-08
+      ],
+      "fit_seconds": 14.76,
+      "hyper": {
+        "lam": {
+          "IFNAR1": 0.5718441603563161,
+          "IFNAR2": 0.5030045483833715,
+          "IFNLR1": 0.2773179664104333,
+          "IL10RB": 0.5222833980958212,
+          "ISG15": 0.5187699381477401,
+          "MX1": 0.6544126036786924
+        },
+        "sigma2": {
+          "IFNAR1": 0.6862589619088273,
+          "IFNAR2": 0.817301914541082,
+          "IFNLR1": 0.9077198274398399,
+          "IL10RB": 0.7234035834861156,
+          "ISG15": 0.6416100741070365,
+          "MX1": 0.5085254331217951
+        },
+        "delta2": {
+          "IFNAR1": 0.0,
+          "IFNAR2": 0.0,
+          "IFNLR1": 0.041499912186760995,
+          "IL10RB": 0.0,
+          "ISG15": 0.11295576965482007,
+          "MX1": 0.0
+        },
+        "tau2": {
+          "IFNAR1": 34.72158537294563,
+          "IFNAR2": 39.56179423552803,
+          "IFNLR1": 37.33330933515185,
+          "IL10RB": 67.7923741574066,
+          "ISG15": 26.17692011462228,
+          "MX1": 58.9364919152105
+        },
+        "omega2": {
+          "IFNAR1": 4.790968224513817e-05,
+          "IFNAR2": 4.329430317364805e-05,
+          "IFNLR1": 0.0007001095396851952,
+          "IL10RB": 0.00011299861933458528,
+          "ISG15": 0.0028521702452515415,
+          "MX1": 0.048458445976380125
+        }
+      },
+      "theta_sd_min": 0.19671161074028715,
+      "theta_sd_median": 0.5338001057386286,
+      "theta_sd_max": 0.5338001057386286,
+      "coverage_count": 15,
+      "coverage_denominator": 15,
+      "coverage_fraction": 1.0,
+      "mean_abs_residual": 0.46159439874277963,
+      "rmse": 0.5511909398641206,
+      "correlation_computed": true,
+      "correlation_note": "",
+      "spearman_rho": 0.6618973023925165,
+      "spearman_p": 0.007189323445245057,
+      "pearson_r": 0.8708033529761479,
+      "pearson_p": 2.39432147857753e-05,
+      "ols_slope": 0.6286211253261507,
+      "ols_intercept": -0.13155621853351726,
+      "delta_control": {
+        "spearman_rho": 0.40250511631977354,
+        "spearman_p": 0.13690311378636383,
+        "pearson_r": 0.7012407020036898,
+        "pearson_p": 0.003580599954009175,
+        "ols_slope": 0.41939786399152934,
+        "ols_intercept": -0.3041571119024381,
+        "coverage_fixed_count": 13,
+        "coverage_fixed_fraction": 0.8666666666666667,
+        "coverage_same_width_count": 13,
+        "coverage_same_width_fraction": 0.8666666666666667
+      }
+    },
+    {
+      "fold_id": 9,
+      "atlas": "TS_bone_marrow.h5ad",
+      "n_pairs": 13,
+      "n_obs_train": 1686,
+      "n_atlases_train": 17,
+      "theta_init": "frozen_delta_standardized",
+      "n_iter": 3838,
+      "converged": true,
+      "dtheta_tail": [
+        1.0016093321407737e-07,
+        1.0010981299490851e-07,
+        1.0005872996821097e-07,
+        1.0000768757567613e-07,
+        9.995668392992485e-08
+      ],
+      "fit_seconds": 12.83,
+      "hyper": {
+        "lam": {
+          "IFNAR1": 0.5636346354106072,
+          "IFNAR2": 0.5402108484087719,
+          "IFNLR1": 0.21797739028449503,
+          "IL10RB": 0.5623047007963392,
+          "ISG15": 0.5062955904178637,
+          "MX1": 0.5955534594301142
+        },
+        "sigma2": {
+          "IFNAR1": 0.6859059060006383,
+          "IFNAR2": 0.7805537037382015,
+          "IFNLR1": 0.9365079171028052,
+          "IL10RB": 0.6811927939674273,
+          "ISG15": 0.6486428027465124,
+          "MX1": 0.5800663892283174
+        },
+        "delta2": {
+          "IFNAR1": 0.0,
+          "IFNAR2": 0.0,
+          "IFNLR1": 0.0022527916823006644,
+          "IL10RB": 0.0,
+          "ISG15": 0.10820319710087523,
+          "MX1": 0.0
+        },
+        "tau2": {
+          "IFNAR1": 44.06510920650274,
+          "IFNAR2": 33.450583455126214,
+          "IFNLR1": 41.31506611479765,
+          "IL10RB": 55.78658475325056,
+          "ISG15": 26.533824279934382,
+          "MX1": 53.36857953702865
+        },
+        "omega2": {
+          "IFNAR1": 4.879015168819769e-05,
+          "IFNAR2": 4.409025805519789e-05,
+          "IFNLR1": 0.0005967760990207685,
+          "IL10RB": 0.0001500125202729981,
+          "ISG15": 0.013675093765850615,
+          "MX1": 0.051406625721869284
+        }
+      },
+      "theta_sd_min": 0.19280478983129148,
+      "theta_sd_median": 0.5456604398276816,
+      "theta_sd_max": 0.5456604398276816,
+      "coverage_count": 13,
+      "coverage_denominator": 13,
+      "coverage_fraction": 1.0,
+      "mean_abs_residual": 0.3952108365679662,
+      "rmse": 0.4750803907822127,
+      "correlation_computed": true,
+      "correlation_note": "",
+      "spearman_rho": 0.6731092109477581,
+      "spearman_p": 0.011683048078596344,
+      "pearson_r": 0.9382253059395732,
+      "pearson_p": 2.112582257920247e-06,
+      "ols_slope": 0.6632138182203079,
+      "ols_intercept": -0.10716981848435685,
+      "delta_control": {
+        "spearman_rho": 0.675867855254921,
+        "spearman_p": 0.011217993020668459,
+        "pearson_r": 0.8579456053006753,
+        "pearson_p": 0.0001756962442892886,
+        "ols_slope": 0.44595654403169915,
+        "ols_intercept": -0.2686195553602441,
+        "coverage_fixed_count": 11,
+        "coverage_fixed_fraction": 0.8461538461538461,
+        "coverage_same_width_count": 11,
+        "coverage_same_width_fraction": 0.8461538461538461
+      }
+    },
+    {
+      "fold_id": 10,
+      "atlas": "TS_kidney.h5ad",
+      "n_pairs": 6,
+      "n_obs_train": 1728,
+      "n_atlases_train": 17,
+      "theta_init": "frozen_delta_standardized",
+      "n_iter": 3449,
+      "converged": true,
+      "dtheta_tail": [
+        1.0027081409624827e-07,
+        1.001965919122938e-07,
+        1.0012245055257551e-07,
+        1.00048389128915e-07,
+        9.99744093066468e-08
+      ],
+      "fit_seconds": 11.86,
+      "hyper": {
+        "lam": {
+          "IFNAR1": 0.5703643748743323,
+          "IFNAR2": 0.5171189892798507,
+          "IFNLR1": 0.2696211116259073,
+          "IL10RB": 0.5502043530328729,
+          "ISG15": 0.5081766589983905,
+          "MX1": 0.6451167818179386
+        },
+        "sigma2": {
+          "IFNAR1": 0.6856745977636888,
+          "IFNAR2": 0.8099956427221056,
+          "IFNLR1": 0.9135604770832852,
+          "IL10RB": 0.7088674293010209,
+          "ISG15": 0.6477604411700635,
+          "MX1": 0.5247213840524579
+        },
+        "delta2": {
+          "IFNAR1": 0.0,
+          "IFNAR2": 0.0,
+          "IFNLR1": 0.03967620662089108,
+          "IL10RB": 0.0,
+          "ISG15": 0.15438719171189963,
+          "MX1": 0.0
+        },
+        "tau2": {
+          "IFNAR1": 50.75211102157755,
+          "IFNAR2": 36.09335644721463,
+          "IFNLR1": 41.92515731115711,
+          "IL10RB": 62.300689887389886,
+          "ISG15": 26.836467138168103,
+          "MX1": 47.30096574433644
+        },
+        "omega2": {
+          "IFNAR1": 6.071251449372013e-05,
+          "IFNAR2": 5.093709102472341e-05,
+          "IFNLR1": 0.00027966915936068943,
+          "IL10RB": 0.00016570223528316474,
+          "ISG15": 0.004388072649918605,
+          "MX1": 0.06141798776527897
+        }
+      },
+      "theta_sd_min": 0.19359540502676767,
+      "theta_sd_median": 0.5342918735622781,
+      "theta_sd_max": 0.5342918735622781,
+      "coverage_count": 6,
+      "coverage_denominator": 6,
+      "coverage_fraction": 1.0,
+      "mean_abs_residual": 0.6263884333475053,
+      "rmse": 0.7399682790244798,
+      "correlation_computed": true,
+      "correlation_note": "",
+      "spearman_rho": -0.11595420713048968,
+      "spearman_p": 0.826848213385815,
+      "pearson_r": -0.3103543886509568,
+      "pearson_p": 0.5494150605698163,
+      "ols_slope": -0.1192110177957222,
+      "ols_intercept": 0.4193558822332464,
+      "delta_control": {
+        "spearman_rho": -0.4058397249567139,
+        "spearman_p": 0.42466250756136437,
+        "pearson_r": -0.11591486057514713,
+        "pearson_p": 0.8269064399440968,
+        "ols_slope": -0.05088136908050245,
+        "ols_intercept": 0.38805391890658636,
+        "coverage_fixed_count": 5,
+        "coverage_fixed_fraction": 0.8333333333333334,
+        "coverage_same_width_count": 5,
+        "coverage_same_width_fraction": 0.8333333333333334
+      }
+    },
+    {
+      "fold_id": 11,
+      "atlas": "TS_large_intestine.h5ad",
+      "n_pairs": 11,
+      "n_obs_train": 1698,
+      "n_atlases_train": 17,
+      "theta_init": "frozen_delta_standardized",
+      "n_iter": 6411,
+      "converged": true,
+      "dtheta_tail": [
+        1.0011070317172965e-07,
+        1.0008148032536468e-07,
+        1.0005226935838607e-07,
+        1.0002307226919527e-07,
+        9.999388761450234e-08
+      ],
+      "fit_seconds": 20.94,
+      "hyper": {
+        "lam": {
+          "IFNAR1": 0.5725634928889524,
+          "IFNAR2": 0.5628792564259999,
+          "IFNLR1": 0.2372568032118486,
+          "IL10RB": 0.6086988727841971,
+          "ISG15": 0.4951661595831342,
+          "MX1": 0.5696333392507993
+        },
+        "sigma2": {
+          "IFNAR1": 0.6944886444167955,
+          "IFNAR2": 0.7611752186142943,
+          "IFNLR1": 0.9345611182908485,
+          "IL10RB": 0.635934278825776,
+          "ISG15": 0.6483892033919707,
+          "MX1": 0.617269740549046
+        },
+        "delta2": {
+          "IFNAR1": 0.0,
+          "IFNAR2": 0.0,
+          "IFNLR1": 0.0,
+          "IL10RB": 0.0,
+          "ISG15": 0.22309076356031055,
+          "MX1": 0.0
+        },
+        "tau2": {
+          "IFNAR1": 52.870837811662426,
+          "IFNAR2": 37.13286630481235,
+          "IFNLR1": 40.595361989086065,
+          "IL10RB": 48.6419529308037,
+          "ISG15": 21.454279171535788,
+          "MX1": 41.415832510823506
+        },
+        "omega2": {
+          "IFNAR1": 3.3865322293639336e-05,
+          "IFNAR2": 2.8223891351041812e-05,
+          "IFNLR1": 0.00018837812723218245,
+          "IL10RB": 0.00022033787540105972,
+          "ISG15": 0.00026999268656529457,
+          "MX1": 0.04111868539875035
+        }
+      },
+      "theta_sd_min": 0.19799186473451885,
+      "theta_sd_median": 0.5395582641033106,
+      "theta_sd_max": 0.5395582641033106,
+      "coverage_count": 9,
+      "coverage_denominator": 11,
+      "coverage_fraction": 0.8181818181818182,
+      "mean_abs_residual": 0.7652875692839877,
+      "rmse": 0.9071947732726949,
+      "correlation_computed": true,
+      "correlation_note": "",
+      "spearman_rho": 0.33636363636363636,
+      "spearman_p": 0.31182431390038634,
+      "pearson_r": 0.36079450013063896,
+      "pearson_p": 0.27568184956943975,
+      "ols_slope": 0.35727326863001646,
+      "ols_intercept": -0.2165084053497756,
+      "delta_control": {
+        "spearman_rho": 0.38181818181818183,
+        "spearman_p": 0.2465595757789701,
+        "pearson_r": 0.45431746026721126,
+        "pearson_p": 0.16038167268360434,
+        "ols_slope": 0.3804160611219736,
+        "ols_intercept": -0.4086995254378992,
+        "coverage_fixed_count": 8,
+        "coverage_fixed_fraction": 0.7272727272727273,
+        "coverage_same_width_count": 8,
+        "coverage_same_width_fraction": 0.7272727272727273
+      }
+    },
+    {
+      "fold_id": 12,
+      "atlas": "TS_muscle.h5ad",
+      "n_pairs": 13,
+      "n_obs_train": 1686,
+      "n_atlases_train": 17,
+      "theta_init": "frozen_delta_standardized",
+      "n_iter": 4928,
+      "converged": true,
+      "dtheta_tail": [
+        1.0012079393328932e-07,
+        1.0008476764022944e-07,
+        1.0004876149771746e-07,
+        1.0001277461757496e-07,
+        9.997680860962532e-08
+      ],
+      "fit_seconds": 16.24,
+      "hyper": {
+        "lam": {
+          "IFNAR1": 0.5817103352607839,
+          "IFNAR2": 0.5261986085203246,
+          "IFNLR1": 0.2722735981806878,
+          "IL10RB": 0.5355498978698362,
+          "ISG15": 0.5134437456717743,
+          "MX1": 0.6481970072806038
+        },
+        "sigma2": {
+          "IFNAR1": 0.6800850694686673,
+          "IFNAR2": 0.8149186268282952,
+          "IFNLR1": 0.9099818207377974,
+          "IL10RB": 0.7179726363935262,
+          "ISG15": 0.652697179944661,
+          "MX1": 0.5236283456972896
+        },
+        "delta2": {
+          "IFNAR1": 0.0,
+          "IFNAR2": 0.0,
+          "IFNLR1": 0.007094211951172963,
+          "IL10RB": 0.0,
+          "ISG15": 0.17587874473714,
+          "MX1": 0.0
+        },
+        "tau2": {
+          "IFNAR1": 49.44589105129289,
+          "IFNAR2": 36.91598760452199,
+          "IFNLR1": 38.62770563357798,
+          "IL10RB": 65.06274269317736,
+          "ISG15": 23.447250147223148,
+          "MX1": 61.10178750356569
+        },
+        "omega2": {
+          "IFNAR1": 4.846211672686804e-05,
+          "IFNAR2": 3.675894661950895e-05,
+          "IFNLR1": 0.00015863699935068283,
+          "IL10RB": 6.700424776746186e-05,
+          "ISG15": 0.0004331916130228865,
+          "MX1": 0.04356132956917269
+        }
+      },
+      "theta_sd_min": 0.19721858278459295,
+      "theta_sd_median": 0.5326554228222193,
+      "theta_sd_max": 0.5326554228222193,
+      "coverage_count": 12,
+      "coverage_denominator": 13,
+      "coverage_fraction": 0.9230769230769231,
+      "mean_abs_residual": 0.5243402542905444,
+      "rmse": 0.7570460325693843,
+      "correlation_computed": true,
+      "correlation_note": "",
+      "spearman_rho": 0.60330807439238,
+      "spearman_p": 0.02903814914242257,
+      "pearson_r": 0.8317190194159154,
+      "pearson_p": 0.00042305443510329846,
+      "ols_slope": 0.43261726164471564,
+      "ols_intercept": 0.17794903279550117,
+      "delta_control": {
+        "spearman_rho": 0.5674952663234258,
+        "spearman_p": 0.043085986623843345,
+        "pearson_r": 0.783676722043961,
+        "pearson_p": 0.001525423423824298,
+        "ols_slope": 0.38524658752905167,
+        "ols_intercept": 0.03274118240175783,
+        "coverage_fixed_count": 11,
+        "coverage_fixed_fraction": 0.8461538461538461,
+        "coverage_same_width_count": 11,
+        "coverage_same_width_fraction": 0.8461538461538461
+      }
+    },
+    {
+      "fold_id": 13,
+      "atlas": "TS_prostate.h5ad",
+      "n_pairs": 8,
+      "n_obs_train": 1716,
+      "n_atlases_train": 17,
+      "theta_init": "frozen_delta_standardized",
+      "n_iter": 6357,
+      "converged": true,
+      "dtheta_tail": [
+        1.0007546813461943e-07,
+        1.0005100059551353e-07,
+        1.0002654338148176e-07,
+        1.000020959374126e-07,
+        9.997765748614995e-08
+      ],
+      "fit_seconds": 20.92,
+      "hyper": {
+        "lam": {
+          "IFNAR1": 0.5735742131190223,
+          "IFNAR2": 0.5075977859233194,
+          "IFNLR1": 0.26207435803296153,
+          "IL10RB": 0.5365163915181458,
+          "ISG15": 0.5075367745637662,
+          "MX1": 0.654423936612271
+        },
+        "sigma2": {
+          "IFNAR1": 0.6841074735430538,
+          "IFNAR2": 0.8158643259066322,
+          "IFNLR1": 0.9126786443552185,
+          "IL10RB": 0.7173043584196596,
+          "ISG15": 0.6489443052851608,
+          "MX1": 0.515098225551776
+        },
+        "delta2": {
+          "IFNAR1": 0.0,
+          "IFNAR2": 0.0,
+          "IFNLR1": 0.021066168606133223,
+          "IL10RB": 0.0,
+          "ISG15": 0.17153481374931195,
+          "MX1": 0.0
+        },
+        "tau2": {
+          "IFNAR1": 44.597212081692646,
+          "IFNAR2": 37.5369094134045,
+          "IFNLR1": 42.058573583130375,
+          "IL10RB": 58.02613425236596,
+          "ISG15": 22.771280738670452,
+          "MX1": 49.49550609184126
+        },
+        "omega2": {
+          "IFNAR1": 3.290276465284728e-05,
+          "IFNAR2": 2.855602253586177e-05,
+          "IFNLR1": 0.00011473970874352615,
+          "IL10RB": 6.9796268571439e-05,
+          "ISG15": 0.0012021806949399575,
+          "MX1": 0.03936372142268102
+        }
+      },
+      "theta_sd_min": 0.19673048759857273,
+      "theta_sd_median": 0.5343978569711788,
+      "theta_sd_max": 0.5343978569711788,
+      "coverage_count": 8,
+      "coverage_denominator": 8,
+      "coverage_fraction": 1.0,
+      "mean_abs_residual": 0.4879512802522119,
+      "rmse": 0.6422580056979122,
+      "correlation_computed": true,
+      "correlation_note": "",
+      "spearman_rho": 0.8742671711966791,
+      "spearman_p": 0.004512385603651025,
+      "pearson_r": 0.9672324411115177,
+      "pearson_p": 8.580993269491943e-05,
+      "ols_slope": 0.5593004909011812,
+      "ols_intercept": -0.18069453476128536,
+      "delta_control": {
+        "spearman_rho": 0.6826469692905576,
+        "spearman_p": 0.06209269238231715,
+        "pearson_r": 0.9130146371240176,
+        "pearson_p": 0.0015399482028455621,
+        "ols_slope": 0.45845305150206545,
+        "ols_intercept": -0.28369285031612224,
+        "coverage_fixed_count": 7,
+        "coverage_fixed_fraction": 0.875,
+        "coverage_same_width_count": 7,
+        "coverage_same_width_fraction": 0.875
+      }
+    },
+    {
+      "fold_id": 14,
+      "atlas": "TS_skin.h5ad",
+      "n_pairs": 12,
+      "n_obs_train": 1692,
+      "n_atlases_train": 17,
+      "theta_init": "frozen_delta_standardized",
+      "n_iter": 3213,
+      "converged": true,
+      "dtheta_tail": [
+        1.0020894641860068e-07,
+        1.0014947604553015e-07,
+        1.0009005796396409e-07,
+        1.0003069406128162e-07,
+        9.997138339379319e-08
+      ],
+      "fit_seconds": 9.98,
+      "hyper": {
+        "lam": {
+          "IFNAR1": 0.5660991831620165,
+          "IFNAR2": 0.4948284911496442,
+          "IFNLR1": 0.2853793624139501,
+          "IL10RB": 0.5160347383173788,
+          "ISG15": 0.5360820627021732,
+          "MX1": 0.6758702165236601
+        },
+        "sigma2": {
+          "IFNAR1": 0.6938171781223834,
+          "IFNAR2": 0.8270648312571922,
+          "IFNLR1": 0.9018458884049164,
+          "IL10RB": 0.7381343616328254,
+          "ISG15": 0.6332107171640623,
+          "MX1": 0.48738344272033246
+        },
+        "delta2": {
+          "IFNAR1": 0.0,
+          "IFNAR2": 0.0,
+          "IFNLR1": 0.11172182268511846,
+          "IL10RB": 0.0,
+          "ISG15": 0.10848162368843295,
+          "MX1": 0.0
+        },
+        "tau2": {
+          "IFNAR1": 39.0742953769716,
+          "IFNAR2": 39.646859862837466,
+          "IFNLR1": 25.013907667344537,
+          "IL10RB": 64.76275886664065,
+          "ISG15": 24.544452219653987,
+          "MX1": 59.28943000646677
+        },
+        "omega2": {
+          "IFNAR1": 6.687481383966749e-05,
+          "IFNAR2": 5.687039315283102e-05,
+          "IFNLR1": 0.0008312243831941604,
+          "IL10RB": 0.00022939380652584342,
+          "ISG15": 0.011910068921465266,
+          "MX1": 0.055029224705404334
+        }
+      },
+      "theta_sd_min": 0.19363627831780733,
+      "theta_sd_median": 0.5270377606453914,
+      "theta_sd_max": 0.5270377606453914,
+      "coverage_count": 12,
+      "coverage_denominator": 12,
+      "coverage_fraction": 1.0,
+      "mean_abs_residual": 0.47028451610862515,
+      "rmse": 0.5404637120472662,
+      "correlation_computed": true,
+      "correlation_note": "",
+      "spearman_rho": 0.547371790541553,
+      "spearman_p": 0.06546973184199861,
+      "pearson_r": 0.5702620514696796,
+      "pearson_p": 0.05286315209366426,
+      "ols_slope": 0.3627544879608899,
+      "ols_intercept": -0.006397264635090633,
+      "delta_control": {
+        "spearman_rho": 0.4070200493770522,
+        "spearman_p": 0.18913104997918262,
+        "pearson_r": 0.45437008306772175,
+        "pearson_p": 0.13782898778886735,
+        "ols_slope": 0.2190236070121527,
+        "ols_intercept": -0.06440011626332137,
+        "coverage_fixed_count": 10,
+        "coverage_fixed_fraction": 0.8333333333333334,
+        "coverage_same_width_count": 11,
+        "coverage_same_width_fraction": 0.9166666666666666
+      }
+    },
+    {
+      "fold_id": 15,
+      "atlas": "TS_small_intestine.h5ad",
+      "n_pairs": 15,
+      "n_obs_train": 1674,
+      "n_atlases_train": 17,
+      "theta_init": "frozen_delta_standardized",
+      "n_iter": 5663,
+      "converged": true,
+      "dtheta_tail": [
+        1.001173914882969e-07,
+        1.0008553574802903e-07,
+        1.0005369377452666e-07,
+        1.0002186767721355e-07,
+        9.999005834426811e-08
+      ],
+      "fit_seconds": 18.7,
+      "hyper": {
+        "lam": {
+          "IFNAR1": 0.5771770889623272,
+          "IFNAR2": 0.513738222114157,
+          "IFNLR1": 0.2725748822372657,
+          "IL10RB": 0.5534143530996262,
+          "ISG15": 0.5098856130770362,
+          "MX1": 0.6464475164073141
+        },
+        "sigma2": {
+          "IFNAR1": 0.6788741316869988,
+          "IFNAR2": 0.8157971120520533,
+          "IFNLR1": 0.9142257062300738,
+          "IL10RB": 0.7138197903003746,
+          "ISG15": 0.6512590351575298,
+          "MX1": 0.5124889359736927
+        },
+        "delta2": {
+          "IFNAR1": 0.0,
+          "IFNAR2": 0.0,
+          "IFNLR1": 0.07056146429850688,
+          "IL10RB": 0.0,
+          "ISG15": 0.16535889599619613,
+          "MX1": 0.0
+        },
+        "tau2": {
+          "IFNAR1": 41.70518120078591,
+          "IFNAR2": 46.43975675318402,
+          "IFNLR1": 41.83219683484994,
+          "IL10RB": 35.41370477870793,
+          "ISG15": 20.386408107393233,
+          "MX1": 44.93962870521495
+        },
+        "omega2": {
+          "IFNAR1": 3.3874139116372584e-05,
+          "IFNAR2": 3.6572175431112435e-05,
+          "IFNLR1": 8.599375340919991e-05,
+          "IL10RB": 0.00010513768212292721,
+          "ISG15": 0.00043701683733472313,
+          "MX1": 0.04760913365856462
+        }
+      },
+      "theta_sd_min": 0.19017804487405113,
+      "theta_sd_median": 0.5315556165528671,
+      "theta_sd_max": 0.5315556165528671,
+      "coverage_count": 15,
+      "coverage_denominator": 15,
+      "coverage_fraction": 1.0,
+      "mean_abs_residual": 0.5767820982155538,
+      "rmse": 0.6856458873699119,
+      "correlation_computed": true,
+      "correlation_note": "",
+      "spearman_rho": 0.5813962791285618,
+      "spearman_p": 0.023010815987716364,
+      "pearson_r": 0.5695424405382312,
+      "pearson_p": 0.026673724904880337,
+      "ols_slope": 0.5318483844437911,
+      "ols_intercept": -0.2134509088605183,
+      "delta_control": {
+        "spearman_rho": 0.37388253027036744,
+        "spearman_p": 0.16980670492290795,
+        "pearson_r": 0.4197242770700318,
+        "pearson_p": 0.11934811837034755,
+        "ols_slope": 0.3218140176133443,
+        "ols_intercept": -0.319370384444749,
+        "coverage_fixed_count": 10,
+        "coverage_fixed_fraction": 0.6666666666666666,
+        "coverage_same_width_count": 10,
+        "coverage_same_width_fraction": 0.6666666666666666
+      }
+    },
+    {
+      "fold_id": 16,
+      "atlas": "TS_testis.h5ad",
+      "n_pairs": 4,
+      "n_obs_train": 1740,
+      "n_atlases_train": 17,
+      "theta_init": "frozen_delta_standardized",
+      "n_iter": 7083,
+      "converged": true,
+      "dtheta_tail": [
+        1.0008388795501588e-07,
+        1.0006092643344289e-07,
+        1.0003797368263179e-07,
+        1.0001502870338186e-07,
+        9.999209282796073e-08
+      ],
+      "fit_seconds": 23.93,
+      "hyper": {
+        "lam": {
+          "IFNAR1": 0.5799424962690352,
+          "IFNAR2": 0.5146850517674831,
+          "IFNLR1": 0.29296163424316446,
+          "IL10RB": 0.5365698483309568,
+          "ISG15": 0.5068104969181085,
+          "MX1": 0.6472637990930679
+        },
+        "sigma2": {
+          "IFNAR1": 0.6830164469126478,
+          "IFNAR2": 0.8192727909995383,
+          "IFNLR1": 0.9057438886312209,
+          "IL10RB": 0.7186732403438609,
+          "ISG15": 0.6503524619232728,
+          "MX1": 0.5149915651628469
+        },
+        "delta2": {
+          "IFNAR1": 0.0,
+          "IFNAR2": 0.0,
+          "IFNLR1": 0.05176378327908726,
+          "IL10RB": 0.0,
+          "ISG15": 0.12445064790370797,
+          "MX1": 0.0
+        },
+        "tau2": {
+          "IFNAR1": 56.93608978570482,
+          "IFNAR2": 52.075199386933335,
+          "IFNLR1": 35.9099863188959,
+          "IL10RB": 73.3980373921807,
+          "ISG15": 37.08645994040823,
+          "MX1": 67.7817678778686
+        },
+        "omega2": {
+          "IFNAR1": 2.940859922000007e-05,
+          "IFNAR2": 2.5184422328423123e-05,
+          "IFNLR1": 0.00016293388790517084,
+          "IL10RB": 7.495896023423624e-05,
+          "ISG15": 0.0008946507312582561,
+          "MX1": 0.04458987416346938
+        }
+      },
+      "theta_sd_min": 0.1900036664276263,
+      "theta_sd_median": 0.5330330757948021,
+      "theta_sd_max": 0.5330330757948021,
+      "coverage_count": 4,
+      "coverage_denominator": 4,
+      "coverage_fraction": 1.0,
+      "mean_abs_residual": 0.5140282957479372,
+      "rmse": 0.5945219133633237,
+      "correlation_computed": true,
+      "correlation_note": "",
+      "spearman_rho": 0.9486832980505139,
+      "spearman_p": 0.05131670194948613,
+      "pearson_r": 0.9808927435659583,
+      "pearson_p": 0.019107256434041542,
+      "ols_slope": 0.49629343279942073,
+      "ols_intercept": 0.18823380466140233,
+      "delta_control": {
+        "spearman_rho": 0.9486832980505139,
+        "spearman_p": 0.05131670194948613,
+        "pearson_r": 0.9947619267130376,
+        "pearson_p": 0.0052380732869623525,
+        "ols_slope": 0.5480079057823412,
+        "ols_intercept": 0.2496319645952244,
+        "coverage_fixed_count": 4,
+        "coverage_fixed_fraction": 1.0,
+        "coverage_same_width_count": 4,
+        "coverage_same_width_fraction": 1.0
+      }
+    },
+    {
+      "fold_id": 17,
+      "atlas": "TS_uterus.h5ad",
+      "n_pairs": 11,
+      "n_obs_train": 1698,
+      "n_atlases_train": 17,
+      "theta_init": "frozen_delta_standardized",
+      "n_iter": 3717,
+      "converged": true,
+      "dtheta_tail": [
+        1.0018485108176378e-07,
+        1.0013325357771663e-07,
+        1.0008169593067606e-07,
+        1.0003017769655287e-07,
+        9.997869943045856e-08
+      ],
+      "fit_seconds": 13.65,
+      "hyper": {
+        "lam": {
+          "IFNAR1": 0.5871553321963198,
+          "IFNAR2": 0.5431414135006004,
+          "IFNLR1": 0.28244381893720516,
+          "IL10RB": 0.5498231702411405,
+          "ISG15": 0.49553775985994336,
+          "MX1": 0.6161087975507478
+        },
+        "sigma2": {
+          "IFNAR1": 0.6783151703919272,
+          "IFNAR2": 0.8006703989115667,
+          "IFNLR1": 0.9147372055307467,
+          "IL10RB": 0.7033234090560786,
+          "ISG15": 0.6580028257931727,
+          "MX1": 0.5409989862494372
+        },
+        "delta2": {
+          "IFNAR1": 0.0,
+          "IFNAR2": 0.0,
+          "IFNLR1": 0.033745543605253225,
+          "IL10RB": 0.0,
+          "ISG15": 0.211740199836002,
+          "MX1": 0.0
+        },
+        "tau2": {
+          "IFNAR1": 28.00847199946475,
+          "IFNAR2": 0.1770108105651871,
+          "IFNLR1": 55.209490844837845,
+          "IL10RB": 36.15449308956259,
+          "ISG15": 5.954656952193846,
+          "MX1": 50.01058831899325
+        },
+        "omega2": {
+          "IFNAR1": 4.826118120410743e-05,
+          "IFNAR2": 4.6017893157478624e-05,
+          "IFNLR1": 0.0001050794560724982,
+          "IL10RB": 0.0002454039256771912,
+          "ISG15": 0.00951878460527731,
+          "MX1": 0.056435356807965686
+        }
+      },
+      "theta_sd_min": 0.19424632161223374,
+      "theta_sd_median": 0.5369396554121793,
+      "theta_sd_max": 0.5369396554121793,
+      "coverage_count": 10,
+      "coverage_denominator": 11,
+      "coverage_fraction": 0.9090909090909091,
+      "mean_abs_residual": 0.6644812453262604,
+      "rmse": 0.9736808229246682,
+      "correlation_computed": true,
+      "correlation_note": "",
+      "spearman_rho": 0.6986374204151513,
+      "spearman_p": 0.016773475104816707,
+      "pearson_r": 0.23072846433417693,
+      "pearson_p": 0.4948724643716941,
+      "ols_slope": 0.2950067481051024,
+      "ols_intercept": -0.00616869513106242,
+      "delta_control": {
+        "spearman_rho": 0.23744539778815602,
+        "spearman_p": 0.4820335850552642,
+        "pearson_r": 0.02429376070485105,
+        "pearson_p": 0.943477964560967,
+        "ols_slope": 0.03048535938980289,
+        "ols_intercept": 0.04196715647676701,
+        "coverage_fixed_count": 9,
+        "coverage_fixed_fraction": 0.8181818181818182,
+        "coverage_same_width_count": 10,
+        "coverage_same_width_fraction": 0.9090909090909091
+      }
+    },
+    {
+      "fold_id": 18,
+      "atlas": "synovium_RA.h5ad",
+      "n_pairs": 2,
+      "n_obs_train": 1752,
+      "n_atlases_train": 17,
+      "theta_init": "frozen_delta_standardized",
+      "n_iter": 4156,
+      "converged": true,
+      "dtheta_tail": [
+        1.0021288188166722e-07,
+        1.0015166551635701e-07,
+        1.0009049522530233e-07,
+        1.0002937311792692e-07,
+        9.996829686276243e-08
+      ],
+      "fit_seconds": 13.55,
+      "hyper": {
+        "lam": {
+          "IFNAR1": 0.57553668120156,
+          "IFNAR2": 0.533512631049098,
+          "IFNLR1": 0.25503624515289774,
+          "IL10RB": 0.555674728235711,
+          "ISG15": 0.5046403194254796,
+          "MX1": 0.6240486115674588
+        },
+        "sigma2": {
+          "IFNAR1": 0.6836608367186607,
+          "IFNAR2": 0.7985505269635249,
+          "IFNLR1": 0.921419724577008,
+          "IL10RB": 0.6989010642292416,
+          "ISG15": 0.6499387295983424,
+          "MX1": 0.5440040554983246
+        },
+        "delta2": {
+          "IFNAR1": 0.0,
+          "IFNAR2": 0.0,
+          "IFNLR1": 0.04920403488491748,
+          "IL10RB": 0.0,
+          "ISG15": 0.16729790559332963,
+          "MX1": 0.0
+        },
+        "tau2": {
+          "IFNAR1": 45.30077229992512,
+          "IFNAR2": 34.699303640160075,
+          "IFNLR1": 37.96065175318801,
+          "IL10RB": 56.7911460275002,
+          "ISG15": 21.71624170012804,
+          "MX1": 51.88143805880535
+        },
+        "omega2": {
+          "IFNAR1": 4.120371969119399e-05,
+          "IFNAR2": 4.2241833807559e-05,
+          "IFNLR1": 0.00020785587344405873,
+          "IL10RB": 0.00011824132465366484,
+          "ISG15": 0.0028197906370863992,
+          "MX1": 0.051230641013556226
+        }
+      },
+      "theta_sd_min": 0.1898125519874308,
+      "theta_sd_median": 0.5375226240736956,
+      "theta_sd_max": 0.5375226240736956,
+      "coverage_count": 2,
+      "coverage_denominator": 2,
+      "coverage_fraction": 1.0,
+      "mean_abs_residual": 0.5548359745756146,
+      "rmse": 0.5549117877967289,
+      "correlation_computed": false,
+      "correlation_note": "per-fold correlation/OLS reported only when n_pairs>=3",
+      "spearman_rho": null,
+      "spearman_p": null,
+      "pearson_r": null,
+      "pearson_p": null,
+      "ols_slope": null,
+      "ols_intercept": null,
+      "delta_control": {
+        "spearman_rho": null,
+        "spearman_p": null,
+        "pearson_r": null,
+        "pearson_p": null,
+        "ols_slope": null,
+        "ols_intercept": null,
+        "coverage_fixed_count": 2,
+        "coverage_fixed_fraction": 1.0,
+        "coverage_same_width_count": 2,
+        "coverage_same_width_fraction": 1.0
+      }
+    }
+  ],
+  "pooled": {
+    "n_pairs": 140,
+    "n_folds": 18,
+    "coverage_count": 133,
+    "coverage_denominator": 140,
+    "coverage_fraction": 0.95,
+    "coverage_definition": "covered = |s_obs - theta_pred| <= 1.959964 * sqrt(theta_sd^2 + var_obs)",
+    "z_975_used": 1.959964,
+    "calibration_ols": {
+      "model": "s_obs ~ theta_pred, unweighted ordinary least squares, pooled over 140 held-out pairs",
+      "n": 140,
+      "slope": 0.48179335960000136,
+      "intercept": -0.1409571758759742,
+      "slope_se": 0.0488699869493052,
+      "intercept_se": 0.04545919298135279,
+      "r2": 0.4132490639553964,
+      "rmse": 0.5156362903517544,
+      "mae": 0.3844384291012213,
+      "resid_sd": 0.5174877731143821
+    },
+    "spearman": {
+      "rho": 0.5261960941406242,
+      "p": 2.4418880118642468e-11,
+      "n": 140
+    },
+    "pearson": {
+      "r": 0.6428445099364204,
+      "p": 1.1018429380564576e-17,
+      "n": 140
+    },
+    "residual_summary": {
+      "mean": -0.26636269220251224,
+      "sd": 0.6971280322971428,
+      "rmse": 0.7439524433545344,
+      "mae": 0.5782767356476265,
+      "z_residual_mean": -0.3473480207071585,
+      "z_residual_sd": 0.8620536081020428,
+      "z_residual_min": -3.044333444376965,
+      "z_residual_max": 2.5283137135211255
+    },
+    "dispersion": {
+      "theta_sd_mean": 0.2979243067970569,
+      "theta_sd_median": 0.2636652241619811,
+      "var_obs_mean": 0.5435698045342736,
+      "var_obs_median": 0.48000372926347934,
+      "pred_sd_total_mean": 0.7962801880317816,
+      "pred_sd_total_median": 0.7695003404487943
+    },
+    "boundary_proximity": {
+      "min_abs_abs_z_minus_1.959964": 0.0055016863514743,
+      "n_pairs_within_1e-6_of_boundary": 0
+    }
+  },
+  "gate_checks": {
+    "n_folds_18_completed": true,
+    "n_pairs_sum_folds_140": true,
+    "no_nan_in_pairs_table": true,
+    "all_folds_have_pairs": true,
+    "all_folds_iterations_recorded": true,
+    "all_folds_converged_tol_1e-7": true,
+    "coverage_recomputable_from_pairs": true,
+    "pooled_coverage_matches_recount": true,
+    "calibration_recomputable_from_pairs": true,
+    "obs_long_vs_pair_gene_z_max_abs_diff": 0.0
+  },
+  "inputs": {
+    "obs_long": "wp2_1_obs_long.tsv",
+    "pair_gene_z": "wp2_1_pair_gene_z.tsv",
+    "hpa_gene_z": "wp2_1_hpa_gene_z.tsv"
+  },
+  "outputs": {
+    "pairs": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp2_hierarchical_benchmark\\wp2_1_loao_pairs.tsv",
+    "summary": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp2_hierarchical_benchmark\\wp2_1_loao_summary.json"
+  },
+  "notes": {
+    "scope": "dimensionless latent IFN-tone ordering/level calibration only (NOT viral titer, NOT virulence, NOT a validated restriction proxy; D-024/25/26 hold)",
+    "conditional_intervals": "95% intervals are conditional on the fold's point hyper-parameters (empirical Bayes), as in the main model; hyper-parameter uncertainty is not propagated",
+    "z_standardisation": "held-out atlas z values are unchanged from the frozen data layer (per-atlas all-labels universe, n_cells>=50 floor)",
+    "obs_long_vs_pair_gene_z": "z values in obs_long and pair_gene_z agree (see gate_checks.obs_long_vs_pair_gene_z_max_abs_diff)",
+    "determinism": "deterministic EM, fixed grids, no random numbers in this script"
+  },
+  "elapsed_s": 112.8
+}

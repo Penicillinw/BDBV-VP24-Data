@@ -1,0 +1,921 @@
+gene	gene_set	screen_key	paper	table_id	virus	cell_line	timepoint	present_in_library	n_occurrences	rank	replication_pct_or_value	z_score	library_n	rank_pct
+ISG15	ISG17_FROZEN	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	218	102.3	0.29	367	0.594005
+MX1	ISG17_FROZEN	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	2	192	98.6	0.12	367	0.523161
+MX2	ISG17_FROZEN	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	310	114.2	0.83	367	0.844687
+OAS1	ISG17_FROZEN	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	222	102.3	0.29	367	0.604905
+OAS2	ISG17_FROZEN	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	236	104.2	0.38	367	0.643052
+IFIT1	ISG17_FROZEN	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	26	62.7	-1.51	367	0.070845
+IFIT2	ISG17_FROZEN	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	196	99.1	0.14	367	0.53406
+IFIT3	ISG17_FROZEN	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	143	92.9	-0.14	367	0.389646
+BST2	ISG17_FROZEN	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	44	71.1	-1.13	367	0.119891
+RSAD2	ISG17_FROZEN	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	56	78.4	-0.80	367	0.152589
+USP18	ISG17_FROZEN	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	108	88.3	-0.35	367	0.294278
+STAT1	ISG17_FROZEN	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	286	110.4	0.66	367	0.779292
+IRF7	ISG17_FROZEN	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	21	58.2	-1.72	367	0.057221
+IFI27	ISG17_FROZEN	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	30	65.7	-1.38	367	0.081744
+IFI6	ISG17_FROZEN	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	2	111	88.6	-0.34	367	0.302452
+DDX58	ISG17_FROZEN	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	17	56.6	-1.80	367	0.046322
+IFIH1	ISG17_FROZEN	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	9	43.4	-2.40	367	0.024523
+ISG15	ISG17_FROZEN	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	1	132	75.8	-0.28	354	0.372881
+MX1	ISG17_FROZEN	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	2	222	83.1	0.28	354	0.627119
+MX2	ISG17_FROZEN	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	False						
+OAS1	ISG17_FROZEN	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	False						
+OAS2	ISG17_FROZEN	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	1	192	80.6	0.09	354	0.542373
+IFIT1	ISG17_FROZEN	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	1	119	75.1	-0.33	354	0.336158
+IFIT2	ISG17_FROZEN	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	1	237	84.5	0.39	354	0.669492
+IFIT3	ISG17_FROZEN	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	1	227	83.8	0.33	354	0.641243
+BST2	ISG17_FROZEN	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	1	318	95.9	1.27	354	0.898305
+RSAD2	ISG17_FROZEN	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	False						
+USP18	ISG17_FROZEN	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	1	62	68.5	-0.84	354	0.175141
+STAT1	ISG17_FROZEN	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	1	249	86.0	0.51	354	0.70339
+IRF7	ISG17_FROZEN	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	1	4	35.0	-3.42	354	0.011299
+IFI27	ISG17_FROZEN	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	1	223	83.2	0.29	354	0.629944
+IFI6	ISG17_FROZEN	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	2	246	85.8	0.49	354	0.694915
+DDX58	ISG17_FROZEN	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	1	2	24.2	-4.25	354	0.00565
+IFIH1	ISG17_FROZEN	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	1	1	22.8	-4.36	354	0.002825
+ISG15	ISG17_FROZEN	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	1	217	96.7	0.39	355	0.611268
+MX1	ISG17_FROZEN	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	2	101	89.3	-0.42	355	0.284507
+MX2	ISG17_FROZEN	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	False						
+OAS1	ISG17_FROZEN	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	False						
+OAS2	ISG17_FROZEN	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	1	255	98.9	0.63	355	0.71831
+IFIT1	ISG17_FROZEN	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	1	163	93.3	0.02	355	0.459155
+IFIT2	ISG17_FROZEN	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	1	80	87.6	-0.60	355	0.225352
+IFIT3	ISG17_FROZEN	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	1	274	100.0	0.75	355	0.771831
+BST2	ISG17_FROZEN	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	1	355	108.9	1.71	355	1.0
+RSAD2	ISG17_FROZEN	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	False						
+USP18	ISG17_FROZEN	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	1	136	91.6	-0.17	355	0.383099
+STAT1	ISG17_FROZEN	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	1	44	85.0	-0.88	355	0.123944
+IRF7	ISG17_FROZEN	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	1	4	65.3	-3.02	355	0.011268
+IFI27	ISG17_FROZEN	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	1	201	95.8	0.29	355	0.566197
+IFI6	ISG17_FROZEN	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	2	162	93.3	0.02	355	0.456338
+DDX58	ISG17_FROZEN	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	1	3	43.1	-5.43	355	0.008451
+IFIH1	ISG17_FROZEN	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	1	2	42.1	-5.53	355	0.005634
+ISG15	ISG17_FROZEN	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	86	79.5	-0.70	360	0.238889
+MX1	ISG17_FROZEN	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	2	131	85.0	-0.38	360	0.363889
+MX2	ISG17_FROZEN	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	246	98.0	0.38	360	0.683333
+OAS1	ISG17_FROZEN	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	False						
+OAS2	ISG17_FROZEN	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	89	79.9	-0.68	360	0.247222
+IFIT1	ISG17_FROZEN	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	249	98.4	0.41	360	0.691667
+IFIT2	ISG17_FROZEN	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	186	90.9	-0.03	360	0.516667
+IFIT3	ISG17_FROZEN	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	295	104.7	0.78	360	0.819444
+BST2	ISG17_FROZEN	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	False						
+RSAD2	ISG17_FROZEN	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	201	93.3	0.11	360	0.558333
+USP18	ISG17_FROZEN	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	188	91.3	-0.01	360	0.522222
+STAT1	ISG17_FROZEN	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	177	90.6	-0.05	360	0.491667
+IRF7	ISG17_FROZEN	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	6	55.1	-2.13	360	0.016667
+IFI27	ISG17_FROZEN	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	118	83.5	-0.47	360	0.327778
+IFI6	ISG17_FROZEN	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	2	119	83.5	-0.47	360	0.330556
+DDX58	ISG17_FROZEN	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	4	49.2	-2.47	360	0.011111
+IFIH1	ISG17_FROZEN	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	11	64.6	-1.58	360	0.030556
+ISG15	ISG17_FROZEN	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	132	87.6	-0.21	342	0.385965
+MX1	ISG17_FROZEN	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	2	105	83.9	-0.42	342	0.307018
+MX2	ISG17_FROZEN	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	325	115.0	1.37	342	0.950292
+OAS1	ISG17_FROZEN	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	False						
+OAS2	ISG17_FROZEN	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	318	113.5	1.28	342	0.929825
+IFIT1	ISG17_FROZEN	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	146	89.4	-0.11	342	0.426901
+IFIT2	ISG17_FROZEN	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	155	89.9	-0.08	342	0.453216
+IFIT3	ISG17_FROZEN	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	272	103.6	0.72	342	0.795322
+BST2	ISG17_FROZEN	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	False						
+RSAD2	ISG17_FROZEN	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	False						
+USP18	ISG17_FROZEN	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	223	97.9	0.39	342	0.652047
+STAT1	ISG17_FROZEN	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	72	80.6	-0.62	342	0.210526
+IRF7	ISG17_FROZEN	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	11	57.8	-1.93	342	0.032164
+IFI27	ISG17_FROZEN	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	127	87.3	-0.23	342	0.371345
+IFI6	ISG17_FROZEN	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	2	2	25.2	-3.81	342	0.005848
+DDX58	ISG17_FROZEN	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	161	90.4	-0.05	342	0.47076
+IFIH1	ISG17_FROZEN	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	False						
+ISG15	ISG17_FROZEN	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	111	91.8	1.16	360	0.308333
+MX1	ISG17_FROZEN	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	2	238	99.5	2.13	360	0.661111
+MX2	ISG17_FROZEN	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	310	103.8	2.66	360	0.861111
+OAS1	ISG17_FROZEN	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	False						
+OAS2	ISG17_FROZEN	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	130	92.9	1.29	360	0.361111
+IFIT1	ISG17_FROZEN	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	320	104.7	2.78	360	0.888889
+IFIT2	ISG17_FROZEN	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	181	96.4	1.74	360	0.502778
+IFIT3	ISG17_FROZEN	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	331	105.5	2.88	360	0.919444
+BST2	ISG17_FROZEN	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	False						
+RSAD2	ISG17_FROZEN	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	295	103.1	2.58	360	0.819444
+USP18	ISG17_FROZEN	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	286	102.5	2.51	360	0.794444
+STAT1	ISG17_FROZEN	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	94	89.9	0.91	360	0.261111
+IRF7	ISG17_FROZEN	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	7	74.3	-1.06	360	0.019444
+IFI27	ISG17_FROZEN	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	193	97.2	1.84	360	0.536111
+IFI6	ISG17_FROZEN	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	2	10	76.7	-0.76	360	0.027778
+DDX58	ISG17_FROZEN	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	38	83.7	0.13	360	0.105556
+IFIH1	ISG17_FROZEN	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	False						
+ISG15	ISG17_FROZEN	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	298	119.2	1.04	331	0.900302
+MX1	ISG17_FROZEN	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	182	103.3	0.06	331	0.549849
+MX2	ISG17_FROZEN	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	7	64.3	-2.32	331	0.021148
+OAS1	ISG17_FROZEN	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	275	114.3	0.74	331	0.830816
+OAS2	ISG17_FROZEN	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	302	120.9	1.14	331	0.912387
+IFIT1	ISG17_FROZEN	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	195	104.5	0.13	331	0.589124
+IFIT2	ISG17_FROZEN	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	91	96.0	-0.38	331	0.274924
+IFIT3	ISG17_FROZEN	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	79	95.3	-0.43	331	0.238671
+BST2	ISG17_FROZEN	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	269	113.1	0.67	331	0.812689
+RSAD2	ISG17_FROZEN	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	262	112.0	0.59	331	0.791541
+USP18	ISG17_FROZEN	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	145	100.5	-0.11	331	0.438066
+STAT1	ISG17_FROZEN	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	115	97.9	-0.27	331	0.347432
+IRF7	ISG17_FROZEN	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	11	70.4	-1.95	331	0.033233
+IFI27	ISG17_FROZEN	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	53	92.0	-0.63	331	0.160121
+IFI6	ISG17_FROZEN	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	233	108.5	0.38	331	0.703927
+DDX58	ISG17_FROZEN	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	False						
+IFIH1	ISG17_FROZEN	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	False						
+ISG15	ISG17_FROZEN	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	296	111.8	0.81	372	0.795699
+MX1	ISG17_FROZEN	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	2	179	97.4	0.00	372	0.481183
+MX2	ISG17_FROZEN	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	198	99.4	0.12	372	0.532258
+OAS1	ISG17_FROZEN	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	295	111.4	0.79	372	0.793011
+OAS2	ISG17_FROZEN	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	222	102.2	0.27	372	0.596774
+IFIT1	ISG17_FROZEN	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	49	79.2	-1.01	372	0.13172
+IFIT2	ISG17_FROZEN	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	174	96.7	-0.03	372	0.467742
+IFIT3	ISG17_FROZEN	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	29	73.7	-1.32	372	0.077957
+BST2	ISG17_FROZEN	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	338	118.6	1.19	372	0.908602
+RSAD2	ISG17_FROZEN	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	90	86.7	-0.59	372	0.241935
+USP18	ISG17_FROZEN	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	67	83.0	-0.80	372	0.180108
+STAT1	ISG17_FROZEN	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	345	122.1	1.39	372	0.927419
+IRF7	ISG17_FROZEN	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	7	53.5	-2.45	372	0.018817
+IFI27	ISG17_FROZEN	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	55	80.9	-0.92	372	0.147849
+IFI6	ISG17_FROZEN	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	2	162	95.0	-0.13	372	0.435484
+DDX58	ISG17_FROZEN	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	5	41.1	-3.14	372	0.013441
+IFIH1	ISG17_FROZEN	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	6	49.0	-2.70	372	0.016129
+ISG15	ISG17_FROZEN	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	349	115.0	1.53	372	0.938172
+MX1	ISG17_FROZEN	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	2	223	92.5	0.29	372	0.599462
+MX2	ISG17_FROZEN	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	205	90.0	0.16	372	0.551075
+OAS1	ISG17_FROZEN	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	148	81.9	-0.29	372	0.397849
+OAS2	ISG17_FROZEN	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	103	75.3	-0.64	372	0.276882
+IFIT1	ISG17_FROZEN	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	45	67.2	-1.09	372	0.120968
+IFIT2	ISG17_FROZEN	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	22	59.6	-1.51	372	0.05914
+IFIT3	ISG17_FROZEN	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	248	94.9	0.43	372	0.666667
+BST2	ISG17_FROZEN	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	188	88.1	0.06	372	0.505376
+RSAD2	ISG17_FROZEN	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	179	87.3	0.01	372	0.481183
+USP18	ISG17_FROZEN	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	64	70.7	-0.90	372	0.172043
+STAT1	ISG17_FROZEN	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	251	95.5	0.46	372	0.674731
+IRF7	ISG17_FROZEN	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	9	52.8	-1.88	372	0.024194
+IFI27	ISG17_FROZEN	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	31	62.6	-1.35	372	0.083333
+IFI6	ISG17_FROZEN	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	2	242	94.1	0.38	372	0.650538
+DDX58	ISG17_FROZEN	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	4	32.1	-3.02	372	0.010753
+IFIH1	ISG17_FROZEN	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	7	51.1	-1.97	372	0.018817
+ISG15	ISG17_FROZEN	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	262	107.0	0.67	337	0.777448
+MX1	ISG17_FROZEN	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	11	78.3	-2.17	337	0.032641
+MX2	ISG17_FROZEN	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OAS1	ISG17_FROZEN	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OAS2	ISG17_FROZEN	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	183	104.3	0.40	337	0.543027
+IFIT1	ISG17_FROZEN	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	71	93.9	-0.63	337	0.210682
+IFIT2	ISG17_FROZEN	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	75	94.0	-0.62	337	0.222552
+IFIT3	ISG17_FROZEN	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	193	104.9	0.46	337	0.5727
+BST2	ISG17_FROZEN	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+RSAD2	ISG17_FROZEN	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+USP18	ISG17_FROZEN	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	96	95.5	-0.47	337	0.284866
+STAT1	ISG17_FROZEN	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	58	91.9	-0.82	337	0.172107
+IRF7	ISG17_FROZEN	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	220	105.6	0.54	337	0.652819
+IFI27	ISG17_FROZEN	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	132	99.5	-0.07	337	0.391691
+IFI6	ISG17_FROZEN	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	14	82.0	-1.81	337	0.041543
+DDX58	ISG17_FROZEN	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFIH1	ISG17_FROZEN	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+ISG15	ISG17_FROZEN	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	183	102.0	0.10	367	0.498638
+MX1	ISG17_FROZEN	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	104	90.6	-0.47	367	0.283379
+MX2	ISG17_FROZEN	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	351	129.7	1.47	367	0.956403
+OAS1	ISG17_FROZEN	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	1	17.4	-4.10	367	0.002725
+OAS2	ISG17_FROZEN	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	3	33.2	-3.32	367	0.008174
+IFIT1	ISG17_FROZEN	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	145	96.8	-0.16	367	0.395095
+IFIT2	ISG17_FROZEN	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	232	106.1	0.30	367	0.632153
+IFIT3	ISG17_FROZEN	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	108	90.9	-0.46	367	0.294278
+BST2	ISG17_FROZEN	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	296	115.7	0.77	367	0.80654
+RSAD2	ISG17_FROZEN	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+USP18	ISG17_FROZEN	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	223	105.7	0.28	367	0.607629
+STAT1	ISG17_FROZEN	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	194	102.8	0.13	367	0.52861
+IRF7	ISG17_FROZEN	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	15	63.9	-1.80	367	0.040872
+IFI27	ISG17_FROZEN	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	63	83.5	-0.82	367	0.171662
+IFI6	ISG17_FROZEN	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	45	79.1	-1.04	367	0.122616
+DDX58	ISG17_FROZEN	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	127	94.3	-0.29	367	0.346049
+IFIH1	ISG17_FROZEN	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	21	70.6	-1.46	367	0.057221
+ISG15	ISG17_FROZEN	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	113	94.0	-0.25	351	0.321937
+MX1	ISG17_FROZEN	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	56	77.6	-0.93	351	0.159544
+MX2	ISG17_FROZEN	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	205	110.1	0.42	351	0.584046
+OAS1	ISG17_FROZEN	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	320	126.2	1.09	351	0.911681
+OAS2	ISG17_FROZEN	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	312	124.6	1.02	351	0.888889
+IFIT1	ISG17_FROZEN	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	235	113.7	0.57	351	0.669516
+IFIT2	ISG17_FROZEN	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	131	97.5	-0.10	351	0.373219
+IFIT3	ISG17_FROZEN	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	261	117.2	0.72	351	0.74359
+BST2	ISG17_FROZEN	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+RSAD2	ISG17_FROZEN	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+USP18	ISG17_FROZEN	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	199	109.1	0.38	351	0.566952
+STAT1	ISG17_FROZEN	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	59	78.8	-0.88	351	0.168091
+IRF7	ISG17_FROZEN	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	72	81.7	-0.76	351	0.205128
+IFI27	ISG17_FROZEN	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	140	99.5	-0.02	351	0.39886
+IFI6	ISG17_FROZEN	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	63	80.1	-0.83	351	0.179487
+DDX58	ISG17_FROZEN	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	325	126.9	1.12	351	0.925926
+IFIH1	ISG17_FROZEN	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+ISG15	ISG17_FROZEN	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	144	101.7	0.11	341	0.422287
+MX1	ISG17_FROZEN	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	27	83.3	-1.11	341	0.079179
+MX2	ISG17_FROZEN	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OAS1	ISG17_FROZEN	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OAS2	ISG17_FROZEN	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	181	103.0	0.20	341	0.530792
+IFIT1	ISG17_FROZEN	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	173	102.7	0.18	341	0.507331
+IFIT2	ISG17_FROZEN	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	69	96.5	-0.23	341	0.202346
+IFIT3	ISG17_FROZEN	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	87	97.9	-0.14	341	0.255132
+BST2	ISG17_FROZEN	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+RSAD2	ISG17_FROZEN	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+USP18	ISG17_FROZEN	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	242	104.7	0.31	341	0.709677
+STAT1	ISG17_FROZEN	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	97	99.2	-0.06	341	0.284457
+IRF7	ISG17_FROZEN	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	244	104.8	0.32	341	0.715543
+IFI27	ISG17_FROZEN	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	84	97.7	-0.16	341	0.246334
+IFI6	ISG17_FROZEN	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	30	84.7	-1.02	341	0.087977
+DDX58	ISG17_FROZEN	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFIH1	ISG17_FROZEN	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+ISG15	ISG17_FROZEN	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	115	96.0	-0.23	372	0.30914
+MX1	ISG17_FROZEN	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	309	112.8	0.72	372	0.830645
+MX2	ISG17_FROZEN	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	87	93.1	-0.39	372	0.233871
+OAS1	ISG17_FROZEN	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	344	121.9	1.23	372	0.924731
+OAS2	ISG17_FROZEN	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	301	112.1	0.68	372	0.80914
+IFIT1	ISG17_FROZEN	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	269	108.8	0.49	372	0.723118
+IFIT2	ISG17_FROZEN	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	311	113.0	0.73	372	0.836022
+IFIT3	ISG17_FROZEN	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	228	104.9	0.27	372	0.612903
+BST2	ISG17_FROZEN	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	58	87.1	-0.73	372	0.155914
+RSAD2	ISG17_FROZEN	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	300	111.5	0.65	372	0.806452
+USP18	ISG17_FROZEN	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	280	109.4	0.53	372	0.752688
+STAT1	ISG17_FROZEN	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	288	110.1	0.57	372	0.774194
+IRF7	ISG17_FROZEN	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	15	60.2	-2.24	372	0.040323
+IFI27	ISG17_FROZEN	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	82	92.7	-0.41	372	0.22043
+IFI6	ISG17_FROZEN	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	90	93.3	-0.38	372	0.241935
+DDX58	ISG17_FROZEN	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	24	74.5	-1.44	372	0.064516
+IFIH1	ISG17_FROZEN	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	27	76.5	-1.33	372	0.072581
+ISG15	ISG17_FROZEN	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	161	98.7	-0.06	373	0.431635
+MX1	ISG17_FROZEN	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	120	94.5	-0.27	373	0.321716
+MX2	ISG17_FROZEN	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	319	117.6	0.86	373	0.855228
+OAS1	ISG17_FROZEN	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	254	108.2	0.40	373	0.680965
+OAS2	ISG17_FROZEN	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	216	104.5	0.22	373	0.579088
+IFIT1	ISG17_FROZEN	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	11	49.2	-2.49	373	0.029491
+IFIT2	ISG17_FROZEN	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	231	105.5	0.27	373	0.619303
+IFIT3	ISG17_FROZEN	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	191	101.6	0.08	373	0.512064
+BST2	ISG17_FROZEN	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	61	84.3	-0.77	373	0.163539
+RSAD2	ISG17_FROZEN	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	152	98.2	-0.09	373	0.407507
+USP18	ISG17_FROZEN	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	220	104.5	0.22	373	0.589812
+STAT1	ISG17_FROZEN	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	350	127.5	1.35	373	0.938338
+IRF7	ISG17_FROZEN	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	14	50.3	-2.44	373	0.037534
+IFI27	ISG17_FROZEN	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	227	105.0	0.24	373	0.608579
+IFI6	ISG17_FROZEN	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	141	97.2	-0.14	373	0.378016
+DDX58	ISG17_FROZEN	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	31	73.3	-1.31	373	0.08311
+IFIH1	ISG17_FROZEN	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	28	71.5	-1.40	373	0.075067
+ISG15	ISG17_FROZEN	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	99	99.0	-0.19	340	0.291176
+MX1	ISG17_FROZEN	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	199	101.9	0.19	340	0.585294
+MX2	ISG17_FROZEN	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OAS1	ISG17_FROZEN	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OAS2	ISG17_FROZEN	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	292	105.7	0.69	340	0.858824
+IFIT1	ISG17_FROZEN	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFIT2	ISG17_FROZEN	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	234	103.0	0.34	340	0.688235
+IFIT3	ISG17_FROZEN	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	323	109.8	1.22	340	0.95
+BST2	ISG17_FROZEN	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+RSAD2	ISG17_FROZEN	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+USP18	ISG17_FROZEN	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	162	100.6	0.02	340	0.476471
+STAT1	ISG17_FROZEN	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	148	100.3	-0.02	340	0.435294
+IRF7	ISG17_FROZEN	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	45	96.4	-0.53	340	0.132353
+IFI27	ISG17_FROZEN	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	225	102.7	0.30	340	0.661765
+IFI6	ISG17_FROZEN	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	237	103.1	0.34	340	0.697059
+DDX58	ISG17_FROZEN	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFIH1	ISG17_FROZEN	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+ISG15	ISG17_FROZEN	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	90	95.4	-0.54	331	0.271903
+MX1	ISG17_FROZEN	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	38	90.3	-1.14	331	0.114804
+MX2	ISG17_FROZEN	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OAS1	ISG17_FROZEN	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OAS2	ISG17_FROZEN	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	134	98.1	-0.22	331	0.404834
+IFIT1	ISG17_FROZEN	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	313	114.3	1.69	331	0.945619
+IFIT2	ISG17_FROZEN	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	65	93.3	-0.79	331	0.196375
+IFIT3	ISG17_FROZEN	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	319	115.1	1.78	331	0.963746
+BST2	ISG17_FROZEN	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+RSAD2	ISG17_FROZEN	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+USP18	ISG17_FROZEN	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	325	116.9	1.99	331	0.981873
+STAT1	ISG17_FROZEN	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	230	104.4	0.52	331	0.694864
+IRF7	ISG17_FROZEN	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	80	94.1	-0.69	331	0.241692
+IFI27	ISG17_FROZEN	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	54	92.2	-0.92	331	0.163142
+IFI6	ISG17_FROZEN	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	119	97.0	-0.35	331	0.359517
+DDX58	ISG17_FROZEN	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	94	95.6	-0.52	331	0.283988
+IFIH1	ISG17_FROZEN	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+ISG15	ISG17_FROZEN	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	307	119.8	0.99	360	0.852778
+MX1	ISG17_FROZEN	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	4	44.7	-2.91	360	0.011111
+MX2	ISG17_FROZEN	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	74	85.1	-0.81	360	0.205556
+OAS1	ISG17_FROZEN	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	75	85.1	-0.81	360	0.208333
+OAS2	ISG17_FROZEN	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	141	97.1	-0.19	360	0.391667
+IFIT1	ISG17_FROZEN	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	274	114.3	0.71	360	0.761111
+IFIT2	ISG17_FROZEN	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	43	77.6	-1.20	360	0.119444
+IFIT3	ISG17_FROZEN	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	234	108.3	0.40	360	0.65
+BST2	ISG17_FROZEN	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	122	93.3	-0.38	360	0.338889
+RSAD2	ISG17_FROZEN	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+USP18	ISG17_FROZEN	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	153	98.8	-0.10	360	0.425
+STAT1	ISG17_FROZEN	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	92	87.8	-0.67	360	0.255556
+IRF7	ISG17_FROZEN	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	38	76.6	-1.25	360	0.105556
+IFI27	ISG17_FROZEN	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	222	107.5	0.36	360	0.616667
+IFI6	ISG17_FROZEN	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	113	92.8	-0.41	360	0.313889
+DDX58	ISG17_FROZEN	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	63	84.1	-0.86	360	0.175
+IFIH1	ISG17_FROZEN	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	36	75.8	-1.29	360	0.1
+ISG15	ISG17_FROZEN	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	160	96.8	-0.18	370	0.432432
+MX1	ISG17_FROZEN	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	105	88.8	-0.64	370	0.283784
+MX2	ISG17_FROZEN	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OAS1	ISG17_FROZEN	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	91	86.7	-0.76	370	0.245946
+OAS2	ISG17_FROZEN	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	94	87.3	-0.73	370	0.254054
+IFIT1	ISG17_FROZEN	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	219	104.0	0.23	370	0.591892
+IFIT2	ISG17_FROZEN	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	270	112.7	0.72	370	0.72973
+IFIT3	ISG17_FROZEN	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	13	70.7	-1.68	370	0.035135
+BST2	ISG17_FROZEN	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	15	71.7	-1.62	370	0.040541
+RSAD2	ISG17_FROZEN	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+USP18	ISG17_FROZEN	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	311	118.1	1.04	370	0.840541
+STAT1	ISG17_FROZEN	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	216	103.4	0.19	370	0.583784
+IRF7	ISG17_FROZEN	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	50	80.4	-1.13	370	0.135135
+IFI27	ISG17_FROZEN	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	268	112.7	0.72	370	0.724324
+IFI6	ISG17_FROZEN	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	11	68.4	-1.82	370	0.02973
+DDX58	ISG17_FROZEN	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	303	117.1	0.98	370	0.818919
+IFIH1	ISG17_FROZEN	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	172	98.3	-0.10	370	0.464865
+ISG15	ISG17_FROZEN	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	137	97.4	-0.20	363	0.37741
+MX1	ISG17_FROZEN	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	76	90.3	-0.76	363	0.209366
+MX2	ISG17_FROZEN	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OAS1	ISG17_FROZEN	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	109	94.6	-0.42	363	0.300275
+OAS2	ISG17_FROZEN	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	234	105.5	0.43	363	0.644628
+IFIT1	ISG17_FROZEN	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	177	101.2	0.10	363	0.487603
+IFIT2	ISG17_FROZEN	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	20	76.6	-1.84	363	0.055096
+IFIT3	ISG17_FROZEN	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	303	112.3	0.97	363	0.834711
+BST2	ISG17_FROZEN	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	183	101.7	0.13	363	0.504132
+RSAD2	ISG17_FROZEN	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+USP18	ISG17_FROZEN	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	278	110.0	0.78	363	0.76584
+STAT1	ISG17_FROZEN	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	123	96.0	-0.31	363	0.338843
+IRF7	ISG17_FROZEN	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	52	86.5	-1.06	363	0.143251
+IFI27	ISG17_FROZEN	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	105	94.4	-0.44	363	0.289256
+IFI6	ISG17_FROZEN	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	99	93.9	-0.48	363	0.272727
+DDX58	ISG17_FROZEN	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	363	139.8	3.12	363	1.0
+IFIH1	ISG17_FROZEN	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	362	131.7	2.49	363	0.997245
+ISG15	ISG17_FROZEN	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	216	105.2	0.29	357	0.605042
+MX1	ISG17_FROZEN	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	4	55.5	-2.44	357	0.011204
+MX2	ISG17_FROZEN	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	220	105.9	0.33	357	0.616246
+OAS1	ISG17_FROZEN	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	80	86.8	-0.72	357	0.22409
+OAS2	ISG17_FROZEN	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	229	107.4	0.41	357	0.641457
+IFIT1	ISG17_FROZEN	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	268	112.7	0.70	357	0.7507
+IFIT2	ISG17_FROZEN	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	353	140.6	2.23	357	0.988796
+IFIT3	ISG17_FROZEN	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	81	87.3	-0.69	357	0.226891
+BST2	ISG17_FROZEN	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	9	63.3	-2.01	357	0.02521
+RSAD2	ISG17_FROZEN	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+USP18	ISG17_FROZEN	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	209	104.5	0.25	357	0.585434
+STAT1	ISG17_FROZEN	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	19	69.9	-1.64	357	0.053221
+IRF7	ISG17_FROZEN	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	14	68.2	-1.74	357	0.039216
+IFI27	ISG17_FROZEN	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	11	66.5	-1.83	357	0.030812
+IFI6	ISG17_FROZEN	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	102	89.0	-0.60	357	0.285714
+DDX58	ISG17_FROZEN	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	177	99.4	-0.03	357	0.495798
+IFIH1	ISG17_FROZEN	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	52	80.2	-1.08	357	0.145658
+ISG15	ISG17_FROZEN	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	108	82.9	-0.58	358	0.301676
+MX1	ISG17_FROZEN	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	242	112.7	0.42	358	0.675978
+MX2	ISG17_FROZEN	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	28	58.6	-1.40	358	0.078212
+OAS1	ISG17_FROZEN	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	115	84.8	-0.52	358	0.321229
+OAS2	ISG17_FROZEN	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	272	121.9	0.74	358	0.759777
+IFIT1	ISG17_FROZEN	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	288	126.5	0.89	358	0.804469
+IFIT2	ISG17_FROZEN	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	16	53.9	-1.55	358	0.044693
+IFIT3	ISG17_FROZEN	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	203	100.7	0.02	358	0.567039
+BST2	ISG17_FROZEN	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	136	90.4	-0.33	358	0.379888
+RSAD2	ISG17_FROZEN	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+USP18	ISG17_FROZEN	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	151	93.0	-0.24	358	0.421788
+STAT1	ISG17_FROZEN	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	334	147.4	1.59	358	0.932961
+IRF7	ISG17_FROZEN	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	23	55.9	-1.49	358	0.064246
+IFI27	ISG17_FROZEN	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	326	143.3	1.46	358	0.910615
+IFI6	ISG17_FROZEN	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	229	109.9	0.33	358	0.639665
+DDX58	ISG17_FROZEN	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	224	108.3	0.28	358	0.625698
+IFIH1	ISG17_FROZEN	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	173	95.9	-0.14	358	0.48324
+ISG15	ISG17_FROZEN	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	226	104.9	0.30	363	0.62259
+MX1	ISG17_FROZEN	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	128	93.5	-0.39	363	0.352617
+MX2	ISG17_FROZEN	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	83	87.4	-0.75	363	0.22865
+OAS1	ISG17_FROZEN	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	337	124.3	1.47	363	0.928375
+OAS2	ISG17_FROZEN	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	305	117.5	1.06	363	0.84022
+IFIT1	ISG17_FROZEN	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	186	100.6	0.04	363	0.512397
+IFIT2	ISG17_FROZEN	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	35	79.0	-1.26	363	0.096419
+IFIT3	ISG17_FROZEN	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	176	99.1	-0.05	363	0.484848
+BST2	ISG17_FROZEN	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	200	101.8	0.11	363	0.550964
+RSAD2	ISG17_FROZEN	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+USP18	ISG17_FROZEN	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	263	109.4	0.57	363	0.724518
+STAT1	ISG17_FROZEN	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	181	99.8	-0.01	363	0.498623
+IRF7	ISG17_FROZEN	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	6	65.5	-2.07	363	0.016529
+IFI27	ISG17_FROZEN	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	237	106.4	0.39	363	0.652893
+IFI6	ISG17_FROZEN	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	81	86.8	-0.79	363	0.22314
+DDX58	ISG17_FROZEN	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	348	127.5	1.66	363	0.958678
+IFIH1	ISG17_FROZEN	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	322	121.1	1.28	363	0.887052
+ISG15	ISG17_ALT	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	218	102.3	0.29	367	0.594005
+MX1	ISG17_ALT	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	2	192	98.6	0.12	367	0.523161
+MX2	ISG17_ALT	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	310	114.2	0.83	367	0.844687
+OAS1	ISG17_ALT	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	222	102.3	0.29	367	0.604905
+OAS2	ISG17_ALT	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	236	104.2	0.38	367	0.643052
+OAS3	ISG17_ALT	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	360	136.0	1.83	367	0.980926
+OASL	ISG17_ALT	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	96	86.4	-0.43	367	0.26158
+IFIT1	ISG17_ALT	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	26	62.7	-1.51	367	0.070845
+IFIT2	ISG17_ALT	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	196	99.1	0.14	367	0.53406
+IFIT3	ISG17_ALT	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	143	92.9	-0.14	367	0.389646
+IFITM1	ISG17_ALT	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	18	56.8	-1.78	367	0.049046
+IFITM3	ISG17_ALT	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	2	13	52.0	-2.00	367	0.035422
+RSAD2	ISG17_ALT	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	56	78.4	-0.80	367	0.152589
+IFI44	ISG17_ALT	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	166	96.1	0.01	367	0.452316
+IFI44L	ISG17_ALT	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	149	93.7	-0.10	367	0.405995
+STAT1	ISG17_ALT	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	286	110.4	0.66	367	0.779292
+DDX58	ISG17_ALT	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	17	56.6	-1.80	367	0.046322
+ISG15	ISG17_ALT	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	1	132	75.8	-0.28	354	0.372881
+MX1	ISG17_ALT	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	2	222	83.1	0.28	354	0.627119
+MX2	ISG17_ALT	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	False						
+OAS1	ISG17_ALT	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	False						
+OAS2	ISG17_ALT	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	1	192	80.6	0.09	354	0.542373
+OAS3	ISG17_ALT	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	False						
+OASL	ISG17_ALT	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	1	55	67.0	-0.96	354	0.155367
+IFIT1	ISG17_ALT	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	1	119	75.1	-0.33	354	0.336158
+IFIT2	ISG17_ALT	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	1	237	84.5	0.39	354	0.669492
+IFIT3	ISG17_ALT	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	1	227	83.8	0.33	354	0.641243
+IFITM1	ISG17_ALT	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	False						
+IFITM3	ISG17_ALT	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	2	172	79.3	-0.01	354	0.485876
+RSAD2	ISG17_ALT	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	False						
+IFI44	ISG17_ALT	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	1	91	72.3	-0.55	354	0.257062
+IFI44L	ISG17_ALT	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	1	157	78.0	-0.11	354	0.443503
+STAT1	ISG17_ALT	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	1	249	86.0	0.51	354	0.70339
+DDX58	ISG17_ALT	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	1	2	24.2	-4.25	354	0.00565
+ISG15	ISG17_ALT	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	1	217	96.7	0.39	355	0.611268
+MX1	ISG17_ALT	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	2	101	89.3	-0.42	355	0.284507
+MX2	ISG17_ALT	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	False						
+OAS1	ISG17_ALT	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	False						
+OAS2	ISG17_ALT	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	1	255	98.9	0.63	355	0.71831
+OAS3	ISG17_ALT	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	False						
+OASL	ISG17_ALT	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	1	240	98.2	0.55	355	0.676056
+IFIT1	ISG17_ALT	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	1	163	93.3	0.02	355	0.459155
+IFIT2	ISG17_ALT	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	1	80	87.6	-0.60	355	0.225352
+IFIT3	ISG17_ALT	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	1	274	100.0	0.75	355	0.771831
+IFITM1	ISG17_ALT	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	False						
+IFITM3	ISG17_ALT	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	2	92	88.7	-0.48	355	0.259155
+RSAD2	ISG17_ALT	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	False						
+IFI44	ISG17_ALT	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	1	195	95.2	0.23	355	0.549296
+IFI44L	ISG17_ALT	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	1	200	95.8	0.29	355	0.56338
+STAT1	ISG17_ALT	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	1	44	85.0	-0.88	355	0.123944
+DDX58	ISG17_ALT	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	1	3	43.1	-5.43	355	0.008451
+ISG15	ISG17_ALT	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	86	79.5	-0.70	360	0.238889
+MX1	ISG17_ALT	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	2	131	85.0	-0.38	360	0.363889
+MX2	ISG17_ALT	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	246	98.0	0.38	360	0.683333
+OAS1	ISG17_ALT	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	False						
+OAS2	ISG17_ALT	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	89	79.9	-0.68	360	0.247222
+OAS3	ISG17_ALT	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	False						
+OASL	ISG17_ALT	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	26	69.3	-1.30	360	0.072222
+IFIT1	ISG17_ALT	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	249	98.4	0.41	360	0.691667
+IFIT2	ISG17_ALT	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	186	90.9	-0.03	360	0.516667
+IFIT3	ISG17_ALT	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	295	104.7	0.78	360	0.819444
+IFITM1	ISG17_ALT	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	346	124.8	1.95	360	0.961111
+IFITM3	ISG17_ALT	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	2	146	86.6	-0.28	360	0.405556
+RSAD2	ISG17_ALT	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	201	93.3	0.11	360	0.558333
+IFI44	ISG17_ALT	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	290	103.5	0.71	360	0.805556
+IFI44L	ISG17_ALT	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	20	68.1	-1.37	360	0.055556
+STAT1	ISG17_ALT	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	177	90.6	-0.05	360	0.491667
+DDX58	ISG17_ALT	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	4	49.2	-2.47	360	0.011111
+ISG15	ISG17_ALT	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	132	87.6	-0.21	342	0.385965
+MX1	ISG17_ALT	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	2	105	83.9	-0.42	342	0.307018
+MX2	ISG17_ALT	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	325	115.0	1.37	342	0.950292
+OAS1	ISG17_ALT	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	False						
+OAS2	ISG17_ALT	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	318	113.5	1.28	342	0.929825
+OAS3	ISG17_ALT	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	False						
+OASL	ISG17_ALT	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	219	97.4	0.36	342	0.640351
+IFIT1	ISG17_ALT	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	146	89.4	-0.11	342	0.426901
+IFIT2	ISG17_ALT	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	155	89.9	-0.08	342	0.453216
+IFIT3	ISG17_ALT	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	272	103.6	0.72	342	0.795322
+IFITM1	ISG17_ALT	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	237	99.2	0.46	342	0.692982
+IFITM3	ISG17_ALT	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	2	8	51.0	-2.32	342	0.023392
+RSAD2	ISG17_ALT	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	False						
+IFI44	ISG17_ALT	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	271	103.6	0.72	342	0.792398
+IFI44L	ISG17_ALT	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	315	111.9	1.19	342	0.921053
+STAT1	ISG17_ALT	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	72	80.6	-0.62	342	0.210526
+DDX58	ISG17_ALT	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	161	90.4	-0.05	342	0.47076
+ISG15	ISG17_ALT	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	111	91.8	1.16	360	0.308333
+MX1	ISG17_ALT	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	2	238	99.5	2.13	360	0.661111
+MX2	ISG17_ALT	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	310	103.8	2.66	360	0.861111
+OAS1	ISG17_ALT	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	False						
+OAS2	ISG17_ALT	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	130	92.9	1.29	360	0.361111
+OAS3	ISG17_ALT	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	False						
+OASL	ISG17_ALT	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	124	92.4	1.23	360	0.344444
+IFIT1	ISG17_ALT	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	320	104.7	2.78	360	0.888889
+IFIT2	ISG17_ALT	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	181	96.4	1.74	360	0.502778
+IFIT3	ISG17_ALT	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	331	105.5	2.88	360	0.919444
+IFITM1	ISG17_ALT	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	337	106.2	2.97	360	0.936111
+IFITM3	ISG17_ALT	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	2	4	65.7	-2.15	360	0.011111
+RSAD2	ISG17_ALT	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	295	103.1	2.58	360	0.819444
+IFI44	ISG17_ALT	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	357	110.0	3.45	360	0.991667
+IFI44L	ISG17_ALT	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	99	90.1	0.94	360	0.275
+STAT1	ISG17_ALT	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	94	89.9	0.91	360	0.261111
+DDX58	ISG17_ALT	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	38	83.7	0.13	360	0.105556
+ISG15	ISG17_ALT	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	298	119.2	1.04	331	0.900302
+MX1	ISG17_ALT	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	182	103.3	0.06	331	0.549849
+MX2	ISG17_ALT	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	7	64.3	-2.32	331	0.021148
+OAS1	ISG17_ALT	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	275	114.3	0.74	331	0.830816
+OAS2	ISG17_ALT	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	302	120.9	1.14	331	0.912387
+OAS3	ISG17_ALT	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	False						
+OASL	ISG17_ALT	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	121	98.6	-0.23	331	0.365559
+IFIT1	ISG17_ALT	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	195	104.5	0.13	331	0.589124
+IFIT2	ISG17_ALT	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	91	96.0	-0.38	331	0.274924
+IFIT3	ISG17_ALT	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	79	95.3	-0.43	331	0.238671
+IFITM1	ISG17_ALT	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	False						
+IFITM3	ISG17_ALT	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	2	21.5	-4.94	331	0.006042
+RSAD2	ISG17_ALT	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	262	112.0	0.59	331	0.791541
+IFI44	ISG17_ALT	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	43	90.4	-0.73	331	0.129909
+IFI44L	ISG17_ALT	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	False						
+STAT1	ISG17_ALT	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	115	97.9	-0.27	331	0.347432
+DDX58	ISG17_ALT	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	False						
+ISG15	ISG17_ALT	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	296	111.8	0.81	372	0.795699
+MX1	ISG17_ALT	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	2	179	97.4	0.00	372	0.481183
+MX2	ISG17_ALT	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	198	99.4	0.12	372	0.532258
+OAS1	ISG17_ALT	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	295	111.4	0.79	372	0.793011
+OAS2	ISG17_ALT	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	222	102.2	0.27	372	0.596774
+OAS3	ISG17_ALT	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	False						
+OASL	ISG17_ALT	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	38	77.5	-1.11	372	0.102151
+IFIT1	ISG17_ALT	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	49	79.2	-1.01	372	0.13172
+IFIT2	ISG17_ALT	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	174	96.7	-0.03	372	0.467742
+IFIT3	ISG17_ALT	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	29	73.7	-1.32	372	0.077957
+IFITM1	ISG17_ALT	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	211	100.8	0.20	372	0.567204
+IFITM3	ISG17_ALT	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	2	26	72.3	-1.40	372	0.069892
+RSAD2	ISG17_ALT	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	90	86.7	-0.59	372	0.241935
+IFI44	ISG17_ALT	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	64	82.6	-0.82	372	0.172043
+IFI44L	ISG17_ALT	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	123	90.9	-0.36	372	0.330645
+STAT1	ISG17_ALT	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	345	122.1	1.39	372	0.927419
+DDX58	ISG17_ALT	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	5	41.1	-3.14	372	0.013441
+ISG15	ISG17_ALT	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	349	115.0	1.53	372	0.938172
+MX1	ISG17_ALT	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	2	223	92.5	0.29	372	0.599462
+MX2	ISG17_ALT	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	205	90.0	0.16	372	0.551075
+OAS1	ISG17_ALT	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	148	81.9	-0.29	372	0.397849
+OAS2	ISG17_ALT	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	103	75.3	-0.64	372	0.276882
+OAS3	ISG17_ALT	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	False						
+OASL	ISG17_ALT	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	49	68.5	-1.02	372	0.13172
+IFIT1	ISG17_ALT	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	45	67.2	-1.09	372	0.120968
+IFIT2	ISG17_ALT	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	22	59.6	-1.51	372	0.05914
+IFIT3	ISG17_ALT	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	248	94.9	0.43	372	0.666667
+IFITM1	ISG17_ALT	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	119	78.3	-0.48	372	0.319892
+IFITM3	ISG17_ALT	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	2	99	74.8	-0.67	372	0.266129
+RSAD2	ISG17_ALT	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	179	87.3	0.01	372	0.481183
+IFI44	ISG17_ALT	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	55	69.6	-0.96	372	0.147849
+IFI44L	ISG17_ALT	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	243	94.1	0.38	372	0.653226
+STAT1	ISG17_ALT	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	251	95.5	0.46	372	0.674731
+DDX58	ISG17_ALT	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	4	32.1	-3.02	372	0.010753
+ISG15	ISG17_ALT	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	262	107.0	0.67	337	0.777448
+MX1	ISG17_ALT	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	11	78.3	-2.17	337	0.032641
+MX2	ISG17_ALT	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OAS1	ISG17_ALT	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OAS2	ISG17_ALT	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	183	104.3	0.40	337	0.543027
+OAS3	ISG17_ALT	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OASL	ISG17_ALT	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	139	101.1	0.09	337	0.412463
+IFIT1	ISG17_ALT	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	71	93.9	-0.63	337	0.210682
+IFIT2	ISG17_ALT	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	75	94.0	-0.62	337	0.222552
+IFIT3	ISG17_ALT	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	193	104.9	0.46	337	0.5727
+IFITM1	ISG17_ALT	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFITM3	ISG17_ALT	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	46	90.3	-0.98	337	0.136499
+RSAD2	ISG17_ALT	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFI44	ISG17_ALT	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	84	94.4	-0.58	337	0.249258
+IFI44L	ISG17_ALT	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	15	82.8	-1.73	337	0.04451
+STAT1	ISG17_ALT	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	58	91.9	-0.82	337	0.172107
+DDX58	ISG17_ALT	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+ISG15	ISG17_ALT	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	183	102.0	0.10	367	0.498638
+MX1	ISG17_ALT	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	104	90.6	-0.47	367	0.283379
+MX2	ISG17_ALT	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	351	129.7	1.47	367	0.956403
+OAS1	ISG17_ALT	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	1	17.4	-4.10	367	0.002725
+OAS2	ISG17_ALT	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	3	33.2	-3.32	367	0.008174
+OAS3	ISG17_ALT	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	62	83.2	-0.84	367	0.168937
+OASL	ISG17_ALT	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	19	65.8	-1.70	367	0.051771
+IFIT1	ISG17_ALT	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	145	96.8	-0.16	367	0.395095
+IFIT2	ISG17_ALT	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	232	106.1	0.30	367	0.632153
+IFIT3	ISG17_ALT	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	108	90.9	-0.46	367	0.294278
+IFITM1	ISG17_ALT	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	77	86.1	-0.69	367	0.209809
+IFITM3	ISG17_ALT	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	214	104.6	0.22	367	0.583106
+RSAD2	ISG17_ALT	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFI44	ISG17_ALT	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	295	115.7	0.77	367	0.803815
+IFI44L	ISG17_ALT	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	174	100.9	0.04	367	0.474114
+STAT1	ISG17_ALT	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	194	102.8	0.13	367	0.52861
+DDX58	ISG17_ALT	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	127	94.3	-0.29	367	0.346049
+ISG15	ISG17_ALT	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	113	94.0	-0.25	351	0.321937
+MX1	ISG17_ALT	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	56	77.6	-0.93	351	0.159544
+MX2	ISG17_ALT	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	205	110.1	0.42	351	0.584046
+OAS1	ISG17_ALT	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	320	126.2	1.09	351	0.911681
+OAS2	ISG17_ALT	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	312	124.6	1.02	351	0.888889
+OAS3	ISG17_ALT	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OASL	ISG17_ALT	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	220	111.8	0.49	351	0.626781
+IFIT1	ISG17_ALT	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	235	113.7	0.57	351	0.669516
+IFIT2	ISG17_ALT	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	131	97.5	-0.10	351	0.373219
+IFIT3	ISG17_ALT	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	261	117.2	0.72	351	0.74359
+IFITM1	ISG17_ALT	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFITM3	ISG17_ALT	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	6	30.6	-2.89	351	0.017094
+RSAD2	ISG17_ALT	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFI44	ISG17_ALT	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	262	117.4	0.72	351	0.746439
+IFI44L	ISG17_ALT	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	344	130.9	1.28	351	0.980057
+STAT1	ISG17_ALT	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	59	78.8	-0.88	351	0.168091
+DDX58	ISG17_ALT	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	325	126.9	1.12	351	0.925926
+ISG15	ISG17_ALT	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	144	101.7	0.11	341	0.422287
+MX1	ISG17_ALT	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	27	83.3	-1.11	341	0.079179
+MX2	ISG17_ALT	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OAS1	ISG17_ALT	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OAS2	ISG17_ALT	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	181	103.0	0.20	341	0.530792
+OAS3	ISG17_ALT	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OASL	ISG17_ALT	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	18	76.3	-1.58	341	0.052786
+IFIT1	ISG17_ALT	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	173	102.7	0.18	341	0.507331
+IFIT2	ISG17_ALT	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	69	96.5	-0.23	341	0.202346
+IFIT3	ISG17_ALT	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	87	97.9	-0.14	341	0.255132
+IFITM1	ISG17_ALT	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFITM3	ISG17_ALT	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	89	98.1	-0.13	341	0.260997
+RSAD2	ISG17_ALT	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFI44	ISG17_ALT	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	237	104.5	0.30	341	0.695015
+IFI44L	ISG17_ALT	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	17	76.1	-1.59	341	0.049853
+STAT1	ISG17_ALT	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	97	99.2	-0.06	341	0.284457
+DDX58	ISG17_ALT	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+ISG15	ISG17_ALT	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	115	96.0	-0.23	372	0.30914
+MX1	ISG17_ALT	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	309	112.8	0.72	372	0.830645
+MX2	ISG17_ALT	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	87	93.1	-0.39	372	0.233871
+OAS1	ISG17_ALT	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	344	121.9	1.23	372	0.924731
+OAS2	ISG17_ALT	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	301	112.1	0.68	372	0.80914
+OAS3	ISG17_ALT	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	244	105.9	0.33	372	0.655914
+OASL	ISG17_ALT	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	204	102.8	0.16	372	0.548387
+IFIT1	ISG17_ALT	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	269	108.8	0.49	372	0.723118
+IFIT2	ISG17_ALT	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	311	113.0	0.73	372	0.836022
+IFIT3	ISG17_ALT	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	228	104.9	0.27	372	0.612903
+IFITM1	ISG17_ALT	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	30	77.0	-1.29	372	0.080645
+IFITM3	ISG17_ALT	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	34	80.1	-1.12	372	0.091398
+RSAD2	ISG17_ALT	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	300	111.5	0.65	372	0.806452
+IFI44	ISG17_ALT	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	152	99.3	-0.04	372	0.408602
+IFI44L	ISG17_ALT	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	153	99.3	-0.04	372	0.41129
+STAT1	ISG17_ALT	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	288	110.1	0.57	372	0.774194
+DDX58	ISG17_ALT	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	24	74.5	-1.44	372	0.064516
+ISG15	ISG17_ALT	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	161	98.7	-0.06	373	0.431635
+MX1	ISG17_ALT	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	120	94.5	-0.27	373	0.321716
+MX2	ISG17_ALT	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	319	117.6	0.86	373	0.855228
+OAS1	ISG17_ALT	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	254	108.2	0.40	373	0.680965
+OAS2	ISG17_ALT	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	216	104.5	0.22	373	0.579088
+OAS3	ISG17_ALT	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	307	115.0	0.73	373	0.823056
+OASL	ISG17_ALT	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	102	93.0	-0.35	373	0.273458
+IFIT1	ISG17_ALT	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	11	49.2	-2.49	373	0.029491
+IFIT2	ISG17_ALT	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	231	105.5	0.27	373	0.619303
+IFIT3	ISG17_ALT	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	191	101.6	0.08	373	0.512064
+IFITM1	ISG17_ALT	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	155	98.2	-0.09	373	0.41555
+IFITM3	ISG17_ALT	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	18	57.4	-2.09	373	0.048257
+RSAD2	ISG17_ALT	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	152	98.2	-0.09	373	0.407507
+IFI44	ISG17_ALT	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	156	98.5	-0.08	373	0.418231
+IFI44L	ISG17_ALT	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	257	108.4	0.41	373	0.689008
+STAT1	ISG17_ALT	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	350	127.5	1.35	373	0.938338
+DDX58	ISG17_ALT	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	31	73.3	-1.31	373	0.08311
+ISG15	ISG17_ALT	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	99	99.0	-0.19	340	0.291176
+MX1	ISG17_ALT	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	199	101.9	0.19	340	0.585294
+MX2	ISG17_ALT	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OAS1	ISG17_ALT	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OAS2	ISG17_ALT	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	292	105.7	0.69	340	0.858824
+OAS3	ISG17_ALT	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	261	104.2	0.49	340	0.767647
+OASL	ISG17_ALT	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	126	99.7	-0.09	340	0.370588
+IFIT1	ISG17_ALT	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFIT2	ISG17_ALT	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	234	103.0	0.34	340	0.688235
+IFIT3	ISG17_ALT	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	323	109.8	1.22	340	0.95
+IFITM1	ISG17_ALT	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFITM3	ISG17_ALT	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	93	98.8	-0.21	340	0.273529
+RSAD2	ISG17_ALT	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFI44	ISG17_ALT	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	193	101.7	0.17	340	0.567647
+IFI44L	ISG17_ALT	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	316	108.5	1.05	340	0.929412
+STAT1	ISG17_ALT	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	148	100.3	-0.02	340	0.435294
+DDX58	ISG17_ALT	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+ISG15	ISG17_ALT	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	90	95.4	-0.54	331	0.271903
+MX1	ISG17_ALT	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	38	90.3	-1.14	331	0.114804
+MX2	ISG17_ALT	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OAS1	ISG17_ALT	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OAS2	ISG17_ALT	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	134	98.1	-0.22	331	0.404834
+OAS3	ISG17_ALT	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	180	101.0	0.12	331	0.543807
+OASL	ISG17_ALT	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	228	104.2	0.50	331	0.688822
+IFIT1	ISG17_ALT	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	313	114.3	1.69	331	0.945619
+IFIT2	ISG17_ALT	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	65	93.3	-0.79	331	0.196375
+IFIT3	ISG17_ALT	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	319	115.1	1.78	331	0.963746
+IFITM1	ISG17_ALT	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFITM3	ISG17_ALT	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	1	68.2	-3.75	331	0.003021
+RSAD2	ISG17_ALT	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFI44	ISG17_ALT	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	323	116.2	1.92	331	0.975831
+IFI44L	ISG17_ALT	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+STAT1	ISG17_ALT	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	230	104.4	0.52	331	0.694864
+DDX58	ISG17_ALT	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	94	95.6	-0.52	331	0.283988
+ISG15	ISG17_ALT	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	307	119.8	0.99	360	0.852778
+MX1	ISG17_ALT	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	4	44.7	-2.91	360	0.011111
+MX2	ISG17_ALT	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	74	85.1	-0.81	360	0.205556
+OAS1	ISG17_ALT	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	75	85.1	-0.81	360	0.208333
+OAS2	ISG17_ALT	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	141	97.1	-0.19	360	0.391667
+OAS3	ISG17_ALT	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	18	67.6	-1.72	360	0.05
+OASL	ISG17_ALT	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	77	85.3	-0.80	360	0.213889
+IFIT1	ISG17_ALT	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	274	114.3	0.71	360	0.761111
+IFIT2	ISG17_ALT	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	43	77.6	-1.20	360	0.119444
+IFIT3	ISG17_ALT	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	234	108.3	0.40	360	0.65
+IFITM1	ISG17_ALT	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	177	102.0	0.07	360	0.491667
+IFITM3	ISG17_ALT	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	1	23.3	-4.02	360	0.002778
+RSAD2	ISG17_ALT	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFI44	ISG17_ALT	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	189	103.3	0.14	360	0.525
+IFI44L	ISG17_ALT	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	175	101.8	0.06	360	0.486111
+STAT1	ISG17_ALT	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	92	87.8	-0.67	360	0.255556
+DDX58	ISG17_ALT	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	63	84.1	-0.86	360	0.175
+ISG15	ISG17_ALT	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	160	96.8	-0.18	370	0.432432
+MX1	ISG17_ALT	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	105	88.8	-0.64	370	0.283784
+MX2	ISG17_ALT	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OAS1	ISG17_ALT	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	91	86.7	-0.76	370	0.245946
+OAS2	ISG17_ALT	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	94	87.3	-0.73	370	0.254054
+OAS3	ISG17_ALT	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	104	88.8	-0.64	370	0.281081
+OASL	ISG17_ALT	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	85	85.9	-0.81	370	0.22973
+IFIT1	ISG17_ALT	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	219	104.0	0.23	370	0.591892
+IFIT2	ISG17_ALT	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	270	112.7	0.72	370	0.72973
+IFIT3	ISG17_ALT	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	13	70.7	-1.68	370	0.035135
+IFITM1	ISG17_ALT	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	31	77.0	-1.32	370	0.083784
+IFITM3	ISG17_ALT	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	9	65.6	-1.97	370	0.024324
+RSAD2	ISG17_ALT	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFI44	ISG17_ALT	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	97	88.2	-0.68	370	0.262162
+IFI44L	ISG17_ALT	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	133	93.0	-0.40	370	0.359459
+STAT1	ISG17_ALT	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	216	103.4	0.19	370	0.583784
+DDX58	ISG17_ALT	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	303	117.1	0.98	370	0.818919
+ISG15	ISG17_ALT	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	137	97.4	-0.20	363	0.37741
+MX1	ISG17_ALT	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	76	90.3	-0.76	363	0.209366
+MX2	ISG17_ALT	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OAS1	ISG17_ALT	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	109	94.6	-0.42	363	0.300275
+OAS2	ISG17_ALT	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	234	105.5	0.43	363	0.644628
+OAS3	ISG17_ALT	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	17	75.9	-1.89	363	0.046832
+OASL	ISG17_ALT	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	48	85.1	-1.17	363	0.132231
+IFIT1	ISG17_ALT	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	177	101.2	0.10	363	0.487603
+IFIT2	ISG17_ALT	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	20	76.6	-1.84	363	0.055096
+IFIT3	ISG17_ALT	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	303	112.3	0.97	363	0.834711
+IFITM1	ISG17_ALT	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	188	102.2	0.17	363	0.517906
+IFITM3	ISG17_ALT	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	37	83.0	-1.33	363	0.101928
+RSAD2	ISG17_ALT	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFI44	ISG17_ALT	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	240	105.9	0.47	363	0.661157
+IFI44L	ISG17_ALT	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	328	114.9	1.17	363	0.903581
+STAT1	ISG17_ALT	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	123	96.0	-0.31	363	0.338843
+DDX58	ISG17_ALT	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	363	139.8	3.12	363	1.0
+ISG15	ISG17_ALT	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	216	105.2	0.29	357	0.605042
+MX1	ISG17_ALT	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	4	55.5	-2.44	357	0.011204
+MX2	ISG17_ALT	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	220	105.9	0.33	357	0.616246
+OAS1	ISG17_ALT	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	80	86.8	-0.72	357	0.22409
+OAS2	ISG17_ALT	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	229	107.4	0.41	357	0.641457
+OAS3	ISG17_ALT	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OASL	ISG17_ALT	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	8	62.1	-2.07	357	0.022409
+IFIT1	ISG17_ALT	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	268	112.7	0.70	357	0.7507
+IFIT2	ISG17_ALT	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	353	140.6	2.23	357	0.988796
+IFIT3	ISG17_ALT	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	81	87.3	-0.69	357	0.226891
+IFITM1	ISG17_ALT	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFITM3	ISG17_ALT	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	30	73.9	-1.43	357	0.084034
+RSAD2	ISG17_ALT	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFI44	ISG17_ALT	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	320	120.8	1.15	357	0.896359
+IFI44L	ISG17_ALT	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	43	77.9	-1.20	357	0.120448
+STAT1	ISG17_ALT	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	19	69.9	-1.64	357	0.053221
+DDX58	ISG17_ALT	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	177	99.4	-0.03	357	0.495798
+ISG15	ISG17_ALT	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	108	82.9	-0.58	358	0.301676
+MX1	ISG17_ALT	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	242	112.7	0.42	358	0.675978
+MX2	ISG17_ALT	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	28	58.6	-1.40	358	0.078212
+OAS1	ISG17_ALT	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	115	84.8	-0.52	358	0.321229
+OAS2	ISG17_ALT	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	272	121.9	0.74	358	0.759777
+OAS3	ISG17_ALT	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OASL	ISG17_ALT	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	170	95.3	-0.16	358	0.47486
+IFIT1	ISG17_ALT	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	288	126.5	0.89	358	0.804469
+IFIT2	ISG17_ALT	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	16	53.9	-1.55	358	0.044693
+IFIT3	ISG17_ALT	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	203	100.7	0.02	358	0.567039
+IFITM1	ISG17_ALT	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	75	76.3	-0.80	358	0.209497
+IFITM3	ISG17_ALT	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	39	62.1	-1.28	358	0.108939
+RSAD2	ISG17_ALT	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFI44	ISG17_ALT	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	86	78.6	-0.72	358	0.240223
+IFI44L	ISG17_ALT	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	141	91.5	-0.29	358	0.393855
+STAT1	ISG17_ALT	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	334	147.4	1.59	358	0.932961
+DDX58	ISG17_ALT	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	224	108.3	0.28	358	0.625698
+ISG15	ISG17_ALT	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	226	104.9	0.30	363	0.62259
+MX1	ISG17_ALT	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	128	93.5	-0.39	363	0.352617
+MX2	ISG17_ALT	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	83	87.4	-0.75	363	0.22865
+OAS1	ISG17_ALT	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	337	124.3	1.47	363	0.928375
+OAS2	ISG17_ALT	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	305	117.5	1.06	363	0.84022
+OAS3	ISG17_ALT	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+OASL	ISG17_ALT	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	299	116.1	0.97	363	0.823691
+IFIT1	ISG17_ALT	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	186	100.6	0.04	363	0.512397
+IFIT2	ISG17_ALT	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	35	79.0	-1.26	363	0.096419
+IFIT3	ISG17_ALT	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	176	99.1	-0.05	363	0.484848
+IFITM1	ISG17_ALT	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFITM3	ISG17_ALT	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	194	101.3	0.08	363	0.534435
+RSAD2	ISG17_ALT	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFI44	ISG17_ALT	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	255	108.3	0.50	363	0.702479
+IFI44L	ISG17_ALT	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	184	100.3	0.02	363	0.506887
+STAT1	ISG17_ALT	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	181	99.8	-0.01	363	0.498623
+DDX58	ISG17_ALT	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	348	127.5	1.66	363	0.958678
+IFNAR1	DELTA6	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	False						
+IFNAR2	DELTA6	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	False						
+IFNLR1	DELTA6	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	False						
+IL10RB	DELTA6	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	False						
+ISG15	DELTA6	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	1	218	102.3	0.29	367	0.594005
+MX1	DELTA6	S2011_T10_CHIKV_STAT1-/-_fibroblasts	Schoggins2011	Table 10	CHIKV	STAT1-/- fibroblasts	10 h	True	2	192	98.6	0.12	367	0.523161
+IFNAR1	DELTA6	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	False						
+IFNAR2	DELTA6	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	False						
+IFNLR1	DELTA6	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	False						
+IL10RB	DELTA6	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	False						
+ISG15	DELTA6	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	1	132	75.8	-0.28	354	0.372881
+MX1	DELTA6	S2011_T2_HCV_Huh-7.5_cells	Schoggins2011	Table 2	HCV	Huh-7.5 cells	48 h	True	2	222	83.1	0.28	354	0.627119
+IFNAR1	DELTA6	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	False						
+IFNAR2	DELTA6	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	False						
+IFNLR1	DELTA6	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	False						
+IL10RB	DELTA6	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	False						
+ISG15	DELTA6	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	1	217	96.7	0.39	355	0.611268
+MX1	DELTA6	S2011_T3_HCV_Huh-7.5_cells	Schoggins2011	Table 3	HCV	Huh-7.5 cells	72 h	True	2	101	89.3	-0.42	355	0.284507
+IFNAR1	DELTA6	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	False						
+IFNAR2	DELTA6	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	False						
+IFNLR1	DELTA6	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	False						
+IL10RB	DELTA6	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	False						
+ISG15	DELTA6	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	1	86	79.5	-0.70	360	0.238889
+MX1	DELTA6	S2011_T4_HCV_Huh-7_cells	Schoggins2011	Table 4	HCV	Huh-7 cells	48 h	True	2	131	85.0	-0.38	360	0.363889
+IFNAR1	DELTA6	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	False						
+IFNAR2	DELTA6	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	False						
+IFNLR1	DELTA6	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	False						
+IL10RB	DELTA6	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	False						
+ISG15	DELTA6	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	1	132	87.6	-0.21	342	0.385965
+MX1	DELTA6	S2011_T5_YFV_STAT1_-/-_fibroblasts	Schoggins2011	Table 5	YFV	STAT1 -/- fibroblasts	24 h	True	2	105	83.9	-0.42	342	0.307018
+IFNAR1	DELTA6	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	False						
+IFNAR2	DELTA6	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	False						
+IFNLR1	DELTA6	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	False						
+IL10RB	DELTA6	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	False						
+ISG15	DELTA6	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	1	111	91.8	1.16	360	0.308333
+MX1	DELTA6	S2011_T6_YFV_Huh-7_cells	Schoggins2011	Table 6	YFV	Huh-7 cells	24 h	True	2	238	99.5	2.13	360	0.661111
+IFNAR1	DELTA6	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	False						
+IFNAR2	DELTA6	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	False						
+IFNLR1	DELTA6	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	False						
+IL10RB	DELTA6	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	False						
+ISG15	DELTA6	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	298	119.2	1.04	331	0.900302
+MX1	DELTA6	S2011_T7_HIV_T_cells	Schoggins2011	Table 7	HIV	T cells	48 h	True	1	182	103.3	0.06	331	0.549849
+IFNAR1	DELTA6	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	False						
+IFNAR2	DELTA6	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	False						
+IFNLR1	DELTA6	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	False						
+IL10RB	DELTA6	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	False						
+ISG15	DELTA6	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	1	296	111.8	0.81	372	0.795699
+MX1	DELTA6	S2011_T8_WNV_STAT1-/-_fibroblasts	Schoggins2011	Table 8	WNV	STAT1-/- fibroblasts	6 h	True	2	179	97.4	0.00	372	0.481183
+IFNAR1	DELTA6	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	False						
+IFNAR2	DELTA6	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	False						
+IFNLR1	DELTA6	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	False						
+IL10RB	DELTA6	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	False						
+ISG15	DELTA6	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	1	349	115.0	1.53	372	0.938172
+MX1	DELTA6	S2011_T9_VEEV_STAT1-/-_fibroblasts	Schoggins2011	Table 9	VEEV	STAT1-/- fibroblasts	5.5 h	True	2	223	92.5	0.29	372	0.599462
+IFNAR1	DELTA6	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNAR2	DELTA6	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNLR1	DELTA6	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IL10RB	DELTA6	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+ISG15	DELTA6	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	262	107.0	0.67	337	0.777448
+MX1	DELTA6	S2014_T1_CVB	Schoggins2014	Table 1	CVB	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	11	78.3	-2.17	337	0.032641
+IFNAR1	DELTA6	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNAR2	DELTA6	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNLR1	DELTA6	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IL10RB	DELTA6	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+ISG15	DELTA6	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	183	102.0	0.10	367	0.498638
+MX1	DELTA6	S2014_T1_EAV	Schoggins2014	Table 1	EAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	104	90.6	-0.47	367	0.283379
+IFNAR1	DELTA6	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNAR2	DELTA6	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNLR1	DELTA6	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IL10RB	DELTA6	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+ISG15	DELTA6	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	113	94.0	-0.25	351	0.321937
+MX1	DELTA6	S2014_T1_ONNV	Schoggins2014	Table 1	ONNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	56	77.6	-0.93	351	0.159544
+IFNAR1	DELTA6	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNAR2	DELTA6	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNLR1	DELTA6	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IL10RB	DELTA6	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+ISG15	DELTA6	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	144	101.7	0.11	341	0.422287
+MX1	DELTA6	S2014_T1_PV	Schoggins2014	Table 1	PV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	27	83.3	-1.11	341	0.079179
+IFNAR1	DELTA6	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNAR2	DELTA6	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNLR1	DELTA6	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IL10RB	DELTA6	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+ISG15	DELTA6	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	115	96.0	-0.23	372	0.30914
+MX1	DELTA6	S2014_T1_SINV-A	Schoggins2014	Table 1	SINV-A	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	309	112.8	0.72	372	0.830645
+IFNAR1	DELTA6	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNAR2	DELTA6	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNLR1	DELTA6	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IL10RB	DELTA6	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+ISG15	DELTA6	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	161	98.7	-0.06	373	0.431635
+MX1	DELTA6	S2014_T1_SINV-G	Schoggins2014	Table 1	SINV-G	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	120	94.5	-0.27	373	0.321716
+IFNAR1	DELTA6	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNAR2	DELTA6	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNLR1	DELTA6	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IL10RB	DELTA6	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+ISG15	DELTA6	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	99	99.0	-0.19	340	0.291176
+MX1	DELTA6	S2014_T1_VV	Schoggins2014	Table 1	VV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	199	101.9	0.19	340	0.585294
+IFNAR1	DELTA6	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNAR2	DELTA6	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNLR1	DELTA6	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IL10RB	DELTA6	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+ISG15	DELTA6	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	90	95.4	-0.54	331	0.271903
+MX1	DELTA6	S2014_T2_BUNV	Schoggins2014	Table 2	BUNV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	38	90.3	-1.14	331	0.114804
+IFNAR1	DELTA6	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNAR2	DELTA6	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNLR1	DELTA6	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IL10RB	DELTA6	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+ISG15	DELTA6	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	307	119.8	0.99	360	0.852778
+MX1	DELTA6	S2014_T2_FLUAV	Schoggins2014	Table 2	FLUAV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	4	44.7	-2.91	360	0.011111
+IFNAR1	DELTA6	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNAR2	DELTA6	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNLR1	DELTA6	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IL10RB	DELTA6	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+ISG15	DELTA6	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	160	96.8	-0.18	370	0.432432
+MX1	DELTA6	S2014_T2_HMPV	Schoggins2014	Table 2	HMPV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	105	88.8	-0.64	370	0.283784
+IFNAR1	DELTA6	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNAR2	DELTA6	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNLR1	DELTA6	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IL10RB	DELTA6	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+ISG15	DELTA6	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	137	97.4	-0.20	363	0.37741
+MX1	DELTA6	S2014_T2_MV	Schoggins2014	Table 2	MV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	76	90.3	-0.76	363	0.209366
+IFNAR1	DELTA6	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNAR2	DELTA6	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNLR1	DELTA6	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IL10RB	DELTA6	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+ISG15	DELTA6	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	216	105.2	0.29	357	0.605042
+MX1	DELTA6	S2014_T2_NDV	Schoggins2014	Table 2	NDV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	4	55.5	-2.44	357	0.011204
+IFNAR1	DELTA6	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNAR2	DELTA6	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNLR1	DELTA6	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IL10RB	DELTA6	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+ISG15	DELTA6	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	108	82.9	-0.58	358	0.301676
+MX1	DELTA6	S2014_T2_PIV3	Schoggins2014	Table 2	PIV3	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	242	112.7	0.42	358	0.675978
+IFNAR1	DELTA6	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNAR2	DELTA6	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IFNLR1	DELTA6	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+IL10RB	DELTA6	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	False						
+ISG15	DELTA6	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	1	226	104.9	0.30	363	0.62259
+MX1	DELTA6	S2014_T2_RSV	Schoggins2014	Table 2	RSV	not_stated_in_SI_PDF	not_stated_in_SI_PDF	True	2	128	93.5	-0.39	363	0.352617

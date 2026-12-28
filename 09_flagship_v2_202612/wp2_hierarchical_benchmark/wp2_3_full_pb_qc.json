@@ -1,0 +1,529 @@
+{
+  "wp": "WP2.3",
+  "generated_utc": "2026-12-19T18:52:04.068336+00:00",
+  "n_atlases": 26,
+  "max_panel_cpm_diff_vs_frozen_float32": 5.495605469718612e-05,
+  "elapsed_s": 160.57,
+  "atlases": [
+    {
+      "atlas": "090da8ea_HBCA_choroid.h5ad",
+      "source": "X",
+      "n_obs": 24190,
+      "n_var_raw": 58232,
+      "n_genes_unique": 57029,
+      "n_cl_ge50": 11,
+      "parquet": "090da8ea_HBCA_choroid_full_cpm.parquet",
+      "parquet_bytes": 1005071,
+      "lib_sum_kept": 162051998.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 56.48452377319336,
+        "IFNAR2": 68.21565246582031,
+        "IFNLR1": 7.160569667816162,
+        "IL10RB": 15.687407493591309,
+        "ISG15": 31.8303279876709,
+        "MX1": 32.817657470703125
+      },
+      "elapsed_s": 4.03
+    },
+    {
+      "atlas": "0ee5ae70_HBCA_choroid.h5ad",
+      "source": "X",
+      "n_obs": 13623,
+      "n_var_raw": 58232,
+      "n_genes_unique": 57029,
+      "n_cl_ge50": 12,
+      "parquet": "0ee5ae70_HBCA_choroid_full_cpm.parquet",
+      "parquet_bytes": 919749,
+      "lib_sum_kept": 64272539.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 39.663028717041016,
+        "IFNAR2": 41.202205657958984,
+        "IFNLR1": 8.583035469055176,
+        "IL10RB": 15.68474292755127,
+        "ISG15": 31.123634338378906,
+        "MX1": 35.91154861450195
+      },
+      "elapsed_s": 1.77
+    },
+    {
+      "atlas": "2adb1f8a_Construction_of_a_human_cell_landscape_at_single.h5ad",
+      "source": "raw/X",
+      "n_obs": 599926,
+      "n_var_raw": 26069,
+      "n_genes_unique": 26064,
+      "n_cl_ge50": 44,
+      "parquet": "2adb1f8a_Construction_of_a_human_cell_landscape_at_single_full_cpm.parquet",
+      "parquet_bytes": 2150287,
+      "lib_sum_kept": 435954948.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 50.64096450805664,
+        "IFNAR2": 24.220685958862305,
+        "IFNLR1": 3.412112236022949,
+        "IL10RB": 50.270713806152344,
+        "ISG15": 126.01481628417969,
+        "MX1": 20.91916275024414
+      },
+      "elapsed_s": 20.2
+    },
+    {
+      "atlas": "3e524d45_Human_adult_ureter.h5ad",
+      "source": "raw/X",
+      "n_obs": 30942,
+      "n_var_raw": 35459,
+      "n_genes_unique": 35452,
+      "n_cl_ge50": 13,
+      "parquet": "3e524d45_Human_adult_ureter_full_cpm.parquet",
+      "parquet_bytes": 1005635,
+      "lib_sum_kept": 393687713.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 45.809532165527344,
+        "IFNAR2": 33.7576789855957,
+        "IFNLR1": 2.455805540084839,
+        "IL10RB": 31.405277252197266,
+        "ISG15": 81.93909454345703,
+        "MX1": 28.17063331604004
+      },
+      "elapsed_s": 5.08
+    },
+    {
+      "atlas": "43dc52cb_Human_embryonic_male_gonadal_tissue.h5ad",
+      "source": "raw/X",
+      "n_obs": 31749,
+      "n_var_raw": 35476,
+      "n_genes_unique": 35467,
+      "n_cl_ge50": 6,
+      "parquet": "43dc52cb_Human_embryonic_male_gonadal_tissue_full_cpm.parquet",
+      "parquet_bytes": 593936,
+      "lib_sum_kept": 224961460.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 65.05175018310547,
+        "IFNAR2": 1.8251161575317383,
+        "IFNLR1": 0.35795316100120544,
+        "IL10RB": 54.33187484741211,
+        "ISG15": 43.873046875,
+        "MX1": 0.009034517221152782
+      },
+      "elapsed_s": 4.37
+    },
+    {
+      "atlas": "77044335_HBCA_choroid.h5ad",
+      "source": "X",
+      "n_obs": 23349,
+      "n_var_raw": 58232,
+      "n_genes_unique": 57029,
+      "n_cl_ge50": 12,
+      "parquet": "77044335_HBCA_choroid_full_cpm.parquet",
+      "parquet_bytes": 1055842,
+      "lib_sum_kept": 119224587.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 54.03662109375,
+        "IFNAR2": 61.01875686645508,
+        "IFNLR1": 5.79237174987793,
+        "IL10RB": 13.7266263961792,
+        "ISG15": 23.048873901367188,
+        "MX1": 30.671546936035156
+      },
+      "elapsed_s": 3.7
+    },
+    {
+      "atlas": "HBCA_microglia.h5ad",
+      "source": "X",
+      "n_obs": 91838,
+      "n_var_raw": 58232,
+      "n_genes_unique": 57029,
+      "n_cl_ge50": 2,
+      "parquet": "HBCA_microglia_full_cpm.parquet",
+      "parquet_bytes": 682543,
+      "lib_sum_kept": 267097205.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 69.27615356445312,
+        "IFNAR2": 90.95561218261719,
+        "IFNLR1": 8.091991424560547,
+        "IL10RB": 34.50615692138672,
+        "ISG15": 6.319354057312012,
+        "MX1": 79.53846740722656
+      },
+      "elapsed_s": 9.09
+    },
+    {
+      "atlas": "HBCA_vascular.h5ad",
+      "source": "X",
+      "n_obs": 9932,
+      "n_var_raw": 58232,
+      "n_genes_unique": 57029,
+      "n_cl_ge50": 3,
+      "parquet": "HBCA_vascular_full_cpm.parquet",
+      "parquet_bytes": 681900,
+      "lib_sum_kept": 32942401.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 76.67473602294922,
+        "IFNAR2": 129.08535766601562,
+        "IFNLR1": 0.38481903076171875,
+        "IL10RB": 23.994447708129883,
+        "ISG15": 76.29492950439453,
+        "MX1": 71.5752944946289
+      },
+      "elapsed_s": 1.08
+    },
+    {
+      "atlas": "HLiCA_cholangiocyte.h5ad",
+      "source": "raw/X",
+      "n_obs": 8811,
+      "n_var_raw": 32624,
+      "n_genes_unique": 32614,
+      "n_cl_ge50": 3,
+      "parquet": "HLiCA_cholangiocyte_full_cpm.parquet",
+      "parquet_bytes": 465041,
+      "lib_sum_kept": 50455141.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 69.08989715576172,
+        "IFNAR2": 16.232755661010742,
+        "IFNLR1": 14.423977851867676,
+        "IL10RB": 7.521392822265625,
+        "ISG15": 13.71210765838623,
+        "MX1": 32.06574630737305
+      },
+      "elapsed_s": 1.13
+    },
+    {
+      "atlas": "HLiCA_endothelial.h5ad",
+      "source": "raw/X",
+      "n_obs": 86530,
+      "n_var_raw": 32624,
+      "n_genes_unique": 32614,
+      "n_cl_ge50": 8,
+      "parquet": "HLiCA_endothelial_full_cpm.parquet",
+      "parquet_bytes": 832975,
+      "lib_sum_kept": 602470086.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 79.7426528930664,
+        "IFNAR2": 31.298980712890625,
+        "IFNLR1": 0.885574996471405,
+        "IL10RB": 7.464168548583984,
+        "ISG15": 94.77149963378906,
+        "MX1": 55.60911560058594
+      },
+      "elapsed_s": 9.55
+    },
+    {
+      "atlas": "HLiCA_hepatocyte.h5ad",
+      "source": "raw/X",
+      "n_obs": 228368,
+      "n_var_raw": 32624,
+      "n_genes_unique": 32614,
+      "n_cl_ge50": 4,
+      "parquet": "HLiCA_hepatocyte_full_cpm.parquet",
+      "parquet_bytes": 647368,
+      "lib_sum_kept": 1374928343.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 53.34519958496094,
+        "IFNAR2": 14.229570388793945,
+        "IFNLR1": 39.93696594238281,
+        "IL10RB": 3.922579288482666,
+        "ISG15": 12.044041633605957,
+        "MX1": 28.213552474975586
+      },
+      "elapsed_s": 21.23
+    },
+    {
+      "atlas": "HLiCA_myeloid.h5ad",
+      "source": "raw/X",
+      "n_obs": 65575,
+      "n_var_raw": 32624,
+      "n_genes_unique": 32614,
+      "n_cl_ge50": 11,
+      "parquet": "HLiCA_myeloid_full_cpm.parquet",
+      "parquet_bytes": 1010304,
+      "lib_sum_kept": 571889922.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 86.82015991210938,
+        "IFNAR2": 45.35289764404297,
+        "IFNLR1": 6.658714771270752,
+        "IL10RB": 20.159069061279297,
+        "ISG15": 122.68291473388672,
+        "MX1": 67.95417785644531
+      },
+      "elapsed_s": 7.7
+    },
+    {
+      "atlas": "Krasnow_lung_10X.h5ad",
+      "source": "raw/X",
+      "n_obs": 65662,
+      "n_var_raw": 24769,
+      "n_genes_unique": 24769,
+      "n_cl_ge50": 40,
+      "parquet": "Krasnow_lung_10X_full_cpm.parquet",
+      "parquet_bytes": 1734022,
+      "lib_sum_kept": 526539047.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 54.994110107421875,
+        "IFNAR2": 41.212032318115234,
+        "IFNLR1": 2.8789520263671875,
+        "IL10RB": 45.691688537597656,
+        "ISG15": 137.13424682617188,
+        "MX1": 49.261070251464844
+      },
+      "elapsed_s": 6.78
+    },
+    {
+      "atlas": "TS_Vasculature_cellxgene_source.h5ad",
+      "source": "raw/X",
+      "n_obs": 42650,
+      "n_var_raw": 60606,
+      "n_genes_unique": 59410,
+      "n_cl_ge50": 20,
+      "parquet": "TS_Vasculature_cellxgene_source_full_cpm.parquet",
+      "parquet_bytes": 2269627,
+      "lib_sum_kept": 3325266315.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 72.76319885253906,
+        "IFNAR2": 15.038795471191406,
+        "IFNLR1": 0.8041067123413086,
+        "IL10RB": 9.29932975769043,
+        "ISG15": 76.54823303222656,
+        "MX1": 32.108612060546875
+      },
+      "elapsed_s": 8.2
+    },
+    {
+      "atlas": "TS_bone_marrow.h5ad",
+      "source": "raw/X",
+      "n_obs": 27112,
+      "n_var_raw": 60606,
+      "n_genes_unique": 59410,
+      "n_cl_ge50": 20,
+      "parquet": "TS_bone_marrow_full_cpm.parquet",
+      "parquet_bytes": 2385878,
+      "lib_sum_kept": 4784854389.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 69.07925415039062,
+        "IFNAR2": 18.670175552368164,
+        "IFNLR1": 2.190646171569824,
+        "IL10RB": 16.063003540039062,
+        "ISG15": 23.823627471923828,
+        "MX1": 22.95132827758789
+      },
+      "elapsed_s": 4.21
+    },
+    {
+      "atlas": "TS_kidney.h5ad",
+      "source": "raw/X",
+      "n_obs": 11376,
+      "n_var_raw": 60606,
+      "n_genes_unique": 59410,
+      "n_cl_ge50": 8,
+      "parquet": "TS_kidney_full_cpm.parquet",
+      "parquet_bytes": 1139597,
+      "lib_sum_kept": 539599407.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 76.33892822265625,
+        "IFNAR2": 17.52304458618164,
+        "IFNLR1": 7.798710346221924,
+        "IL10RB": 14.275856018066406,
+        "ISG15": 12.6714506149292,
+        "MX1": 66.56448364257812
+      },
+      "elapsed_s": 1.87
+    },
+    {
+      "atlas": "TS_large_intestine.h5ad",
+      "source": "raw/X",
+      "n_obs": 30084,
+      "n_var_raw": 60606,
+      "n_genes_unique": 59410,
+      "n_cl_ge50": 22,
+      "parquet": "TS_large_intestine_full_cpm.parquet",
+      "parquet_bytes": 2299160,
+      "lib_sum_kept": 2831558098.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 52.98880386352539,
+        "IFNAR2": 9.572328567504883,
+        "IFNLR1": 13.347546577453613,
+        "IL10RB": 6.083743095397949,
+        "ISG15": 72.59497833251953,
+        "MX1": 32.56504821777344
+      },
+      "elapsed_s": 4.37
+    },
+    {
+      "atlas": "TS_muscle.h5ad",
+      "source": "raw/X",
+      "n_obs": 46772,
+      "n_var_raw": 60606,
+      "n_genes_unique": 59410,
+      "n_cl_ge50": 23,
+      "parquet": "TS_muscle_full_cpm.parquet",
+      "parquet_bytes": 2594172,
+      "lib_sum_kept": 9529855168.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 76.1762466430664,
+        "IFNAR2": 7.100818634033203,
+        "IFNLR1": 1.1455273628234863,
+        "IL10RB": 5.8565216064453125,
+        "ISG15": 88.96601867675781,
+        "MX1": 44.714820861816406
+      },
+      "elapsed_s": 8.98
+    },
+    {
+      "atlas": "TS_prostate.h5ad",
+      "source": "raw/X",
+      "n_obs": 21030,
+      "n_var_raw": 60606,
+      "n_genes_unique": 59410,
+      "n_cl_ge50": 12,
+      "parquet": "TS_prostate_full_cpm.parquet",
+      "parquet_bytes": 1451812,
+      "lib_sum_kept": 2963189052.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 63.40060806274414,
+        "IFNAR2": 11.247684478759766,
+        "IFNLR1": 6.715406894683838,
+        "IL10RB": 9.862141609191895,
+        "ISG15": 28.5643367767334,
+        "MX1": 19.910751342773438
+      },
+      "elapsed_s": 3.68
+    },
+    {
+      "atlas": "TS_skin.h5ad",
+      "source": "raw/X",
+      "n_obs": 17786,
+      "n_var_raw": 60606,
+      "n_genes_unique": 59410,
+      "n_cl_ge50": 16,
+      "parquet": "TS_skin_full_cpm.parquet",
+      "parquet_bytes": 1972625,
+      "lib_sum_kept": 3734288219.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 81.5144271850586,
+        "IFNAR2": 11.388738632202148,
+        "IFNLR1": 15.073799133300781,
+        "IL10RB": 7.95440149307251,
+        "ISG15": 88.15597534179688,
+        "MX1": 53.58106231689453
+      },
+      "elapsed_s": 2.61
+    },
+    {
+      "atlas": "TS_small_intestine.h5ad",
+      "source": "raw/X",
+      "n_obs": 42036,
+      "n_var_raw": 60606,
+      "n_genes_unique": 59410,
+      "n_cl_ge50": 29,
+      "parquet": "TS_small_intestine_full_cpm.parquet",
+      "parquet_bytes": 2853194,
+      "lib_sum_kept": 3897605254.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 59.34814453125,
+        "IFNAR2": 8.485257148742676,
+        "IFNLR1": 14.192541122436523,
+        "IL10RB": 5.750053882598877,
+        "ISG15": 103.38859558105469,
+        "MX1": 64.97174835205078
+      },
+      "elapsed_s": 7.64
+    },
+    {
+      "atlas": "TS_testis.h5ad",
+      "source": "raw/X",
+      "n_obs": 7513,
+      "n_var_raw": 60606,
+      "n_genes_unique": 59410,
+      "n_cl_ge50": 8,
+      "parquet": "TS_testis_full_cpm.parquet",
+      "parquet_bytes": 963686,
+      "lib_sum_kept": 102227262.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 40.217010498046875,
+        "IFNAR2": 14.374557495117188,
+        "IFNLR1": 3.1938438415527344,
+        "IL10RB": 4.800967693328857,
+        "ISG15": 22.741254806518555,
+        "MX1": 29.090261459350586
+      },
+      "elapsed_s": 1.54
+    },
+    {
+      "atlas": "TS_uterus.h5ad",
+      "source": "raw/X",
+      "n_obs": 22029,
+      "n_var_raw": 60606,
+      "n_genes_unique": 59410,
+      "n_cl_ge50": 16,
+      "parquet": "TS_uterus_full_cpm.parquet",
+      "parquet_bytes": 1799135,
+      "lib_sum_kept": 2080581227.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 68.04763793945312,
+        "IFNAR2": 12.132482528686523,
+        "IFNLR1": 0.977147102355957,
+        "IL10RB": 7.103877544403076,
+        "ISG15": 317.45697021484375,
+        "MX1": 74.74971008300781
+      },
+      "elapsed_s": 3.97
+    },
+    {
+      "atlas": "b8681124_HBCA_choroid.h5ad",
+      "source": "X",
+      "n_obs": 13382,
+      "n_var_raw": 58232,
+      "n_genes_unique": 57029,
+      "n_cl_ge50": 9,
+      "parquet": "b8681124_HBCA_choroid_full_cpm.parquet",
+      "parquet_bytes": 1029929,
+      "lib_sum_kept": 398572290.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 47.745750427246094,
+        "IFNAR2": 39.15346145629883,
+        "IFNLR1": 4.522091388702393,
+        "IL10RB": 13.103730201721191,
+        "ISG15": 11.568897247314453,
+        "MX1": 19.69672393798828
+      },
+      "elapsed_s": 3.61
+    },
+    {
+      "atlas": "e6dad530_All_cell_types_of_human_eye.h5ad",
+      "source": "raw/X",
+      "n_obs": 100055,
+      "n_var_raw": 56710,
+      "n_genes_unique": 55517,
+      "n_cl_ge50": 10,
+      "parquet": "e6dad530_All_cell_types_of_human_eye_full_cpm.parquet",
+      "parquet_bytes": 1323414,
+      "lib_sum_kept": 366895293.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 42.34351348876953,
+        "IFNAR2": 75.61793518066406,
+        "IFNLR1": 11.849161148071289,
+        "IL10RB": 34.14822769165039,
+        "ISG15": 4.788170337677002,
+        "MX1": 13.42109203338623
+      },
+      "elapsed_s": 10.55
+    },
+    {
+      "atlas": "synovium_RA.h5ad",
+      "source": "raw/X",
+      "n_obs": 108717,
+      "n_var_raw": 21648,
+      "n_genes_unique": 21645,
+      "n_cl_ge50": 15,
+      "parquet": "synovium_RA_full_cpm.parquet",
+      "parquet_bytes": 667449,
+      "lib_sum_kept": 64228494.0,
+      "panel_mean_cpm": {
+        "IFNAR1": 36.83076477050781,
+        "IFNAR2": 47.77294921875,
+        "IFNLR1": 3.7378742694854736,
+        "IL10RB": 5.526817321777344,
+        "ISG15": 107.31877899169922,
+        "MX1": 31.265729904174805
+      },
+      "elapsed_s": 2.27
+    }
+  ]
+}

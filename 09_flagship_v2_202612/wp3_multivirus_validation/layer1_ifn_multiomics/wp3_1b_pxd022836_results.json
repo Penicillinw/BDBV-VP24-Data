@@ -1,0 +1,77 @@
+{
+  "wp": "WP3.1b_PXD022836_PRIMARY_GBM_PROTEOMICS",
+  "dataset": "PXD022836 (local cached *_proteins_full.tsv; 0-byte .part excluded)",
+  "n_files_parsed": 27,
+  "primary_metric": "LFQ(NSAF)",
+  "sample_inventory": {
+    "3821_B": 4,
+    "3821_K": 4,
+    "5222_A": 3,
+    "5222_K": 8,
+    "5410_A": 4,
+    "5410_B": 4
+  },
+  "receptor_detection_runs_of_total": {
+    "total_runs": 27,
+    "IFNAR1": 0,
+    "IFNAR2": 0,
+    "IFNLR1": 0,
+    "IL10RB": 0
+  },
+  "kpna156_detection_runs_of_total": {
+    "total_runs": 27,
+    "KPNA1": 27,
+    "KPNA5": 19,
+    "KPNA6": 22
+  },
+  "protein_ifn_contrasts": [
+    {
+      "line": "3821",
+      "contrast": "B_vs_K (IFNb vs Ctrl)",
+      "n_ctrl": 4,
+      "n_trt": 4,
+      "n_isg17_detected": 14,
+      "isg17_median_log2fc": -6.0199,
+      "isg17_mean_log2fc": -5.7215,
+      "isg17_pct_positive": 0.0,
+      "background_median_log2fc": 0.1587,
+      "top_isgs": {
+        "IFI44L": -1.172,
+        "IFITM1": -2.031,
+        "IFI44": -3.105,
+        "STAT1": -3.381,
+        "IFITM3": -3.553,
+        "ISG15": -4.043,
+        "OAS2": -5.854,
+        "RIGI": -6.186
+      }
+    },
+    {
+      "line": "5222",
+      "contrast": "A_vs_K (IFNa vs Ctrl)",
+      "n_ctrl": 8,
+      "n_trt": 3,
+      "n_isg17_detected": 14,
+      "isg17_median_log2fc": 6.7324,
+      "isg17_mean_log2fc": 6.3188,
+      "isg17_pct_positive": 100.0,
+      "background_median_log2fc": 0.0572,
+      "top_isgs": {
+        "MX1": 9.247,
+        "MX2": 9.087,
+        "OAS3": 8.24,
+        "IFI44L": 7.223,
+        "OAS1": 7.066,
+        "IFI44": 6.948,
+        "IFIT3": 6.762,
+        "IFIT1": 6.702
+      }
+    }
+  ],
+  "line_3821_mrna_vs_protein": null,
+  "caveats": [
+    "Only locally cached PXD022836 runs (3821 K/B, 5410 A/B, 5222 K/A) were analyzed; PRIDE FTP HTTPS directory timed out before retrieving 4114/4466/5522.",
+    "3821 pairing compares GSE163949 IFN-alpha2b RNA-seq against PXD022836 IFN-beta proteomics (both Type I IFN, same primary GBM line 3821, ligand mismatch explicitly disclosed).",
+    "Exploratory extension outside the frozen m=9 confirmatory family."
+  ]
+}

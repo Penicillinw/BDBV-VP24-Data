@@ -1,0 +1,110 @@
+[
+  {
+    "ID": "H1",
+    "Layer": "L1",
+    "Dataset": "GSE267610 + PMC12136899",
+    "Endpoint": "mRNA 20h->4h ISG17 (prot mmc8 gated)",
+    "Effect": "ISG17 4v20 ρ=+0.848 (prot blocked)",
+    "Expected": "ρ > 0",
+    "p_two": NaN,
+    "Outcome": "ACCESS_BLOCKED_PROT (mRNA PASS)",
+    "q_BH_m7": NaN,
+    "q_BH_m9_conservative": 1.0
+  },
+  {
+    "ID": "H2",
+    "Layer": "L1",
+    "Dataset": "GSE166877 + PXD022868",
+    "Endpoint": "HOS vs DBTRG ISG17 level (n=2 lines)",
+    "Effect": "Δlevel=+0.736; prot ρ=+0.718",
+    "Expected": "same_dir (+)",
+    "p_two": NaN,
+    "Outcome": "DIRECTION_MATCH_LEVEL (fold -0.27)",
+    "q_BH_m7": NaN,
+    "q_BH_m9_conservative": 1.0
+  },
+  {
+    "ID": "H3",
+    "Layer": "L1",
+    "Dataset": "GSE163949 (4 GBM lines)",
+    "Endpoint": "Baseline Δ6 -> post-IFN ISG17 level",
+    "Effect": "ρ_lvl=+0.400 (fold -0.800)",
+    "Expected": "ρ > 0",
+    "p_two": 0.75,
+    "Outcome": "NULL (underpowered n=4)",
+    "q_BH_m7": 0.875,
+    "q_BH_m9_conservative": 1.0
+  },
+  {
+    "ID": "H4",
+    "Layer": "L2",
+    "Dataset": "GSE312754 (3 MDDC donors)",
+    "Endpoint": "24hpi VP35m - WT ISG17 (paired)",
+    "Effect": "Δ=+4.092 [+2.79,+5.39]",
+    "Expected": "Δ > 0",
+    "p_two": 0.005389467869871344,
+    "Outcome": "CONFIRMED_M1_PREMISE",
+    "q_BH_m7": 0.009431568772274851,
+    "q_BH_m9_conservative": 0.012126302707210523
+  },
+  {
+    "ID": "H5",
+    "Layer": "L2",
+    "Dataset": "GSE312754 vs GSE312753",
+    "Endpoint": "DID (VP35m-WT) MDDC - A549 (24hpi)",
+    "Effect": "DID=-2.698 (z_DID=-0.558)",
+    "Expected": "M1: DID > 0",
+    "p_two": 0.0070594667069623016,
+    "Outcome": "REVERSE_M2_HEADROOM",
+    "q_BH_m7": 0.009883253389747222,
+    "q_BH_m9_conservative": 0.012707040072532143
+  },
+  {
+    "ID": "H6",
+    "Layer": "L3",
+    "Dataset": "GSE243730 bulk (NHBE)",
+    "Endpoint": "JT trend WT < 30T < dNS1 (ISG17)",
+    "Effect": "JT=48/48, z=+3.513",
+    "Expected": "ascending (+)",
+    "p_two": 0.00029997000299970003,
+    "Outcome": "CONFIRMED_GRADIENT",
+    "q_BH_m7": 0.0020997900209979003,
+    "q_BH_m9_conservative": 0.0026997300269973002
+  },
+  {
+    "ID": "H7",
+    "Layer": "L3",
+    "Dataset": "GSE243730 scRNA (k=8)",
+    "Endpoint": "Cluster Δ6 vs ISG15_nonD6 (PR8 conf.)",
+    "Effect": "ρ=+0.905 (excl. C4 +0.857)",
+    "Expected": "ρ > 0",
+    "p_two": 0.002008275505429469,
+    "Outcome": "CONFIRMED_W_VIRAL_CONFOUND",
+    "q_BH_m7": 0.004685976179335428,
+    "q_BH_m9_conservative": 0.0060248265162884075
+  },
+  {
+    "ID": "H8",
+    "Layer": "L3",
+    "Dataset": "GSE213759 (UK5 Calu3)",
+    "Endpoint": "24h AlphaOrf6KO - AlphaWT (ISG17)",
+    "Effect": "Δ=+1.038 (Rux -3.05)",
+    "Expected": "Orf6KO > WT",
+    "p_two": 0.001213314756430138,
+    "Outcome": "CONFIRMED_PATHWAY_SPEC",
+    "q_BH_m7": 0.004246601647505483,
+    "q_BH_m9_conservative": 0.0054599164039356215
+  },
+  {
+    "ID": "H9",
+    "Layer": "L1",
+    "Dataset": "GSE330155 (4 HAE donors)",
+    "Endpoint": "t=0 Δ6 -> t=6 ISG17 level (n=17)",
+    "Effect": "ρ_lvl=+0.000 (fold -0.777)",
+    "Expected": "ρ > 0",
+    "p_two": 1.0,
+    "Outcome": "NULL_LEVEL_REVERSE_FOLD_M2",
+    "q_BH_m7": 1.0,
+    "q_BH_m9_conservative": 1.0
+  }
+]

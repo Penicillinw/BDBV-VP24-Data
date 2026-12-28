@@ -1,0 +1,153 @@
+{
+  "wp": "WP5.1_R01_FIX",
+  "generated_utc": "2026-12-27T10:19:04.728683+00:00",
+  "fix_description": "Changed multi-cell noise covariance from sigma_eff^2 * (C @ C.T) to 0.5 * sigma_eff^2 * (C @ C.T) = (sigma_paired^2 / n) * (C @ C.T), removing 2x variance double-counting.",
+  "seeds": [
+    20261220,
+    20261221
+  ],
+  "max_eig_bits": 1.584962500721156,
+  "empirical_h4_mddc_sd": 0.5224260176598884,
+  "sigma_paired_opt": 0.5224260176598884,
+  "sigma_paired_con": 0.8,
+  "sigma_eff_opt_n3": 0.4265590572069867,
+  "sigma_eff_con_n3": 0.653197264742181,
+  "canonical_k4_panel_cells": [
+    "pdcs",
+    "erythrocyte progenitors",
+    "tuft cells",
+    "myonuclei"
+  ],
+  "k3_greedy_beta1_con_top2": [
+    {
+      "cell": "tuft cells",
+      "eig_con": 1.5832
+    },
+    {
+      "cell": "oocytes",
+      "eig_con": 1.58261
+    }
+  ],
+  "k2_consistency_vs_paired_scalar": {
+    "paired_eig_opt": 1.57862,
+    "multi_fixed_eig_opt": 1.5780501780466718,
+    "abs_diff_eig_opt": 0.000569821953328109,
+    "paired_p_bf10_opt": 0.99479,
+    "multi_fixed_p_bf10_opt": 0.9946666666666667,
+    "abs_diff_p_bf10_opt": 0.00012333333333325314,
+    "paired_eig_con": 1.54934,
+    "multi_fixed_eig_con": 1.549073752190446,
+    "abs_diff_eig_con": 0.0002662478095538656,
+    "paired_p_bf10_con": 0.96933,
+    "multi_fixed_p_bf10_con": 0.9701666666666666,
+    "abs_diff_p_bf10_con": 0.0008366666666665967
+  },
+  "pareto_panels": [
+    {
+      "k_cells": 2,
+      "cells": "pdcs; erythrocyte progenitors",
+      "quadrants": "High_θ_High_KPNA; Low_θ_High_KPNA",
+      "eig_bits_opt": 1.5780501780466718,
+      "frac_of_max_log2_3": 0.9956388099583813,
+      "dual_seed_rel_diff_opt": 0.00017418299244598717,
+      "p_bf3_opt": 0.9972083333333333,
+      "p_bf10_opt": 0.9946666666666667,
+      "eig_bits_con": 1.549073752190446,
+      "dual_seed_rel_diff_con": 0.0011980205324564803,
+      "p_bf3_con": 0.984,
+      "p_bf10_con": 0.9701666666666666
+    },
+    {
+      "k_cells": 3,
+      "cells": "pdcs; erythrocyte progenitors; tuft cells",
+      "quadrants": "High_θ_High_KPNA; Low_θ_High_KPNA; Low_θ_Low_KPNA",
+      "eig_bits_opt": 1.58480006117095,
+      "frac_of_max_log2_3": 0.9998975120546183,
+      "dual_seed_rel_diff_opt": 6.614895794613938e-05,
+      "p_bf3_opt": 0.9998333333333334,
+      "p_bf10_opt": 0.9998333333333334,
+      "eig_bits_con": 1.5831198153618442,
+      "dual_seed_rel_diff_con": 7.930961782627757e-05,
+      "p_bf3_con": 0.9992083333333333,
+      "p_bf10_con": 0.99875
+    },
+    {
+      "k_cells": 4,
+      "cells": "pdcs; erythrocyte progenitors; tuft cells; myonuclei",
+      "quadrants": "High_θ_High_KPNA; Low_θ_High_KPNA; Low_θ_Low_KPNA; Low_θ_High_KPNA",
+      "eig_bits_opt": 1.584962500197503,
+      "frac_of_max_log2_3": 0.9999999996696116,
+      "dual_seed_rel_diff_opt": 1.290793338947119e-10,
+      "p_bf3_opt": 1.0,
+      "p_bf10_opt": 1.0,
+      "eig_bits_con": 1.5849476253094243,
+      "dual_seed_rel_diff_con": 9.380581838864554e-06,
+      "p_bf3_con": 1.0,
+      "p_bf10_con": 1.0
+    }
+  ],
+  "power_curves_max_dual_seed_rel_diff": 0.012108794517837411,
+  "power_curves_dual_seed_pass_lt_2pct": true,
+  "min_donors_bf10_80pct_old_vs_new": {
+    "strong_1.0": {
+      "k2_pair": {
+        "old_opt": 2,
+        "new_opt": 2,
+        "old_con": 3,
+        "new_con": 2
+      },
+      "k3_triad": {
+        "old_opt": 2,
+        "new_opt": 2,
+        "old_con": 2,
+        "new_con": 2
+      },
+      "k4_quartet": {
+        "old_opt": 2,
+        "new_opt": 2,
+        "old_con": 2,
+        "new_con": 2
+      }
+    },
+    "moderate_0.5": {
+      "k2_pair": {
+        "old_opt": 4,
+        "new_opt": 2,
+        "old_con": 12,
+        "new_con": 5
+      },
+      "k3_triad": {
+        "old_opt": 2,
+        "new_opt": 2,
+        "old_con": 4,
+        "new_con": 2
+      },
+      "k4_quartet": {
+        "old_opt": 2,
+        "new_opt": 2,
+        "old_con": 3,
+        "new_con": 2
+      }
+    },
+    "weak_0.35": {
+      "k2_pair": {
+        "old_opt": 8,
+        "new_opt": 4,
+        "old_con": ">12",
+        "new_con": 12
+      },
+      "k3_triad": {
+        "old_opt": 4,
+        "new_opt": 2,
+        "old_con": 8,
+        "new_con": 4
+      },
+      "k4_quartet": {
+        "old_opt": 2,
+        "new_opt": 2,
+        "old_con": 5,
+        "new_con": 3
+      }
+    }
+  }
+}

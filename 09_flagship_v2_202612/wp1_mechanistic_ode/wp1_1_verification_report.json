@@ -1,0 +1,308 @@
+{
+  "model": "WP1.1 Full 15-state mass-action ODE + 6-state QSS reduction",
+  "elapsed_s": 1336.7,
+  "all_gates_pass": true,
+  "gates": {
+    "gate1_kpna_conservation_le_1e10": true,
+    "gate1_vp24_balance_le_1e10": true,
+    "gate1_stat1_bounds_le_1e10": true,
+    "gate2_tol_convergence_le_1e8": true,
+    "gate2_radau_vs_bdf_le_1e8": true,
+    "gate3_zero_vp24_le_1e10": true,
+    "gate3_equal_affinity_le_1e10": true,
+    "gate3_zero_kpna_m3_limit_le_1e10": true,
+    "gate3_fast_binding_converges_to_qss": true,
+    "gate3_non_negative_states": true,
+    "gate4_delta6_spearman_eq_1": true
+  },
+  "metrics": {
+    "max_kpna_conservation_rel_err": 6.047633193869194e-15,
+    "max_vp24_balance_rel_err": 4.2028196985842155e-15,
+    "max_stat1_bound_rel_err": 0.0,
+    "global_min_state_value": 0.0,
+    "max_tol_rel_diff_1e10_vs_1e12": 2.8637914779444705e-12,
+    "max_radau_vs_bdf_rel_diff": 7.089916798709989e-10,
+    "limit_v0_rel_err": 0.0,
+    "limit_equal_affinity_rel_err": 0.0,
+    "limit_zero_kpna_rel_err": 0.0,
+    "limit_zero_kpna_sn_peak": 0.0,
+    "full_vs_qss_L_isg_rel_diff": {
+      "nominal_kon": 0.0050659759136640345,
+      "fast_100x_kon": 4.967166985901987e-05
+    }
+  },
+  "hpa_alignment": {
+    "n_cell_types": 154,
+    "delta6_recompute_spearman_vs_vj_v2": 1.0,
+    "delta6_recompute_p": 0.0,
+    "delta6_recompute_max_abs_diff_4dp": 0.0,
+    "median_delta_vjv2": 0.06715,
+    "median_kpna_z": 0.08871903409010554,
+    "quadrant_counts": {
+      "Q1_highD_highK": 30,
+      "Q2_highD_lowK": 47,
+      "Q3_lowD_highK": 47,
+      "Q4_lowD_lowK": 30
+    },
+    "scales": {
+      "ri_median_geom_nCPM": 15.203417050460885,
+      "riii_median_geom_nCPM": 8.099837956034744,
+      "priming_median_log10": 1.2706772753772078,
+      "kpna_sum_median_nCPM": 153.1,
+      "stat1_median_nCPM": 75.1
+    }
+  },
+  "analytical_max_escape_diff": {
+    "KPNA1": {
+      "kd_ebov_nM": 13.3,
+      "kd_bdbv_nM": 69.7,
+      "kappa_ratio": 5.2406,
+      "vf_star_nM": 30.4468,
+      "max_delta_phi": 0.392
+    },
+    "KPNA5": {
+      "kd_ebov_nM": 9.77,
+      "kd_bdbv_nM": 43.3,
+      "kappa_ratio": 4.4319,
+      "vf_star_nM": 20.568,
+      "max_delta_phi": 0.3559
+    },
+    "KPNA6": {
+      "kd_ebov_nM": 5.33,
+      "kd_bdbv_nM": 49.0,
+      "kappa_ratio": 9.1932,
+      "vf_star_nM": 16.1608,
+      "max_delta_phi": 0.504
+    }
+  },
+  "nominal_demo_summary": {
+    "warning": "NOMINAL uncalibrated single-point parameter demo only; full 10,000-LHS + Sobol + M1/M2/M3 phase map is WP1.2.",
+    "spearman_DeltaR_vs_frozen_delta": {
+      "rho": 0.511840626845367,
+      "p": 1.1659918889168634e-11
+    },
+    "spearman_DeltaR_vs_KPNA_sum": {
+      "rho": 0.2628495202302633,
+      "p": 0.000989804206989709
+    },
+    "spearman_DeltaR_nostab_vs_frozen_delta": {
+      "rho": 0.6218525394768869
+    },
+    "DeltaR_min_median_max": [
+      0.0,
+      176.45972675406952,
+      567.987154788178
+    ],
+    "n_negative_DeltaR_nominal": 0,
+    "quadrant_medians": {
+      "Q1_highD_highK": {
+        "DeltaR": 356.5903632656174,
+        "DeltaR_no_stab": 196.53213258115974,
+        "DeltaR_IFNI_only": 240.1408422709022,
+        "DeltaR_IFNIII_only": 391.89242189580193
+      },
+      "Q2_highD_lowK": {
+        "DeltaR": 174.95417153869948,
+        "DeltaR_no_stab": 165.12140495360242,
+        "DeltaR_IFNI_only": 79.71752183590824,
+        "DeltaR_IFNIII_only": 164.2124198917584
+      },
+      "Q3_lowD_highK": {
+        "DeltaR": 158.05269059561232,
+        "DeltaR_no_stab": 99.70130932930778,
+        "DeltaR_IFNI_only": 73.62686225095734,
+        "DeltaR_IFNIII_only": 197.03956703719916
+      },
+      "Q4_lowD_lowK": {
+        "DeltaR": 50.768969917816605,
+        "DeltaR_no_stab": 51.138494932597894,
+        "DeltaR_IFNI_only": 34.802251998534246,
+        "DeltaR_IFNIII_only": 4.961823164301555
+      }
+    },
+    "top10_nominal": [
+      {
+        "rank_DeltaR_nominal": 1,
+        "rank_delta": 2,
+        "cell_type": "pdcs",
+        "quadrant": "Q1_highD_highK",
+        "DeltaR": 567.987154788178,
+        "DeltaR_no_stab": 389.3474003351671,
+        "KPNA_sum_nM": 79.00718484650555
+      },
+      {
+        "rank_DeltaR_nominal": 2,
+        "rank_delta": 7,
+        "cell_type": "urothelial cells",
+        "quadrant": "Q1_highD_highK",
+        "DeltaR": 536.045989191859,
+        "DeltaR_no_stab": 329.4758502542635,
+        "KPNA_sum_nM": 94.52645329849773
+      },
+      {
+        "rank_DeltaR_nominal": 3,
+        "rank_delta": 29,
+        "cell_type": "ocular epithelial cells",
+        "quadrant": "Q1_highD_highK",
+        "DeltaR": 524.8545504134199,
+        "DeltaR_no_stab": 254.51467581242684,
+        "KPNA_sum_nM": 104.50685826257349
+      },
+      {
+        "rank_DeltaR_nominal": 4,
+        "rank_delta": 4,
+        "cell_type": "plasma cells",
+        "quadrant": "Q1_highD_highK",
+        "DeltaR": 522.7203603056923,
+        "DeltaR_no_stab": 332.6636423655765,
+        "KPNA_sum_nM": 79.79098628347487
+      },
+      {
+        "rank_DeltaR_nominal": 5,
+        "rank_delta": 82,
+        "cell_type": "mesothelial cells",
+        "quadrant": "Q3_lowD_highK",
+        "DeltaR": 500.93369060422765,
+        "DeltaR_no_stab": 328.8382511009321,
+        "KPNA_sum_nM": 80.0522534291313
+      },
+      {
+        "rank_DeltaR_nominal": 6,
+        "rank_delta": 32,
+        "cell_type": "thymocytes",
+        "quadrant": "Q1_highD_highK",
+        "DeltaR": 479.2023248690041,
+        "DeltaR_no_stab": 276.16683868738403,
+        "KPNA_sum_nM": 90.2416721097322
+      },
+      {
+        "rank_DeltaR_nominal": 7,
+        "rank_delta": 11,
+        "cell_type": "macrophages",
+        "quadrant": "Q1_highD_highK",
+        "DeltaR": 476.65988357405445,
+        "DeltaR_no_stab": 330.16152633413094,
+        "KPNA_sum_nM": 82.61267145656434
+      },
+      {
+        "rank_DeltaR_nominal": 8,
+        "rank_delta": 115,
+        "cell_type": "podocytes",
+        "quadrant": "Q3_lowD_highK",
+        "DeltaR": 465.5901921802153,
+        "DeltaR_no_stab": 167.07887862371672,
+        "KPNA_sum_nM": 141.8680600914435
+      },
+      {
+        "rank_DeltaR_nominal": 9,
+        "rank_delta": 14,
+        "cell_type": "microglia",
+        "quadrant": "Q1_highD_highK",
+        "DeltaR": 459.8009435781868,
+        "DeltaR_no_stab": 150.44198088879853,
+        "KPNA_sum_nM": 136.32919660352712
+      },
+      {
+        "rank_DeltaR_nominal": 10,
+        "rank_delta": 18,
+        "cell_type": "epididymal basal cells",
+        "quadrant": "Q2_highD_lowK",
+        "DeltaR": 458.0173822373135,
+        "DeltaR_no_stab": 413.2407787285828,
+        "KPNA_sum_nM": 51.10385369039844
+      }
+    ],
+    "bottom10_nominal": [
+      {
+        "rank_DeltaR_nominal": 145,
+        "rank_delta": 141,
+        "cell_type": "oocytes",
+        "quadrant": "Q4_lowD_lowK",
+        "DeltaR": 0.05301346863679868,
+        "DeltaR_no_stab": 0.05529344604650532,
+        "KPNA_sum_nM": 12.018288700195951
+      },
+      {
+        "rank_DeltaR_nominal": 146,
+        "rank_delta": 145,
+        "cell_type": "adrenal medulla cells",
+        "quadrant": "Q4_lowD_lowK",
+        "DeltaR": 0.0,
+        "DeltaR_no_stab": 0.0,
+        "KPNA_sum_nM": 88.93533638145004
+      },
+      {
+        "rank_DeltaR_nominal": 147,
+        "rank_delta": 151,
+        "cell_type": "cone photoreceptor cells",
+        "quadrant": "Q3_lowD_highK",
+        "DeltaR": 0.0,
+        "DeltaR_no_stab": 0.0,
+        "KPNA_sum_nM": 106.0222077073808
+      },
+      {
+        "rank_DeltaR_nominal": 148,
+        "rank_delta": 125,
+        "cell_type": "myosatellite cells",
+        "quadrant": "Q3_lowD_highK",
+        "DeltaR": 0.0,
+        "DeltaR_no_stab": 0.0,
+        "KPNA_sum_nM": 89.71913781841934
+      },
+      {
+        "rank_DeltaR_nominal": 149,
+        "rank_delta": 154,
+        "cell_type": "erythrocytes",
+        "quadrant": "Q4_lowD_lowK",
+        "DeltaR": 0.0,
+        "DeltaR_no_stab": 0.0,
+        "KPNA_sum_nM": 16.19856303069889
+      },
+      {
+        "rank_DeltaR_nominal": 150,
+        "rank_delta": 122,
+        "cell_type": "hepatic stellate cells",
+        "quadrant": "Q4_lowD_lowK",
+        "DeltaR": 0.0,
+        "DeltaR_no_stab": 0.0,
+        "KPNA_sum_nM": 53.977792292619206
+      },
+      {
+        "rank_DeltaR_nominal": 151,
+        "rank_delta": 143,
+        "cell_type": "retinal pigment epithelial cells",
+        "quadrant": "Q4_lowD_lowK",
+        "DeltaR": 0.0,
+        "DeltaR_no_stab": 0.0,
+        "KPNA_sum_nM": 75.76747224036578
+      },
+      {
+        "rank_DeltaR_nominal": 152,
+        "rank_delta": 153,
+        "cell_type": "retinal ganglion cells",
+        "quadrant": "Q4_lowD_lowK",
+        "DeltaR": 0.0,
+        "DeltaR_no_stab": 0.0,
+        "KPNA_sum_nM": 76.70803396472894
+      },
+      {
+        "rank_DeltaR_nominal": 153,
+        "rank_delta": 113,
+        "cell_type": "respiratory ionocytes",
+        "quadrant": "Q4_lowD_lowK",
+        "DeltaR": 0.0,
+        "DeltaR_no_stab": 0.0,
+        "KPNA_sum_nM": 80.94056172436316
+      },
+      {
+        "rank_DeltaR_nominal": 154,
+        "rank_delta": 152,
+        "cell_type": "thymic myoid cells",
+        "quadrant": "Q3_lowD_highK",
+        "DeltaR": 0.0,
+        "DeltaR_no_stab": 0.0,
+        "KPNA_sum_nM": 96.61659046374919
+      }
+    ]
+  }
+}

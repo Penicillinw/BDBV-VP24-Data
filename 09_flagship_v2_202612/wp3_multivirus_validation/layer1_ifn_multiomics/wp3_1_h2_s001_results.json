@@ -1,0 +1,712 @@
+{
+  "schema": "wp3_1_h2_s001_closure@1",
+  "generated_utc": "2026-12-20T03:56:41.894483+00:00",
+  "source_zip": {
+    "path": "analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer1_ifn_multiomics\\downloads\\PMC9102229_ijms-23-05244-s001.zip",
+    "sha256": "2bdc0c8655b2c819e0a6457c17a92f646085d4945fc74293733b7434562277ac",
+    "bytes": 5107412
+  },
+  "seed": 20261220,
+  "n_boot": 10000,
+  "source_discrepancy_S1_S2": "PMC9102229 XML states Table S1=DBTRG-05MG and Table S2=HOS; inside the zip, Table S1.xlsx is actually HOS (1,065 DEGs) and Table S2.xlsx is DBTRG-05MG (7,121 DEGs, header typo 'DBRTG-05MG'). Table S3 (DBTRG) and Table S4 (HOS) match the paper text.",
+  "table_s1_s2_deg_audit": {
+    "Table_S1_HOS": {
+      "source_title": "Table S1. Differentially expressed genes between IFN-treated and untreated samples of HOS cell line. Significance threshold: FDR < 0.05",
+      "n_rows": 1065,
+      "n_dup_gene": 0,
+      "n_overlap_gse166877": 1033,
+      "spearman_rho_vs_gse166877_log2cpm_fc": 0.9924708539739583,
+      "spearman_p": 0.0,
+      "sign_agreement_IFN_vs_K": 1.0,
+      "note": "Confirms positive LogFC = IFN > Mock (NO sign flip like GSE267610)."
+    },
+    "Table_S2_DBTRG": {
+      "source_title": "Table S2. Differentially expressed genes between IFN-treated and untreated samples of DBRTG-05MG cell line. Significance threshold: FDR < 0.05",
+      "n_rows": 7121,
+      "n_dup_gene": 1,
+      "n_overlap_gse166877": 6998,
+      "spearman_rho_vs_gse166877_log2cpm_fc": 0.995876812222315,
+      "spearman_p": 0.0,
+      "sign_agreement_IFN_vs_K": 1.0,
+      "note": "Confirms positive LogFC = IFN > Mock (NO sign flip like GSE267610)."
+    }
+  },
+  "table_s3_vs_pxd022868": {
+    "n_s3_raw": 3557,
+    "n_s3_valid_gene_uniq": 3548,
+    "n_pxd_table": 3375,
+    "n_overlap": 3365,
+    "spearman_rho": 0.999999999763796,
+    "max_abs_log2FC_diff": 4.997530570038933e-06,
+    "median_abs_log2FC_diff": 2.6246768103366236e-07,
+    "exact_match_within_1e4": 3365,
+    "pxd_genes_absent_in_s3_excel_date_corruption": [
+      "MARC2",
+      "MARCH5",
+      "SEP15",
+      "SEPT10",
+      "SEPT11",
+      "SEPT2",
+      "SEPT6",
+      "SEPT7",
+      "SEPT8",
+      "SEPT9"
+    ]
+  },
+  "table_s4_hos_counts": {
+    "n_raw_rows": 4170,
+    "n_valid_gene_uniq": 4159,
+    "n_matched_gse166877": 3965
+  },
+  "table_s3_dbt_counts": {
+    "n_raw_rows": 3557,
+    "n_valid_gene_uniq": 3548,
+    "n_matched_gse166877": 3365
+  },
+  "hos_mrna_vs_protein": {
+    "all_overlap": {
+      "n": 3965,
+      "rho": 0.08089162315009861,
+      "p_two": 3.390130154211084e-07,
+      "ci95": [
+        0.048620116131075496,
+        0.11219018324033839
+      ]
+    },
+    "prot_FDR_lt005": {
+      "n": 1314,
+      "rho": 0.1657562136421728,
+      "p_two": 1.4972420295773854e-09,
+      "ci95": [
+        0.11027564372968446,
+        0.21986621976961326
+      ]
+    },
+    "abs_mrna_log2FC_gt1": {
+      "n": 43,
+      "rho": 0.0466626396858955,
+      "p_two": 0.7663651910947508,
+      "ci95": [
+        -0.27887782227656455,
+        0.3599336235227682
+      ]
+    },
+    "ISG17_FROZEN": {
+      "n": 8,
+      "rho": 0.09523809523809526,
+      "p_two": 0.8225054302036114,
+      "ci95": [
+        -0.6644609259717397,
+        0.8882038106453902
+      ]
+    },
+    "ISG17_V1B_ALT": {
+      "n": 12,
+      "rho": 0.18181818181818185,
+      "p_two": 0.5717012385276553,
+      "ci95": [
+        -0.49268944696674555,
+        0.7678572226572344
+      ]
+    },
+    "sign_concordance_abs_gt05": {
+      "n": 59,
+      "same_sign_pct": 98.31
+    }
+  },
+  "dbtrg_mrna_vs_protein_s3": {
+    "all_overlap": {
+      "n": 3365,
+      "rho": 0.12071021576584559,
+      "p_two": 2.1355602589313187e-12,
+      "ci95": [
+        0.08556004026987306,
+        0.1558616616948487
+      ]
+    },
+    "prot_FDR_lt005": {
+      "n": 1131,
+      "rho": 0.16317308068294875,
+      "p_two": 3.4185850784203065e-08,
+      "ci95": [
+        0.10443282743299839,
+        0.22006579708960033
+      ]
+    },
+    "abs_mrna_log2FC_gt1": {
+      "n": 51,
+      "rho": 0.3126696832579186,
+      "p_two": 0.025490451235835963,
+      "ci95": [
+        0.007243381268099721,
+        0.5743387705852255
+      ]
+    },
+    "ISG17_FROZEN": {
+      "n": 11,
+      "rho": 0.7181818181818183,
+      "p_two": 0.012799598068858454,
+      "ci95": [
+        0.3956896137744966,
+        0.9152481525511005
+      ]
+    },
+    "ISG17_V1B_ALT": {
+      "n": 15,
+      "rho": 0.32499999999999996,
+      "p_two": 0.23722543823723394,
+      "ci95": [
+        -0.16823754051588105,
+        0.7834072221855763
+      ]
+    },
+    "sign_concordance_abs_gt05": {
+      "n": 88,
+      "same_sign_pct": 92.05
+    }
+  },
+  "shared_proteome_dbtrg_vs_hos": {
+    "n_shared": 2875,
+    "rho": -0.16144881020830115,
+    "p_two": 3.034409849666468e-18,
+    "n_either_fdr05": 1663,
+    "rho_either_fdr05": -0.16841336881904917,
+    "p_either_fdr05": 4.773883482059838e-12
+  },
+  "panel_detection": {
+    "HOS_S4": {
+      "IFNAR1": false,
+      "IFNAR2": false,
+      "IFNLR1": false,
+      "IL10RB": false,
+      "ISG15": true,
+      "MX1": true,
+      "KPNA1": true,
+      "KPNA5": false,
+      "KPNA6": true
+    },
+    "DBTRG_S3": {
+      "IFNAR1": false,
+      "IFNAR2": false,
+      "IFNLR1": false,
+      "IL10RB": false,
+      "ISG15": true,
+      "MX1": true,
+      "KPNA1": true,
+      "KPNA5": false,
+      "KPNA6": true
+    }
+  },
+  "paired_isg17_prot_log2FC_DBTRG_vs_HOS": {
+    "ISG17_FROZEN": {
+      "n_paired": 8,
+      "genes": [
+        "ISG15",
+        "MX1",
+        "STAT1",
+        "MX2",
+        "OAS2",
+        "IFIT1",
+        "IFIT3",
+        "DDX58"
+      ],
+      "DBTRG_median_log2FC": 3.0205450219144403,
+      "HOS_median_log2FC": 3.37457401754824,
+      "DBTRG_mean_log2FC": 3.128194371013131,
+      "HOS_mean_log2FC": 3.2671621998322222,
+      "median_diff_DBTRG_minus_HOS": -0.5304032707563648,
+      "mean_diff_DBTRG_minus_HOS": -0.13896782881909098,
+      "n_DBTRG_gt_HOS": 3,
+      "wilcoxon_stat": 15.0,
+      "wilcoxon_p_two": 0.7421875
+    },
+    "ISG17_V1B_ALT": {
+      "n_paired": 11,
+      "genes": [
+        "ISG15",
+        "MX1",
+        "STAT1",
+        "MX2",
+        "OAS2",
+        "IFIT1",
+        "IFIT3",
+        "DDX58",
+        "OAS3",
+        "OASL",
+        "IFITM3"
+      ],
+      "DBTRG_median_log2FC": 2.4289618035887,
+      "HOS_median_log2FC": 2.93488716821159,
+      "DBTRG_mean_log2FC": 2.579523013410933,
+      "HOS_mean_log2FC": 2.903429571507667,
+      "median_diff_DBTRG_minus_HOS": -0.5375196790780099,
+      "mean_diff_DBTRG_minus_HOS": -0.3239065580967344,
+      "n_DBTRG_gt_HOS": 4,
+      "wilcoxon_stat": 21.0,
+      "wilcoxon_p_two": 0.3203125
+    }
+  },
+  "kpna_protein_log2FC": [
+    {
+      "gene": "KPNA1",
+      "DBTRG_prot_detected": true,
+      "DBTRG_prot_log2FC": 0.346538267351293,
+      "DBTRG_prot_fdr": 0.0367782591642548,
+      "HOS_prot_detected": true,
+      "HOS_prot_log2FC": -1.53963480670156,
+      "HOS_prot_fdr": 0.0931731320719278
+    },
+    {
+      "gene": "KPNA5",
+      "DBTRG_prot_detected": false,
+      "DBTRG_prot_log2FC": null,
+      "DBTRG_prot_fdr": null,
+      "HOS_prot_detected": false,
+      "HOS_prot_log2FC": null,
+      "HOS_prot_fdr": null
+    },
+    {
+      "gene": "KPNA6",
+      "DBTRG_prot_detected": true,
+      "DBTRG_prot_log2FC": 0.248026679320785,
+      "DBTRG_prot_fdr": 0.796163062504892,
+      "HOS_prot_detected": true,
+      "HOS_prot_log2FC": -0.821103518963571,
+      "HOS_prot_fdr": 0.0112338939689589
+    }
+  ],
+  "delta6_protein_log2FC": [
+    {
+      "gene": "IFNAR1",
+      "DBTRG_prot_detected": false,
+      "DBTRG_prot_log2FC": null,
+      "DBTRG_prot_fdr": null,
+      "HOS_prot_detected": false,
+      "HOS_prot_log2FC": null,
+      "HOS_prot_fdr": null
+    },
+    {
+      "gene": "IFNAR2",
+      "DBTRG_prot_detected": false,
+      "DBTRG_prot_log2FC": null,
+      "DBTRG_prot_fdr": null,
+      "HOS_prot_detected": false,
+      "HOS_prot_log2FC": null,
+      "HOS_prot_fdr": null
+    },
+    {
+      "gene": "IFNLR1",
+      "DBTRG_prot_detected": false,
+      "DBTRG_prot_log2FC": null,
+      "DBTRG_prot_fdr": null,
+      "HOS_prot_detected": false,
+      "HOS_prot_log2FC": null,
+      "HOS_prot_fdr": null
+    },
+    {
+      "gene": "IL10RB",
+      "DBTRG_prot_detected": false,
+      "DBTRG_prot_log2FC": null,
+      "DBTRG_prot_fdr": null,
+      "HOS_prot_detected": false,
+      "HOS_prot_log2FC": null,
+      "HOS_prot_fdr": null
+    },
+    {
+      "gene": "ISG15",
+      "DBTRG_prot_detected": true,
+      "DBTRG_prot_log2FC": 4.64830651737833,
+      "DBTRG_prot_fdr": 1.84831800223305e-55,
+      "HOS_prot_detected": true,
+      "HOS_prot_log2FC": 5.45449802374993,
+      "HOS_prot_fdr": 7.04187778462802e-24
+    },
+    {
+      "gene": "MX1",
+      "DBTRG_prot_detected": true,
+      "DBTRG_prot_log2FC": 4.51826389662235,
+      "DBTRG_prot_fdr": 1.69348142474194e-59,
+      "HOS_prot_detected": true,
+      "HOS_prot_log2FC": 5.04155075905707,
+      "HOS_prot_fdr": 4.17814850097439e-92
+    }
+  ],
+  "figure_s2_vsv_phenotype": {
+    "provenance": "vector_digitized_from_Figures_S1-S3.pdf_page2_NOT_raw_source_table",
+    "calibration_method": "exact_axis_tick_segments",
+    "y_zero_pt": 291.833,
+    "slope_units_per_pt": -0.090675,
+    "max_tick_residual_units": 0.0,
+    "n_bars": 28,
+    "note_legend_vs_plot_order": "Legend lists HOS (black), DBTRG-05MG (gray 0.574), U-251MG (tan 0.798/0.756/0.554), A172 (light gray 0.863); bars appear left-to-right as HOS, DBTRG-05MG, A172, U-251MG (matched by exact RGB fill).",
+    "caveat": "Source Figure S2 caption says 'U-251 MG and HOS cells'; visual/vector values are secondary check only, NOT in m=9.",
+    "summary_by_line": {
+      "HOS": {
+        "Control": 7.3,
+        "Interferon": 4.592,
+        "IFN_plus_Gefitinib_2uM": 3.925,
+        "drop_IFN_minus_Control": -2.708,
+        "drop_IFN_Gef_minus_Control": -3.375
+      },
+      "DBTRG-05MG": {
+        "Control": 6.633,
+        "Interferon": 1.358,
+        "IFN_plus_Gefitinib_2uM": 2.092,
+        "drop_IFN_minus_Control": -5.275,
+        "drop_IFN_Gef_minus_Control": -4.541
+      },
+      "A172": {
+        "Control": 7.1,
+        "Interferon": 1.325,
+        "IFN_plus_Gefitinib_2uM": 1.192,
+        "drop_IFN_minus_Control": -5.775,
+        "drop_IFN_Gef_minus_Control": -5.908
+      },
+      "U-251MG": {
+        "Control": 6.558,
+        "Interferon": 3.142,
+        "IFN_plus_Gefitinib_2uM": 1.425,
+        "drop_IFN_minus_Control": -3.416,
+        "drop_IFN_Gef_minus_Control": -5.133
+      }
+    },
+    "bars": [
+      {
+        "bar_group_index": 0,
+        "cell_line_by_legend_color": "HOS",
+        "fill_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "condition": "EGF_50ng",
+        "lgTCID50_per_ml_mean": 8.192,
+        "lgTCID50_per_ml_sd": 0.225
+      },
+      {
+        "bar_group_index": 0,
+        "cell_line_by_legend_color": "HOS",
+        "fill_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "condition": "EGF_25ng",
+        "lgTCID50_per_ml_mean": 8.592,
+        "lgTCID50_per_ml_sd": 0.275
+      },
+      {
+        "bar_group_index": 0,
+        "cell_line_by_legend_color": "HOS",
+        "fill_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "condition": "EGF_12ng",
+        "lgTCID50_per_ml_mean": 7.558,
+        "lgTCID50_per_ml_sd": 0.475
+      },
+      {
+        "bar_group_index": 0,
+        "cell_line_by_legend_color": "HOS",
+        "fill_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "condition": "Control",
+        "lgTCID50_per_ml_mean": 7.3,
+        "lgTCID50_per_ml_sd": 0.267
+      },
+      {
+        "bar_group_index": 0,
+        "cell_line_by_legend_color": "HOS",
+        "fill_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "condition": "Gefitinib_2uM",
+        "lgTCID50_per_ml_mean": 6.408,
+        "lgTCID50_per_ml_sd": 0.392
+      },
+      {
+        "bar_group_index": 0,
+        "cell_line_by_legend_color": "HOS",
+        "fill_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "condition": "Interferon",
+        "lgTCID50_per_ml_mean": 4.592,
+        "lgTCID50_per_ml_sd": 0.392
+      },
+      {
+        "bar_group_index": 0,
+        "cell_line_by_legend_color": "HOS",
+        "fill_rgb": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "condition": "IFN_plus_Gefitinib_2uM",
+        "lgTCID50_per_ml_mean": 3.925,
+        "lgTCID50_per_ml_sd": 0.275
+      },
+      {
+        "bar_group_index": 1,
+        "cell_line_by_legend_color": "DBTRG-05MG",
+        "fill_rgb": [
+          0.574,
+          0.574,
+          0.574
+        ],
+        "condition": "EGF_50ng",
+        "lgTCID50_per_ml_mean": 6.925,
+        "lgTCID50_per_ml_sd": 0.333
+      },
+      {
+        "bar_group_index": 1,
+        "cell_line_by_legend_color": "DBTRG-05MG",
+        "fill_rgb": [
+          0.574,
+          0.574,
+          0.574
+        ],
+        "condition": "EGF_25ng",
+        "lgTCID50_per_ml_mean": 7.025,
+        "lgTCID50_per_ml_sd": 0.175
+      },
+      {
+        "bar_group_index": 1,
+        "cell_line_by_legend_color": "DBTRG-05MG",
+        "fill_rgb": [
+          0.574,
+          0.574,
+          0.574
+        ],
+        "condition": "EGF_12ng",
+        "lgTCID50_per_ml_mean": 6.792,
+        "lgTCID50_per_ml_sd": 0.392
+      },
+      {
+        "bar_group_index": 1,
+        "cell_line_by_legend_color": "DBTRG-05MG",
+        "fill_rgb": [
+          0.574,
+          0.574,
+          0.574
+        ],
+        "condition": "Control",
+        "lgTCID50_per_ml_mean": 6.633,
+        "lgTCID50_per_ml_sd": 0.317
+      },
+      {
+        "bar_group_index": 1,
+        "cell_line_by_legend_color": "DBTRG-05MG",
+        "fill_rgb": [
+          0.574,
+          0.574,
+          0.574
+        ],
+        "condition": "Gefitinib_2uM",
+        "lgTCID50_per_ml_mean": 6.458,
+        "lgTCID50_per_ml_sd": 0.325
+      },
+      {
+        "bar_group_index": 1,
+        "cell_line_by_legend_color": "DBTRG-05MG",
+        "fill_rgb": [
+          0.574,
+          0.574,
+          0.574
+        ],
+        "condition": "Interferon",
+        "lgTCID50_per_ml_mean": 1.358,
+        "lgTCID50_per_ml_sd": 0.392
+      },
+      {
+        "bar_group_index": 1,
+        "cell_line_by_legend_color": "DBTRG-05MG",
+        "fill_rgb": [
+          0.574,
+          0.574,
+          0.574
+        ],
+        "condition": "IFN_plus_Gefitinib_2uM",
+        "lgTCID50_per_ml_mean": 2.092,
+        "lgTCID50_per_ml_sd": 0.225
+      },
+      {
+        "bar_group_index": 2,
+        "cell_line_by_legend_color": "A172",
+        "fill_rgb": [
+          0.863,
+          0.863,
+          0.863
+        ],
+        "condition": "EGF_50ng",
+        "lgTCID50_per_ml_mean": 7.225,
+        "lgTCID50_per_ml_sd": 0.275
+      },
+      {
+        "bar_group_index": 2,
+        "cell_line_by_legend_color": "A172",
+        "fill_rgb": [
+          0.863,
+          0.863,
+          0.863
+        ],
+        "condition": "EGF_25ng",
+        "lgTCID50_per_ml_mean": 7.225,
+        "lgTCID50_per_ml_sd": 0.333
+      },
+      {
+        "bar_group_index": 2,
+        "cell_line_by_legend_color": "A172",
+        "fill_rgb": [
+          0.863,
+          0.863,
+          0.863
+        ],
+        "condition": "EGF_12ng",
+        "lgTCID50_per_ml_mean": 7.125,
+        "lgTCID50_per_ml_sd": 0.375
+      },
+      {
+        "bar_group_index": 2,
+        "cell_line_by_legend_color": "A172",
+        "fill_rgb": [
+          0.863,
+          0.863,
+          0.863
+        ],
+        "condition": "Control",
+        "lgTCID50_per_ml_mean": 7.1,
+        "lgTCID50_per_ml_sd": 0.383
+      },
+      {
+        "bar_group_index": 2,
+        "cell_line_by_legend_color": "A172",
+        "fill_rgb": [
+          0.863,
+          0.863,
+          0.863
+        ],
+        "condition": "Gefitinib_2uM",
+        "lgTCID50_per_ml_mean": 5.958,
+        "lgTCID50_per_ml_sd": 0.258
+      },
+      {
+        "bar_group_index": 2,
+        "cell_line_by_legend_color": "A172",
+        "fill_rgb": [
+          0.863,
+          0.863,
+          0.863
+        ],
+        "condition": "Interferon",
+        "lgTCID50_per_ml_mean": 1.325,
+        "lgTCID50_per_ml_sd": 0.275
+      },
+      {
+        "bar_group_index": 2,
+        "cell_line_by_legend_color": "A172",
+        "fill_rgb": [
+          0.863,
+          0.863,
+          0.863
+        ],
+        "condition": "IFN_plus_Gefitinib_2uM",
+        "lgTCID50_per_ml_mean": 1.192,
+        "lgTCID50_per_ml_sd": 0.325
+      },
+      {
+        "bar_group_index": 3,
+        "cell_line_by_legend_color": "U-251MG",
+        "fill_rgb": [
+          0.798,
+          0.756,
+          0.554
+        ],
+        "condition": "EGF_50ng",
+        "lgTCID50_per_ml_mean": 8.083,
+        "lgTCID50_per_ml_sd": 0.283
+      },
+      {
+        "bar_group_index": 3,
+        "cell_line_by_legend_color": "U-251MG",
+        "fill_rgb": [
+          0.798,
+          0.756,
+          0.554
+        ],
+        "condition": "EGF_25ng",
+        "lgTCID50_per_ml_mean": 7.258,
+        "lgTCID50_per_ml_sd": 0.225
+      },
+      {
+        "bar_group_index": 3,
+        "cell_line_by_legend_color": "U-251MG",
+        "fill_rgb": [
+          0.798,
+          0.756,
+          0.554
+        ],
+        "condition": "EGF_12ng",
+        "lgTCID50_per_ml_mean": 7.058,
+        "lgTCID50_per_ml_sd": 0.325
+      },
+      {
+        "bar_group_index": 3,
+        "cell_line_by_legend_color": "U-251MG",
+        "fill_rgb": [
+          0.798,
+          0.756,
+          0.554
+        ],
+        "condition": "Control",
+        "lgTCID50_per_ml_mean": 6.558,
+        "lgTCID50_per_ml_sd": 0.283
+      },
+      {
+        "bar_group_index": 3,
+        "cell_line_by_legend_color": "U-251MG",
+        "fill_rgb": [
+          0.798,
+          0.756,
+          0.554
+        ],
+        "condition": "Gefitinib_2uM",
+        "lgTCID50_per_ml_mean": 5.525,
+        "lgTCID50_per_ml_sd": 0.275
+      },
+      {
+        "bar_group_index": 3,
+        "cell_line_by_legend_color": "U-251MG",
+        "fill_rgb": [
+          0.798,
+          0.756,
+          0.554
+        ],
+        "condition": "Interferon",
+        "lgTCID50_per_ml_mean": 3.142,
+        "lgTCID50_per_ml_sd": 0.475
+      },
+      {
+        "bar_group_index": 3,
+        "cell_line_by_legend_color": "U-251MG",
+        "fill_rgb": [
+          0.798,
+          0.756,
+          0.554
+        ],
+        "condition": "IFN_plus_Gefitinib_2uM",
+        "lgTCID50_per_ml_mean": 1.425,
+        "lgTCID50_per_ml_sd": 0.375
+      }
+    ]
+  }
+}

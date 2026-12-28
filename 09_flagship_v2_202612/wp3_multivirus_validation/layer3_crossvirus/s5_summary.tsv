@@ -1,0 +1,4 @@
+gene_set	n_screens_tested	n_members_mean_in_screen	mean_auc	median_auc	min_auc	max_auc	n_screens_auc_gt_0.5	sign_test_p_two_sided	n_screens_p_two_sided_lt_0.05	n_screens_q_bh_two_sided_lt_0.05	n_screens_q_bh_one_sided_lt_0.05	stouffer_z_one_sided	stouffer_p_two_sided	total_top30_hits	expected_top30_hits	n_screens_top30_q_lt_0.05
+ISG17_FROZEN	23	14.696	0.567787	0.575869	0.417638	0.663356	17	0.03468966484069824	4	0	0	4.271	1.945656288590795e-05	57	28.752	0
+ISG17_ALT	23	14.261	0.550785	0.562809	0.383497	0.707055	16	0.0931396484375	4	0	0	3.1019	0.0019231006315269987	46	27.903	0
+DELTA6	23	2.0	0.565849	0.570028	0.225829	0.81192	17	0.03468966484069824	0	0	0	1.5237	0.12759498377495082	4	3.928	0

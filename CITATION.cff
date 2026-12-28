@@ -1,20 +1,37 @@
 cff-version: 1.2.0
 message: "If you use these data, please cite both the manuscript and this repository."
-title: "Analysis data for: Bundibugyo virus carries a genus-exclusive four-position VP24 configuration that orders cell-type interferon restriction"
+title: "Analysis data for: Cross-scale modelling of host interferon tone predicts cell-type-specific Bundibugyo virus VP24 antagonism costs"
 abstract: >-
-  Source data for every figure, primary sequence and structural evidence,
-  host reference tables, external dataset registrations, and the analysis
-  code that generates every number reported in the associated manuscript.
-  Third-party raw data are not redistributed; they are identified by
-  repository accession and retrieval date.
+  Source data, derived analysis tables, preregistration files
+  (WP3_PREREGISTRATION_FROZEN_v1_0.json and WP3_PREREGISTRATION_AMENDMENT_v1_1.json),
+  December 2026 live sequence census and phylogenetic/ASR outputs (MAFFT 7.526,
+  IQ-TREE 2.4.0), aggregate-only Pathoplexus LAPIS surveillance tables
+  (dataVersion 1798103657), corrected Bayesian optimal experimental design outputs,
+  and figure-generation scripts accompanying the Scientific Reports manuscript,
+  together with the preserved v1.1.0 baseline archive. Third-party raw data are
+  not redistributed; restricted Pathoplexus singletons (S83L, A141V, embargoed
+  until 21 May 2027) remain strictly aggregate-only.
 type: dataset
 authors:
   - family-names: Huang
     given-names: Wenhao
     affiliation: "Nanning No.3 High School, Nanning, Guangxi, China"
-version: 1.1.0
-date-released: 2026-10-02
+    orcid: "https://orcid.org/0009-0005-7064-2038"
+version: 2.0.0
+date-released: 2026-12-28
 license: CC-BY-4.0
+repository-code: "https://github.com/Penicillinw/BDBV-VP24-Data"
+url: "https://github.com/Penicillinw/BDBV-VP24-Data"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23125404
+    description: "Zenodo archive DOI for v1.1.0 baseline snapshot"
+  - type: doi
+    value: 10.5281/zenodo.25706314
+    description: "Companion software antagcost v2.0.1 Zenodo version DOI"
+  - type: doi
+    value: 10.5281/zenodo.25439193
+    description: "Companion software antagcost Zenodo concept DOI"
 keywords:
   - Bundibugyo virus
   - VP24
@@ -22,5 +39,6 @@ keywords:
   - interferon
   - interferon-stimulated genes
   - cell-type restriction
-  - sequence conservation
+  - hierarchical empirical Bayes
+  - Bayesian optimal experimental design
   - Orthoebolavirus

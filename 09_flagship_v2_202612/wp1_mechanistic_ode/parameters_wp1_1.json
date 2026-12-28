@@ -1,0 +1,110 @@
+{
+  "kd_vp24_ebov_nM": {
+    "value": [
+      13.3,
+      9.77,
+      5.33
+    ],
+    "tag": "LIT",
+    "source": "Schwarz et al. J Virol 2017 (PMID 27974555, PMC5286879): KPNA1=13.3+-3.9, KPNA5=9.77+-1.2, KPNA6=5.33+-1.5 nM"
+  },
+  "kd_vp24_bdbv_nM": {
+    "value": [
+      69.7,
+      43.3,
+      49.0
+    ],
+    "tag": "LIT",
+    "source": "Schwarz et al. J Virol 2017 (PMID 27974555, PMC5286879): KPNA1=69.7+-11.0, KPNA5=43.3+-7.1, KPNA6=49.0+-4.2 nM"
+  },
+  "kd_ratio_bdbv_over_ebov": {
+    "KPNA1": 5.2406,
+    "KPNA5": 4.4319,
+    "KPNA6": 9.1932
+  },
+  "kd_pstat1_nM": {
+    "value": 5000.0,
+    "tag": "LIT-ORDER",
+    "source": "Xu et al. Cell Host Microbe 2014 (PMID 25121748, PMC4188415): micromolar (~1000x weaker than eVP24)"
+  },
+  "enable_kpna_stabilization": {
+    "value": true,
+    "tag": "LIT-DIR+ASSUMED-SCALE",
+    "source": "Direction from Schwarz 2017 (CHX 8h half-life assay); magnitude rho_stab swept in WP1.2 LHS"
+  },
+  "kinetic_and_pool_scales": {
+    "tag": "ASSUMED-SENSITIVITY",
+    "note": "Swept across >=1-2 orders of magnitude in WP1.2 10,000-sample LHS + Sobol"
+  },
+  "params_raw": {
+    "kd_vp24_ebov_nM": [
+      13.3,
+      9.77,
+      5.33
+    ],
+    "kd_vp24_bdbv_nM": [
+      69.7,
+      43.3,
+      49.0
+    ],
+    "kd_pstat1_nM": 5000.0,
+    "kon_vp24": 0.2,
+    "kon_pstat1": 0.02,
+    "k_imp": 6.0,
+    "k_dephos_nuc": 2.5,
+    "k_dephos_cyto": 0.5,
+    "k_phos": 0.4,
+    "r_nc": 0.25,
+    "kpna_median_pool_nM": 80.0,
+    "stat1_median_pool_nM": 200.0,
+    "use_celltype_stat1": true,
+    "sigma_v_max": 40.0,
+    "t_v_rise_h": 6.0,
+    "delta_v_free": 0.35,
+    "enable_kpna_stabilization": true,
+    "rho_stab": 0.3,
+    "u_ifn_i": 1.0,
+    "u_ifn_iii": 0.5,
+    "t_ifn_onset_h": 0.0,
+    "t_ifn_end_h": 72.0,
+    "beta_g": 2.0,
+    "delta_g": 0.08,
+    "k_g_nM": 8.0,
+    "n_hill": 2.0,
+    "beta_socs1": 1.2,
+    "beta_socs1_0": 0.02,
+    "delta_socs1": 0.35,
+    "k_socs1_nM": 10.0,
+    "eta_socs1": 0.6,
+    "beta_usp18": 1.0,
+    "beta_usp18_0": 0.01,
+    "delta_usp18": 0.05,
+    "k_usp18_nM": 10.0,
+    "eta_usp18": 0.8,
+    "t_end_h": 72.0,
+    "baseline_priming_scale": 1.0
+  },
+  "analytical_max_escape_diff": {
+    "KPNA1": {
+      "kd_ebov_nM": 13.3,
+      "kd_bdbv_nM": 69.7,
+      "kappa_ratio": 5.2406,
+      "vf_star_nM": 30.4468,
+      "max_delta_phi": 0.392
+    },
+    "KPNA5": {
+      "kd_ebov_nM": 9.77,
+      "kd_bdbv_nM": 43.3,
+      "kappa_ratio": 4.4319,
+      "vf_star_nM": 20.568,
+      "max_delta_phi": 0.3559
+    },
+    "KPNA6": {
+      "kd_ebov_nM": 5.33,
+      "kd_bdbv_nM": 49.0,
+      "kappa_ratio": 9.1932,
+      "vf_star_nM": 16.1608,
+      "max_delta_phi": 0.504
+    }
+  }
+}

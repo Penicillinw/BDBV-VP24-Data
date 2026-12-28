@@ -1,0 +1,21 @@
+{
+  "generated_utc": "2026-12-19T19:04:04.314431+00:00",
+  "files": {
+    "GSE243730_matrix.mtx.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE243nnn/GSE243730/suppl/GSE243730_matrix.mtx.gz",
+      "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer3_crossvirus\\downloads\\GSE243730_matrix.mtx.gz",
+      "bytes": 99506628,
+      "sha256": "5699503d000fa898fcfb556bc26944a34adcac7dbc895f89322eb640a10377c2",
+      "status": "downloaded",
+      "attempts": 1
+    },
+    "GSE213759_UK-4-5-6-7-8.NY-3.mRNA_counts.final.table.txt.gz": {
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE213nnn/GSE213759/suppl/GSE213759_UK-4-5-6-7-8.NY-3.mRNA_counts.final.table.txt.gz",
+      "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer3_crossvirus\\downloads\\GSE213759_UK-4-5-6-7-8.NY-3.mRNA_counts.final.table.txt.gz",
+      "bytes": 10311066,
+      "sha256": "5bba2bf12ff39043721b9bbafd702779332c6e5189e42fde8b4600f512dc5b76",
+      "status": "downloaded",
+      "attempts": 1
+    }
+  }
+}

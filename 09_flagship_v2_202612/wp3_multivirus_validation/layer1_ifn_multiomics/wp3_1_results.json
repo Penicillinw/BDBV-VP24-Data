@@ -1,0 +1,1327 @@
+{
+  "wp": "WP3.1",
+  "generated_utc": "2026-12-19T19:11:28.825073+00:00",
+  "seed": 20261220,
+  "H1": {
+    "hypothesis_id": "H1_L1_mRNA_prot_267610",
+    "dataset": "GSE267610 + PMC12136899/PXD052223",
+    "status": "PROTEOMICS_GATE_CLOSED_BY_USER_PROVIDED_MMC8",
+    "proteomics_access_note": "ALL PMC12136899 supplements mmc7-mmc13 now CLOSED (mmc8 in CHG-0017; mmc7, mmc9-13 in CHG-0020, with prior HTML/reCAPTCHA stubs backed up as *.pre_closure_stub.html). Conservative primary sensitivity in m=9 uses H1 ISG17 (n=14, rho=+0.5033, p=0.0665604, q_BH=0.09984, 5/9 pass); full proteome overlap (n=7,860, rho=+0.0566, p=5.033e-07, q_BH=4.53e-06, 6/9 pass) co-reported as secondary sensitivity. mmc9 confirms GSE267610 sign flip to machine epsilon (60,676/60,676, max|diff|<=4.44e-16); mmc7 confirms HEK293T/HEK293 sign inversion and 0/4 receptor dropout (5th proteome). PXD052223 48.05 GB raw archive remains unpacked.",
+    "edger_20h": {
+      "n_rows": 60676,
+      "n_sign_checked": 14546,
+      "sign_agreement_negated_logFC": 0.9769696136394885,
+      "panel": {
+        "DELTA6": {
+          "k": 6,
+          "m": 6,
+          "median_logFC": 0.073957757,
+          "mean_logFC": 2.133906007,
+          "genes": [
+            {
+              "gene": "IFNAR1",
+              "symbol_used": "IFNAR1",
+              "logFC_IFN_vs_Mock": 0.061020525,
+              "FDR": 1.0,
+              "CPM_Mock_mean": 124.17316149999999,
+              "CPM_IFN_mean": 128.65150593333334
+            },
+            {
+              "gene": "IFNAR2",
+              "symbol_used": "IFNAR2",
+              "logFC_IFN_vs_Mock": 0.017660231,
+              "FDR": 1.0,
+              "CPM_Mock_mean": 13.890794003333333,
+              "CPM_IFN_mean": 13.978836066666666
+            },
+            {
+              "gene": "IFNLR1",
+              "symbol_used": "IFNLR1",
+              "logFC_IFN_vs_Mock": 0.086894989,
+              "FDR": 1.0,
+              "CPM_Mock_mean": 24.66026248333333,
+              "CPM_IFN_mean": 26.00581682666667
+            },
+            {
+              "gene": "IL10RB",
+              "symbol_used": "IL10RB",
+              "logFC_IFN_vs_Mock": 0.011953873,
+              "FDR": 1.0,
+              "CPM_Mock_mean": 1.4044075206666669,
+              "CPM_IFN_mean": 1.4119412293333333
+            },
+            {
+              "gene": "ISG15",
+              "symbol_used": "ISG15",
+              "logFC_IFN_vs_Mock": 6.104904348,
+              "FDR": 0.0,
+              "CPM_Mock_mean": 3.710817694333333,
+              "CPM_IFN_mean": 255.6524625333333
+            },
+            {
+              "gene": "MX1",
+              "symbol_used": "MX1",
+              "logFC_IFN_vs_Mock": 6.521002076,
+              "FDR": 0.0,
+              "CPM_Mock_mean": 2.710415046,
+              "CPM_IFN_mean": 248.33979680000002
+            }
+          ]
+        },
+        "KPNA3": {
+          "k": 3,
+          "m": 3,
+          "median_logFC": 0.002454757,
+          "mean_logFC": 0.040486175666666666,
+          "genes": [
+            {
+              "gene": "KPNA1",
+              "symbol_used": "KPNA1",
+              "logFC_IFN_vs_Mock": 0.002454757,
+              "FDR": 1.0,
+              "CPM_Mock_mean": 97.67396777333335,
+              "CPM_IFN_mean": 97.16455005
+            },
+            {
+              "gene": "KPNA5",
+              "symbol_used": "KPNA5",
+              "logFC_IFN_vs_Mock": 0.117418527,
+              "FDR": 1.0,
+              "CPM_Mock_mean": 48.58789565666667,
+              "CPM_IFN_mean": 52.40187667666667
+            },
+            {
+              "gene": "KPNA6",
+              "symbol_used": "KPNA6",
+              "logFC_IFN_vs_Mock": 0.001585243,
+              "FDR": 1.0,
+              "CPM_Mock_mean": 156.30327533333335,
+              "CPM_IFN_mean": 155.44606253333333
+            }
+          ]
+        },
+        "STAT_FB5": {
+          "k": 5,
+          "m": 5,
+          "median_logFC": 1.889985093,
+          "mean_logFC": 1.6956994578,
+          "genes": [
+            {
+              "gene": "STAT1",
+              "symbol_used": "STAT1",
+              "logFC_IFN_vs_Mock": 2.693617905,
+              "FDR": 0.0,
+              "CPM_Mock_mean": 125.88027126666667,
+              "CPM_IFN_mean": 808.6563499
+            },
+            {
+              "gene": "STAT2",
+              "symbol_used": "STAT2",
+              "logFC_IFN_vs_Mock": 1.118932393,
+              "FDR": 3.27e-39,
+              "CPM_Mock_mean": 49.21721355,
+              "CPM_IFN_mean": 106.33666636333334
+            },
+            {
+              "gene": "IRF9",
+              "symbol_used": "IRF9",
+              "logFC_IFN_vs_Mock": 2.653003657,
+              "FDR": 1.0,
+              "CPM_Mock_mean": 0.0,
+              "CPM_IFN_mean": 0.017285454333333335
+            },
+            {
+              "gene": "SOCS1",
+              "symbol_used": "SOCS1",
+              "logFC_IFN_vs_Mock": 0.122958241,
+              "FDR": 1.0,
+              "CPM_Mock_mean": 0.45559056866666664,
+              "CPM_IFN_mean": 0.4959238700000001
+            },
+            {
+              "gene": "USP18",
+              "symbol_used": "USP18",
+              "logFC_IFN_vs_Mock": 1.889985093,
+              "FDR": 6.7600000000000006e-195,
+              "CPM_Mock_mean": 19.243451386666667,
+              "CPM_IFN_mean": 70.83082169666666
+            }
+          ]
+        },
+        "ISG17": {
+          "k": 17,
+          "m": 17,
+          "median_logFC": 6.855912575,
+          "mean_logFC": 6.676808255470588,
+          "genes": [
+            {
+              "gene": "ISG15",
+              "symbol_used": "ISG15",
+              "logFC_IFN_vs_Mock": 6.104904348,
+              "FDR": 0.0,
+              "CPM_Mock_mean": 3.710817694333333,
+              "CPM_IFN_mean": 255.6524625333333
+            },
+            {
+              "gene": "MX1",
+              "symbol_used": "MX1",
+              "logFC_IFN_vs_Mock": 6.521002076,
+              "FDR": 0.0,
+              "CPM_Mock_mean": 2.710415046,
+              "CPM_IFN_mean": 248.33979680000002
+            },
+            {
+              "gene": "MX2",
+              "symbol_used": "MX2",
+              "logFC_IFN_vs_Mock": 8.902088292,
+              "FDR": 0.0,
+              "CPM_Mock_mean": 0.07275786199999999,
+              "CPM_IFN_mean": 36.60434083333333
+            },
+            {
+              "gene": "OAS1",
+              "symbol_used": "OAS1",
+              "logFC_IFN_vs_Mock": 14.55482087,
+              "FDR": 0.0,
+              "CPM_Mock_mean": 0.0,
+              "CPM_IFN_mean": 72.49441689666666
+            },
+            {
+              "gene": "OAS2",
+              "symbol_used": "OAS2",
+              "logFC_IFN_vs_Mock": 10.86380684,
+              "FDR": 0.0,
+              "CPM_Mock_mean": 0.05028156366666667,
+              "CPM_IFN_mean": 96.95780203999999
+            },
+            {
+              "gene": "IFIT1",
+              "symbol_used": "IFIT1",
+              "logFC_IFN_vs_Mock": 7.570689781,
+              "FDR": 0.0,
+              "CPM_Mock_mean": 3.9597121550000005,
+              "CPM_IFN_mean": 746.2227904333334
+            },
+            {
+              "gene": "IFIT2",
+              "symbol_used": "IFIT2",
+              "logFC_IFN_vs_Mock": 6.855912575,
+              "FDR": 0.0,
+              "CPM_Mock_mean": 1.2235858413333334,
+              "CPM_IFN_mean": 140.3811592333333
+            },
+            {
+              "gene": "IFIT3",
+              "symbol_used": "IFIT3",
+              "logFC_IFN_vs_Mock": 7.616832652,
+              "FDR": 0.0,
+              "CPM_Mock_mean": 2.6462495796666667,
+              "CPM_IFN_mean": 512.6759775333334
+            },
+            {
+              "gene": "BST2",
+              "symbol_used": "BST2",
+              "logFC_IFN_vs_Mock": 8.589341277,
+              "FDR": 0.0,
+              "CPM_Mock_mean": 0.15770190566666667,
+              "CPM_IFN_mean": 60.87178594333333
+            },
+            {
+              "gene": "RSAD2",
+              "symbol_used": "RSAD2",
+              "logFC_IFN_vs_Mock": 8.674627241,
+              "FDR": 0.0,
+              "CPM_Mock_mean": 0.5903823806666667,
+              "CPM_IFN_mean": 244.59069789999998
+            },
+            {
+              "gene": "USP18",
+              "symbol_used": "USP18",
+              "logFC_IFN_vs_Mock": 1.889985093,
+              "FDR": 6.7600000000000006e-195,
+              "CPM_Mock_mean": 19.243451386666667,
+              "CPM_IFN_mean": 70.83082169666666
+            },
+            {
+              "gene": "STAT1",
+              "symbol_used": "STAT1",
+              "logFC_IFN_vs_Mock": 2.693617905,
+              "FDR": 0.0,
+              "CPM_Mock_mean": 125.88027126666667,
+              "CPM_IFN_mean": 808.6563499
+            },
+            {
+              "gene": "IRF7",
+              "symbol_used": "IRF7",
+              "logFC_IFN_vs_Mock": 2.29056476,
+              "FDR": 1.13e-20,
+              "CPM_Mock_mean": 0.5348897806666667,
+              "CPM_IFN_mean": 2.6165513443333333
+            },
+            {
+              "gene": "IFI27",
+              "symbol_used": "IFI27",
+              "logFC_IFN_vs_Mock": 6.923227574,
+              "FDR": 2.23e-10,
+              "CPM_Mock_mean": 0.009204255333333333,
+              "CPM_IFN_mean": 1.3497889676666668
+            },
+            {
+              "gene": "IFI6",
+              "symbol_used": "IFI6",
+              "logFC_IFN_vs_Mock": 6.455220798,
+              "FDR": 0.0,
+              "CPM_Mock_mean": 4.869465384333334,
+              "CPM_IFN_mean": 426.4191170666666
+            },
+            {
+              "gene": "DDX58",
+              "symbol_used": "DDX58",
+              "logFC_IFN_vs_Mock": 3.843536148,
+              "FDR": 0.0,
+              "CPM_Mock_mean": 16.75505284666667,
+              "CPM_IFN_mean": 239.17696123333334
+            },
+            {
+              "gene": "IFIH1",
+              "symbol_used": "IFIH1",
+              "logFC_IFN_vs_Mock": 3.155562113,
+              "FDR": 0.0,
+              "CPM_Mock_mean": 9.206784246333335,
+              "CPM_IFN_mean": 81.24604763666667
+            }
+          ]
+        }
+      }
+    },
+    "edger_4h": {
+      "n_rows": 60676,
+      "n_sign_checked": 13844,
+      "sign_agreement_negated_logFC": 0.9685062120774343,
+      "panel": {
+        "DELTA6": {
+          "k": 6,
+          "m": 6,
+          "median_logFC": 0.159028752,
+          "mean_logFC": 1.1270986633333333,
+          "genes": [
+            {
+              "gene": "IFNAR1",
+              "symbol_used": "IFNAR1",
+              "logFC_IFN_vs_Mock": 0.097183278,
+              "FDR": 1.0,
+              "CPM_Mock_mean": 124.17316149999999,
+              "CPM_IFN_mean": 132.03914156666667
+            },
+            {
+              "gene": "IFNAR2",
+              "symbol_used": "IFNAR2",
+              "logFC_IFN_vs_Mock": 0.220874226,
+              "FDR": 1.0,
+              "CPM_Mock_mean": 13.890794003333333,
+              "CPM_IFN_mean": 16.100943443333335
+            },
+            {
+              "gene": "IFNLR1",
+              "symbol_used": "IFNLR1",
+              "logFC_IFN_vs_Mock": 0.043665405,
+              "FDR": 1.0,
+              "CPM_Mock_mean": 24.66026248333333,
+              "CPM_IFN_mean": 25.262043993333332
+            },
+            {
+              "gene": "IL10RB",
+              "symbol_used": "IL10RB",
+              "logFC_IFN_vs_Mock": -0.078309565,
+              "FDR": 1.0,
+              "CPM_Mock_mean": 1.4044075206666669,
+              "CPM_IFN_mean": 1.3243933666666667
+            },
+            {
+              "gene": "ISG15",
+              "symbol_used": "ISG15",
+              "logFC_IFN_vs_Mock": 2.785994074,
+              "FDR": 1.66e-165,
+              "CPM_Mock_mean": 3.710817694333333,
+              "CPM_IFN_mean": 25.619519803333333
+            },
+            {
+              "gene": "MX1",
+              "symbol_used": "MX1",
+              "logFC_IFN_vs_Mock": 3.693184562,
+              "FDR": 2.34e-282,
+              "CPM_Mock_mean": 2.710415046,
+              "CPM_IFN_mean": 34.97169122333333
+            }
+          ]
+        },
+        "KPNA3": {
+          "k": 3,
+          "m": 3,
+          "median_logFC": 0.016269244,
+          "mean_logFC": -0.0011148073333333332,
+          "genes": [
+            {
+              "gene": "KPNA1",
+              "symbol_used": "KPNA1",
+              "logFC_IFN_vs_Mock": 0.019239135,
+              "FDR": 1.0,
+              "CPM_Mock_mean": 97.67396777333335,
+              "CPM_IFN_mean": 98.38679516
+            },
+            {
+              "gene": "KPNA5",
+              "symbol_used": "KPNA5",
+              "logFC_IFN_vs_Mock": -0.038852801,
+              "FDR": 1.0,
+              "CPM_Mock_mean": 48.58789565666667,
+              "CPM_IFN_mean": 47.00684418666666
+            },
+            {
+              "gene": "KPNA6",
+              "symbol_used": "KPNA6",
+              "logFC_IFN_vs_Mock": 0.016269244,
+              "FDR": 1.0,
+              "CPM_Mock_mean": 156.30327533333335,
+              "CPM_IFN_mean": 157.1081828
+            }
+          ]
+        },
+        "STAT_FB5": {
+          "k": 5,
+          "m": 5,
+          "median_logFC": 1.097966873,
+          "mean_logFC": 1.5215209768,
+          "genes": [
+            {
+              "gene": "STAT1",
+              "symbol_used": "STAT1",
+              "logFC_IFN_vs_Mock": 1.705584825,
+              "FDR": 1.3e-138,
+              "CPM_Mock_mean": 125.88027126666667,
+              "CPM_IFN_mean": 407.98655676666664
+            },
+            {
+              "gene": "STAT2",
+              "symbol_used": "STAT2",
+              "logFC_IFN_vs_Mock": 1.097966873,
+              "FDR": 1.48e-31,
+              "CPM_Mock_mean": 49.21721355,
+              "CPM_IFN_mean": 104.72977477333332
+            },
+            {
+              "gene": "IRF9",
+              "symbol_used": "IRF9",
+              "logFC_IFN_vs_Mock": 3.83567594,
+              "FDR": 1.0,
+              "CPM_Mock_mean": 0.0,
+              "CPM_IFN_mean": 0.040229181999999995
+            },
+            {
+              "gene": "SOCS1",
+              "symbol_used": "SOCS1",
+              "logFC_IFN_vs_Mock": 0.429497897,
+              "FDR": 1.0,
+              "CPM_Mock_mean": 0.45559056866666664,
+              "CPM_IFN_mean": 0.617655471
+            },
+            {
+              "gene": "USP18",
+              "symbol_used": "USP18",
+              "logFC_IFN_vs_Mock": 0.538879349,
+              "FDR": 1.67e-10,
+              "CPM_Mock_mean": 19.243451386666667,
+              "CPM_IFN_mean": 27.781878700000004
+            }
+          ]
+        },
+        "ISG17": {
+          "k": 17,
+          "m": 17,
+          "median_logFC": 3.175655305,
+          "mean_logFC": 3.8044019002941174,
+          "genes": [
+            {
+              "gene": "ISG15",
+              "symbol_used": "ISG15",
+              "logFC_IFN_vs_Mock": 2.785994074,
+              "FDR": 1.66e-165,
+              "CPM_Mock_mean": 3.710817694333333,
+              "CPM_IFN_mean": 25.619519803333333
+            },
+            {
+              "gene": "MX1",
+              "symbol_used": "MX1",
+              "logFC_IFN_vs_Mock": 3.693184562,
+              "FDR": 2.34e-282,
+              "CPM_Mock_mean": 2.710415046,
+              "CPM_IFN_mean": 34.97169122333333
+            },
+            {
+              "gene": "MX2",
+              "symbol_used": "MX2",
+              "logFC_IFN_vs_Mock": 4.199818524,
+              "FDR": 4.67e-33,
+              "CPM_Mock_mean": 0.07275786199999999,
+              "CPM_IFN_mean": 1.4054725043333332
+            },
+            {
+              "gene": "OAS1",
+              "symbol_used": "OAS1",
+              "logFC_IFN_vs_Mock": 10.37997767,
+              "FDR": 1.1e-120,
+              "CPM_Mock_mean": 0.0,
+              "CPM_IFN_mean": 4.065034024333333
+            },
+            {
+              "gene": "OAS2",
+              "symbol_used": "OAS2",
+              "logFC_IFN_vs_Mock": 4.354518251,
+              "FDR": 3.86e-26,
+              "CPM_Mock_mean": 0.05028156366666667,
+              "CPM_IFN_mean": 1.061235953
+            },
+            {
+              "gene": "IFIT1",
+              "symbol_used": "IFIT1",
+              "logFC_IFN_vs_Mock": 5.547796661,
+              "FDR": 0.0,
+              "CPM_Mock_mean": 3.9597121550000005,
+              "CPM_IFN_mean": 183.7903052
+            },
+            {
+              "gene": "IFIT2",
+              "symbol_used": "IFIT2",
+              "logFC_IFN_vs_Mock": 5.36878419,
+              "FDR": 0.0,
+              "CPM_Mock_mean": 1.2235858413333334,
+              "CPM_IFN_mean": 50.11703925
+            },
+            {
+              "gene": "IFIT3",
+              "symbol_used": "IFIT3",
+              "logFC_IFN_vs_Mock": 5.563741851,
+              "FDR": 0.0,
+              "CPM_Mock_mean": 2.6462495796666667,
+              "CPM_IFN_mean": 123.73003583333333
+            },
+            {
+              "gene": "BST2",
+              "symbol_used": "BST2",
+              "logFC_IFN_vs_Mock": 3.175655305,
+              "FDR": 3.86e-26,
+              "CPM_Mock_mean": 0.15770190566666667,
+              "CPM_IFN_mean": 1.4267491243333332
+            },
+            {
+              "gene": "RSAD2",
+              "symbol_used": "RSAD2",
+              "logFC_IFN_vs_Mock": 5.721770197,
+              "FDR": 0.0,
+              "CPM_Mock_mean": 0.5903823806666667,
+              "CPM_IFN_mean": 31.58690221333333
+            },
+            {
+              "gene": "USP18",
+              "symbol_used": "USP18",
+              "logFC_IFN_vs_Mock": 0.538879349,
+              "FDR": 1.67e-10,
+              "CPM_Mock_mean": 19.243451386666667,
+              "CPM_IFN_mean": 27.781878700000004
+            },
+            {
+              "gene": "STAT1",
+              "symbol_used": "STAT1",
+              "logFC_IFN_vs_Mock": 1.705584825,
+              "FDR": 1.3e-138,
+              "CPM_Mock_mean": 125.88027126666667,
+              "CPM_IFN_mean": 407.98655676666664
+            },
+            {
+              "gene": "IRF7",
+              "symbol_used": "IRF7",
+              "logFC_IFN_vs_Mock": 1.380269769,
+              "FDR": 4.98e-07,
+              "CPM_Mock_mean": 0.5348897806666667,
+              "CPM_IFN_mean": 1.387526796666667
+            },
+            {
+              "gene": "IFI27",
+              "symbol_used": "IFI27",
+              "logFC_IFN_vs_Mock": 2.414290673,
+              "FDR": 1.0,
+              "CPM_Mock_mean": 0.009204255333333333,
+              "CPM_IFN_mean": 0.05732815633333333
+            },
+            {
+              "gene": "IFI6",
+              "symbol_used": "IFI6",
+              "logFC_IFN_vs_Mock": 2.845639845,
+              "FDR": 2.28e-199,
+              "CPM_Mock_mean": 4.869465384333334,
+              "CPM_IFN_mean": 34.92755092666667
+            },
+            {
+              "gene": "DDX58",
+              "symbol_used": "DDX58",
+              "logFC_IFN_vs_Mock": 2.872367189,
+              "FDR": 5e-319,
+              "CPM_Mock_mean": 16.75505284666667,
+              "CPM_IFN_mean": 122.06508706666666
+            },
+            {
+              "gene": "IFIH1",
+              "symbol_used": "IFIH1",
+              "logFC_IFN_vs_Mock": 2.12655937,
+              "FDR": 3.06e-91,
+              "CPM_Mock_mean": 9.206784246333335,
+              "CPM_IFN_mean": 39.87242774333333
+            }
+          ]
+        }
+      }
+    },
+    "concordance_4h_vs_20h_all_expr": {
+      "n": 17072,
+      "rho": 0.22560832081006935,
+      "p_two": 6.210696895262305e-196,
+      "ci95": [
+        0.2095394017190467,
+        0.2412704677153057
+      ]
+    },
+    "concordance_4h_vs_20h_ISG17": {
+      "n": 17,
+      "rho": 0.8480392156862745,
+      "p_two": 1.706280835522461e-05,
+      "ci95": [
+        0.5643533182033569,
+        0.9726027397260272
+      ]
+    },
+    "proteomics_gate_closure": {
+      "closed_utc": "2026-12-20T03:03:07.199936+00:00",
+      "source": "user-provided PMC12136899 mmc8.xlsx (sha256 ec026458da2fd561)",
+      "n_proteins_sheet1": 9131,
+      "primary_20h": {
+        "n": 7860,
+        "rho": 0.056643297637189616,
+        "p_two": 5.033268317187619e-07,
+        "ci95": [
+          0.03368333543379017,
+          0.07948029882590257
+        ]
+      },
+      "primary_20h_prot_FDR_lt005": {
+        "n": 50,
+        "rho": 0.8782232893157261,
+        "p_two": 5.4498860550579904e-17,
+        "ci95": [
+          0.8025454263567924,
+          0.9341730258595821
+        ]
+      },
+      "primary_20h_isg17": {
+        "n": 14,
+        "rho": 0.5032967032967033,
+        "p_two": 0.06656042759911303,
+        "ci95": [
+          null,
+          null
+        ]
+      },
+      "secondary_4h": {
+        "n": 7860,
+        "rho": -0.016654918177135963,
+        "p_two": 0.13982670810677733,
+        "ci95": [
+          -0.039596101106284594,
+          0.006811944684282761
+        ]
+      },
+      "sign_concordance_20h": {
+        "n": 85,
+        "same_sign_pct": 90.59,
+        "both_sig_prot_n": 47
+      },
+      "panel_coverage": {
+        "DELTA6_in_proteome": [
+          "IFNAR1",
+          "ISG15",
+          "MX1"
+        ],
+        "DELTA6_missing": [
+          "IFNAR2",
+          "IFNLR1",
+          "IL10RB"
+        ],
+        "KPNA3_in_proteome": [
+          "KPNA1",
+          "KPNA5",
+          "KPNA6"
+        ],
+        "ISG17_in_proteome": [
+          "ISG15",
+          "MX1",
+          "MX2",
+          "OAS1",
+          "OAS2",
+          "IFIT1",
+          "IFIT2",
+          "IFIT3",
+          "BST2",
+          "RSAD2",
+          "USP18",
+          "STAT1",
+          "IRF7",
+          "DDX58",
+          "IFIH1"
+        ],
+        "ISG17_missing": [
+          "IFI27",
+          "IFI6"
+        ]
+      },
+      "results_file": "wp3_1_h1_mmc8_gate_results.json",
+      "merged_table": "wp3_1_h1_mmc8_mrna_vs_protein.tsv"
+    },
+    "proteomics_access_note_historical_pre_closure": "PMC12136899 supplementary files (mmc7-mmc12.xlsx, incl. Table S2 3.79 MB) returned HTML challenge/redirect pages from pmc.ncbi.nlm.nih.gov and HTTP 403 from europepmc.org (not bypassed); PRIDE PXD052223 only hosts IFNproteome_project_combined.zip (48.05 GB) + SDRF metadata. Therefore H1 mRNA->protein correlation is NOT computed (zero fabrication). Real PRIDE mRNA->protein validation IS executed on PXD022868 (H2, DBTRG-05MG, 3,556 proteins)!",
+    "pmc12136899_supp_closure": {
+      "closed_utc": "2026-12-20",
+      "archive_id": "CHG-0020",
+      "results_file": "wp3_1_pmc12136899_supp_results.json",
+      "mmc9_sign_flip_max_abs_diff_4h": 4.440892098500626e-16,
+      "mmc9_sign_flip_max_abs_diff_20h": 2.220446049250313e-16,
+      "mmc7_receptors_detected": "0/4",
+      "mmc7_sign_inversion_note": "raw logFC = HEK293T/HEK293 (9/9 paper-named HEK293-high genes negative; IFI16 HEK293_only -5.074)",
+      "mmc10_IFNAR1_S426_4h_FDR": 0.0375184322938785
+    }
+  },
+  "H2": {
+    "hypothesis_id": "H2_L1_panel_level_166877",
+    "dataset": "GSE166877 + PXD022868 (real PRIDE diffacto)",
+    "n_cell_lines": 2,
+    "gene_coverage": {
+      "DELTA6": 6,
+      "KPNA3": 3,
+      "STAT_FB5": 5,
+      "ISG17": 17
+    },
+    "baseline_DELTA6_zmean": {
+      "DBTRG_mean": 0.15274499555835888,
+      "HOS_mean": -1.0911824011943911,
+      "diff_DBTRG_minus_HOS": 1.24392739675275
+    },
+    "baseline_DELTA6_raw": {
+      "DBTRG_mean": 4.77574037993146,
+      "HOS_mean": 4.071014247427335,
+      "diff_DBTRG_minus_HOS": 0.704726132504125
+    },
+    "baseline_KPNA3_raw": {
+      "DBTRG_mean": 5.017649469372265,
+      "HOS_mean": 5.303307252335277
+    },
+    "ISG17_raw_log2cpm": {
+      "DBTRG_Mock": 4.463936230126377,
+      "DBTRG_IFN": 8.090733982546798,
+      "DBTRG_fold": 3.626797752420421,
+      "HOS_Mock": 3.4538444526266687,
+      "HOS_IFN": 7.354916368794993,
+      "HOS_fold": 3.9010719161683243,
+      "post_IFN_diff_DBTRG_minus_HOS": 0.7358176137518049,
+      "fold_diff_DBTRG_minus_HOS": -0.27427416374790337
+    },
+    "direction_expected_high_base_higher_post_level_z": true,
+    "direction_expected_high_base_higher_post_level_raw": true,
+    "note": "n_cell=2: effect direction & magnitude only (no inflated cross-line p-value in m=9 BH-FDR!).",
+    "pxd022868_mrna_vs_protein_all": {
+      "n": 3375,
+      "rho": 0.11937023039855182,
+      "p_two": 3.4734194462638276e-12,
+      "ci95": [
+        0.08448440190542364,
+        0.1533764261332917
+      ]
+    },
+    "pxd022868_mrna_vs_protein_fdr05": {
+      "n": 1136,
+      "rho": 0.1602338968199598,
+      "p_two": 5.6419379657166835e-08,
+      "ci95": [
+        0.09850231803537866,
+        0.22182811721950588
+      ]
+    },
+    "pxd022868_mrna_vs_protein_ISG17": {
+      "n": 11,
+      "rho": 0.7181818181818183,
+      "p_two": 0.012799598068858454,
+      "ci95": [
+        0.20173752797156783,
+        0.9320632229293442
+      ]
+    },
+    "pxd022868_panel_detection": {
+      "IFNAR1": false,
+      "IFNAR2": false,
+      "IFNLR1": false,
+      "IL10RB": false,
+      "ISG15": true,
+      "MX1": true,
+      "KPNA1": true,
+      "KPNA5": false,
+      "KPNA6": true
+    },
+    "pxd022868_ISG17_rows": [
+      {
+        "gene": "ISG15",
+        "Protein": "sp|P05161|ISG15_HUMAN",
+        "N.Pept": 7,
+        "S1": 1.0,
+        "S2": 0.0398768008346577,
+        "prot_log2FC": 4.648306517378337,
+        "prot_fdr": 1.848318002233052e-55,
+        "mrna_log2FC": 3.942296360639326
+      },
+      {
+        "gene": "MX1",
+        "Protein": "sp|P20591|MX1_HUMAN",
+        "N.Pept": 28,
+        "S1": 1.0011150308995538,
+        "S2": 0.0436868791059909,
+        "prot_log2FC": 4.518263896622355,
+        "prot_fdr": 1.6934814247419494e-59,
+        "mrna_log2FC": 4.72416782189036
+      },
+      {
+        "gene": "MX2",
+        "Protein": "sp|P20592|MX2_HUMAN",
+        "N.Pept": 27,
+        "S1": 0.4077323082494589,
+        "S2": 0.0420705064620905,
+        "prot_log2FC": 3.276741187806889,
+        "prot_fdr": 2.461219166661733e-25,
+        "mrna_log2FC": 4.58080002962042
+      },
+      {
+        "gene": "IFIT3",
+        "Protein": "sp|O14879|IFIT3_HUMAN",
+        "N.Pept": 12,
+        "S1": 1.0,
+        "S2": 0.1185951126877141,
+        "prot_log2FC": 3.075883537334645,
+        "prot_fdr": 6.447365927801327e-39,
+        "mrna_log2FC": 3.901787345241164
+      },
+      {
+        "gene": "OAS2",
+        "Protein": "sp|P29728|OAS2_HUMAN",
+        "N.Pept": 8,
+        "S1": 1.0,
+        "S2": 0.1280512723856608,
+        "prot_log2FC": 2.9652065064942463,
+        "prot_fdr": 4.940705580297227e-26,
+        "mrna_log2FC": 3.916741981092632
+      },
+      {
+        "gene": "OAS1",
+        "Protein": "sp|P00973|OAS1_HUMAN",
+        "N.Pept": 12,
+        "S1": 1.0,
+        "S2": 0.1439777854662042,
+        "prot_log2FC": 2.7960818614839598,
+        "prot_fdr": 1.3473645358263683e-24,
+        "mrna_log2FC": 4.067307629750745
+      },
+      {
+        "gene": "IFIT1",
+        "Protein": "sp|P09914|IFIT1_HUMAN",
+        "N.Pept": 16,
+        "S1": 1.0,
+        "S2": 0.1856990315358306,
+        "prot_log2FC": 2.428961803588707,
+        "prot_fdr": 1.1189839277819846e-76,
+        "mrna_log2FC": 4.209525731569513
+      },
+      {
+        "gene": "STAT1",
+        "Protein": "sp|P42224|STAT1_HUMAN",
+        "N.Pept": 17,
+        "S1": 0.5118432302339875,
+        "S2": 0.105753766420784,
+        "prot_log2FC": 2.274992956569542,
+        "prot_fdr": 6.215975961792924e-11,
+        "mrna_log2FC": 2.5652925025810136
+      },
+      {
+        "gene": "BST2",
+        "Protein": "sp|Q10589|BST2_HUMAN",
+        "N.Pept": 2,
+        "S1": 0.4464672008771015,
+        "S2": 0.0998616509056449,
+        "prot_log2FC": 2.1605515310460683,
+        "prot_fdr": 0.0342708071957667,
+        "mrna_log2FC": 3.652494981156503
+      },
+      {
+        "gene": "IFIT2",
+        "Protein": "sp|P09913|IFIT2_HUMAN",
+        "N.Pept": 3,
+        "S1": 0.9290720664558688,
+        "S2": 0.2354507235333358,
+        "prot_log2FC": 1.9803653522134448,
+        "prot_fdr": 8.905919289429872e-23,
+        "mrna_log2FC": 2.6148849080926295
+      },
+      {
+        "gene": "DDX58",
+        "Protein": "sp|O95786|DDX58_HUMAN",
+        "N.Pept": 10,
+        "S1": 0.6119492839392245,
+        "S2": 0.1712630033283259,
+        "prot_log2FC": 1.8371985623103728,
+        "prot_fdr": 3.349807246186735e-06,
+        "mrna_log2FC": 3.405226903854296
+      }
+    ],
+    "s001_zip_status": "PMC_POW_GATED_1817B_HTML_NOT_BYPASSED (no viral phenotype extracted)",
+    "s001_closure": {
+      "closed_utc": "2026-12-20",
+      "archive_id": "CHG-0020",
+      "results_file": "wp3_1_h2_s001_results.json",
+      "figure_file": "figures/fig_wp3_1_h2_dual_line_proteomics.png",
+      "table_s1_s2_xml_label_swap_detected": true,
+      "table_s3_vs_pxd022868_overlap": "3365/3375 (rho=1.0, 10 Excel date-corrupted symbols)",
+      "hos_s4_all_n": 3965,
+      "hos_s4_all_rho": 0.08089162315009861,
+      "hos_s4_isg17_frozen_n": 8,
+      "hos_s4_isg17_frozen_rho": 0.09523809523809526,
+      "hos_s4_receptors_detected": "0/4",
+      "paired_isg17_frozen_prot_diff_DBTRG_minus_HOS": -0.5304,
+      "paired_isg17_frozen_wilcoxon_p": 0.7422,
+      "fig_s2_vsv_drop_DBTRG_log10": -5.275,
+      "fig_s2_vsv_drop_HOS_log10": -2.708,
+      "fig_s2_provenance": "vector_digitized_from_Figures_S1-S3.pdf_page2_NOT_raw_source_table"
+    }
+  },
+  "H3": {
+    "hypothesis_id": "H3_L1_primary_4lines_163949",
+    "dataset": "GSE163949 (4 primary GBM lines x +/-IFNa-2b x 3 reps)",
+    "ensg_map_sha256": "9c5aba289f2d2ab17c4bfe3a2c4c4de846fb28be69136585fa267bf64e4e7596",
+    "ensg_mapped": "57660/58174",
+    "hgnc_unique": 57641,
+    "hgnc_collisions_summed": 19,
+    "gene_coverage": {
+      "DELTA6": 6,
+      "KPNA3": 3,
+      "STAT_FB5": 5,
+      "ISG17": 17
+    },
+    "all_4_lines_IFN_gt_Mock": true,
+    "line_level_spearman_DELTA6_vs_ISG17_IFN_level": {
+      "n": 4,
+      "rho": 0.39999999999999997,
+      "p_exact_perm_two": 0.75
+    },
+    "line_level_spearman_DELTA6_vs_ISG17_fold": {
+      "n": 4,
+      "rho": -0.7999999999999999,
+      "p_exact_perm_two": 0.3333333333333333
+    },
+    "line_level_spearman_KPNA3_vs_ISG17_IFN_level": {
+      "n": 4,
+      "rho": 0.39999999999999997
+    },
+    "rep_paired_slope_level": {
+      "slope": -0.1798938662918501,
+      "intercept": 8.85570133893973,
+      "se": 0.27835842768538455,
+      "t": -0.6462670011025342,
+      "df": 7,
+      "p_two": 0.5387091482006346,
+      "boot_ci95": [
+        -0.9894934087596514,
+        0.11124500236493029
+      ]
+    },
+    "rep_paired_slope_fold": {
+      "slope": -0.20802255192002614,
+      "intercept": 2.647510147895189,
+      "se": 0.574022430777887,
+      "t": -0.3623944653837381,
+      "df": 7,
+      "p_two": 0.7277513320901199,
+      "boot_ci95": [
+        -0.745077926481104,
+        1.1071618851926415
+      ]
+    },
+    "lines": [
+      {
+        "line": "3821",
+        "DELTA6_Mock_z": 0.9903203600294804,
+        "DELTA6_Mock_raw": 5.69630053309258,
+        "KPNA3_Mock_raw": 5.752888877552606,
+        "ISG17_Mock_raw": 6.23604760112299,
+        "ISG17_IFN_raw": 8.677548780506484,
+        "ISG17_fold_raw": 2.4415011793834944,
+        "ISG17_IFN_up": true
+      },
+      {
+        "line": "4114",
+        "DELTA6_Mock_z": -0.28542899766852575,
+        "DELTA6_Mock_raw": 4.764701542456041,
+        "KPNA3_Mock_raw": 5.078236861577053,
+        "ISG17_Mock_raw": 6.0138682762797755,
+        "ISG17_IFN_raw": 6.812575231310935,
+        "ISG17_fold_raw": 0.7987069550311592,
+        "ISG17_IFN_up": true
+      },
+      {
+        "line": "4446",
+        "DELTA6_Mock_z": -0.6001859347305974,
+        "DELTA6_Mock_raw": 4.092775158264243,
+        "KPNA3_Mock_raw": 4.40156182666768,
+        "ISG17_Mock_raw": 4.543561913453978,
+        "ISG17_IFN_raw": 7.8474004096317005,
+        "ISG17_fold_raw": 3.3038384961777227,
+        "ISG17_IFN_up": true
+      },
+      {
+        "line": "5522",
+        "DELTA6_Mock_z": -1.0738325532496753,
+        "DELTA6_Mock_raw": 3.1967649839937025,
+        "KPNA3_Mock_raw": 5.380474608821495,
+        "ISG17_Mock_raw": 2.5410004400567208,
+        "ISG17_IFN_raw": 6.989771685573909,
+        "ISG17_fold_raw": 4.448771245517188,
+        "ISG17_IFN_up": true
+      }
+    ],
+    "pxd022906_status": "NOT_ANALYZED_OPTIONAL (PXD022836 120/120 runs analyzed in WP3.1b v2)"
+  },
+  "H9": {
+    "hypothesis_id": "H9_L1_primary_scrna_hae_330155",
+    "dataset": "GSE330155",
+    "minor": {
+      "n_genes": 18160,
+      "n_cols": 202,
+      "n_paired_rows": 66,
+      "n_cell_types": 17,
+      "coverage": {
+        "DELTA6": 6,
+        "KPNA3": 3,
+        "STAT_FB5": 5,
+        "ISG17": 17
+      },
+      "sanity_check_ISG17_means": {
+        "0": 4.5197379904693165,
+        "2": 8.897625725122573,
+        "6": 9.994245254378223
+      },
+      "sanity_check_ascending_0_2_6": true,
+      "sanity_check_per_donor": {
+        "A": {
+          "t0": 4.947241155459004,
+          "t2": 8.880867359600785,
+          "t6": 10.019348025599225,
+          "asc": true
+        },
+        "B": {
+          "t0": 4.68246492945924,
+          "t2": 8.882603607907125,
+          "t6": 10.120294573750835,
+          "asc": true
+        },
+        "C": {
+          "t0": 3.6459857172845136,
+          "t2": 9.020925140374898,
+          "t6": 10.063313923935732,
+          "asc": true
+        },
+        "E": {
+          "t0": 4.803260159674506,
+          "t2": 8.80512100640032,
+          "t6": 9.781439160072544,
+          "asc": true
+        }
+      },
+      "ct_mean_DELTA6_t0_vs_ISG17_t6": {
+        "n": 17,
+        "rho": 0.0,
+        "p_two": 1.0,
+        "ci95": [
+          -0.6014858508234179,
+          0.6304667061901266
+        ]
+      },
+      "ct_mean_DELTA6_t0_vs_ISG17_fold6": {
+        "n": 17,
+        "rho": -0.7769607843137256,
+        "p_two": 0.00024331533106465515,
+        "ci95": [
+          -0.9628712871287128,
+          -0.4057410511829387
+        ]
+      },
+      "ct_mean_DELTA6_t0_vs_ISG17_t2": {
+        "n": 17,
+        "rho": -0.21568627450980393,
+        "p_two": 0.4057406886339276,
+        "ci95": [
+          -0.7277227722772278,
+          0.3671262124265155
+        ]
+      },
+      "ct_mean_KPNA3_t0_vs_ISG17_t6": {
+        "n": 17,
+        "rho": -0.27450980392156865,
+        "p_two": 0.28629837865879204,
+        "ci95": [
+          -0.7379532472896869,
+          0.36987569761542344
+        ]
+      },
+      "donor_fe_slope_t6": {
+        "slope": 0.021772004858128982,
+        "intercept": 10.0057343574347,
+        "se": 0.07876046204015827,
+        "t": 0.2764331784522532,
+        "df": 61,
+        "p_two": 0.783149847338988,
+        "boot_ci95": [
+          -0.027164306256996174,
+          0.06621605392387009
+        ]
+      },
+      "donor_fe_slope_fold6": {
+        "slope": -0.7694515973181051,
+        "intercept": 5.021481681402069,
+        "se": 0.11905964573587041,
+        "t": -6.4627405244015765,
+        "df": 61,
+        "p_two": 1.9251648612557223e-08,
+        "boot_ci95": [
+          -0.9223794020123662,
+          -0.569885128141535
+        ]
+      },
+      "per_donor": {
+        "A": {
+          "n_ct": 16,
+          "rho_t6": 0.17941176470588235,
+          "rho_t2": 0.11176470588235293,
+          "rho_fold6": -0.38235294117647056,
+          "rho_kpna_t6": -0.3558823529411765
+        },
+        "B": {
+          "n_ct": 16,
+          "rho_t6": 0.014705882352941175,
+          "rho_t2": 0.07941176470588236,
+          "rho_fold6": -0.5264705882352941,
+          "rho_kpna_t6": 0.1176470588235294
+        },
+        "C": {
+          "n_ct": 17,
+          "rho_t6": 0.15686274509803924,
+          "rho_t2": 0.19117647058823534,
+          "rho_fold6": -0.7696078431372549,
+          "rho_kpna_t6": -0.16176470588235298
+        },
+        "E": {
+          "n_ct": 17,
+          "rho_t6": 0.01715686274509804,
+          "rho_t2": -0.2573529411764706,
+          "rho_fold6": -0.465686274509804,
+          "rho_kpna_t6": 0.08333333333333334
+        }
+      },
+      "multimethod_t0_to_t6": {
+        "DELTA6": {
+          "rho_t6_ISG15_nonD6": 0.1593137254901961,
+          "p_t6_nonD6": 0.5413616326261632,
+          "rho_fold6_nonD6": -0.41421568627450983,
+          "p_fold6_nonD6": 0.09833118794961318,
+          "rho_t6_ISG17": 0.14705882352941177
+        },
+        "KPNA3_equal": {
+          "rho_t6_ISG15_nonD6": -0.3308823529411765,
+          "p_t6_nonD6": 0.194542528266613,
+          "rho_fold6_nonD6": -0.21568627450980393,
+          "p_fold6_nonD6": 0.4057406886339276,
+          "rho_t6_ISG17": -0.41666666666666674
+        },
+        "KPNA3_kappa_wt": {
+          "rho_t6_ISG15_nonD6": -0.32598039215686275,
+          "p_t6_nonD6": 0.20163694355296405,
+          "rho_fold6_nonD6": -0.18872549019607845,
+          "p_fold6_nonD6": 0.4681922842798525,
+          "rho_t6_ISG17": -0.41421568627450983
+        },
+        "STAT_FB5": {
+          "rho_t6_ISG15_nonD6": -0.2034313725490196,
+          "p_t6_nonD6": 0.4335552308263205,
+          "rho_fold6_nonD6": -0.5171568627450981,
+          "p_fold6_nonD6": 0.03351135213888932,
+          "rho_t6_ISG17": -0.1985294117647059
+        },
+        "ssGSEA_HallIFNA": {
+          "rho_t6_ISG15_nonD6": 0.35539215686274517,
+          "p_t6_nonD6": 0.16154091235760815,
+          "rho_fold6_nonD6": -0.08088235294117649,
+          "p_fold6_nonD6": 0.7576329086921563,
+          "rho_t6_ISG17": 0.31617647058823534
+        },
+        "GSVA_HallIFNA": {
+          "rho_t6_ISG15_nonD6": 0.12254901960784316,
+          "p_t6_nonD6": 0.639378272107459,
+          "rho_fold6_nonD6": -0.4803921568627451,
+          "p_fold6_nonD6": 0.05096160005232442,
+          "rho_t6_ISG17": 0.06127450980392158
+        },
+        "PROGENy_JAKSTAT": {
+          "rho_t6_ISG15_nonD6": 0.16666666666666669,
+          "p_t6_nonD6": 0.5226031535880373,
+          "rho_fold6_nonD6": -0.34558823529411764,
+          "p_fold6_nonD6": 0.17425156925857002,
+          "rho_t6_ISG17": 0.11764705882352941
+        },
+        "CytoSig_IFNL1": {
+          "rho_t6_ISG15_nonD6": -0.04411764705882353,
+          "p_t6_nonD6": 0.8664832749198726,
+          "rho_fold6_nonD6": -0.6568627450980393,
+          "p_fold6_nonD6": 0.004174786387665709,
+          "rho_t6_ISG17": -0.07352941176470588
+        },
+        "CytoSig_IFNG": {
+          "rho_t6_ISG15_nonD6": 0.15686274509803924,
+          "p_t6_nonD6": 0.5476805847029369,
+          "rho_fold6_nonD6": -0.5049019607843138,
+          "p_fold6_nonD6": 0.038721048878706255,
+          "rho_t6_ISG17": 0.08823529411764706
+        }
+      }
+    },
+    "major": {
+      "n_genes": 15876,
+      "n_cols": 72,
+      "n_paired_rows": 24,
+      "n_cell_types": 6,
+      "coverage": {
+        "DELTA6": 6,
+        "KPNA3": 3,
+        "STAT_FB5": 5,
+        "ISG17": 17
+      },
+      "sanity_check_ISG17_means": {
+        "0": 4.790506254377546,
+        "2": 8.701096862826592,
+        "6": 9.855732071323327
+      },
+      "sanity_check_ascending_0_2_6": true,
+      "sanity_check_per_donor": {
+        "A": {
+          "t0": 5.2921441126993995,
+          "t2": 8.752185391930958,
+          "t6": 9.787791109648634,
+          "asc": true
+        },
+        "B": {
+          "t0": 4.699242878482105,
+          "t2": 8.73809529290879,
+          "t6": 10.196705609749065,
+          "asc": true
+        },
+        "C": {
+          "t0": 3.902928353953861,
+          "t2": 8.802315124693353,
+          "t6": 9.820820507897473,
+          "asc": true
+        },
+        "E": {
+          "t0": 5.267709672374822,
+          "t2": 8.511791641773264,
+          "t6": 9.617611057998142,
+          "asc": true
+        }
+      },
+      "ct_mean_DELTA6_t0_vs_ISG17_t6": {
+        "n_ct": 6,
+        "rho": -0.5428571428571429,
+        "p_two": 0.2972222222222222,
+        "p_method": "exact_perm"
+      },
+      "ct_mean_DELTA6_t0_vs_ISG17_fold6": {
+        "n_ct": 6,
+        "rho": -0.8285714285714287,
+        "p_two": 0.058333333333333334,
+        "p_method": "exact_perm"
+      },
+      "ct_mean_DELTA6_t0_vs_ISG17_t2": {
+        "n_ct": 6,
+        "rho": -0.5428571428571429,
+        "p_two": 0.2972222222222222,
+        "p_method": "exact_perm"
+      },
+      "ct_mean_KPNA3_t0_vs_ISG17_t6": {
+        "n_ct": 6,
+        "rho": -1.0
+      },
+      "donor_fe_slope_t6": {
+        "slope": -0.19770808040042517,
+        "intercept": 9.787791109648639,
+        "se": 0.13670925035229387,
+        "t": -1.4461938741595024,
+        "df": 19,
+        "p_two": 0.1644181927914249,
+        "boot_ci95": [
+          -0.5703289203497048,
+          -0.06571822322273435
+        ]
+      },
+      "donor_fe_slope_fold6": {
+        "slope": -0.7028256555884773,
+        "intercept": 4.495646996949235,
+        "se": 0.2298585396328587,
+        "t": -3.0576443090218217,
+        "df": 19,
+        "p_two": 0.006477962627129493,
+        "boot_ci95": [
+          -1.435357095698016,
+          -0.37613673447532014
+        ]
+      },
+      "per_donor": {
+        "A": {
+          "n_ct": 6,
+          "rho_t6": -0.6571428571428573,
+          "rho_t2": -0.14285714285714288,
+          "rho_fold6": -0.7714285714285715,
+          "rho_kpna_t6": -0.4285714285714286
+        },
+        "B": {
+          "n_ct": 6,
+          "rho_t6": -0.028571428571428574,
+          "rho_t2": -0.6,
+          "rho_fold6": -0.8285714285714287,
+          "rho_kpna_t6": -0.2
+        },
+        "C": {
+          "n_ct": 6,
+          "rho_t6": -0.48571428571428577,
+          "rho_t2": -0.2571428571428572,
+          "rho_fold6": -0.6571428571428573,
+          "rho_kpna_t6": -0.7142857142857143
+        },
+        "E": {
+          "n_ct": 6,
+          "rho_t6": -0.08571428571428573,
+          "rho_t2": -0.6,
+          "rho_fold6": -0.48571428571428577,
+          "rho_kpna_t6": -0.2
+        }
+      },
+      "multimethod_t0_to_t6": {}
+    }
+  }
+}

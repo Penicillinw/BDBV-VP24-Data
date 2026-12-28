@@ -1,0 +1,47 @@
+gsm	genotype	cond	title	DELTA6_raw	KPNA3_raw	STAT_FB5_raw	ISG17_raw
+GSM9352426	AXL	VP35m	RNA-seq: A549 cells with AXL knocked out by CRISPR-Cas9  infected by EBOV/VP35m at 24hpi rep1	6.49482	5.07718	7.48362	9.23314
+GSM9352427	AXL	VP35m	RNA-seq: A549 cells with AXL knocked out by CRISPR-Cas9  infected by EBOV/VP35m at 24hpi rep2	6.47213	5.12894	7.4627	9.22497
+GSM9352428	AXL	VP35m	RNA-seq: A549 cells with AXL knocked out by CRISPR-Cas9  infected by EBOV/VP35m at 24hpi rep3	6.50564	5.12	7.45106	9.21901
+GSM9352429	AXL	Mock	RNA-seq: A549 cells with AXL knocked out by CRISPR-Cas9  Mock  infected at 24hpi rep1	3.61284	4.98137	4.30752	2.51995
+GSM9352430	AXL	Mock	RNA-seq: A549 cells with AXL knocked out by CRISPR-Cas9  Mock  infected at 24hpi rep2	3.40575	5.0253	4.19154	2.21542
+GSM9352431	AXL	Mock	RNA-seq: A549 cells with AXL knocked out by CRISPR-Cas9  Mock  infected at 24hpi rep3	3.32927	4.98816	4.21517	2.20174
+GSM9352432	CXCL11	VP35m	RNA-seq: A549 cells with CXCL11 knocked out by CRISPR-Cas9  infected by EBOV/VP35m at 24hpi rep1	6.314	5.05651	7.35223	9.0141
+GSM9352433	CXCL11	VP35m	RNA-seq: A549 cells with CXCL11 knocked out by CRISPR-Cas9  infected by EBOV/VP35m at 24hpi rep2	6.31862	5.02446	7.37705	9.01408
+GSM9352434	CXCL11	VP35m	RNA-seq: A549 cells with CXCL11 knocked out by CRISPR-Cas9  infected by EBOV/VP35m at 24hpi rep3	6.38192	5.10148	7.34604	9.02391
+GSM9352435	CXCL11	Mock	RNA-seq: A549 cells with CXCL11 knocked out by CRISPR-Cas9  Mock  infected at 24hpi rep1	3.18462	5.06139	4.18179	2.10673
+GSM9352436	CXCL11	Mock	RNA-seq: A549 cells with CXCL11 knocked out by CRISPR-Cas9  Mock  infected at 24hpi rep2	3.17206	4.97224	4.09376	2.00189
+GSM9352437	CXCL11	Mock	RNA-seq: A549 cells with CXCL11 knocked out by CRISPR-Cas9  Mock  infected at 24hpi rep3	3.15705	5.10271	4.08672	2.01527
+GSM9352438	IDO1	VP35m	RNA-seq: A549 cells with IDO1 knocked out by CRISPR-Cas9  infected by EBOV/VP35m at 24hpi rep1	6.25449	5.00476	7.41329	8.95937
+GSM9352439	IDO1	VP35m	RNA-seq: A549 cells with IDO1 knocked out by CRISPR-Cas9  infected by EBOV/VP35m at 24hpi rep2	6.26416	5.08278	7.46846	8.94577
+GSM9352440	IDO1	VP35m	RNA-seq: A549 cells with IDO1 knocked out by CRISPR-Cas9  infected by EBOV/VP35m at 24hpi rep3	6.2786	5.00083	7.36961	9.01
+GSM9352441	IDO1	Mock	RNA-seq: A549 cells with IDO1 knocked out by CRISPR-Cas9  Mock  infected at 24hpi rep1	3.15548	5.02612	4.13632	1.90484
+GSM9352442	IDO1	Mock	RNA-seq: A549 cells with IDO1 knocked out by CRISPR-Cas9  Mock  infected at 24hpi rep2	3.1419	5.01401	4.14774	1.91359
+GSM9352443	IDO1	Mock	RNA-seq: A549 cells with IDO1 knocked out by CRISPR-Cas9  Mock  infected at 24hpi rep3	3.96588	5.03392	4.60563	3.35786
+GSM9352444	IL-27	VP35m	RNA-seq: A549 cells with IL-27 knocked out by CRISPR-Cas9  infected by EBOV/VP35m at 24hpi rep1	6.29271	4.98795	7.00329	8.68276
+GSM9352445	IL-27	VP35m	RNA-seq: A549 cells with IL-27 knocked out by CRISPR-Cas9  infected by EBOV/VP35m at 24hpi rep2	6.23646	4.97119	6.83978	8.43115
+GSM9352446	IL-27	VP35m	RNA-seq: A549 cells with IL-27 knocked out by CRISPR-Cas9  infected by EBOV/VP35m at 24hpi rep3	6.21331	4.97286	6.75797	8.40239
+GSM9352447	IL-27	Mock	RNA-seq: A549 cells with IL-27 knocked out by CRISPR-Cas9  Mock  infected at 24hpi rep1	3.14435	4.93148	4.18242	1.80628
+GSM9352448	IL-27	Mock	RNA-seq: A549 cells with IL-27 knocked out by CRISPR-Cas9  Mock  infected at 24hpi rep2	3.07049	4.91149	4.18258	1.76574
+GSM9352449	IL-27	Mock	RNA-seq: A549 cells with IL-27 knocked out by CRISPR-Cas9  Mock  infected at 24hpi rep3	3.08442	4.934	4.19663	1.76181
+GSM9352450	LRRC25	VP35m	RNA-seq: A549 cells with LRRC25 knocked out by CRISPR-Cas9  infected by EBOV/VP35m at 24hpi rep1	6.25548	4.95309	6.86944	8.32577
+GSM9352451	LRRC25	VP35m	RNA-seq: A549 cells with LRRC25 knocked out by CRISPR-Cas9  infected by EBOV/VP35m at 24hpi rep2	6.19849	5.06374	6.80909	8.27766
+GSM9352452	LRRC25	VP35m	RNA-seq: A549 cells with LRRC25 knocked out by CRISPR-Cas9  infected by EBOV/VP35m at 24hpi rep3	6.17331	4.98642	6.78254	8.2899
+GSM9352453	LRRC25	Mock	RNA-seq: A549 cells with LRRC25 knocked out by CRISPR-Cas9  Mock  infected at 24hpi rep1	3.09303	5.00005	4.22757	1.8042
+GSM9352454	LRRC25	Mock	RNA-seq: A549 cells with LRRC25 knocked out by CRISPR-Cas9  Mock  infected at 24hpi rep2	3.06039	4.91288	4.18032	1.6113
+GSM9352455	LRRC25	Mock	RNA-seq: A549 cells with LRRC25 knocked out by CRISPR-Cas9  Mock  infected at 24hpi rep3	3.05045	4.92863	4.22449	1.71203
+GSM9352456	TRAC	VP35m	RNA-seq: A549 cells with TRAC knocked out by CRISPR-Cas9  infected by EBOV/VP35m at 24hpi rep1	6.31331	5.03367	7.13753	8.72647
+GSM9352457	TRAC	VP35m	RNA-seq: A549 cells with TRAC knocked out by CRISPR-Cas9  infected by EBOV/VP35m at 24hpi rep2	6.35802	5.15892	7.30187	8.77793
+GSM9352458	TRAC	VP35m	RNA-seq: A549 cells with TRAC knocked out by CRISPR-Cas9  infected by EBOV/VP35m at 24hpi rep3	6.33108	5.12402	7.10376	8.72948
+GSM9352459	TRAC	Mock	RNA-seq: A549 cells with TRAC knocked out by CRISPR-Cas9  Mock  infected at 24hpi rep1	3.11017	5.06707	4.09827	1.61449
+GSM9352460	TRAC	Mock	RNA-seq: A549 cells with TRAC knocked out by CRISPR-Cas9  Mock  infected at 24hpi rep2	3.0766	5.07672	4.07601	1.65349
+GSM9352461	TRAC	Mock	RNA-seq: A549 cells with TRAC knocked out by CRISPR-Cas9  Mock  infected at 24hpi rep3	3.09339	5.00359	4.05725	1.65981
+GSM9352462	WT	WT	RNA-seq: A549 cells infected by EBOV at 24hpi rep1	3.23958	5.10753	4.06781	1.643
+GSM9352463	WT	WT	RNA-seq: A549 cells infected by EBOV at 24hpi rep2	3.50896	5.03998	4.06839	1.88376
+GSM9352464	WT	WT	RNA-seq: A549 cells infected by EBOV at 24hpi rep3	3.2594	5.07061	3.9662	1.5539
+GSM9352465	WT	VP35m	RNA-seq: A549 cells infected by EBOV/VP35m at 24hpi rep1	6.18872	5.09389	7.04359	8.44312
+GSM9352466	WT	VP35m	RNA-seq: A549 cells infected by EBOV/VP35m at 24hpi rep2	6.25863	5.01682	6.92516	8.50185
+GSM9352467	WT	VP35m	RNA-seq: A549 cells infected by EBOV/VP35m at 24hpi rep3	6.26115	4.97708	6.94688	8.50683
+GSM9352468	WT	Mock	RNA-seq: A549 cells Mock infected  at 24hpi rep1	3.13449	4.93276	4.09452	1.61177
+GSM9352469	WT	Mock	RNA-seq: A549 cells Mock infected  at 24hpi rep2	3.08848	5.05636	4.12385	1.69953
+GSM9352470	WT	Mock	RNA-seq: A549 cells Mock infected  at 24hpi rep3	3.07151	5.03723	4.15305	1.58667
+GSM9352471	WT	Mock	RNA-seq: A549 cells Mock infected  at 24hpi rep4	3.08177	5.02394	4.11243	1.59705

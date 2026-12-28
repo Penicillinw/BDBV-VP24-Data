@@ -1,0 +1,554 @@
+{
+  "schema": "wp3_1_h1_mmc8_gate@1",
+  "generated_utc": "2026-12-20T03:03:07.199936+00:00",
+  "source_file": {
+    "user_original_path": "<LOCAL_USER_DIR>\\Downloads\\mmc8.xlsx",
+    "copied_to": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer1_ifn_multiomics\\downloads\\PMC12136899_mmc8.xlsx",
+    "sha256": "ec026458da2fd561e5c0bb9fb7ce669fa7ffe33c86081d7393125f75e6c9a862",
+    "bytes": 3792014,
+    "sheets": [
+      "test result, IFNa vs mock",
+      "search result, proteinGroups"
+    ],
+    "sheet1_shape": [
+      9131,
+      12
+    ],
+    "sheet2_shape": [
+      10184,
+      35
+    ],
+    "sheet1_columns": [
+      "GeneName",
+      "Protein.ID",
+      "logFC_IFNa.4h",
+      "AveExpr_IFNa.4h",
+      "P.Value_IFNa.4h",
+      "FDR_IFNa.4h",
+      "ON.OFF_IFNa.4h",
+      "logFC_IFNa.20h",
+      "AveExpr_IFNa.20h",
+      "P.Value_IFNa.20h",
+      "FDR_IFNa.20h",
+      "ON.OFF_IFNa.20h"
+    ],
+    "prev_html_stub_backup": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer1_ifn_multiomics\\downloads\\PMC12136899_mmc8.pre_closure_recaptcha.html",
+    "prev_html_stub_sha256": "02028f1948639390c0468cc8400057669afa3570e788ed1354025463c0028e97"
+  },
+  "counts": {
+    "proteins_total": 9131,
+    "dup_gene_names": 0,
+    "prot_NA_logFC_4h": 675,
+    "prot_NA_logFC_20h": 675,
+    "prot_onoff": {
+      "4h": {
+        "NA": 9049,
+        "mock_only": 56,
+        "IFN_only": 26
+      },
+      "20h": {
+        "NA": 9050,
+        "mock_only": 48,
+        "IFN_only": 33
+      }
+    },
+    "mrna_genes": 60642,
+    "overlap_genes": 8456,
+    "mrna_genes_absent_from_proteome": 52186
+  },
+  "seed": 20261220,
+  "n_boot": 10000,
+  "statistics": {
+    "primary_20h_all_overlap": {
+      "n": 7860,
+      "rho": 0.056643297637189616,
+      "p_two": 5.033268317187619e-07,
+      "ci95": [
+        0.03368333543379017,
+        0.07948029882590257
+      ]
+    },
+    "primary_20h_mrna_expr_cpm_gt1": {
+      "n": 7555,
+      "rho": 0.06273521697458587,
+      "p_two": 4.83191059809264e-08,
+      "ci95": [
+        0.03948151034337952,
+        0.08665477852174476
+      ]
+    },
+    "primary_20h_prot_FDR_lt005": {
+      "n": 50,
+      "rho": 0.8782232893157261,
+      "p_two": 5.4498860550579904e-17,
+      "ci95": [
+        0.8025454263567924,
+        0.9341730258595821
+      ]
+    },
+    "primary_20h_abs_mrna_fc_gt1": {
+      "n": 124,
+      "rho": 0.7054573035041793,
+      "p_two": 5.838052122277096e-20,
+      "ci95": [
+        0.6031331458804977,
+        0.7930363227406455
+      ]
+    },
+    "primary_20h_isg17": {
+      "n": 14,
+      "rho": 0.5032967032967033,
+      "p_two": 0.06656042759911303,
+      "ci95": [
+        null,
+        null
+      ]
+    },
+    "secondary_4h_all_overlap": {
+      "n": 7860,
+      "rho": -0.016654918177135963,
+      "p_two": 0.13982670810677733,
+      "ci95": [
+        -0.039596101106284594,
+        0.006811944684282761
+      ]
+    },
+    "secondary_4h_prot_FDR_lt005": {
+      "n": 0,
+      "rho": null,
+      "p_two": null,
+      "ci95": [
+        null,
+        null
+      ]
+    },
+    "secondary_4h_isg17": {
+      "n": 14,
+      "rho": 0.24395604395604395,
+      "p_two": 0.400624803916119,
+      "ci95": [
+        null,
+        null
+      ]
+    },
+    "secondary_4h_abs_mrna_fc_gt1": {
+      "n": 104,
+      "rho": 0.13186133170613945,
+      "p_two": 0.18210271335766315,
+      "ci95": [
+        -0.07293736332315993,
+        0.33237174351551846
+      ]
+    },
+    "sign_concordance_20h": {
+      "n": 85,
+      "same_sign_pct": 90.59,
+      "both_sig_prot_n": 47
+    },
+    "sign_concordance_4h": {
+      "n": 37,
+      "same_sign_pct": 64.86,
+      "both_sig_prot_n": 40
+    },
+    "panel_gene_level": [
+      {
+        "gene": "IFNAR1",
+        "in_proteome": true,
+        "mrna_logFC_4h": 0.0971833,
+        "mrna_FDR_4h": 1.0,
+        "mrna_logFC_20h": 0.0610205,
+        "mrna_FDR_20h": 1.0,
+        "prot_logFC_4h": null,
+        "prot_FDR_4h": null,
+        "prot_logFC_20h": null,
+        "prot_FDR_20h": null,
+        "prot_ONOFF_20h": null
+      },
+      {
+        "gene": "IFNAR2",
+        "in_proteome": false
+      },
+      {
+        "gene": "IFNLR1",
+        "in_proteome": false
+      },
+      {
+        "gene": "IL10RB",
+        "in_proteome": false
+      },
+      {
+        "gene": "ISG15",
+        "in_proteome": true,
+        "mrna_logFC_4h": 2.78599,
+        "mrna_FDR_4h": 1.66e-165,
+        "mrna_logFC_20h": 6.1049,
+        "mrna_FDR_20h": 0.0,
+        "prot_logFC_4h": 0.842456932436228,
+        "prot_FDR_4h": 0.807974798171051,
+        "prot_logFC_20h": 4.96654665994264,
+        "prot_FDR_20h": 0.0233413699941871,
+        "prot_ONOFF_20h": null
+      },
+      {
+        "gene": "MX1",
+        "in_proteome": true,
+        "mrna_logFC_4h": 3.69318,
+        "mrna_FDR_4h": 2.34e-282,
+        "mrna_logFC_20h": 6.521,
+        "mrna_FDR_20h": 0.0,
+        "prot_logFC_4h": 2.745909,
+        "prot_FDR_4h": 0.7220942,
+        "prot_logFC_20h": 8.494859,
+        "prot_FDR_20h": 0.06026889,
+        "prot_ONOFF_20h": null
+      },
+      {
+        "gene": "KPNA1",
+        "in_proteome": true,
+        "mrna_logFC_4h": 0.0192391,
+        "mrna_FDR_4h": 1.0,
+        "mrna_logFC_20h": 0.00245476,
+        "mrna_FDR_20h": 1.0,
+        "prot_logFC_4h": 0.28928279576526,
+        "prot_FDR_4h": 0.819456131310816,
+        "prot_logFC_20h": 0.31206169125209,
+        "prot_FDR_20h": 0.801999524414563,
+        "prot_ONOFF_20h": null
+      },
+      {
+        "gene": "KPNA5",
+        "in_proteome": true,
+        "mrna_logFC_4h": -0.0388528,
+        "mrna_FDR_4h": 1.0,
+        "mrna_logFC_20h": 0.117419,
+        "mrna_FDR_20h": 1.0,
+        "prot_logFC_4h": -0.440578130954048,
+        "prot_FDR_4h": 0.735888262941107,
+        "prot_logFC_20h": -0.33174011858058,
+        "prot_FDR_20h": 0.79368295719898,
+        "prot_ONOFF_20h": null
+      },
+      {
+        "gene": "KPNA6",
+        "in_proteome": true,
+        "mrna_logFC_4h": 0.0162692,
+        "mrna_FDR_4h": 1.0,
+        "mrna_logFC_20h": 0.00158524,
+        "mrna_FDR_20h": 1.0,
+        "prot_logFC_4h": -0.0406280803497765,
+        "prot_FDR_4h": 0.940631320288601,
+        "prot_logFC_20h": 0.0128554661374096,
+        "prot_FDR_20h": 0.957485233485477,
+        "prot_ONOFF_20h": null
+      },
+      {
+        "gene": "MX2",
+        "in_proteome": true,
+        "mrna_logFC_4h": 4.19982,
+        "mrna_FDR_4h": 4.67e-33,
+        "mrna_logFC_20h": 8.90209,
+        "mrna_FDR_20h": 0.0,
+        "prot_logFC_4h": 3.552714e-15,
+        "prot_FDR_4h": 0.9604531,
+        "prot_logFC_20h": 4.510118,
+        "prot_FDR_20h": 0.0002250891,
+        "prot_ONOFF_20h": "IFN_only"
+      },
+      {
+        "gene": "OAS1",
+        "in_proteome": true,
+        "mrna_logFC_4h": 10.38,
+        "mrna_FDR_4h": 1.0999999999999999e-120,
+        "mrna_logFC_20h": 14.5548,
+        "mrna_FDR_20h": 0.0,
+        "prot_logFC_4h": 0.7658724,
+        "prot_FDR_4h": 0.7720606,
+        "prot_logFC_20h": 6.084458,
+        "prot_FDR_20h": 0.003618194,
+        "prot_ONOFF_20h": "IFN_only"
+      },
+      {
+        "gene": "OAS2",
+        "in_proteome": true,
+        "mrna_logFC_4h": 4.35452,
+        "mrna_FDR_4h": 3.86e-26,
+        "mrna_logFC_20h": 10.8638,
+        "mrna_FDR_20h": 0.0,
+        "prot_logFC_4h": 0.0,
+        "prot_FDR_4h": 0.9604531,
+        "prot_logFC_20h": 6.964748,
+        "prot_FDR_20h": 1.231119e-05,
+        "prot_ONOFF_20h": "IFN_only"
+      },
+      {
+        "gene": "IFIT1",
+        "in_proteome": true,
+        "mrna_logFC_4h": 5.5478,
+        "mrna_FDR_4h": 0.0,
+        "mrna_logFC_20h": 7.57069,
+        "mrna_FDR_20h": 0.0,
+        "prot_logFC_4h": 2.62698196578433,
+        "prot_FDR_4h": 0.492385660711198,
+        "prot_logFC_20h": 6.30302320631344,
+        "prot_FDR_20h": 0.00336680707909134,
+        "prot_ONOFF_20h": null
+      },
+      {
+        "gene": "IFIT2",
+        "in_proteome": true,
+        "mrna_logFC_4h": 5.36878,
+        "mrna_FDR_4h": 0.0,
+        "mrna_logFC_20h": 6.85591,
+        "mrna_FDR_20h": 0.0,
+        "prot_logFC_4h": 4.19899872719187,
+        "prot_FDR_4h": 0.486945764012237,
+        "prot_logFC_20h": 8.38393194226289,
+        "prot_FDR_20h": 0.00437266171228616,
+        "prot_ONOFF_20h": null
+      },
+      {
+        "gene": "IFIT3",
+        "in_proteome": true,
+        "mrna_logFC_4h": 5.56374,
+        "mrna_FDR_4h": 0.0,
+        "mrna_logFC_20h": 7.61683,
+        "mrna_FDR_20h": 0.0,
+        "prot_logFC_4h": 3.4838797988307,
+        "prot_FDR_4h": 0.518164194280369,
+        "prot_logFC_20h": 8.61146729636264,
+        "prot_FDR_20h": 0.0133315845634801,
+        "prot_ONOFF_20h": null
+      },
+      {
+        "gene": "BST2",
+        "in_proteome": true,
+        "mrna_logFC_4h": 3.17566,
+        "mrna_FDR_4h": 3.86e-26,
+        "mrna_logFC_20h": 8.58934,
+        "mrna_FDR_20h": 0.0,
+        "prot_logFC_4h": -0.45118422891964,
+        "prot_FDR_4h": 0.921536112770541,
+        "prot_logFC_20h": 4.34328891660536,
+        "prot_FDR_20h": 0.058181289406642,
+        "prot_ONOFF_20h": null
+      },
+      {
+        "gene": "RSAD2",
+        "in_proteome": true,
+        "mrna_logFC_4h": 5.72177,
+        "mrna_FDR_4h": 0.0,
+        "mrna_logFC_20h": 8.67463,
+        "mrna_FDR_20h": 0.0,
+        "prot_logFC_4h": null,
+        "prot_FDR_4h": null,
+        "prot_logFC_20h": null,
+        "prot_FDR_20h": null,
+        "prot_ONOFF_20h": null
+      },
+      {
+        "gene": "USP18",
+        "in_proteome": true,
+        "mrna_logFC_4h": 0.538879,
+        "mrna_FDR_4h": 1.67e-10,
+        "mrna_logFC_20h": 1.88999,
+        "mrna_FDR_20h": 6.7600000000000006e-195,
+        "prot_logFC_4h": 1.456918,
+        "prot_FDR_4h": 0.6397765,
+        "prot_logFC_20h": 4.547078,
+        "prot_FDR_20h": 0.02717751,
+        "prot_ONOFF_20h": null
+      },
+      {
+        "gene": "STAT1",
+        "in_proteome": true,
+        "mrna_logFC_4h": 1.70558,
+        "mrna_FDR_4h": 1.3e-138,
+        "mrna_logFC_20h": 2.69362,
+        "mrna_FDR_20h": 0.0,
+        "prot_logFC_4h": 0.432982,
+        "prot_FDR_4h": 0.7195584,
+        "prot_logFC_20h": 2.199299,
+        "prot_FDR_20h": 0.00748281,
+        "prot_ONOFF_20h": null
+      },
+      {
+        "gene": "IRF7",
+        "in_proteome": true,
+        "mrna_logFC_4h": 1.38027,
+        "mrna_FDR_4h": 4.98e-07,
+        "mrna_logFC_20h": 2.29056,
+        "mrna_FDR_20h": 1.13e-20,
+        "prot_logFC_4h": 0.0773385091546537,
+        "prot_FDR_4h": 0.956286239368656,
+        "prot_logFC_20h": 4.0693568467169,
+        "prot_FDR_20h": 0.0711917946699501,
+        "prot_ONOFF_20h": null
+      },
+      {
+        "gene": "IFI27",
+        "in_proteome": false
+      },
+      {
+        "gene": "IFI6",
+        "in_proteome": false
+      },
+      {
+        "gene": "DDX58",
+        "in_proteome": true,
+        "mrna_logFC_4h": 2.87237,
+        "mrna_FDR_4h": 5e-319,
+        "mrna_logFC_20h": 3.84354,
+        "mrna_FDR_20h": 0.0,
+        "prot_logFC_4h": 1.25657436750062,
+        "prot_FDR_4h": 0.522824751022865,
+        "prot_logFC_20h": 3.86433950010735,
+        "prot_FDR_20h": 0.00580421640034095,
+        "prot_ONOFF_20h": null
+      },
+      {
+        "gene": "IFIH1",
+        "in_proteome": true,
+        "mrna_logFC_4h": 2.12656,
+        "mrna_FDR_4h": 3.06e-91,
+        "mrna_logFC_20h": 3.15556,
+        "mrna_FDR_20h": 0.0,
+        "prot_logFC_4h": 0.850101930915837,
+        "prot_FDR_4h": 0.542861157288665,
+        "prot_logFC_20h": 3.07025466716521,
+        "prot_FDR_20h": 0.00479893200151385,
+        "prot_ONOFF_20h": null
+      }
+    ],
+    "panel_coverage": {
+      "DELTA6_in_proteome": [
+        "IFNAR1",
+        "ISG15",
+        "MX1"
+      ],
+      "DELTA6_missing": [
+        "IFNAR2",
+        "IFNLR1",
+        "IL10RB"
+      ],
+      "KPNA3_in_proteome": [
+        "KPNA1",
+        "KPNA5",
+        "KPNA6"
+      ],
+      "ISG17_in_proteome": [
+        "ISG15",
+        "MX1",
+        "MX2",
+        "OAS1",
+        "OAS2",
+        "IFIT1",
+        "IFIT2",
+        "IFIT3",
+        "BST2",
+        "RSAD2",
+        "USP18",
+        "STAT1",
+        "IRF7",
+        "DDX58",
+        "IFIH1"
+      ],
+      "ISG17_missing": [
+        "IFI27",
+        "IFI6"
+      ]
+    },
+    "top_protein_20h_by_FDR": [
+      {
+        "gene": "OAS2",
+        "logFC_20h": 10.8638,
+        "prot_logFC_20h": 6.9647,
+        "prot_FDR_20h": 0.0
+      },
+      {
+        "gene": "PARP10",
+        "logFC_20h": 6.0032,
+        "prot_logFC_20h": 7.2927,
+        "prot_FDR_20h": 0.0
+      },
+      {
+        "gene": "OASL",
+        "logFC_20h": 7.0028,
+        "prot_logFC_20h": 4.7412,
+        "prot_FDR_20h": 0.0
+      },
+      {
+        "gene": "IFI44L",
+        "logFC_20h": 9.2868,
+        "prot_logFC_20h": 6.2608,
+        "prot_FDR_20h": 0.0
+      },
+      {
+        "gene": "SP110",
+        "logFC_20h": 2.8676,
+        "prot_logFC_20h": 3.0528,
+        "prot_FDR_20h": 0.0
+      },
+      {
+        "gene": "MX2",
+        "logFC_20h": 8.9021,
+        "prot_logFC_20h": 4.5101,
+        "prot_FDR_20h": 0.0002
+      },
+      {
+        "gene": "DDX60",
+        "logFC_20h": 4.0329,
+        "prot_logFC_20h": 4.1574,
+        "prot_FDR_20h": 0.0002
+      },
+      {
+        "gene": "IFI44",
+        "logFC_20h": 10.4665,
+        "prot_logFC_20h": 8.1313,
+        "prot_FDR_20h": 0.0003
+      },
+      {
+        "gene": "DDX60L",
+        "logFC_20h": 3.4516,
+        "prot_logFC_20h": 4.0687,
+        "prot_FDR_20h": 0.0005
+      },
+      {
+        "gene": "IFITM3",
+        "logFC_20h": 4.2129,
+        "prot_logFC_20h": 3.1638,
+        "prot_FDR_20h": 0.0009
+      },
+      {
+        "gene": "HERC6",
+        "logFC_20h": 2.3622,
+        "prot_logFC_20h": 4.5268,
+        "prot_FDR_20h": 0.001
+      },
+      {
+        "gene": "EPSTI1",
+        "logFC_20h": 3.239,
+        "prot_logFC_20h": 3.7366,
+        "prot_FDR_20h": 0.0013
+      },
+      {
+        "gene": "PLSCR1",
+        "logFC_20h": 2.5039,
+        "prot_logFC_20h": 1.8982,
+        "prot_FDR_20h": 0.0014
+      },
+      {
+        "gene": "OAS3",
+        "logFC_20h": 4.381,
+        "prot_logFC_20h": 2.6586,
+        "prot_FDR_20h": 0.0025
+      },
+      {
+        "gene": "USP41",
+        "logFC_20h": 2.1955,
+        "prot_logFC_20h": 4.022,
+        "prot_FDR_20h": 0.0033
+      }
+    ]
+  },
+  "interpretation_note": "H1 preregistered primary metric = Spearman rho between IFN-vs-Mock mRNA logFC (20h, sign-fixed as -logFC_raw) and IFNa-vs-mock protein logFC (20h). Positive rho supports mRNA-level ranking transfer to protein; magnitude is attenuated relative to mRNA-only concordance by protein level, measurement noise, and proteome coverage."
+}

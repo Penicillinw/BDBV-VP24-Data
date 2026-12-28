@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0",
+  "preregistration_id": "WP3_PREREG_FLAGSHIP_B_v1.0",
+  "frozen_date": "2026-12-19",
+  "status": "FROZEN_BEFORE_OUTCOME_ANALYSIS",
+  "active_baseline_package": {
+    "path": "投稿包_VirologyJournal_v2_20261212/",
+    "snapshot_manifest": "_coord/round_FLAGSHIP_UPGRADE_20261219/vj_v2_baseline_snapshot.sha256",
+    "file_count": 39,
+    "known_preexisting_postbuild_edits_vs_internal_sums": [
+      "Cover_Letter_VirologyJournal.docx",
+      "Manuscript_VirologyJournal_Research_v2_20261212.docx"
+    ]
+  },
+  "historical_frozen_archive": {
+    "path": "投稿包_Virology_v20_20261024/",
+    "file_count": 44
+  },
+  "frozen_gene_sets": {
+    "DELTA6": ["IFNAR1", "IFNAR2", "IFNLR1", "IL10RB", "ISG15", "MX1"],
+    "DELTA6_subcomponents": {
+      "TYPE_I": ["IFNAR1", "IFNAR2"],
+      "TYPE_III": ["IFNLR1", "IL10RB"],
+      "PRIMING": ["ISG15", "MX1"]
+    },
+    "KPNA3": ["KPNA1", "KPNA5", "KPNA6"],
+    "STAT_FB5": ["STAT1", "STAT2", "IRF9", "SOCS1", "USP18"],
+    "ISG17": [
+      "ISG15", "MX1", "MX2", "OAS1", "OAS2", "IFIT1", "IFIT2", "IFIT3",
+      "BST2", "RSAD2", "USP18", "STAT1", "IRF7", "IFI27", "IFI6", "DDX58", "IFIH1"
+    ]
+  },
+  "global_rules": {
+    "two_sided_tests": true,
+    "multiplicity_method": "Benjamini-Hochberg FDR across primary confirmatory family (m=8)",
+    "fdr_threshold": 0.05,
+    "bootstrap_replicates": 10000,
+    "count_normalization": "full-gene-space CPM -> log2(CPM + 1)",
+    "min_delta6_genes_for_primary": 4,
+    "min_isg17_genes_for_primary": 12,
+    "report_all_null_and_reverse_findings": true,
+    "disallow_posthoc_filtering_or_sign_flip": true,
+    "dataset_specific_overrides": {
+      "GSE267610_edgeR_logFC_sign_fix": "CPM1=IFN, CPM2=Mock -> logFC_IFN_vs_Mock = -1 * logFC_raw",
+      "GSE312754_replicate_structure": "3 donors x 2 technical reps; aggregate or model donor random effect (never pool technical reps as n=6)",
+      "GSE213759_batch_control": "UK5 matched batch for primary AlphaOrf6KO vs Alpha WT vs AlphaOrf9bKO contrast"
+    }
+  },
+  "dataset_admissions": {
+    "GSE267610": {"layer": "L1", "status": "PASS", "blindness": "NAIVE", "linked_proteomics": "PXD052223"},
+    "GSE166877": {"layer": "L1", "status": "PASS", "blindness": "NAIVE", "linked_proteomics": "PXD022868"},
+    "GSE163949": {"layer": "L1", "status": "PASS", "blindness": "NAIVE", "linked_proteomics": ["PXD022836", "PXD022906"], "note": "raw FASTQ lost; 24 per-sample ENSG counts.txt.gz available"},
+    "GSE330155": {"layer": "L1", "status": "PARTIAL", "blindness": "NAIVE", "condition": "verify mock/unstimulated presence in 21.6MB pseudobulk.xlsx at WP3.1 Step 0"},
+    "GSE300073": {"layer": "L2", "status": "EXCLUDE", "blindness": "NON-NAIVE", "reason": "unlabeled well IDs MG-MA-13..30; no map in 11 PMC12698023 supplements; R2c failed; VJ v2 Ref 15"},
+    "GSE298600": {"layer": "L2", "status": "EXCLUDE", "blindness": "NON-NAIVE", "reason": "unlabeled well IDs S1..S9; no map in 11 PMC12698023 supplements; R2c failed; VJ v2 Ref 15"},
+    "PMC13056009": {"layer": "L2", "status": "PARTIAL", "blindness": "NAIVE", "reason": "RT-qPCR + IFN-beta ELISA only; no GEO/SRA matrix"},
+    "GSE100839": {"layer": "L2", "status": "PARTIAL", "blindness": "NON-NAIVE", "reason": "previously analyzed in VJ v2 Ref 22 and gapd_rpe_ebov.py"},
+    "GSE312754": {"layer": "L2", "status": "PASS", "blindness": "NAIVE", "download_mode": "36 per-GSM quant.sf.gz (~110MB total; skip 2.89GB RAW.tar)"},
+    "GSE312753": {"layer": "L2", "status": "PASS", "blindness": "NAIVE", "download_mode": "46 per-GSM quant.sf.gz (~160MB total; skip 14.4GB RAW.tar); primary=WT A549"},
+    "GSE243730": {"layer": "L3", "status": "PASS", "blindness": "NAIVE", "components": ["bulk 28 sample cols incl Mock/IFN/WT/30T/dNS1", "scRNA 10342 cells (94.9MB mtx deferred to WP3.3)"]},
+    "GSE215433": {"layer": "L3", "status": "EXCLUDE", "blindness": "NAIVE", "reason": "RAW.tar contains only viral periscope sgRNA counts (0 host genes); replaced by GSE213759"},
+    "GSE249500": {"layer": "L3", "status": "PARTIAL", "blindness": "NAIVE", "reason": "n=2/group, missing IFNLR1, non-integer counts, Pam3CSK4 (non-IFN)"},
+    "GSE213759": {"layer": "L3", "status": "PASS", "blindness": "NAIVE", "note": "replaces GSE215433; 340 samples incl Primary HAE (21), AlphaOrf6KO (6), AlphaOrf9bKO (6), Ruxolitinib (30)"},
+    "Schoggins_2011_2014": {"layer": "L3", "status": "PARTIAL", "blindness": "NAIVE", "pmids": ["21478870", "24284630"], "condition": "machine-readable Nature suppl tables pending download in WP3.3"}
+  },
+  "primary_hypotheses": [
+    {
+      "id": "H1_L1_mRNA_prot_267610",
+      "dataset": "GSE267610",
+      "blindness": "NAIVE",
+      "primary_metric": "Spearman rho(-logFC_raw_mRNA_20h, log2FC_protein_20h) over ISG17 & full proteome overlap",
+      "expected_direction": "positive",
+      "sidedness": "two-sided"
+    },
+    {
+      "id": "H2_L1_panel_level_166877",
+      "dataset": "GSE166877",
+      "blindness": "NAIVE",
+      "primary_metric": "concordance of baseline DELTA6 ordering with post-IFN absolute ISG17 level (mRNA + PXD022868 protein) across HOS vs DBTRG-05MG",
+      "expected_direction": "positive (higher baseline -> higher post-IFN level)",
+      "sidedness": "two-sided"
+    },
+    {
+      "id": "H3_L1_primary_4lines_163949",
+      "dataset": "GSE163949",
+      "blindness": "NAIVE",
+      "primary_metric": "Spearman rho(baseline_DELTA6, post_IFN_ISG17_level) across 4 primary GBM lines + mixed-effects slope CI (co-report fold induction)",
+      "expected_direction": "positive",
+      "sidedness": "two-sided"
+    },
+    {
+      "id": "H4_L2_vp35m_mddc_312754",
+      "dataset": "GSE312754",
+      "blindness": "NAIVE",
+      "primary_metric": "within-donor paired difference ISG17(EBOV/VP35m) - ISG17(EBOV_WT) at 24hpi (co-report 8hpi)",
+      "expected_direction": "positive",
+      "sidedness": "two-sided"
+    },
+    {
+      "id": "H5_L2_vp35m_a549_vs_mddc",
+      "dataset": ["GSE312754", "GSE312753"],
+      "blindness": "NAIVE",
+      "primary_metric": "difference-in-differences [ISG17(VP35m)-ISG17(WT)]_MDDC - [ISG17(VP35m)-ISG17(WT)]_A549_WT at 24hpi",
+      "expected_direction": "positive under M1 (null/negative admissible under M2/M3)",
+      "sidedness": "two-sided"
+    },
+    {
+      "id": "H6_L3_iav_ns1_gradient_243730",
+      "dataset": "GSE243730_bulk",
+      "blindness": "NAIVE",
+      "primary_metric": "Jonckheere-Terpstra trend of ISG17 across IAV-WT < IAV-NS1-T(30T) < IAV-dNS1 (4 reps each) + Spearman rho vs paired IFN 12h signature",
+      "expected_direction": "monotone increasing & positive rho",
+      "sidedness": "two-sided"
+    },
+    {
+      "id": "H7_L3_scRNA_iav_tone_243730",
+      "dataset": "GSE243730_scRNA",
+      "blindness": "NAIVE",
+      "primary_metric": "across >=4 annotated NHBE subtypes: Spearman rho(baseline_DELTA6, post-infection_ISG17_level or dNS1-WT penalty)",
+      "expected_direction": "positive under M1 (co-report KPNA3 axis)",
+      "sidedness": "two-sided"
+    },
+    {
+      "id": "H8_L3_orf6ko_rux_213759",
+      "dataset": "GSE213759",
+      "blindness": "NAIVE",
+      "primary_metric": "UK5-batch matched Calu3 24h ISG17(AlphaOrf6KO) - ISG17(Alpha_WT) contrasted against AlphaOrf9bKO and Ruxolitinib pathway ablation",
+      "expected_direction": "Orf6KO > WT and Ruxolitinib < untreated",
+      "sidedness": "two-sided"
+    }
+  ],
+  "non_naive_benchmark_references": [
+    "GSE46599",
+    "GSE327707",
+    "GSE306664",
+    "GSE342661",
+    "GSE114905",
+    "GSE226106",
+    "GSE100839"
+  ],
+  "wp0_2_gate_verdict": "CONDITIONAL_PASS",
+  "gate_open_gaps": [
+    "L1 scRNA mock-control verification pending GSE330155_scRNA_HAEifn_pseudobulk.xlsx (21.6MB) in WP3.1 Step 0",
+    "L2 blind full-transcriptome high-Delta enteroid (GSE300073/298600 excluded due to missing well-ID map) and blind full-transcriptome low-Delta RPE (PMC13056009 RT-qPCR/ELISA only; GSE100839 non-naive) remain open gaps",
+    "L3 Schoggins 2011/2014 machine-readable supplementary tables pending publisher download in WP3.3"
+  ]
+}

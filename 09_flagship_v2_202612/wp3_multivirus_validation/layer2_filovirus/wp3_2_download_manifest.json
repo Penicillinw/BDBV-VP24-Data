@@ -1,0 +1,837 @@
+{
+  "generated_utc": "2026-12-19T19:01:16.845021+00:00",
+  "series": {
+    "GSE312754": {
+      "n_expected": 36,
+      "n_ok": 36,
+      "files": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352472/suppl/GSM9352472_MDDC_D1_8hpi_Mock_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352472_MDDC_D1_8hpi_Mock_rep1_quant.sf.gz",
+          "bytes": 3112159,
+          "sha256": "afe9674013a6e095299fdc55f80edb85730e65dd0bbb5ca95d57c34fc315bf79",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352472",
+          "filename": "GSM9352472_MDDC_D1_8hpi_Mock_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352473/suppl/GSM9352473_MDDC_D1_8hpi_Mock_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352473_MDDC_D1_8hpi_Mock_rep2_quant.sf.gz",
+          "bytes": 3075964,
+          "sha256": "1c4c321abc4da8379cdb07b02e308eec761390c3c0561e9299a827727a82ac0b",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352473",
+          "filename": "GSM9352473_MDDC_D1_8hpi_Mock_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352474/suppl/GSM9352474_MDDC_D1_8hpi_VP35_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352474_MDDC_D1_8hpi_VP35_rep1_quant.sf.gz",
+          "bytes": 3081002,
+          "sha256": "30bf72a84d890e08f6d4d1d6c2b12bd3eb1cb9eb5ea3ac1518c90858a47648ff",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352474",
+          "filename": "GSM9352474_MDDC_D1_8hpi_VP35_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352475/suppl/GSM9352475_MDDC_D1_8hpi_VP35_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352475_MDDC_D1_8hpi_VP35_rep2_quant.sf.gz",
+          "bytes": 3092473,
+          "sha256": "87c2198f7dc2646809eaae66e36bde17dc7713804e49918c44548a8875a039e1",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352475",
+          "filename": "GSM9352475_MDDC_D1_8hpi_VP35_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352476/suppl/GSM9352476_MDDC_D1_8hpi_WT_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352476_MDDC_D1_8hpi_WT_rep1_quant.sf.gz",
+          "bytes": 3060060,
+          "sha256": "23a540480c6d56c822166c350514ed9ca7e623ff11fede5dbd6e01785b5d6028",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352476",
+          "filename": "GSM9352476_MDDC_D1_8hpi_WT_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352477/suppl/GSM9352477_MDDC_D1_8hpi_WT_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352477_MDDC_D1_8hpi_WT_rep2_quant.sf.gz",
+          "bytes": 3078697,
+          "sha256": "d5524a20c51669b48a6a39f13e0dcd22674970c63367a13c6fb88ff67383274e",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352477",
+          "filename": "GSM9352477_MDDC_D1_8hpi_WT_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352478/suppl/GSM9352478_MDDC_D2_8hpi_Mock_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352478_MDDC_D2_8hpi_Mock_rep1_quant.sf.gz",
+          "bytes": 2971934,
+          "sha256": "7702be5917e21aae44843d079b26ee0826be2559bbe53a820bb87fb5c384c5a7",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352478",
+          "filename": "GSM9352478_MDDC_D2_8hpi_Mock_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352479/suppl/GSM9352479_MDDC_D2_8hpi_Mock_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352479_MDDC_D2_8hpi_Mock_rep2_quant.sf.gz",
+          "bytes": 3085441,
+          "sha256": "d9cf7e3216304a850fadba21f249b8dab1b5376f30f37778015ac5edd35480cf",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352479",
+          "filename": "GSM9352479_MDDC_D2_8hpi_Mock_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352480/suppl/GSM9352480_MDDC_D2_8hpi_VP35_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352480_MDDC_D2_8hpi_VP35_rep1_quant.sf.gz",
+          "bytes": 3084111,
+          "sha256": "f57b743985a523aaa811bbb0746ab5247a16450a3b06f35f970881fc121627bc",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352480",
+          "filename": "GSM9352480_MDDC_D2_8hpi_VP35_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352481/suppl/GSM9352481_MDDC_D2_8hpi_VP35_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352481_MDDC_D2_8hpi_VP35_rep2_quant.sf.gz",
+          "bytes": 3066927,
+          "sha256": "24f689a50ce35a4ba51fcb351839631db35e3cc2d141e075e1744c0136865221",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352481",
+          "filename": "GSM9352481_MDDC_D2_8hpi_VP35_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352482/suppl/GSM9352482_MDDC_D2_8hpi_WT_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352482_MDDC_D2_8hpi_WT_rep1_quant.sf.gz",
+          "bytes": 3086533,
+          "sha256": "57c1b51c9004ffa83e2ea9a14d87d5b6cf6b823a66e606b60bf6ebe5366408a8",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352482",
+          "filename": "GSM9352482_MDDC_D2_8hpi_WT_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352483/suppl/GSM9352483_MDDC_D2_8hpi_WT_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352483_MDDC_D2_8hpi_WT_rep2_quant.sf.gz",
+          "bytes": 3085162,
+          "sha256": "ceac9c84521cd055202aa0a4ad250b8b99cb961a277040766c1a571f14894756",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352483",
+          "filename": "GSM9352483_MDDC_D2_8hpi_WT_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352484/suppl/GSM9352484_MDDC_D3_8hpi_Mock_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352484_MDDC_D3_8hpi_Mock_rep1_quant.sf.gz",
+          "bytes": 3058845,
+          "sha256": "8e595e38d5b494c2b99c0eabdead99c2ce9bc4e44e35d66c9a3684d202fd346b",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352484",
+          "filename": "GSM9352484_MDDC_D3_8hpi_Mock_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352485/suppl/GSM9352485_MDDC_D3_8hpi_Mock_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352485_MDDC_D3_8hpi_Mock_rep2_quant.sf.gz",
+          "bytes": 3138843,
+          "sha256": "f18b208aa1b088e9775cc7a52296fb3d1a9190404f278371bd447d33f4d1a766",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352485",
+          "filename": "GSM9352485_MDDC_D3_8hpi_Mock_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352486/suppl/GSM9352486_MDDC_D3_8hpi_VP35_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352486_MDDC_D3_8hpi_VP35_rep1_quant.sf.gz",
+          "bytes": 3155442,
+          "sha256": "74b579d2c2836d3304db968f8cd3adedba0d4d5bf6f32de2bffdfa81480ef6e8",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352486",
+          "filename": "GSM9352486_MDDC_D3_8hpi_VP35_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352487/suppl/GSM9352487_MDDC_D3_8hpi_VP35_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352487_MDDC_D3_8hpi_VP35_rep2_quant.sf.gz",
+          "bytes": 3089662,
+          "sha256": "5132e43de8d22140f7bfeb510d5280e67d1e0615b98d40d7918fd7e19c13e5eb",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352487",
+          "filename": "GSM9352487_MDDC_D3_8hpi_VP35_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352488/suppl/GSM9352488_MDDC_D3_8hpi_WT_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352488_MDDC_D3_8hpi_WT_rep1_quant.sf.gz",
+          "bytes": 2997510,
+          "sha256": "2cee072aacc9edfdc820fc97bb58936f05da6fd98c102fd04f542130af5c27d9",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352488",
+          "filename": "GSM9352488_MDDC_D3_8hpi_WT_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352489/suppl/GSM9352489_MDDC_D3_8hpi_WT_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352489_MDDC_D3_8hpi_WT_rep2_quant.sf.gz",
+          "bytes": 3121186,
+          "sha256": "65bddbc95a20eed6aa7132db5dd8f84ab4483ef90e5e70a74550f4fc4d4e2121",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352489",
+          "filename": "GSM9352489_MDDC_D3_8hpi_WT_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352490/suppl/GSM9352490_MDDC_D1_24hpi_Mock_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352490_MDDC_D1_24hpi_Mock_rep1_quant.sf.gz",
+          "bytes": 3108062,
+          "sha256": "378c3a11ddf3945f2e22af20bbac15f99cb4179a7c44c31ea4bb348678377de1",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352490",
+          "filename": "GSM9352490_MDDC_D1_24hpi_Mock_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352491/suppl/GSM9352491_MDDC_D1_24hpi_Mock_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352491_MDDC_D1_24hpi_Mock_rep2_quant.sf.gz",
+          "bytes": 3070697,
+          "sha256": "02c8766bbc6e64f57772d491a2d54b4db00add9e73a073a91568e2aebaae8377",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352491",
+          "filename": "GSM9352491_MDDC_D1_24hpi_Mock_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352492/suppl/GSM9352492_MDDC_D1_24hpi_VP35_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352492_MDDC_D1_24hpi_VP35_rep1_quant.sf.gz",
+          "bytes": 3061811,
+          "sha256": "5411c69554343e021a73585117c58a3214a1d19ab9fa3fb4311e75cc0f83ff04",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352492",
+          "filename": "GSM9352492_MDDC_D1_24hpi_VP35_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352493/suppl/GSM9352493_MDDC_D1_24hpi_VP35_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352493_MDDC_D1_24hpi_VP35_rep2_quant.sf.gz",
+          "bytes": 3072687,
+          "sha256": "cc928d5ec4bdc92cf91044948f71e1d0000aa0a4236a2c7bf72b32286562aea0",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352493",
+          "filename": "GSM9352493_MDDC_D1_24hpi_VP35_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352494/suppl/GSM9352494_MDDC_D1_24hpi_WT_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352494_MDDC_D1_24hpi_WT_rep1_quant.sf.gz",
+          "bytes": 3047790,
+          "sha256": "007bf95c8f726d72c3fb53165396baf278c90d3ba132a3e83df44e722807b011",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352494",
+          "filename": "GSM9352494_MDDC_D1_24hpi_WT_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352495/suppl/GSM9352495_MDDC_D1_24hpi_WT_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352495_MDDC_D1_24hpi_WT_rep2_quant.sf.gz",
+          "bytes": 3074151,
+          "sha256": "9d982f1156e1af5700d6e6c0ee580b49f19d3f32f050e7f58439dc7e82e93771",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352495",
+          "filename": "GSM9352495_MDDC_D1_24hpi_WT_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352496/suppl/GSM9352496_MDDC_D2_24hpi_Mock_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352496_MDDC_D2_24hpi_Mock_rep1_quant.sf.gz",
+          "bytes": 3070751,
+          "sha256": "d5d19481cc1427ab7255183685cd948fffa35803cde29d634db123ec3aa74e24",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352496",
+          "filename": "GSM9352496_MDDC_D2_24hpi_Mock_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352497/suppl/GSM9352497_MDDC_D2_24hpi_Mock_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352497_MDDC_D2_24hpi_Mock_rep2_quant.sf.gz",
+          "bytes": 3074956,
+          "sha256": "bf19beb400c8169be8a70d59f2d2bdaf8dbe11a775700d4178a7bb4dac6ed92a",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352497",
+          "filename": "GSM9352497_MDDC_D2_24hpi_Mock_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352498/suppl/GSM9352498_MDDC_D2_24hpi_VP35_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352498_MDDC_D2_24hpi_VP35_rep1_quant.sf.gz",
+          "bytes": 3012605,
+          "sha256": "3fc3f819eed3ddb73b1f5655a9bffb268e89e28bd07e634d86ff321686038759",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352498",
+          "filename": "GSM9352498_MDDC_D2_24hpi_VP35_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352499/suppl/GSM9352499_MDDC_D2_24hpi_VP35_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352499_MDDC_D2_24hpi_VP35_rep2_quant.sf.gz",
+          "bytes": 3089362,
+          "sha256": "eeb52c87fe8b1bb34890147c24b13cc4aa3734e2fa87486746fb37f369e905ee",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352499",
+          "filename": "GSM9352499_MDDC_D2_24hpi_VP35_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352500/suppl/GSM9352500_MDDC_D2_24hpi_WT_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352500_MDDC_D2_24hpi_WT_rep1_quant.sf.gz",
+          "bytes": 3091837,
+          "sha256": "b59e6946b694c93c1914598ed3a784efefa30ced8295ae9306003323f77a05c9",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352500",
+          "filename": "GSM9352500_MDDC_D2_24hpi_WT_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352501/suppl/GSM9352501_MDDC_D2_24hpi_WT_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352501_MDDC_D2_24hpi_WT_rep2_quant.sf.gz",
+          "bytes": 3075794,
+          "sha256": "6f461a44045d163829b0f39148cf6a5a548744ef5205cda86c8537e8155b29f8",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352501",
+          "filename": "GSM9352501_MDDC_D2_24hpi_WT_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352502/suppl/GSM9352502_MDDC_D3_24hpi_Mock_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352502_MDDC_D3_24hpi_Mock_rep1_quant.sf.gz",
+          "bytes": 3053714,
+          "sha256": "2aab18107e1f9f80cadfec222dc7ef7c132a6d5cdf31670c4f8fbc347cd3c8b4",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352502",
+          "filename": "GSM9352502_MDDC_D3_24hpi_Mock_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352503/suppl/GSM9352503_MDDC_D3_24hpi_Mock_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352503_MDDC_D3_24hpi_Mock_rep2_quant.sf.gz",
+          "bytes": 3162027,
+          "sha256": "189bac2b6255175fad87dbb09170d8045c5e3e52d46bf5df2f0e9f45f842b588",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352503",
+          "filename": "GSM9352503_MDDC_D3_24hpi_Mock_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352504/suppl/GSM9352504_MDDC_D3_24hpi_VP35_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352504_MDDC_D3_24hpi_VP35_rep1_quant.sf.gz",
+          "bytes": 3087020,
+          "sha256": "54861ae706b713bfdcac2e9f5519502276a5aca1bccf88a6993f13404b794ff1",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352504",
+          "filename": "GSM9352504_MDDC_D3_24hpi_VP35_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352505/suppl/GSM9352505_MDDC_D3_24hpi_VP35_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352505_MDDC_D3_24hpi_VP35_rep2_quant.sf.gz",
+          "bytes": 3056769,
+          "sha256": "f2d4e6ff78f7203ffaed1729c04793968669f9577a94d8d6d406d3b1b542ad76",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352505",
+          "filename": "GSM9352505_MDDC_D3_24hpi_VP35_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352506/suppl/GSM9352506_MDDC_D3_24hpi_WT_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352506_MDDC_D3_24hpi_WT_rep1_quant.sf.gz",
+          "bytes": 3062917,
+          "sha256": "569be74d7638df211370093e07aa6c9cfd23b0bebab397302081bc4d47d0daa7",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352506",
+          "filename": "GSM9352506_MDDC_D3_24hpi_WT_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352507/suppl/GSM9352507_MDDC_D3_24hpi_WT_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312754\\GSM9352507_MDDC_D3_24hpi_WT_rep2_quant.sf.gz",
+          "bytes": 3094932,
+          "sha256": "408440d883b04cb054c4d9b3b02b0166dbc8f8a0daf29f9513f4ef6293cc4811",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352507",
+          "filename": "GSM9352507_MDDC_D3_24hpi_WT_rep2_quant.sf.gz"
+        }
+      ]
+    },
+    "GSE312753": {
+      "n_expected": 46,
+      "n_ok": 46,
+      "files": [
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352426/suppl/GSM9352426_A549_AXL-KO_EBOV-VP35_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352426_A549_AXL-KO_EBOV-VP35_rep1_quant.sf.gz",
+          "bytes": 3550177,
+          "sha256": "b2c988477df0c31b0e166ec52ddc84811e0ad50f1ceeceb1e41f2f57f69c2879",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352426",
+          "filename": "GSM9352426_A549_AXL-KO_EBOV-VP35_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352427/suppl/GSM9352427_A549_AXL-KO_EBOV-VP35_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352427_A549_AXL-KO_EBOV-VP35_rep2_quant.sf.gz",
+          "bytes": 3537648,
+          "sha256": "73d5639602aae0212b9cc442770f1a178a09ba92664e726ce272a18eea1cdaeb",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352427",
+          "filename": "GSM9352427_A549_AXL-KO_EBOV-VP35_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352428/suppl/GSM9352428_A549_AXL-KO_EBOV-VP35_rep3_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352428_A549_AXL-KO_EBOV-VP35_rep3_quant.sf.gz",
+          "bytes": 3549355,
+          "sha256": "9c6033226acbcdd158e791a17e3648d97252b6b40a3ea91b82dc54cbe1ecea4d",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352428",
+          "filename": "GSM9352428_A549_AXL-KO_EBOV-VP35_rep3_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352429/suppl/GSM9352429_A549_AXL-KO_Mock_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352429_A549_AXL-KO_Mock_rep1_quant.sf.gz",
+          "bytes": 3575566,
+          "sha256": "2d3a15f4d3022f65489512d45e98ae92508b77c81e6e25b3f4fde587278808f0",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352429",
+          "filename": "GSM9352429_A549_AXL-KO_Mock_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352430/suppl/GSM9352430_A549_AXL-KO_Mock_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352430_A549_AXL-KO_Mock_rep2_quant.sf.gz",
+          "bytes": 3516656,
+          "sha256": "fd589f17b447ddf29ce0047ed5b93dceba91a945e88368acf90eac7816451e55",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352430",
+          "filename": "GSM9352430_A549_AXL-KO_Mock_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352431/suppl/GSM9352431_A549_AXL-KO_Mock_rep3_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352431_A549_AXL-KO_Mock_rep3_quant.sf.gz",
+          "bytes": 3521265,
+          "sha256": "85f90f444265c7406476bbaf35e53b49d5da09f835c23b92026e990d5a237d18",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352431",
+          "filename": "GSM9352431_A549_AXL-KO_Mock_rep3_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352432/suppl/GSM9352432_A549_CXCL11-KO_EBOV-VP35_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352432_A549_CXCL11-KO_EBOV-VP35_rep1_quant.sf.gz",
+          "bytes": 3531749,
+          "sha256": "45c9351053b9ea6cadfc994fb05210cde9acdf81bcdd33d2a9d43e6f68e84ce5",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352432",
+          "filename": "GSM9352432_A549_CXCL11-KO_EBOV-VP35_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352433/suppl/GSM9352433_A549_CXCL11-KO_EBOV-VP35_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352433_A549_CXCL11-KO_EBOV-VP35_rep2_quant.sf.gz",
+          "bytes": 3558858,
+          "sha256": "b9b27f0c7fe766abd80f50ada1b7cdc9c7a25ba1cb3b0717d1bf42159e7041b4",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352433",
+          "filename": "GSM9352433_A549_CXCL11-KO_EBOV-VP35_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352434/suppl/GSM9352434_A549_CXCL11-KO_EBOV-VP35_rep3_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352434_A549_CXCL11-KO_EBOV-VP35_rep3_quant.sf.gz",
+          "bytes": 3579039,
+          "sha256": "00adbb7bad319ecc3678b8386abddf615a060515e32016be34fe519554992882",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352434",
+          "filename": "GSM9352434_A549_CXCL11-KO_EBOV-VP35_rep3_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352435/suppl/GSM9352435_A549_CXCL11_Mock_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352435_A549_CXCL11_Mock_rep1_quant.sf.gz",
+          "bytes": 3513771,
+          "sha256": "8f5786c3b8059b85acfc2a2fb09b4b2ac9d810ba6f63725ff5cfb35632c892ff",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352435",
+          "filename": "GSM9352435_A549_CXCL11_Mock_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352436/suppl/GSM9352436_A549_CXCL11_Mock_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352436_A549_CXCL11_Mock_rep2_quant.sf.gz",
+          "bytes": 3532737,
+          "sha256": "abfd0eaa1d5b0c5ecf37223c540c42664206f7136b41636df079697bb6c3eb4a",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352436",
+          "filename": "GSM9352436_A549_CXCL11_Mock_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352437/suppl/GSM9352437_A549_CXCL11-Mock_rep3_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352437_A549_CXCL11-Mock_rep3_quant.sf.gz",
+          "bytes": 3567491,
+          "sha256": "4df0651ecb30d8b62b02cbf86f3e59833a35f70549c0f68671749e760d547340",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352437",
+          "filename": "GSM9352437_A549_CXCL11-Mock_rep3_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352438/suppl/GSM9352438_A549_IDO1-KO_EBOV-VP35_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352438_A549_IDO1-KO_EBOV-VP35_rep1_quant.sf.gz",
+          "bytes": 3508401,
+          "sha256": "ff9576bc7cf288bc424fa6f649084c14b2420683fcbb722a0828ef4c2c6e0e50",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352438",
+          "filename": "GSM9352438_A549_IDO1-KO_EBOV-VP35_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352439/suppl/GSM9352439_A549_IDO1-KO_EBOV-VP35_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352439_A549_IDO1-KO_EBOV-VP35_rep2_quant.sf.gz",
+          "bytes": 3506812,
+          "sha256": "026ede0d9fbff79585feceb6764a1984f0bc894a1dd55132a262e4b1de408a4b",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352439",
+          "filename": "GSM9352439_A549_IDO1-KO_EBOV-VP35_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352440/suppl/GSM9352440_A549_IDO1-KO_EBOV-VP35_rep3_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352440_A549_IDO1-KO_EBOV-VP35_rep3_quant.sf.gz",
+          "bytes": 3492702,
+          "sha256": "70f9abe92bc56eae37a11f5b293ecb1d984b47fe90774f50a2a7e8c0943116a8",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352440",
+          "filename": "GSM9352440_A549_IDO1-KO_EBOV-VP35_rep3_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352441/suppl/GSM9352441_A549_IDO1-KO_Mock_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352441_A549_IDO1-KO_Mock_rep1_quant.sf.gz",
+          "bytes": 3513250,
+          "sha256": "5a55eeb0af477f97fbbaa984a005a7e278bebfe78b046098bca72903f7960c6e",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352441",
+          "filename": "GSM9352441_A549_IDO1-KO_Mock_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352442/suppl/GSM9352442_A549_IDO1-KO_Mock_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352442_A549_IDO1-KO_Mock_rep2_quant.sf.gz",
+          "bytes": 3495484,
+          "sha256": "be157a93610b48f1d87b75c3c3e1a4dd6fdfa6719113db3e68d509e6fe1ddd47",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352442",
+          "filename": "GSM9352442_A549_IDO1-KO_Mock_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352443/suppl/GSM9352443_A549_IDO1-KO_Mock_rep3_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352443_A549_IDO1-KO_Mock_rep3_quant.sf.gz",
+          "bytes": 3477285,
+          "sha256": "2fb71692e63706d89820fd8c597a13b114b67209a6cb465a6bf5d01d8bf8d0ae",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352443",
+          "filename": "GSM9352443_A549_IDO1-KO_Mock_rep3_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352444/suppl/GSM9352444_A549_IL27-KO_EBOV-VP35_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352444_A549_IL27-KO_EBOV-VP35_rep1_quant.sf.gz",
+          "bytes": 3566969,
+          "sha256": "1642003473be5f45d366963fc0766a47f54d2b762c6eee545829220816a1df91",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352444",
+          "filename": "GSM9352444_A549_IL27-KO_EBOV-VP35_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352445/suppl/GSM9352445_A549_IL27-KO_EBOV-VP35_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352445_A549_IL27-KO_EBOV-VP35_rep2_quant.sf.gz",
+          "bytes": 3576169,
+          "sha256": "1c8f644e02d5a0063c6c20336ddd1d6ed9f52b81eef3899405858378a82e7dfa",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352445",
+          "filename": "GSM9352445_A549_IL27-KO_EBOV-VP35_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352446/suppl/GSM9352446_A549_IL27-KO_EBOV-VP35_rep3_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352446_A549_IL27-KO_EBOV-VP35_rep3_quant.sf.gz",
+          "bytes": 3548044,
+          "sha256": "a15eaddeeafd06ea157c81f9d567db7f92010faa30f4382ccdd818c977527bbd",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352446",
+          "filename": "GSM9352446_A549_IL27-KO_EBOV-VP35_rep3_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352447/suppl/GSM9352447_A549_IL27-KO_Mock_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352447_A549_IL27-KO_Mock_rep1_quant.sf.gz",
+          "bytes": 3525795,
+          "sha256": "0a858a353bfe4d830394016a73e67307263e1ff394e4181304244144d3b98627",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352447",
+          "filename": "GSM9352447_A549_IL27-KO_Mock_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352448/suppl/GSM9352448_A549_IL27-KO_Mock_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352448_A549_IL27-KO_Mock_rep2_quant.sf.gz",
+          "bytes": 3542979,
+          "sha256": "ccaa14fa67f84357d4269a720e8b291fdbcb8a87beff31cc9fab02af2935d139",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352448",
+          "filename": "GSM9352448_A549_IL27-KO_Mock_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352449/suppl/GSM9352449_A549_IL27-KO_Mock_rep3_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352449_A549_IL27-KO_Mock_rep3_quant.sf.gz",
+          "bytes": 3528008,
+          "sha256": "b4c0fcaf331675b5d054de20540ddda5f0bf6bc93edd9618a56dd724a068ff76",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352449",
+          "filename": "GSM9352449_A549_IL27-KO_Mock_rep3_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352450/suppl/GSM9352450_A549_LRRC25-KO_EBOV-VP35_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352450_A549_LRRC25-KO_EBOV-VP35_rep1_quant.sf.gz",
+          "bytes": 3536449,
+          "sha256": "4959709ae2c106db2e5afc899b3c51be0042b6ae3846f0419a0fa3b45dd1977e",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352450",
+          "filename": "GSM9352450_A549_LRRC25-KO_EBOV-VP35_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352451/suppl/GSM9352451_A549_LRRC25-KO_EBOV-VP35_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352451_A549_LRRC25-KO_EBOV-VP35_rep2_quant.sf.gz",
+          "bytes": 3511847,
+          "sha256": "d5b4122110162a0817f54da3191eadbb27d7258886de55318de656bceea289c9",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352451",
+          "filename": "GSM9352451_A549_LRRC25-KO_EBOV-VP35_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352452/suppl/GSM9352452_A549_LRRC25-KO_EBOV-VP35_rep3_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352452_A549_LRRC25-KO_EBOV-VP35_rep3_quant.sf.gz",
+          "bytes": 3494341,
+          "sha256": "eaab8df365285379738a7932c99c536ebe5ed7411c595fe60d35d093d10e6b0c",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352452",
+          "filename": "GSM9352452_A549_LRRC25-KO_EBOV-VP35_rep3_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352453/suppl/GSM9352453_A549_LRRC25-KO_Mock_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352453_A549_LRRC25-KO_Mock_rep1_quant.sf.gz",
+          "bytes": 3511190,
+          "sha256": "b081ace15c54f6aa346d2104a19f44ee48165117983afdc708d8402fafc20177",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352453",
+          "filename": "GSM9352453_A549_LRRC25-KO_Mock_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352454/suppl/GSM9352454_A549_LRRC25-KO_Mock_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352454_A549_LRRC25-KO_Mock_rep2_quant.sf.gz",
+          "bytes": 3489364,
+          "sha256": "6aa6f349b7f22a4f63ab7142611ce064467478e46a085e93fe7d3da8e537feca",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352454",
+          "filename": "GSM9352454_A549_LRRC25-KO_Mock_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352455/suppl/GSM9352455_A549_LRRC25-KO_Mock_rep3_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352455_A549_LRRC25-KO_Mock_rep3_quant.sf.gz",
+          "bytes": 3482325,
+          "sha256": "1848c6d2af5b7dc2cb36daddd0c197ff99f8d6f44598792a6066a71dcd865f0d",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352455",
+          "filename": "GSM9352455_A549_LRRC25-KO_Mock_rep3_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352456/suppl/GSM9352456_A549_TRAC_EBOV-VP35_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352456_A549_TRAC_EBOV-VP35_rep1_quant.sf.gz",
+          "bytes": 3502217,
+          "sha256": "3f31b8833c632f60a0f863d99ed626c12afe4ffde0c534bb437aaca099448ce0",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352456",
+          "filename": "GSM9352456_A549_TRAC_EBOV-VP35_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352457/suppl/GSM9352457_A549_TRAC_EBOV-VP35_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352457_A549_TRAC_EBOV-VP35_rep2_quant.sf.gz",
+          "bytes": 3509058,
+          "sha256": "e14233515f759ce02dc61971e4b17f378369c21d22881582eda1249c7610b8a6",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352457",
+          "filename": "GSM9352457_A549_TRAC_EBOV-VP35_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352458/suppl/GSM9352458_A549_TRAC_EBOV-VP35_rep3_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352458_A549_TRAC_EBOV-VP35_rep3_quant.sf.gz",
+          "bytes": 3545318,
+          "sha256": "95f557cfa09ae095fb30ad408e7155e80cab1beceaf782071d86852f9b398439",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352458",
+          "filename": "GSM9352458_A549_TRAC_EBOV-VP35_rep3_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352459/suppl/GSM9352459_A549_TRAC_Mock_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352459_A549_TRAC_Mock_rep1_quant.sf.gz",
+          "bytes": 3516910,
+          "sha256": "129cfb00eae7a6b799a8dd42e5893a4d2ea6c771ec2f094792844450a8c7cd54",
+          "status": "downloaded",
+          "attempts": 2,
+          "gsm": "GSM9352459",
+          "filename": "GSM9352459_A549_TRAC_Mock_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352460/suppl/GSM9352460_A549_TRAC_Mock_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352460_A549_TRAC_Mock_rep2_quant.sf.gz",
+          "bytes": 3512254,
+          "sha256": "1f60796e2bc10a072ea342134a49e444551cc5f765cde6963a14d2dced09fe0f",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352460",
+          "filename": "GSM9352460_A549_TRAC_Mock_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352461/suppl/GSM9352461_A549_TRAC_Mock_rep3_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352461_A549_TRAC_Mock_rep3_quant.sf.gz",
+          "bytes": 3510742,
+          "sha256": "3ade1244b6b6fa52cab466f36a0a7bb09741b0f14c5e68f055fae330550fecc0",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352461",
+          "filename": "GSM9352461_A549_TRAC_Mock_rep3_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352462/suppl/GSM9352462_A549_UTF_EBOV_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352462_A549_UTF_EBOV_rep1_quant.sf.gz",
+          "bytes": 3482559,
+          "sha256": "2317521a0c8b83860ac1f0df7c846a34a17539233d12306c0e3c5c683caf18cf",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352462",
+          "filename": "GSM9352462_A549_UTF_EBOV_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352463/suppl/GSM9352463_A549_UTF_EBOV_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352463_A549_UTF_EBOV_rep2_quant.sf.gz",
+          "bytes": 3529774,
+          "sha256": "3e95da428a57bbe479d06b2d4d49e3b33481452cb49a1c179ed2d015c48f3ad9",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352463",
+          "filename": "GSM9352463_A549_UTF_EBOV_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352464/suppl/GSM9352464_A549_UTF_EBOV_rep3_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352464_A549_UTF_EBOV_rep3_quant.sf.gz",
+          "bytes": 3519325,
+          "sha256": "06570646e251fea63f60bece156426d0533e1696f0d835791d3ac107556322c4",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352464",
+          "filename": "GSM9352464_A549_UTF_EBOV_rep3_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352465/suppl/GSM9352465_A549_UTF_EBOV-VP35_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352465_A549_UTF_EBOV-VP35_rep1_quant.sf.gz",
+          "bytes": 3491846,
+          "sha256": "fca57291fb022d1017b9ec319420f336c9a9afbdf9b68f620e42e3e55a781343",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352465",
+          "filename": "GSM9352465_A549_UTF_EBOV-VP35_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352466/suppl/GSM9352466_A549_UTF_EBOV-VP35_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352466_A549_UTF_EBOV-VP35_rep2_quant.sf.gz",
+          "bytes": 3511506,
+          "sha256": "0e032a089347a5d7740d9864b4be71eedca01f77033fdfe468253461cfbd9418",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352466",
+          "filename": "GSM9352466_A549_UTF_EBOV-VP35_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352467/suppl/GSM9352467_A549_UTF_EBOV-VP35_rep3_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352467_A549_UTF_EBOV-VP35_rep3_quant.sf.gz",
+          "bytes": 3485567,
+          "sha256": "63e5f86d2bfd80a6eb1b41544cb36f7be5253b6aa5833d6ea69ec602a75c698c",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352467",
+          "filename": "GSM9352467_A549_UTF_EBOV-VP35_rep3_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352468/suppl/GSM9352468_A549_UTF_Mock_rep1_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352468_A549_UTF_Mock_rep1_quant.sf.gz",
+          "bytes": 3469362,
+          "sha256": "c00466804b28df66dfd8133303da4d71d33b3706e0a9647657ae87f39c3b6f6d",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352468",
+          "filename": "GSM9352468_A549_UTF_Mock_rep1_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352469/suppl/GSM9352469_A549_UTF_Mock_rep2_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352469_A549_UTF_Mock_rep2_quant.sf.gz",
+          "bytes": 3474404,
+          "sha256": "154a39e4cb5f507957a56c2451f45cd693c5f4f3a26140b3ff317a5006179977",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352469",
+          "filename": "GSM9352469_A549_UTF_Mock_rep2_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352470/suppl/GSM9352470_A549_UTF_Mock_rep3_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352470_A549_UTF_Mock_rep3_quant.sf.gz",
+          "bytes": 3484268,
+          "sha256": "25012523808063c199904a05ea6c577f796c12917ca93e0cd769dabe40c9a923",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352470",
+          "filename": "GSM9352470_A549_UTF_Mock_rep3_quant.sf.gz"
+        },
+        {
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9352nnn/GSM9352471/suppl/GSM9352471_A549_UTF_Mock_rep4_quant.sf.gz",
+          "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp3_multivirus_validation\\layer2_filovirus\\downloads\\GSE312753\\GSM9352471_A549_UTF_Mock_rep4_quant.sf.gz",
+          "bytes": 3501482,
+          "sha256": "b312cbb5197c9c4083442780588a7075f0fe994f791d7b9c2dd5545059960dd0",
+          "status": "downloaded",
+          "attempts": 1,
+          "gsm": "GSM9352471",
+          "filename": "GSM9352471_A549_UTF_Mock_rep4_quant.sf.gz"
+        }
+      ]
+    }
+  }
+}

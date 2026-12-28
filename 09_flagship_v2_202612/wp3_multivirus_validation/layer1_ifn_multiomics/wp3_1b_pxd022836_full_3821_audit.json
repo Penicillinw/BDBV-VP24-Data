@@ -1,0 +1,668 @@
+{
+  "wp": "WP3.1b_PXD022836_RNA_PROTEIN_AUDIT_FULL_120RUNS",
+  "dataset_rna": "GSE163949 (IFN-alpha2b vs mock, primary GBM lines 3821/4114/4446/5522, 3+3 reps)",
+  "dataset_protein": "PXD022836 (120 runs, 8 lines x A/B/K)",
+  "note": "RNA is IFN-alpha2b vs mock; PXD022836 file names carry A=IFN-alpha, B=IFN-beta, K=control. The RNA arm therefore maps onto the protein 'A minus K' contrast, which is the contrast used as the primary arbiter here.",
+  "as_deposited_3821_headline": {
+    "protein_line": "3821",
+    "rna_line": "3821",
+    "n_runs_A": 4,
+    "n_runs_B": 4,
+    "n_runs_K": 4,
+    "n_rna_cols_a": 3,
+    "n_rna_cols_k": 3,
+    "n_genes_det_ge2": 5103,
+    "v1_comparable_KBonly_detection_filter": {
+      "n_all_det_ge2_KBonly": 4787,
+      "B_vs_K": {
+        "n_rna_abs_fc_gt1": 77,
+        "n_both_abs_fc_gt1": 57,
+        "spearman_all": -0.0685,
+        "spearman_rna_gt1": -0.5205,
+        "p_rna_gt1": 1.2218910841432796e-06,
+        "same_sign_pct_both_gt1": 14.04
+      },
+      "A_vs_K": {
+        "n_rna_abs_fc_gt1": 77,
+        "n_both_abs_fc_gt1": 46,
+        "spearman_all": 0.1005,
+        "spearman_rna_gt1": 0.3817,
+        "p_rna_gt1": 0.0006138706861343742,
+        "same_sign_pct_both_gt1": 93.48
+      },
+      "A_vs_B": {
+        "n_rna_abs_fc_gt1": 77,
+        "n_both_abs_fc_gt1": 63,
+        "spearman_all": 0.1104,
+        "spearman_rna_gt1": 0.6447,
+        "p_rna_gt1": 2.487157046311288e-10,
+        "same_sign_pct_both_gt1": 92.06
+      },
+      "baseline_rna_k_vs_prot_K": 0.5191,
+      "baseline_rna_k_vs_prot_B": 0.4182,
+      "isg17_frozen_n_in_table": 9,
+      "isg17_mean_prot_fc_B_minus_K": -6.778
+    },
+    "rho_rna_mock_vs_prot_A": 0.4921,
+    "p_rna_mock_vs_prot_A": 1.678983198920195e-309,
+    "rho_rna_ifna_vs_prot_A": 0.501,
+    "rho_rna_mock_vs_prot_B": 0.4216,
+    "p_rna_mock_vs_prot_B": 4.0300605421593185e-219,
+    "rho_rna_ifna_vs_prot_B": 0.3936,
+    "rho_rna_mock_vs_prot_K": 0.5163,
+    "p_rna_mock_vs_prot_K": 0.0,
+    "rho_rna_ifna_vs_prot_K": 0.499,
+    "protein_arm_closest_to_rna_mock": "K",
+    "isg17_level_by_arm": {
+      "A": 9.031,
+      "B": 0.0,
+      "K": 6.0199
+    },
+    "rna_vs_protein_contrasts": {
+      "A_vs_K": {
+        "n_all": 5103,
+        "n_rna_abs_fc_gt1": 114,
+        "n_both_abs_fc_gt1": 82,
+        "spearman_all": 0.1269,
+        "p_all": 9.130132371451808e-20,
+        "spearman_rna_gt1": 0.3801,
+        "p_rna_gt1": 3.023427146458415e-05,
+        "same_sign_pct_both_gt1": 96.34
+      },
+      "B_vs_K": {
+        "n_all": 5103,
+        "n_rna_abs_fc_gt1": 114,
+        "n_both_abs_fc_gt1": 62,
+        "spearman_all": -0.0716,
+        "p_all": 3.031000121653636e-07,
+        "spearman_rna_gt1": -0.2757,
+        "p_rna_gt1": 0.002990546591178728,
+        "same_sign_pct_both_gt1": 14.52
+      },
+      "K_vs_A": {
+        "n_all": 5103,
+        "n_rna_abs_fc_gt1": 114,
+        "n_both_abs_fc_gt1": 82,
+        "spearman_all": -0.1269,
+        "p_all": 9.130132371451808e-20,
+        "spearman_rna_gt1": -0.3801,
+        "p_rna_gt1": 3.023427146458415e-05,
+        "same_sign_pct_both_gt1": 3.66
+      },
+      "K_vs_B": {
+        "n_all": 5103,
+        "n_rna_abs_fc_gt1": 114,
+        "n_both_abs_fc_gt1": 62,
+        "spearman_all": 0.0716,
+        "p_all": 3.031000121653636e-07,
+        "spearman_rna_gt1": 0.2757,
+        "p_rna_gt1": 0.002990546591178728,
+        "same_sign_pct_both_gt1": 85.48
+      },
+      "A_vs_B": {
+        "n_all": 5103,
+        "n_rna_abs_fc_gt1": 114,
+        "n_both_abs_fc_gt1": 100,
+        "spearman_all": 0.1393,
+        "p_all": 1.6092185231558678e-23,
+        "spearman_rna_gt1": 0.5522,
+        "p_rna_gt1": 1.911083502738564e-10,
+        "same_sign_pct_both_gt1": 95.0
+      },
+      "B_vs_A": {
+        "n_all": 5103,
+        "n_rna_abs_fc_gt1": 114,
+        "n_both_abs_fc_gt1": 100,
+        "spearman_all": -0.1393,
+        "p_all": 1.6092185231558678e-23,
+        "spearman_rna_gt1": -0.5522,
+        "p_rna_gt1": 1.911083502738564e-10,
+        "same_sign_pct_both_gt1": 5.0
+      }
+    },
+    "isg17_frozen_n_in_table": 14,
+    "isg17_frozen_mean_prot_fc": {
+      "A_vs_K": 3.376,
+      "B_vs_K": -4.442,
+      "K_vs_A": -3.376,
+      "K_vs_B": 4.442,
+      "A_vs_B": 7.818,
+      "B_vs_A": -7.818
+    },
+    "isg17_rho_rna_fc_vs_prot_A_vs_K": -0.2967,
+    "rna_fc_isg17_frozen_mean": 2.47
+  },
+  "per_line": {
+    "3821": {
+      "protein_line": "3821",
+      "rna_line": "3821",
+      "n_runs_A": 4,
+      "n_runs_B": 4,
+      "n_runs_K": 4,
+      "n_rna_cols_a": 3,
+      "n_rna_cols_k": 3,
+      "n_genes_det_ge2": 5103,
+      "v1_comparable_KBonly_detection_filter": {
+        "n_all_det_ge2_KBonly": 4787,
+        "B_vs_K": {
+          "n_rna_abs_fc_gt1": 77,
+          "n_both_abs_fc_gt1": 57,
+          "spearman_all": -0.0685,
+          "spearman_rna_gt1": -0.5205,
+          "p_rna_gt1": 1.2218910841432796e-06,
+          "same_sign_pct_both_gt1": 14.04
+        },
+        "A_vs_K": {
+          "n_rna_abs_fc_gt1": 77,
+          "n_both_abs_fc_gt1": 46,
+          "spearman_all": 0.1005,
+          "spearman_rna_gt1": 0.3817,
+          "p_rna_gt1": 0.0006138706861343742,
+          "same_sign_pct_both_gt1": 93.48
+        },
+        "A_vs_B": {
+          "n_rna_abs_fc_gt1": 77,
+          "n_both_abs_fc_gt1": 63,
+          "spearman_all": 0.1104,
+          "spearman_rna_gt1": 0.6447,
+          "p_rna_gt1": 2.487157046311288e-10,
+          "same_sign_pct_both_gt1": 92.06
+        },
+        "baseline_rna_k_vs_prot_K": 0.5191,
+        "baseline_rna_k_vs_prot_B": 0.4182,
+        "isg17_frozen_n_in_table": 9,
+        "isg17_mean_prot_fc_B_minus_K": -6.778
+      },
+      "rho_rna_mock_vs_prot_A": 0.4921,
+      "p_rna_mock_vs_prot_A": 1.678983198920195e-309,
+      "rho_rna_ifna_vs_prot_A": 0.501,
+      "rho_rna_mock_vs_prot_B": 0.4216,
+      "p_rna_mock_vs_prot_B": 4.0300605421593185e-219,
+      "rho_rna_ifna_vs_prot_B": 0.3936,
+      "rho_rna_mock_vs_prot_K": 0.5163,
+      "p_rna_mock_vs_prot_K": 0.0,
+      "rho_rna_ifna_vs_prot_K": 0.499,
+      "protein_arm_closest_to_rna_mock": "K",
+      "isg17_level_by_arm": {
+        "A": 9.031,
+        "B": 0.0,
+        "K": 6.0199
+      },
+      "rna_vs_protein_contrasts": {
+        "A_vs_K": {
+          "n_all": 5103,
+          "n_rna_abs_fc_gt1": 114,
+          "n_both_abs_fc_gt1": 82,
+          "spearman_all": 0.1269,
+          "p_all": 9.130132371451808e-20,
+          "spearman_rna_gt1": 0.3801,
+          "p_rna_gt1": 3.023427146458415e-05,
+          "same_sign_pct_both_gt1": 96.34
+        },
+        "B_vs_K": {
+          "n_all": 5103,
+          "n_rna_abs_fc_gt1": 114,
+          "n_both_abs_fc_gt1": 62,
+          "spearman_all": -0.0716,
+          "p_all": 3.031000121653636e-07,
+          "spearman_rna_gt1": -0.2757,
+          "p_rna_gt1": 0.002990546591178728,
+          "same_sign_pct_both_gt1": 14.52
+        },
+        "K_vs_A": {
+          "n_all": 5103,
+          "n_rna_abs_fc_gt1": 114,
+          "n_both_abs_fc_gt1": 82,
+          "spearman_all": -0.1269,
+          "p_all": 9.130132371451808e-20,
+          "spearman_rna_gt1": -0.3801,
+          "p_rna_gt1": 3.023427146458415e-05,
+          "same_sign_pct_both_gt1": 3.66
+        },
+        "K_vs_B": {
+          "n_all": 5103,
+          "n_rna_abs_fc_gt1": 114,
+          "n_both_abs_fc_gt1": 62,
+          "spearman_all": 0.0716,
+          "p_all": 3.031000121653636e-07,
+          "spearman_rna_gt1": 0.2757,
+          "p_rna_gt1": 0.002990546591178728,
+          "same_sign_pct_both_gt1": 85.48
+        },
+        "A_vs_B": {
+          "n_all": 5103,
+          "n_rna_abs_fc_gt1": 114,
+          "n_both_abs_fc_gt1": 100,
+          "spearman_all": 0.1393,
+          "p_all": 1.6092185231558678e-23,
+          "spearman_rna_gt1": 0.5522,
+          "p_rna_gt1": 1.911083502738564e-10,
+          "same_sign_pct_both_gt1": 95.0
+        },
+        "B_vs_A": {
+          "n_all": 5103,
+          "n_rna_abs_fc_gt1": 114,
+          "n_both_abs_fc_gt1": 100,
+          "spearman_all": -0.1393,
+          "p_all": 1.6092185231558678e-23,
+          "spearman_rna_gt1": -0.5522,
+          "p_rna_gt1": 1.911083502738564e-10,
+          "same_sign_pct_both_gt1": 5.0
+        }
+      },
+      "isg17_frozen_n_in_table": 14,
+      "isg17_frozen_mean_prot_fc": {
+        "A_vs_K": 3.376,
+        "B_vs_K": -4.442,
+        "K_vs_A": -3.376,
+        "K_vs_B": 4.442,
+        "A_vs_B": 7.818,
+        "B_vs_A": -7.818
+      },
+      "isg17_rho_rna_fc_vs_prot_A_vs_K": -0.2967,
+      "rna_fc_isg17_frozen_mean": 2.47
+    },
+    "4114": {
+      "protein_line": "4114",
+      "rna_line": "4114",
+      "n_runs_A": 7,
+      "n_runs_B": 7,
+      "n_runs_K": 7,
+      "n_rna_cols_a": 3,
+      "n_rna_cols_k": 3,
+      "n_genes_det_ge2": 4463,
+      "v1_comparable_KBonly_detection_filter": {
+        "n_all_det_ge2_KBonly": 4103,
+        "B_vs_K": {
+          "n_rna_abs_fc_gt1": 5,
+          "n_both_abs_fc_gt1": 4,
+          "spearman_all": -0.0069,
+          "spearman_rna_gt1": 0.3,
+          "p_rna_gt1": 0.623837664781073,
+          "same_sign_pct_both_gt1": 100.0
+        },
+        "A_vs_K": {
+          "n_rna_abs_fc_gt1": 5,
+          "n_both_abs_fc_gt1": 4,
+          "spearman_all": -0.0787,
+          "spearman_rna_gt1": 0.3,
+          "p_rna_gt1": 0.623837664781073,
+          "same_sign_pct_both_gt1": 100.0
+        },
+        "A_vs_B": {
+          "n_rna_abs_fc_gt1": 5,
+          "n_both_abs_fc_gt1": 2,
+          "spearman_all": -0.0643,
+          "spearman_rna_gt1": 0.5,
+          "p_rna_gt1": 0.3910022189557703,
+          "same_sign_pct_both_gt1": 100.0
+        },
+        "baseline_rna_k_vs_prot_K": 0.4538,
+        "baseline_rna_k_vs_prot_B": 0.4522,
+        "isg17_frozen_n_in_table": 7,
+        "isg17_mean_prot_fc_B_minus_K": 4.838
+      },
+      "rho_rna_mock_vs_prot_A": 0.4608,
+      "p_rna_mock_vs_prot_A": 1.521963666457393e-233,
+      "rho_rna_ifna_vs_prot_A": 0.4624,
+      "rho_rna_mock_vs_prot_B": 0.4487,
+      "p_rna_mock_vs_prot_B": 4.220505841052345e-220,
+      "rho_rna_ifna_vs_prot_B": 0.4485,
+      "rho_rna_mock_vs_prot_K": 0.4492,
+      "p_rna_mock_vs_prot_K": 1.1643438979673174e-220,
+      "rho_rna_ifna_vs_prot_K": 0.448,
+      "protein_arm_closest_to_rna_mock": "A",
+      "isg17_level_by_arm": {
+        "A": 7.8527,
+        "B": 2.9094,
+        "K": 0.0
+      },
+      "rna_vs_protein_contrasts": {
+        "A_vs_K": {
+          "n_all": 4463,
+          "n_rna_abs_fc_gt1": 7,
+          "n_both_abs_fc_gt1": 6,
+          "spearman_all": -0.0726,
+          "p_all": 1.1883702104914918e-06,
+          "spearman_rna_gt1": 0.6071,
+          "p_rna_gt1": 0.14823116148116164,
+          "same_sign_pct_both_gt1": 100.0
+        },
+        "B_vs_K": {
+          "n_all": 4463,
+          "n_rna_abs_fc_gt1": 7,
+          "n_both_abs_fc_gt1": 4,
+          "spearman_all": -0.0028,
+          "p_all": 0.8506467009435817,
+          "spearman_rna_gt1": 0.6307,
+          "p_rna_gt1": 0.12888769568495795,
+          "same_sign_pct_both_gt1": 100.0
+        },
+        "K_vs_A": {
+          "n_all": 4463,
+          "n_rna_abs_fc_gt1": 7,
+          "n_both_abs_fc_gt1": 6,
+          "spearman_all": 0.0726,
+          "p_all": 1.1883702104914918e-06,
+          "spearman_rna_gt1": -0.6071,
+          "p_rna_gt1": 0.14823116148116164,
+          "same_sign_pct_both_gt1": 0.0
+        },
+        "K_vs_B": {
+          "n_all": 4463,
+          "n_rna_abs_fc_gt1": 7,
+          "n_both_abs_fc_gt1": 4,
+          "spearman_all": 0.0028,
+          "p_all": 0.8506467009435817,
+          "spearman_rna_gt1": -0.6307,
+          "p_rna_gt1": 0.12888769568495795,
+          "same_sign_pct_both_gt1": 0.0
+        },
+        "A_vs_B": {
+          "n_all": 4463,
+          "n_rna_abs_fc_gt1": 7,
+          "n_both_abs_fc_gt1": 4,
+          "spearman_all": -0.0612,
+          "p_all": 4.2760518763053053e-05,
+          "spearman_rna_gt1": 0.1786,
+          "p_rna_gt1": 0.7016579425162727,
+          "same_sign_pct_both_gt1": 100.0
+        },
+        "B_vs_A": {
+          "n_all": 4463,
+          "n_rna_abs_fc_gt1": 7,
+          "n_both_abs_fc_gt1": 4,
+          "spearman_all": 0.0612,
+          "p_all": 4.2760518763053053e-05,
+          "spearman_rna_gt1": -0.1786,
+          "p_rna_gt1": 0.7016579425162727,
+          "same_sign_pct_both_gt1": 0.0
+        }
+      },
+      "isg17_frozen_n_in_table": 12,
+      "isg17_frozen_mean_prot_fc": {
+        "A_vs_K": 6.393,
+        "B_vs_K": 2.883,
+        "K_vs_A": -6.393,
+        "K_vs_B": -2.883,
+        "A_vs_B": 3.51,
+        "B_vs_A": -3.51
+      },
+      "isg17_rho_rna_fc_vs_prot_A_vs_K": 0.3497,
+      "rna_fc_isg17_frozen_mean": 0.832
+    },
+    "4446": {
+      "protein_line": "4466",
+      "rna_line": "4446",
+      "n_runs_A": 4,
+      "n_runs_B": 4,
+      "n_runs_K": 4,
+      "n_rna_cols_a": 3,
+      "n_rna_cols_k": 3,
+      "n_genes_det_ge2": 4789,
+      "v1_comparable_KBonly_detection_filter": {
+        "n_all_det_ge2_KBonly": 4654,
+        "B_vs_K": {
+          "n_rna_abs_fc_gt1": 55,
+          "n_both_abs_fc_gt1": 47,
+          "spearman_all": 0.0499,
+          "spearman_rna_gt1": 0.6866,
+          "p_rna_gt1": 7.14769848900002e-09,
+          "same_sign_pct_both_gt1": 100.0
+        },
+        "A_vs_K": {
+          "n_rna_abs_fc_gt1": 55,
+          "n_both_abs_fc_gt1": 47,
+          "spearman_all": 0.0453,
+          "spearman_rna_gt1": 0.5707,
+          "p_rna_gt1": 5.369415696764359e-06,
+          "same_sign_pct_both_gt1": 100.0
+        },
+        "A_vs_B": {
+          "n_rna_abs_fc_gt1": 55,
+          "n_both_abs_fc_gt1": 18,
+          "spearman_all": 0.0193,
+          "spearman_rna_gt1": 0.0266,
+          "p_rna_gt1": 0.8470033619706895,
+          "same_sign_pct_both_gt1": 50.0
+        },
+        "baseline_rna_k_vs_prot_K": 0.481,
+        "baseline_rna_k_vs_prot_B": 0.4764,
+        "isg17_frozen_n_in_table": 12,
+        "isg17_mean_prot_fc_B_minus_K": 6.208
+      },
+      "rho_rna_mock_vs_prot_A": 0.472,
+      "p_rna_mock_vs_prot_A": 2.600514361521049e-264,
+      "rho_rna_ifna_vs_prot_A": 0.4873,
+      "rho_rna_mock_vs_prot_B": 0.4794,
+      "p_rna_mock_vs_prot_B": 9.304306380685346e-274,
+      "rho_rna_ifna_vs_prot_B": 0.4914,
+      "rho_rna_mock_vs_prot_K": 0.4839,
+      "p_rna_mock_vs_prot_K": 1.1939402475513393e-279,
+      "rho_rna_ifna_vs_prot_K": 0.4701,
+      "protein_arm_closest_to_rna_mock": "K",
+      "isg17_level_by_arm": {
+        "A": 8.0552,
+        "B": 7.5689,
+        "K": 1.1995
+      },
+      "rna_vs_protein_contrasts": {
+        "A_vs_K": {
+          "n_all": 4789,
+          "n_rna_abs_fc_gt1": 59,
+          "n_both_abs_fc_gt1": 51,
+          "spearman_all": 0.0449,
+          "p_all": 0.0018779705536990537,
+          "spearman_rna_gt1": 0.554,
+          "p_rna_gt1": 5.32275121406053e-06,
+          "same_sign_pct_both_gt1": 100.0
+        },
+        "B_vs_K": {
+          "n_all": 4789,
+          "n_rna_abs_fc_gt1": 59,
+          "n_both_abs_fc_gt1": 49,
+          "spearman_all": 0.0494,
+          "p_all": 0.0006234344266648611,
+          "spearman_rna_gt1": 0.5496,
+          "p_rna_gt1": 6.523683291609006e-06,
+          "same_sign_pct_both_gt1": 100.0
+        },
+        "K_vs_A": {
+          "n_all": 4789,
+          "n_rna_abs_fc_gt1": 59,
+          "n_both_abs_fc_gt1": 51,
+          "spearman_all": -0.0449,
+          "p_all": 0.0018779705536990537,
+          "spearman_rna_gt1": -0.554,
+          "p_rna_gt1": 5.32275121406053e-06,
+          "same_sign_pct_both_gt1": 0.0
+        },
+        "K_vs_B": {
+          "n_all": 4789,
+          "n_rna_abs_fc_gt1": 59,
+          "n_both_abs_fc_gt1": 49,
+          "spearman_all": -0.0494,
+          "p_all": 0.0006234344266648611,
+          "spearman_rna_gt1": -0.5496,
+          "p_rna_gt1": 6.523683291609006e-06,
+          "same_sign_pct_both_gt1": 0.0
+        },
+        "A_vs_B": {
+          "n_all": 4789,
+          "n_rna_abs_fc_gt1": 59,
+          "n_both_abs_fc_gt1": 21,
+          "spearman_all": 0.0179,
+          "p_all": 0.21606654440690834,
+          "spearman_rna_gt1": 0.0975,
+          "p_rna_gt1": 0.4623493368383696,
+          "same_sign_pct_both_gt1": 57.14
+        },
+        "B_vs_A": {
+          "n_all": 4789,
+          "n_rna_abs_fc_gt1": 59,
+          "n_both_abs_fc_gt1": 21,
+          "spearman_all": -0.0179,
+          "p_all": 0.21606654440690834,
+          "spearman_rna_gt1": -0.0975,
+          "p_rna_gt1": 0.4623493368383696,
+          "same_sign_pct_both_gt1": 42.86
+        }
+      },
+      "isg17_frozen_n_in_table": 13,
+      "isg17_frozen_mean_prot_fc": {
+        "A_vs_K": 6.262,
+        "B_vs_K": 5.73,
+        "K_vs_A": -6.262,
+        "K_vs_B": -5.73,
+        "A_vs_B": 0.531,
+        "B_vs_A": -0.531
+      },
+      "isg17_rho_rna_fc_vs_prot_A_vs_K": 0.4945,
+      "rna_fc_isg17_frozen_mean": 3.221
+    },
+    "5522": {
+      "protein_line": "5522",
+      "rna_line": "5522",
+      "n_runs_A": 5,
+      "n_runs_B": 5,
+      "n_runs_K": 7,
+      "n_rna_cols_a": 3,
+      "n_rna_cols_k": 3,
+      "n_genes_det_ge2": 4391,
+      "v1_comparable_KBonly_detection_filter": {
+        "n_all_det_ge2_KBonly": 4136,
+        "B_vs_K": {
+          "n_rna_abs_fc_gt1": 68,
+          "n_both_abs_fc_gt1": 48,
+          "spearman_all": -0.0188,
+          "spearman_rna_gt1": -0.1095,
+          "p_rna_gt1": 0.37398697579846246,
+          "same_sign_pct_both_gt1": 10.42
+        },
+        "A_vs_K": {
+          "n_rna_abs_fc_gt1": 68,
+          "n_both_abs_fc_gt1": 42,
+          "spearman_all": 0.027,
+          "spearman_rna_gt1": 0.0579,
+          "p_rna_gt1": 0.6388072030065908,
+          "same_sign_pct_both_gt1": 21.43
+        },
+        "A_vs_B": {
+          "n_rna_abs_fc_gt1": 68,
+          "n_both_abs_fc_gt1": 30,
+          "spearman_all": 0.1246,
+          "spearman_rna_gt1": 0.364,
+          "p_rna_gt1": 0.0022793171256946837,
+          "same_sign_pct_both_gt1": 90.0
+        },
+        "baseline_rna_k_vs_prot_K": 0.3997,
+        "baseline_rna_k_vs_prot_B": 0.5277,
+        "isg17_frozen_n_in_table": 11,
+        "isg17_mean_prot_fc_B_minus_K": -4.215
+      },
+      "rho_rna_mock_vs_prot_A": 0.4985,
+      "p_rna_mock_vs_prot_A": 1.47676847456358e-274,
+      "rho_rna_ifna_vs_prot_A": 0.516,
+      "rho_rna_mock_vs_prot_B": 0.5195,
+      "p_rna_mock_vs_prot_B": 4.2933288234475676e-302,
+      "rho_rna_ifna_vs_prot_B": 0.5235,
+      "rho_rna_mock_vs_prot_K": 0.3974,
+      "p_rna_mock_vs_prot_K": 4.487613128864421e-166,
+      "rho_rna_ifna_vs_prot_K": 0.4135,
+      "protein_arm_closest_to_rna_mock": "B",
+      "isg17_level_by_arm": {
+        "A": 6.3159,
+        "B": 2.4385,
+        "K": 8.2807
+      },
+      "rna_vs_protein_contrasts": {
+        "A_vs_K": {
+          "n_all": 4391,
+          "n_rna_abs_fc_gt1": 73,
+          "n_both_abs_fc_gt1": 47,
+          "spearman_all": 0.0376,
+          "p_all": 0.0128007465186955,
+          "spearman_rna_gt1": 0.0881,
+          "p_rna_gt1": 0.4586642230425833,
+          "same_sign_pct_both_gt1": 29.79
+        },
+        "B_vs_K": {
+          "n_all": 4391,
+          "n_rna_abs_fc_gt1": 73,
+          "n_both_abs_fc_gt1": 50,
+          "spearman_all": -0.0154,
+          "p_all": 0.3087687649648926,
+          "spearman_rna_gt1": -0.0691,
+          "p_rna_gt1": 0.5615912115198021,
+          "same_sign_pct_both_gt1": 14.0
+        },
+        "K_vs_A": {
+          "n_all": 4391,
+          "n_rna_abs_fc_gt1": 73,
+          "n_both_abs_fc_gt1": 47,
+          "spearman_all": -0.0376,
+          "p_all": 0.0128007465186955,
+          "spearman_rna_gt1": -0.0881,
+          "p_rna_gt1": 0.4586642230425833,
+          "same_sign_pct_both_gt1": 70.21
+        },
+        "K_vs_B": {
+          "n_all": 4391,
+          "n_rna_abs_fc_gt1": 73,
+          "n_both_abs_fc_gt1": 50,
+          "spearman_all": 0.0154,
+          "p_all": 0.3087687649648926,
+          "spearman_rna_gt1": 0.0691,
+          "p_rna_gt1": 0.5615912115198021,
+          "same_sign_pct_both_gt1": 86.0
+        },
+        "A_vs_B": {
+          "n_all": 4391,
+          "n_rna_abs_fc_gt1": 73,
+          "n_both_abs_fc_gt1": 35,
+          "spearman_all": 0.1247,
+          "p_all": 1.1133045819525745e-16,
+          "spearman_rna_gt1": 0.3674,
+          "p_rna_gt1": 0.0013852113474506344,
+          "same_sign_pct_both_gt1": 91.43
+        },
+        "B_vs_A": {
+          "n_all": 4391,
+          "n_rna_abs_fc_gt1": 73,
+          "n_both_abs_fc_gt1": 35,
+          "spearman_all": -0.1247,
+          "p_all": 1.1133045819525745e-16,
+          "spearman_rna_gt1": -0.3674,
+          "p_rna_gt1": 0.0013852113474506344,
+          "same_sign_pct_both_gt1": 8.57
+        }
+      },
+      "isg17_frozen_n_in_table": 13,
+      "isg17_frozen_mean_prot_fc": {
+        "A_vs_K": -0.801,
+        "B_vs_K": -3.395,
+        "K_vs_A": 0.801,
+        "K_vs_B": 3.395,
+        "A_vs_B": 2.595,
+        "B_vs_A": -2.595
+      },
+      "isg17_rho_rna_fc_vs_prot_A_vs_K": 0.3901,
+      "rna_fc_isg17_frozen_mean": 4.476
+    }
+  },
+  "v1_reference_3821_as_deposited": {
+    "source": "wp3_1b_pxd022836_forensic_audit.json -> line_3821_as_deposited (27-run v1)",
+    "n_all_det_ge2": 4787,
+    "n_rna_abs_fc_gt1": 77,
+    "n_isg17_det": 13,
+    "spearman_all_det": -0.0685,
+    "spearman_rna_gt1": -0.5205,
+    "same_sign_pct_both_gt1": 14.04,
+    "baseline_rna_k_vs_prot_k_dep": 0.5191,
+    "baseline_rna_k_vs_prot_b_dep": 0.4182
+  },
+  "tables": [
+    "wp3_1b_pxd022836_full_3821_mrna_vs_protein.tsv",
+    "wp3_1b_pxd022836_full_rna_protein_4lines.tsv"
+  ]
+}

@@ -1,0 +1,738 @@
+{
+  "generated_utc": "2026-12-19T14:32:20.290228+00:00",
+  "files": {
+    "GSE312754/filelist.txt": {
+      "download": {
+        "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\downloads\\GSE312754\\filelist.txt",
+        "bytes": 9509,
+        "sha256": "89d0f256941ed0c30350d3307a2207c706f7ad809b56bfd273ce34c1aa27fcba",
+        "status": "downloaded",
+        "elapsed_s": 8.18
+      },
+      "inspection": {
+        "format": "filelist",
+        "n_lines": 110,
+        "lines": [
+          "#Archive/File\tName\tTime\tSize\tType",
+          "Archive\tGSE312754_RAW.tar\t11/27/2026 00:31:09\t2889369600\tTAR",
+          "File\tGSM9352472_MDDC_D1_8hpi_Mock_rep1.forward.bigWig\t12/04/2025 11:59:37\t43278951\tBIGWIG",
+          "File\tGSM9352472_MDDC_D1_8hpi_Mock_rep1.reverse.bigWig\t12/04/2025 11:59:39\t43273444\tBIGWIG",
+          "File\tGSM9352472_MDDC_D1_8hpi_Mock_rep1_quant.sf.gz\t12/05/2025 13:24:54\t3112159\tSF",
+          "File\tGSM9352473_MDDC_D1_8hpi_Mock_rep2.forward.bigWig\t12/04/2025 11:59:41\t38480226\tBIGWIG",
+          "File\tGSM9352473_MDDC_D1_8hpi_Mock_rep2.reverse.bigWig\t12/04/2025 11:59:43\t38497641\tBIGWIG",
+          "File\tGSM9352473_MDDC_D1_8hpi_Mock_rep2_quant.sf.gz\t12/05/2025 13:24:55\t3075964\tSF",
+          "File\tGSM9352474_MDDC_D1_8hpi_VP35_rep1.forward.bigWig\t12/04/2025 11:59:46\t38673329\tBIGWIG",
+          "File\tGSM9352474_MDDC_D1_8hpi_VP35_rep1.reverse.bigWig\t12/04/2025 11:59:50\t38684580\tBIGWIG",
+          "File\tGSM9352474_MDDC_D1_8hpi_VP35_rep1_quant.sf.gz\t12/05/2025 13:24:56\t3081002\tSF",
+          "File\tGSM9352475_MDDC_D1_8hpi_VP35_rep2.forward.bigWig\t12/04/2025 11:59:52\t40533161\tBIGWIG",
+          "File\tGSM9352475_MDDC_D1_8hpi_VP35_rep2.reverse.bigWig\t12/04/2025 11:59:56\t40526691\tBIGWIG",
+          "File\tGSM9352475_MDDC_D1_8hpi_VP35_rep2_quant.sf.gz\t12/05/2025 13:24:56\t3092473\tSF",
+          "File\tGSM9352476_MDDC_D1_8hpi_WT_rep1.forward.bigWig\t12/04/2025 11:59:59\t36414046\tBIGWIG",
+          "File\tGSM9352476_MDDC_D1_8hpi_WT_rep1.reverse.bigWig\t12/04/2025 12:00:01\t36387253\tBIGWIG",
+          "File\tGSM9352476_MDDC_D1_8hpi_WT_rep1_quant.sf.gz\t12/05/2025 13:24:57\t3060060\tSF",
+          "File\tGSM9352477_MDDC_D1_8hpi_WT_rep2.forward.bigWig\t12/04/2025 12:00:04\t39142288\tBIGWIG",
+          "File\tGSM9352477_MDDC_D1_8hpi_WT_rep2.reverse.bigWig\t12/04/2025 12:00:06\t39136025\tBIGWIG",
+          "File\tGSM9352477_MDDC_D1_8hpi_WT_rep2_quant.sf.gz\t12/05/2025 13:24:57\t3078697\tSF",
+          "File\tGSM9352478_MDDC_D2_8hpi_Mock_rep1.forward.bigWig\t12/04/2025 12:00:34\t25551322\tBIGWIG",
+          "File\tGSM9352478_MDDC_D2_8hpi_Mock_rep1.reverse.bigWig\t12/04/2025 12:00:37\t25572932\tBIGWIG",
+          "File\tGSM9352478_MDDC_D2_8hpi_Mock_rep1_quant.sf.gz\t12/05/2025 13:24:58\t2971934\tSF",
+          "File\tGSM9352479_MDDC_D2_8hpi_Mock_rep2.forward.bigWig\t12/04/2025 12:00:41\t40444090\tBIGWIG",
+          "File\tGSM9352479_MDDC_D2_8hpi_Mock_rep2.reverse.bigWig\t12/04/2025 12:00:43\t40456998\tBIGWIG",
+          "File\tGSM9352479_MDDC_D2_8hpi_Mock_rep2_quant.sf.gz\t12/05/2025 13:24:58\t3085441\tSF",
+          "File\tGSM9352480_MDDC_D2_8hpi_VP35_rep1.forward.bigWig\t12/04/2025 12:00:46\t39591597\tBIGWIG",
+          "File\tGSM9352480_MDDC_D2_8hpi_VP35_rep1.reverse.bigWig\t12/04/2025 12:00:48\t39575679\tBIGWIG",
+          "File\tGSM9352480_MDDC_D2_8hpi_VP35_rep1_quant.sf.gz\t12/05/2025 13:24:59\t3084111\tSF",
+          "File\tGSM9352481_MDDC_D2_8hpi_VP35_rep2.forward.bigWig\t12/04/2025 12:00:51\t37330026\tBIGWIG",
+          "File\tGSM9352481_MDDC_D2_8hpi_VP35_rep2.reverse.bigWig\t12/04/2025 12:00:57\t37328101\tBIGWIG",
+          "File\tGSM9352481_MDDC_D2_8hpi_VP35_rep2_quant.sf.gz\t12/05/2025 13:24:59\t3066927\tSF",
+          "File\tGSM9352482_MDDC_D2_8hpi_WT_rep1.forward.bigWig\t12/04/2025 12:01:00\t42043072\tBIGWIG",
+          "File\tGSM9352482_MDDC_D2_8hpi_WT_rep1.reverse.bigWig\t12/04/2025 12:01:03\t42019503\tBIGWIG",
+          "File\tGSM9352482_MDDC_D2_8hpi_WT_rep1_quant.sf.gz\t12/05/2025 13:25:00\t3086533\tSF",
+          "File\tGSM9352483_MDDC_D2_8hpi_WT_rep2.forward.bigWig\t12/04/2025 12:01:06\t42460495\tBIGWIG",
+          "File\tGSM9352483_MDDC_D2_8hpi_WT_rep2.reverse.bigWig\t12/04/2025 12:01:08\t42470539\tBIGWIG",
+          "File\tGSM9352483_MDDC_D2_8hpi_WT_rep2_quant.sf.gz\t12/05/2025 13:25:00\t3085162\tSF",
+          "File\tGSM9352484_MDDC_D3_8hpi_Mock_rep1.forward.bigWig\t12/04/2025 12:01:43\t34570436\tBIGWIG",
+          "File\tGSM9352484_MDDC_D3_8hpi_Mock_rep1.reverse.bigWig\t12/04/2025 12:01:45\t34599811\tBIGWIG",
+          "File\tGSM9352484_MDDC_D3_8hpi_Mock_rep1_quant.sf.gz\t12/05/2025 13:25:01\t3058845\tSF",
+          "File\tGSM9352485_MDDC_D3_8hpi_Mock_rep2.forward.bigWig\t12/04/2025 12:01:48\t45725160\tBIGWIG",
+          "File\tGSM9352485_MDDC_D3_8hpi_Mock_rep2.reverse.bigWig\t12/04/2025 12:01:51\t45750391\tBIGWIG",
+          "File\tGSM9352485_MDDC_D3_8hpi_Mock_rep2_quant.sf.gz\t12/05/2025 13:25:01\t3138843\tSF",
+          "File\tGSM9352486_MDDC_D3_8hpi_VP35_rep1.forward.bigWig\t12/04/2025 12:01:54\t49599691\tBIGWIG",
+          "File\tGSM9352486_MDDC_D3_8hpi_VP35_rep1.reverse.bigWig\t12/04/2025 12:01:58\t49631536\tBIGWIG",
+          "File\tGSM9352486_MDDC_D3_8hpi_VP35_rep1_quant.sf.gz\t12/05/2025 13:25:02\t3155442\tSF",
+          "File\tGSM9352487_MDDC_D3_8hpi_VP35_rep2.forward.bigWig\t12/04/2025 12:02:01\t38535695\tBIGWIG",
+          "File\tGSM9352487_MDDC_D3_8hpi_VP35_rep2.reverse.bigWig\t12/04/2025 12:02:03\t38553530\tBIGWIG",
+          "File\tGSM9352487_MDDC_D3_8hpi_VP35_rep2_quant.sf.gz\t12/05/2025 13:25:03\t3089662\tSF",
+          "File\tGSM9352488_MDDC_D3_8hpi_WT_rep1.forward.bigWig\t12/04/2025 12:02:05\t26943611\tBIGWIG",
+          "File\tGSM9352488_MDDC_D3_8hpi_WT_rep1.reverse.bigWig\t12/04/2025 12:02:08\t26971251\tBIGWIG",
+          "File\tGSM9352488_MDDC_D3_8hpi_WT_rep1_quant.sf.gz\t12/05/2025 13:25:03\t2997510\tSF",
+          "File\tGSM9352489_MDDC_D3_8hpi_WT_rep2.forward.bigWig\t12/04/2025 12:02:12\t43659861\tBIGWIG",
+          "File\tGSM9352489_MDDC_D3_8hpi_WT_rep2.reverse.bigWig\t12/04/2025 12:02:16\t43687834\tBIGWIG",
+          "File\tGSM9352489_MDDC_D3_8hpi_WT_rep2_quant.sf.gz\t12/05/2025 13:25:04\t3121186\tSF",
+          "File\tGSM9352490_MDDC_D1_24hpi_Mock_rep1.forward.bigWig\t12/04/2025 11:59:08\t42568067\tBIGWIG",
+          "File\tGSM9352490_MDDC_D1_24hpi_Mock_rep1.reverse.bigWig\t12/04/2025 11:59:10\t42585330\tBIGWIG",
+          "File\tGSM9352490_MDDC_D1_24hpi_Mock_rep1_quant.sf.gz\t12/05/2025 13:25:04\t3108062\tSF",
+          "File\tGSM9352491_MDDC_D1_24hpi_Mock_rep2.forward.bigWig\t12/04/2025 11:59:12\t37100198\tBIGWIG"
+        ],
+        "tail": [
+          "File\tGSM9352506_MDDC_D3_24hpi_WT_rep1.reverse.bigWig\t12/04/2025 12:01:35\t33312645\tBIGWIG",
+          "File\tGSM9352506_MDDC_D3_24hpi_WT_rep1_quant.sf.gz\t12/05/2025 13:25:13\t3062917\tSF",
+          "File\tGSM9352507_MDDC_D3_24hpi_WT_rep2.forward.bigWig\t12/04/2025 12:01:38\t37821851\tBIGWIG",
+          "File\tGSM9352507_MDDC_D3_24hpi_WT_rep2.reverse.bigWig\t12/04/2025 12:01:40\t37801796\tBIGWIG",
+          "File\tGSM9352507_MDDC_D3_24hpi_WT_rep2_quant.sf.gz\t12/05/2025 13:25:13\t3094932\tSF"
+        ]
+      }
+    },
+    "GSE312753/filelist.txt": {
+      "download": {
+        "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\downloads\\GSE312753\\filelist.txt",
+        "bytes": 12408,
+        "sha256": "4ca217e7314f20fc8a4bff80bce429d502e9f54e8d6b60cc1161bd87d8d8dce5",
+        "status": "downloaded",
+        "elapsed_s": 0.34
+      },
+      "inspection": {
+        "format": "filelist",
+        "n_lines": 140,
+        "lines": [
+          "#Archive/File\tName\tTime\tSize\tType",
+          "Archive\tGSE312753_RAW.tar\t11/27/2026 00:31:09\t14404823040\tTAR",
+          "File\tGSM9352426_A549_AXL-KO_EBOV-VP35_rep1.forward.bigWig\t12/04/2025 11:59:30\t168539611\tBIGWIG",
+          "File\tGSM9352426_A549_AXL-KO_EBOV-VP35_rep1.reverse.bigWig\t12/04/2025 11:59:33\t168463757\tBIGWIG",
+          "File\tGSM9352426_A549_AXL-KO_EBOV-VP35_rep1_quant.sf.gz\t12/05/2025 13:22:26\t3550177\tSF",
+          "File\tGSM9352427_A549_AXL-KO_EBOV-VP35_rep2.forward.bigWig\t12/04/2025 11:59:37\t168136266\tBIGWIG",
+          "File\tGSM9352427_A549_AXL-KO_EBOV-VP35_rep2.reverse.bigWig\t12/04/2025 11:59:41\t168130277\tBIGWIG",
+          "File\tGSM9352427_A549_AXL-KO_EBOV-VP35_rep2_quant.sf.gz\t12/05/2025 13:22:26\t3537648\tSF",
+          "File\tGSM9352428_A549_AXL-KO_EBOV-VP35_rep3.forward.bigWig\t12/04/2025 11:59:44\t160925395\tBIGWIG",
+          "File\tGSM9352428_A549_AXL-KO_EBOV-VP35_rep3.reverse.bigWig\t12/04/2025 11:59:47\t161057442\tBIGWIG",
+          "File\tGSM9352428_A549_AXL-KO_EBOV-VP35_rep3_quant.sf.gz\t12/05/2025 13:22:27\t3549355\tSF",
+          "File\tGSM9352429_A549_AXL-KO_Mock_rep1.forward.bigWig\t12/04/2025 11:59:51\t188387751\tBIGWIG",
+          "File\tGSM9352429_A549_AXL-KO_Mock_rep1.reverse.bigWig\t12/04/2025 11:59:55\t188378830\tBIGWIG",
+          "File\tGSM9352429_A549_AXL-KO_Mock_rep1_quant.sf.gz\t12/05/2025 13:22:28\t3575566\tSF",
+          "File\tGSM9352430_A549_AXL-KO_Mock_rep2.forward.bigWig\t12/04/2025 11:59:58\t150323860\tBIGWIG",
+          "File\tGSM9352430_A549_AXL-KO_Mock_rep2.reverse.bigWig\t12/04/2025 12:00:01\t150364687\tBIGWIG",
+          "File\tGSM9352430_A549_AXL-KO_Mock_rep2_quant.sf.gz\t12/05/2025 13:22:28\t3516656\tSF",
+          "File\tGSM9352431_A549_AXL-KO_Mock_rep3.forward.bigWig\t12/04/2025 12:00:04\t148452390\tBIGWIG",
+          "File\tGSM9352431_A549_AXL-KO_Mock_rep3.reverse.bigWig\t12/04/2025 12:00:07\t148412671\tBIGWIG",
+          "File\tGSM9352431_A549_AXL-KO_Mock_rep3_quant.sf.gz\t12/05/2025 13:22:29\t3521265\tSF",
+          "File\tGSM9352432_A549_CXCL11-KO_EBOV-VP35_rep1.forward.bigWig\t12/04/2025 12:00:10\t159146579\tBIGWIG",
+          "File\tGSM9352432_A549_CXCL11-KO_EBOV-VP35_rep1.reverse.bigWig\t12/04/2025 12:00:14\t159245697\tBIGWIG",
+          "File\tGSM9352432_A549_CXCL11-KO_EBOV-VP35_rep1_quant.sf.gz\t12/05/2025 13:22:29\t3531749\tSF",
+          "File\tGSM9352433_A549_CXCL11-KO_EBOV-VP35_rep2.forward.bigWig\t12/04/2025 12:00:17\t169598834\tBIGWIG",
+          "File\tGSM9352433_A549_CXCL11-KO_EBOV-VP35_rep2.reverse.bigWig\t12/04/2025 12:00:20\t169583925\tBIGWIG",
+          "File\tGSM9352433_A549_CXCL11-KO_EBOV-VP35_rep2_quant.sf.gz\t12/05/2025 13:22:30\t3558858\tSF",
+          "File\tGSM9352434_A549_CXCL11-KO_EBOV-VP35_rep3.forward.bigWig\t12/04/2025 12:00:24\t200099712\tBIGWIG",
+          "File\tGSM9352434_A549_CXCL11-KO_EBOV-VP35_rep3.reverse.bigWig\t12/04/2025 12:00:28\t199938739\tBIGWIG",
+          "File\tGSM9352434_A549_CXCL11-KO_EBOV-VP35_rep3_quant.sf.gz\t12/05/2025 13:22:31\t3579039\tSF",
+          "File\tGSM9352435_A549_CXCL11_Mock_rep1.forward.bigWig\t12/04/2025 12:00:39\t167306274\tBIGWIG",
+          "File\tGSM9352435_A549_CXCL11_Mock_rep1.reverse.bigWig\t12/04/2025 12:00:42\t167288566\tBIGWIG",
+          "File\tGSM9352435_A549_CXCL11_Mock_rep1_quant.sf.gz\t12/05/2025 13:22:31\t3513771\tSF",
+          "File\tGSM9352436_A549_CXCL11_Mock_rep2.forward.bigWig\t12/04/2025 12:00:45\t169626265\tBIGWIG",
+          "File\tGSM9352436_A549_CXCL11_Mock_rep2.reverse.bigWig\t12/04/2025 12:00:48\t169556017\tBIGWIG",
+          "File\tGSM9352436_A549_CXCL11_Mock_rep2_quant.sf.gz\t12/05/2025 13:22:32\t3532737\tSF",
+          "File\tGSM9352437_A549_CXCL11-Mock_rep3.forward.bigWig\t12/04/2025 12:00:32\t192115092\tBIGWIG",
+          "File\tGSM9352437_A549_CXCL11-Mock_rep3.reverse.bigWig\t12/04/2025 12:00:35\t192101983\tBIGWIG",
+          "File\tGSM9352437_A549_CXCL11-Mock_rep3_quant.sf.gz\t12/05/2025 13:22:32\t3567491\tSF",
+          "File\tGSM9352438_A549_IDO1-KO_EBOV-VP35_rep1.forward.bigWig\t12/04/2025 12:00:51\t149749718\tBIGWIG",
+          "File\tGSM9352438_A549_IDO1-KO_EBOV-VP35_rep1.reverse.bigWig\t12/04/2025 12:00:54\t149773820\tBIGWIG",
+          "File\tGSM9352438_A549_IDO1-KO_EBOV-VP35_rep1_quant.sf.gz\t12/05/2025 13:22:33\t3508401\tSF",
+          "File\tGSM9352439_A549_IDO1-KO_EBOV-VP35_rep2.forward.bigWig\t12/04/2025 12:00:57\t148573850\tBIGWIG",
+          "File\tGSM9352439_A549_IDO1-KO_EBOV-VP35_rep2.reverse.bigWig\t12/04/2025 12:01:00\t148520240\tBIGWIG",
+          "File\tGSM9352439_A549_IDO1-KO_EBOV-VP35_rep2_quant.sf.gz\t12/05/2025 13:22:34\t3506812\tSF",
+          "File\tGSM9352440_A549_IDO1-KO_EBOV-VP35_rep3.forward.bigWig\t12/04/2025 12:01:03\t142126603\tBIGWIG",
+          "File\tGSM9352440_A549_IDO1-KO_EBOV-VP35_rep3.reverse.bigWig\t12/04/2025 12:01:06\t142017743\tBIGWIG",
+          "File\tGSM9352440_A549_IDO1-KO_EBOV-VP35_rep3_quant.sf.gz\t12/05/2025 13:22:34\t3492702\tSF",
+          "File\tGSM9352441_A549_IDO1-KO_Mock_rep1.forward.bigWig\t12/04/2025 12:01:09\t162050957\tBIGWIG",
+          "File\tGSM9352441_A549_IDO1-KO_Mock_rep1.reverse.bigWig\t12/04/2025 12:01:12\t162155335\tBIGWIG",
+          "File\tGSM9352441_A549_IDO1-KO_Mock_rep1_quant.sf.gz\t12/05/2025 13:22:35\t3513250\tSF",
+          "File\tGSM9352442_A549_IDO1-KO_Mock_rep2.forward.bigWig\t12/04/2025 12:01:15\t147991752\tBIGWIG",
+          "File\tGSM9352442_A549_IDO1-KO_Mock_rep2.reverse.bigWig\t12/04/2025 12:01:18\t147962157\tBIGWIG",
+          "File\tGSM9352442_A549_IDO1-KO_Mock_rep2_quant.sf.gz\t12/05/2025 13:22:35\t3495484\tSF",
+          "File\tGSM9352443_A549_IDO1-KO_Mock_rep3.forward.bigWig\t12/04/2025 12:01:21\t123086585\tBIGWIG",
+          "File\tGSM9352443_A549_IDO1-KO_Mock_rep3.reverse.bigWig\t12/04/2025 12:01:23\t123119432\tBIGWIG",
+          "File\tGSM9352443_A549_IDO1-KO_Mock_rep3_quant.sf.gz\t12/05/2025 13:22:36\t3477285\tSF",
+          "File\tGSM9352444_A549_IL27-KO_EBOV-VP35_rep1.forward.bigWig\t12/04/2025 12:01:27\t175036038\tBIGWIG",
+          "File\tGSM9352444_A549_IL27-KO_EBOV-VP35_rep1.reverse.bigWig\t12/04/2025 12:01:30\t174879473\tBIGWIG",
+          "File\tGSM9352444_A549_IL27-KO_EBOV-VP35_rep1_quant.sf.gz\t12/05/2025 13:22:37\t3566969\tSF",
+          "File\tGSM9352445_A549_IL27-KO_EBOV-VP35_rep2.forward.bigWig\t12/04/2025 12:01:34\t184648288\tBIGWIG"
+        ],
+        "tail": [
+          "File\tGSM9352470_A549_UTF_Mock_rep3.reverse.bigWig\t12/04/2025 12:04:05\t125123848\tBIGWIG",
+          "File\tGSM9352470_A549_UTF_Mock_rep3_quant.sf.gz\t12/05/2025 13:22:52\t3484268\tSF",
+          "File\tGSM9352471_A549_UTF_Mock_rep4.forward.bigWig\t12/04/2025 12:04:08\t148049639\tBIGWIG",
+          "File\tGSM9352471_A549_UTF_Mock_rep4.reverse.bigWig\t12/04/2025 12:04:11\t148001562\tBIGWIG",
+          "File\tGSM9352471_A549_UTF_Mock_rep4_quant.sf.gz\t12/05/2025 13:22:53\t3501482\tSF"
+        ]
+      }
+    },
+    "GSE215433/filelist.txt": {
+      "download": {
+        "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\downloads\\GSE215433\\filelist.txt",
+        "bytes": 882,
+        "sha256": "817288d710143f6afccfe5c5341ba92c83a4b7e1579a4219f0a4540e7f715cf1",
+        "status": "downloaded",
+        "elapsed_s": 0.46
+      },
+      "inspection": {
+        "format": "filelist",
+        "n_lines": 11,
+        "lines": [
+          "#Archive/File\tName\tTime\tSize\tType",
+          "Archive\tGSE215433_RAW.tar\t02/13/2024 19:32:04\t20480\tTAR",
+          "File\tGSM6636959_Mock_1_S10_periscope_periscope_counts.csv.gz\t10/21/2022 15:38:50\t128\tCSV",
+          "File\tGSM6636960_Mock_2_S1_periscope_periscope_counts.csv.gz\t10/21/2022 15:38:50\t127\tCSV",
+          "File\tGSM6636961_Mock_3_S11_periscope_periscope_counts.csv.gz\t10/21/2022 15:38:50\t255\tCSV",
+          "File\tGSM6636962_WT_1_S2_periscope_periscope_counts.csv.gz\t10/21/2022 15:38:50\t478\tCSV",
+          "File\tGSM6636963_WT_2_S3_periscope_periscope_counts.csv.gz\t10/21/2022 15:38:50\t481\tCSV",
+          "File\tGSM6636964_WT_3_S12_periscope_periscope_counts.csv.gz\t10/21/2022 15:38:50\t518\tCSV",
+          "File\tGSM6636965_dORF6_1_S4_periscope_periscope_counts.csv.gz\t10/21/2022 15:38:50\t524\tCSV",
+          "File\tGSM6636966_dORF6_2_S5_periscope_periscope_counts.csv.gz\t10/21/2022 15:38:50\t480\tCSV",
+          "File\tGSM6636967_dORF6_3_S6_periscope_periscope_counts.csv.gz\t10/21/2022 15:38:50\t483\tCSV"
+        ],
+        "tail": []
+      }
+    },
+    "GSE215433/GSE215433_RAW.tar": {
+      "download": {
+        "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\downloads\\GSE215433\\GSE215433_RAW.tar",
+        "bytes": 20480,
+        "sha256": "93a54de360a3569062f42b4089829fdc9d59ca4ab3d322120b9d840ef80476f5",
+        "status": "downloaded",
+        "elapsed_s": 1.96
+      },
+      "inspection": {
+        "format": "tar",
+        "n_members": 9,
+        "members": [
+          {
+            "name": "GSM6636959_Mock_1_S10_periscope_periscope_counts.csv.gz",
+            "size": 128
+          },
+          {
+            "name": "GSM6636960_Mock_2_S1_periscope_periscope_counts.csv.gz",
+            "size": 127
+          },
+          {
+            "name": "GSM6636961_Mock_3_S11_periscope_periscope_counts.csv.gz",
+            "size": 255
+          },
+          {
+            "name": "GSM6636962_WT_1_S2_periscope_periscope_counts.csv.gz",
+            "size": 478
+          },
+          {
+            "name": "GSM6636963_WT_2_S3_periscope_periscope_counts.csv.gz",
+            "size": 481
+          },
+          {
+            "name": "GSM6636964_WT_3_S12_periscope_periscope_counts.csv.gz",
+            "size": 518
+          },
+          {
+            "name": "GSM6636965_dORF6_1_S4_periscope_periscope_counts.csv.gz",
+            "size": 524
+          },
+          {
+            "name": "GSM6636966_dORF6_2_S5_periscope_periscope_counts.csv.gz",
+            "size": 480
+          },
+          {
+            "name": "GSM6636967_dORF6_3_S6_periscope_periscope_counts.csv.gz",
+            "size": 483
+          }
+        ],
+        "preview": {
+          "member": "GSM6636959_Mock_1_S10_periscope_periscope_counts.csv.gz",
+          "n_lines": 1,
+          "head_lines": [
+            "sample,mapped_reads,gRNA_count,orf,sgRNA_count,coverage,sgRPTL,sgRPHT"
+          ],
+          "gene_check": {
+            "n_unique_tokens": 0,
+            "delta6_present": "0/6",
+            "kpna3_present": "0/3",
+            "stat_fb5_present": "0/5",
+            "isg17_present": "0/17",
+            "missing": {
+              "delta6": [
+                "IFNAR1",
+                "IFNAR2",
+                "IFNLR1",
+                "IL10RB",
+                "ISG15",
+                "MX1"
+              ],
+              "kpna3": [
+                "KPNA1",
+                "KPNA5",
+                "KPNA6"
+              ],
+              "stat_fb5": [
+                "STAT1",
+                "STAT2",
+                "IRF9",
+                "SOCS1",
+                "USP18"
+              ],
+              "isg17": [
+                "ISG15",
+                "MX1",
+                "MX2",
+                "OAS1",
+                "OAS2",
+                "IFIT1",
+                "IFIT2",
+                "IFIT3",
+                "BST2",
+                "RSAD2",
+                "USP18",
+                "STAT1",
+                "IRF7",
+                "IFI27",
+                "IFI6",
+                "DDX58",
+                "IFIH1"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "GSE243730/GSE243730_barcodes.tsv.gz": {
+      "download": {
+        "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\downloads\\GSE243730\\GSE243730_barcodes.tsv.gz",
+        "bytes": 44545,
+        "sha256": "75cb6a7cb4fb3f9c81c8e81e21170eea429479c3ded48573a84c2c57396f7bae",
+        "status": "downloaded",
+        "elapsed_s": 2.59
+      },
+      "inspection": {
+        "format": "barcodes",
+        "n_barcodes": 10342,
+        "head": [
+          "AAAAAAAAAGCGCCTC",
+          "AAAAAAAACCGGAAGC",
+          "AAAAAAACAATGCAGC",
+          "AAAAAAACACAACCAG",
+          "AAAAAAACAGTCCATA"
+        ],
+        "tail": [
+          "CCTGCCTCAATCATTA",
+          "CCTGCCTCCAACATCC",
+          "CCTGCCTGACAACAGA",
+          "CCTGCCTGAGATCAAC",
+          "CCTGCCTGATACCACA"
+        ],
+        "suffixes": []
+      }
+    },
+    "GSE243730/GSE243730_features.tsv.gz": {
+      "download": {
+        "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\downloads\\GSE243730\\GSE243730_features.tsv.gz",
+        "bytes": 294581,
+        "sha256": "6c7f697f8789d725dec1aae873494564458e0734fcfd606f4326aa9057479fad",
+        "status": "downloaded",
+        "elapsed_s": 17.04
+      },
+      "inspection": {
+        "format": "features",
+        "n_features": 36609,
+        "head": [
+          [
+            "ENSG00000243485",
+            "MIR1302-2HG",
+            "Gene Expression"
+          ],
+          [
+            "ENSG00000237613",
+            "FAM138A",
+            "Gene Expression"
+          ],
+          [
+            "ENSG00000186092",
+            "OR4F5",
+            "Gene Expression"
+          ],
+          [
+            "ENSG00000238009",
+            "AL627309.1",
+            "Gene Expression"
+          ],
+          [
+            "ENSG00000239945",
+            "AL627309.3",
+            "Gene Expression"
+          ]
+        ],
+        "gene_check": {
+          "n_unique_tokens": 73208,
+          "delta6_present": "6/6",
+          "kpna3_present": "3/3",
+          "stat_fb5_present": "5/5",
+          "isg17_present": "17/17",
+          "missing": {
+            "delta6": [],
+            "kpna3": [],
+            "stat_fb5": [],
+            "isg17": []
+          }
+        }
+      }
+    },
+    "GSE249500/GSE249500_Raw_counts.txt.gz": {
+      "download": {
+        "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\downloads\\GSE249500\\GSE249500_Raw_counts.txt.gz",
+        "bytes": 483965,
+        "sha256": "32b4a1d67205bafada796d4b5c58d16acb752c2d33967665c7e927bbc229b5bb",
+        "status": "downloaded",
+        "elapsed_s": 27.14
+      },
+      "inspection": {
+        "format": "delimited('\\t')",
+        "n_cols": 8,
+        "cols": [
+          "Gene Symbol",
+          "gene_id",
+          "gene_name",
+          "gene_type",
+          "EV-2",
+          "ORF6-1",
+          "EV-1",
+          "ORF6-2"
+        ],
+        "n_rows": 18580,
+        "head": [
+          [
+            "ENSG00000000003.15",
+            "ENSG00000000003.15",
+            "TSPAN6",
+            "protein_coding\t2.35316\t2.09202\t3.18099\t2"
+          ],
+          [
+            "ENSG00000000419.14",
+            "ENSG00000000419.14",
+            "DPM1",
+            "protein_coding\t42.0129\t32.9258\t43.4782\t4"
+          ],
+          [
+            "ENSG00000000457.14",
+            "ENSG00000000457.14",
+            "SCYL3",
+            "protein_coding\t8.0666\t7.40542\t6.92547\t5."
+          ]
+        ],
+        "gene_check": {
+          "n_unique_tokens": 37105,
+          "delta6_present": "5/6",
+          "kpna3_present": "3/3",
+          "stat_fb5_present": "5/5",
+          "isg17_present": "17/17",
+          "missing": {
+            "delta6": [
+              "IFNLR1"
+            ],
+            "kpna3": [],
+            "stat_fb5": [],
+            "isg17": []
+          }
+        }
+      }
+    },
+    "GSE243730/GSE243730_raw_counts.txt.gz": {
+      "download": {
+        "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\downloads\\GSE243730\\GSE243730_raw_counts.txt.gz",
+        "bytes": 810914,
+        "sha256": "c2496fd373291dd40c3580dd8c7a878d76649ab9bf6e049b93f689bf89019e51",
+        "status": "downloaded",
+        "elapsed_s": 43.36
+      },
+      "inspection": {
+        "format": "delimited('\\t')",
+        "n_cols": 29,
+        "cols": [
+          "GeneName",
+          "Mock (Rep1)",
+          "Mock (Rep2)",
+          "Mock (Rep3)",
+          "Mock (Rep4)",
+          "IFN 4hrs (Rep1)",
+          "IFN 4hrs (Rep2)",
+          "IFN 6hrs (Rep1)",
+          "IFN 6hrs (Rep2)",
+          "IFN 12hrs (Rep1)",
+          "IFN 12hrs (Rep2)",
+          "IAV HD (Rep1)",
+          "IAV HD (Rep2)",
+          "IAV HD (Rep3)",
+          "IAV HD (Rep4)",
+          "dNS1 HD (Rep1)",
+          "dNS1 HD (Rep2)",
+          "dNS1 HD (Rep3)",
+          "dNS1 HD (Rep4)",
+          "30T (Rep1)",
+          "30T (Rep2)",
+          "30T (Rep3)",
+          "30T (Rep4)",
+          "dNS1 8hpi (Rep 1)",
+          "dNS1 8hpi (Rep 2)",
+          "dNS1 12hpi (Rep 1)",
+          "dNS1 12hpi (Rep 2)",
+          "dNS1 16hpi (Rep 1)",
+          "dNS1 16hpi (Rep 2)"
+        ],
+        "n_rows": 27914,
+        "head": [
+          [
+            "A1BG",
+            "3",
+            "3",
+            "6\t23\t21\t26\t19\t1\t9\t20\t18\t6\t5\t17\t2\t6\t1\t4\t5"
+          ],
+          [
+            "A1BG-AS1",
+            "3",
+            "0",
+            "2\t6\t3\t1\t1\t1\t1\t3\t9\t5\t1\t12\t0\t0\t0\t1\t2\t1\t1\t1"
+          ],
+          [
+            "A1CF",
+            "0",
+            "0",
+            "0\t0\t2\t1\t2\t0\t2\t0\t0\t1\t0\t0\t1\t0\t0\t1\t0\t1\t0\t0\t"
+          ]
+        ],
+        "gene_check": {
+          "n_unique_tokens": 27914,
+          "delta6_present": "6/6",
+          "kpna3_present": "3/3",
+          "stat_fb5_present": "5/5",
+          "isg17_present": "17/17",
+          "missing": {
+            "delta6": [],
+            "kpna3": [],
+            "stat_fb5": [],
+            "isg17": []
+          }
+        }
+      }
+    },
+    "GSE213759/GSE213759_UK-4-5-6-7-8.NY-3.mRNA_counts.final.table.txt.gz__RANGE_CHECK": {
+      "http": 206,
+      "content_range": "bytes 0-65535/10311066",
+      "magic_hex": "1f8b0808ab982863",
+      "first_line_cols_count": 341,
+      "first_line_preview": "name\tUK4-Calu3-Alpha-10h-1\tUK4-Calu3-Alpha-10h-2\tUK4-Calu3-Alpha-10h-3\tUK4-Calu3-Alpha-24h-1\tUK4-Calu3-Alpha-24h-2\tUK4-Calu3-Alpha-24h-3\tUK4-Calu3-Beta-10h-1\tUK4-Calu3-Beta-10h-2\tUK4-Calu3-Beta-10h-3\tUK4-Calu3-Beta-24h-1\tUK4-Calu3-Beta-24h-2\tUK4-Calu3-Beta-24h-3\tUK4-Calu3-DeltaE-10h-1\tUK4-Calu3-DeltaE-10h-2\tUK4-Calu3-DeltaE-10h-3\tUK4-Calu3-DeltaE-24h-1\tUK4-Calu3-DeltaE-24h-2\tUK4-Calu3-DeltaE-24h-3\tUK4-Calu3-DeltaNSP12-10h-1\tUK4-Calu3-DeltaNSP12-10h-2\tUK4-Calu3-DeltaNSP12-10h-3\tUK4-Calu3-DeltaNSP",
+      "row2_preview": "A1BG\t0\t16\t18\t18\t0\t2\t2\t8\t0\t4\t7\t2\t0\t16\t10\t2\t0\t13\t6\t0\t7\t6\t12\t4\t10\t3\t21\t5\t6\t4\t7\t9\t2\t2\t6\t8\t2\t9\t15\t2\t3\t2\t8\t4\t2\t0\t40\t59\t43\t65\t50\t42\t64\t54\t45\t116\t38\t35\t51\t60\t88\t108\t55\t65\t107\t77\t81\t2\t0\t2\t0"
+    },
+    "GSE163949/GSE163949_RAW.tar__RANGE_CHECK": {
+      "http": 206,
+      "content_range": "bytes 0-65535/5980160",
+      "magic_hex": "47534d3439393130"
+    },
+    "GSE330155/GSE330155_scRNA_HAEifn_pseudobulk.xlsx__RANGE_CHECK": {
+      "http": 206,
+      "content_range": "bytes 0-65535/21633346",
+      "magic_hex": "504b030414000600"
+    },
+    "GSE163949/GSM4991066_3821a1.counts.txt.gz": {
+      "download": {
+        "path": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\downloads\\GSE163949\\GSM4991066_3821a1.counts.txt.gz",
+        "bytes": 244184,
+        "sha256": "3682334bc7dcde47a75231d0953d71eb9d2827f06a68fea50fcef0b7045034b7",
+        "status": "downloaded",
+        "elapsed_s": 10.89
+      },
+      "inspection": {
+        "format": "delimited('\\t')",
+        "n_cols": 2,
+        "cols": [
+          "ENSG00000223972",
+          "0"
+        ],
+        "n_rows": 58185,
+        "head": [
+          [
+            "ENSG00000227232",
+            "2"
+          ],
+          [
+            "ENSG00000278267",
+            "1"
+          ],
+          [
+            "ENSG00000243485",
+            "0"
+          ]
+        ],
+        "gene_check": {
+          "n_unique_tokens": 58185,
+          "delta6_present": "0/6",
+          "kpna3_present": "0/3",
+          "stat_fb5_present": "0/5",
+          "isg17_present": "0/17",
+          "missing": {
+            "delta6": [
+              "IFNAR1",
+              "IFNAR2",
+              "IFNLR1",
+              "IL10RB",
+              "ISG15",
+              "MX1"
+            ],
+            "kpna3": [
+              "KPNA1",
+              "KPNA5",
+              "KPNA6"
+            ],
+            "stat_fb5": [
+              "STAT1",
+              "STAT2",
+              "IRF9",
+              "SOCS1",
+              "USP18"
+            ],
+            "isg17": [
+              "ISG15",
+              "MX1",
+              "MX2",
+              "OAS1",
+              "OAS2",
+              "IFIT1",
+              "IFIT2",
+              "IFIT3",
+              "BST2",
+              "RSAD2",
+              "USP18",
+              "STAT1",
+              "IRF7",
+              "IFI27",
+              "IFI6",
+              "DDX58",
+              "IFIH1"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "pmc": {
+    "PMC12698023_GSE300073_298600_GutOrg": {
+      "status": "ok",
+      "bytes": 248991,
+      "saved": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\metadata_raw\\PMC12698023_GSE300073_298600_GutOrg.xml",
+      "suppl": [
+        {
+          "hrefs": [
+            "ppat.1013698.s001.docx"
+          ],
+          "caption": "S1 Table Composition of culture medium for primary colonic organoids (PCOs). Detailed list of all components used in the culture medium for establishing and maintaining primary colonic organoids. The table includes reagent name, final concentration, supplier, catalog number, and notes on growth fact"
+        },
+        {
+          "hrefs": [
+            "ppat.1013698.s002.docx"
+          ],
+          "caption": "S2 Table Antibodies, dyes, and reagents used for immunofluorescence, immunohistochemistry, and flow cytometry. Comprehensive list of all antibodies, dyes, and reagents used in this study. Information includes target antigen, host species, clone or catalog number, source or supplier, application (e.g"
+        },
+        {
+          "hrefs": [
+            "ppat.1013698.s003.docx"
+          ],
+          "caption": "S3 Table Antibodies used for immunohistochemistry (IHC) analysis. List of primary and secondary antibodies used for IHC staining of primary and induced pluripotent stem cell–derived gut organoids. The table includes target antigen, antibody host species, clone or catalog number, supplier, dilution, "
+        },
+        {
+          "hrefs": [
+            "ppat.1013698.s004.tif"
+          ],
+          "caption": "S1 Fig BU310-Cre2 iPSC-derived HCOs are permissive to EBOV and MARV infection. (A) BU310-Cre2 iPSCs were differentiated into definitive endoderm by day 3, followed by specification into CD26 ⁺ gut progenitors by day 15. (B) Gut progenitors were isolated by fluorescence-activated cell sorting (FACS) "
+        },
+        {
+          "hrefs": [
+            "ppat.1013698.s005.tif"
+          ],
+          "caption": "S2 Fig Viral transcript production in EBOV- and MARV-infected HCOs at 1 and 3days post-infection. Loess-smoothed plots showing the relative abundance of viral transcripts in human colonic organoids (HCOs) infected with EBOV or MARV compared to mock-infected controls at 1 and 3dpi. (A) EBOV-infected "
+        },
+        {
+          "hrefs": [
+            "ppat.1013698.s006.tif"
+          ],
+          "caption": "S3 Fig Virus- and region-specific epithelial immune activation in gut organoids at 3dpi. (A–C) Representative combined IHC and ISH images of distal HCOs and proximal HIOs infected with MARV or EBOV at an MOI of 10 and harvested at 3 dpi. Staining was performed using ISH probes targeting the mRNA of "
+        },
+        {
+          "hrefs": [
+            "https://BioRender.com/ev6enkh",
+            "ppat.1013698.s007.tif"
+          ],
+          "caption": "S4 Fig Experimental overview and infection dynamics of primary cell-derived intestinal colonic (PCOs) organoids. (A) Schematic illustrating the experimental protocol for primary cell-derived human intestinal organoids (PCOs). Created in BioRender. Muhlberger, E. (2025) https://BioRender.com/ev6enkh "
+        },
+        {
+          "hrefs": [
+            "ppat.1013698.s008.tif"
+          ],
+          "caption": "S5 Fig Selective colocalization of EBOV VP35 with enterocytes in PCOs. PCOs were infected with EBOV at an MOI of 10. At 3 dpi, cells were fixed with 4% PFA and processed for staining using antibodies against EBOV VP35 and cell-type-specific intestinal epithelial markers. Colocalization of EBOV VP35 "
+        },
+        {
+          "hrefs": [
+            "ppat.1013698.s009.tif"
+          ],
+          "caption": "S6 Fig Disruption of organoid integrity and impaired forskolin response in PCOs infected with EBOV or MARV at high MOI. (A) At day 35 of differentiation, organoids were treated with forskolin at concentrations of 5, 10, and 20 µM (dissolved in DMSO) and imaged at 0 hours (top), 24 hours (middle), an"
+        },
+        {
+          "hrefs": [
+            "ppat.1013698.s011.docx"
+          ],
+          "caption": "Attachment Submitted filename: Flores Response to reviewers without editors.docx"
+        },
+        {
+          "hrefs": [
+            "ppat.1013698.s012.docx"
+          ],
+          "caption": "Attachment Submitted filename: response letter 2.docx"
+        }
+      ],
+      "well_id_hits": [
+        "n Omnibus (GEO) under accession numbers GSE298600 and GSE300073. All microscopy image data supporting this st",
+        ") under accession numbers GSE298600 and GSE300073. All microscopy image data supporting this study are public",
+        "n Omnibus (GEO) under accession numbers GSE298600 and GSE300073. All microscopy image data supporting this st",
+        ") under accession numbers GSE298600 and GSE300073. All microscopy image data supporting this study are public",
+        "-link-type=\"pmc:entrez-geo\" xlink:href=\"GSE298600\">GSE298600</ext-link></bold> and <bold><ext-link xmlns:xlin",
+        "\"pmc:entrez-geo\" xlink:href=\"GSE298600\">GSE298600</ext-link></bold> and <bold><ext-link xmlns:xlink=\"http://w",
+        "-link-type=\"pmc:entrez-geo\" xlink:href=\"GSE300073\">GSE300073</ext-link></bold>.</p></sec><sec id=\"sec028\"><ti",
+        "\"pmc:entrez-geo\" xlink:href=\"GSE300073\">GSE300073</ext-link></bold>.</p></sec><sec id=\"sec028\"><title>Forskol"
+      ]
+    },
+    "PMC3409588_Schoggins2011_ISG": {
+      "status": "ok",
+      "bytes": 83655,
+      "saved": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\metadata_raw\\PMC3409588_Schoggins2011_ISG.xml",
+      "suppl": [
+        {
+          "hrefs": [
+            "NIHMS270222-supplement-1.doc"
+          ],
+          "caption": "1"
+        },
+        {
+          "hrefs": [
+            "NIHMS270222-supplement-4.pdf"
+          ],
+          "caption": "4"
+        }
+      ],
+      "well_id_hits": []
+    },
+    "PMC4077721_Schoggins2014_PanViral": {
+      "status": "ok",
+      "bytes": 137929,
+      "saved": "<WORKSPACE>\\analysis\\flagship_v2_20261219\\wp0_audit\\metadata_raw\\PMC4077721_Schoggins2014_PanViral.xml",
+      "suppl": [
+        {
+          "hrefs": [
+            "NIHMS539023-supplement-1.pdf"
+          ],
+          "caption": "1"
+        }
+      ],
+      "well_id_hits": []
+    }
+  }
+}
