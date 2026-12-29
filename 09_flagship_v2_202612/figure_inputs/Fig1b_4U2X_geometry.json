@@ -1,0 +1,230 @@
+{
+  "structure": "analysis/t4_vp24_struct_seqmap_20260925/4U2X.pdb",
+  "pdb_id": "4U2X",
+  "viral_chain": "A",
+  "partner_chain": "D",
+  "target_positions": [
+    135,
+    140,
+    141,
+    184
+  ],
+  "partner_positions": [
+    390,
+    391,
+    398,
+    431,
+    475,
+    477,
+    480,
+    483
+  ],
+  "labelled_partners": [
+    398,
+    475,
+    477,
+    480
+  ],
+  "p83_min_dist_to_kpna5": {
+    "distance_A": 11.358,
+    "kpna5_resi": 436,
+    "kpna5_resn": "M",
+    "kpna5_atom": "SD"
+  },
+  "overview": {
+    "width_px": 1300,
+    "height_px": 1300,
+    "focus_bbox_px": [
+      512.9,
+      323.5,
+      658.5,
+      727.6
+    ]
+  },
+  "zoom": {
+    "width_px": 1180,
+    "height_px": 1420,
+    "labels": [
+      {
+        "text": "N135\u2192Q",
+        "wt": "N135",
+        "resi": 135,
+        "role": "viral",
+        "x_px": 789.0,
+        "y_px": 389.2
+      },
+      {
+        "text": "R140\u2192H",
+        "wt": "R140",
+        "resi": 140,
+        "role": "viral",
+        "x_px": 529.0,
+        "y_px": 429.2
+      },
+      {
+        "text": "V141\u2192A",
+        "wt": "V141",
+        "resi": 141,
+        "role": "viral",
+        "x_px": 743.7,
+        "y_px": 435.6
+      },
+      {
+        "text": "Q184\u2192R",
+        "wt": "Q184",
+        "resi": 184,
+        "role": "viral",
+        "x_px": 632.9,
+        "y_px": 1167.2
+      },
+      {
+        "text": "R398",
+        "wt": "R398",
+        "resi": 398,
+        "role": "partner",
+        "x_px": 491.6,
+        "y_px": 1317.3
+      },
+      {
+        "text": "E475",
+        "wt": "E475",
+        "resi": 475,
+        "role": "partner",
+        "x_px": 292.6,
+        "y_px": 479.3
+      },
+      {
+        "text": "Y477",
+        "wt": "Y477",
+        "resi": 477,
+        "role": "partner",
+        "x_px": 590.2,
+        "y_px": 658.4
+      },
+      {
+        "text": "D480",
+        "wt": "D480",
+        "resi": 480,
+        "role": "partner",
+        "x_px": 680.4,
+        "y_px": 568.6
+      }
+    ]
+  },
+  "contacts": [
+    {
+      "viral": "N135",
+      "partner": "D480",
+      "resi_v": 135,
+      "atom_v": "O",
+      "resi_p": 480,
+      "atom_p": "OD1",
+      "distance_A": 3.203
+    },
+    {
+      "viral": "N135",
+      "partner": "E483",
+      "resi_v": 135,
+      "atom_v": "ND2",
+      "resi_p": 483,
+      "atom_p": "OE1",
+      "distance_A": 3.265
+    },
+    {
+      "viral": "R140",
+      "partner": "E475",
+      "resi_v": 140,
+      "atom_v": "NH2",
+      "resi_p": 475,
+      "atom_p": "O",
+      "distance_A": 2.95
+    },
+    {
+      "viral": "R140",
+      "partner": "Y477",
+      "resi_v": 140,
+      "atom_v": "NH1",
+      "resi_p": 477,
+      "atom_p": "OH",
+      "distance_A": 3.035
+    },
+    {
+      "viral": "R140",
+      "partner": "Y477",
+      "resi_v": 140,
+      "atom_v": "NH2",
+      "resi_p": 477,
+      "atom_p": "OH",
+      "distance_A": 3.337
+    },
+    {
+      "viral": "Q184",
+      "partner": "R398",
+      "resi_v": 184,
+      "atom_v": "O",
+      "resi_p": 398,
+      "atom_p": "NH1",
+      "distance_A": 3.22
+    },
+    {
+      "viral": "Q184",
+      "partner": "Q391",
+      "resi_v": 184,
+      "atom_v": "NE2",
+      "resi_p": 391,
+      "atom_p": "O",
+      "distance_A": 3.414
+    },
+    {
+      "viral": "Q184",
+      "partner": "R398",
+      "resi_v": 184,
+      "atom_v": "NE2",
+      "resi_p": 398,
+      "atom_p": "NH2",
+      "distance_A": 3.552
+    }
+  ],
+  "views": {
+    "overview": [
+      0.650806,
+      -0.551656,
+      0.521658,
+      -0.166902,
+      0.56632,
+      0.807109,
+      -0.740672,
+      -0.612338,
+      0.276492,
+      0.0,
+      0.0,
+      -229.642014,
+      -11.460793,
+      -10.894371,
+      -31.373079,
+      181.051514,
+      278.232513,
+      -20.0
+    ],
+    "zoom": [
+      0.650806,
+      -0.551656,
+      0.521658,
+      -0.166902,
+      0.56632,
+      0.807109,
+      -0.740672,
+      -0.612338,
+      0.276492,
+      0.0,
+      0.0,
+      -100.251457,
+      -18.530245,
+      -1.737801,
+      -31.801037,
+      79.039017,
+      121.463898,
+      -20.0
+    ]
+  }
+}

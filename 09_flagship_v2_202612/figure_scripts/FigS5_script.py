@@ -6,6 +6,16 @@ Outputs exclusively to polish_fix_20261227/staging_chg0063/Supplementary_Figures
 """
 from __future__ import annotations
 
+import os as _os
+from pathlib import Path as _Path
+_THIS_DIR = _Path(__file__).resolve().parent
+_SUB = _THIS_DIR.parent
+_FIG_IN = _SUB / "figure_inputs"
+_OUT_BASE = _Path(_os.environ.get("BDBV_FIG_OUT", str(_SUB / "_reproduced_figures")))
+_OUT_MAIN = _OUT_BASE / "Figures"
+_OUT_SI = _OUT_BASE / "Supplementary_Figures"
+_OUT_META = _OUT_BASE / "meta"
+
 import json
 import os
 import sys
@@ -13,14 +23,17 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(r"<WORKSPACE>")
-WORK = ROOT / "_coord" / "round_SCIREP_20261220" / "polish_fix_20261227"
-OUT_STG = Path(r"<WORKSPACE>\_coord\round_SCIREP_20261220\post_chg0078_fix_20261228\staging_chg0086\Supplementary_Figures")
+ROOT = _SUB
+WORK = _SUB
+OUT_STG = _OUT_SI
 
-sys.path.insert(0, str(ROOT / "_coord" / "round_SCIREP_20261220" / "figs" / "figures-4" / "figS4_work"))
-sys.path.insert(0, str(ROOT / "analysis" / "fig4_check_gap_20260926"))
-sys.path.insert(0, str(ROOT / "_coord" / "round_CBAC_EPSFIX_20261206"))
+if str(_THIS_DIR) not in sys.path:
 
+    sys.path.insert(0, str(_THIS_DIR))
+if str(_THIS_DIR) not in sys.path:
+    sys.path.insert(0, str(_THIS_DIR))
+if str(_THIS_DIR) not in sys.path:
+    sys.path.insert(0, str(_THIS_DIR))
 import mpl_ps_type42_fix  # noqa: E402
 mpl_ps_type42_fix.install()
 
@@ -28,8 +41,8 @@ import figstyle as fs  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.patches import Patch  # noqa: E402
 
-from f4_independent_level_check import exact_perm  # noqa: E402
-from f4_pair_decomposition import per_cell_values  # noqa: E402
+from f4_exact_helpers import exact_perm  # noqa: E402
+from f4_exact_helpers import per_cell_values  # noqa: E402
 
 plt.rcParams.update({
     "font.family": "sans-serif",
@@ -141,7 +154,7 @@ def panel_b(ax, cache):
 
 
 def panel_c(ax):
-    src = ROOT / "analysis" / "t4_gse114905_20260925" / "viral_mrna_summary.json"
+    src = _FIG_IN / "viral_mrna_summary.json"
     data = json.loads(src.read_text(encoding="utf-8"))
     totals = data["totals_reads"]
     viruses = ["EBOV", "RESTV", "BDBV", "SUDV"]
@@ -214,6 +227,7 @@ def main() -> int:
         fs.no_top_right(ax)
     axes[1][1].spines["left"].set_visible(False)
     axes[1][1].spines["bottom"].set_visible(False)
+    OUT_STG.mkdir(parents=True, exist_ok=True)
     OUT_STG.mkdir(parents=True, exist_ok=True)
     stem = OUT_STG / "Figure_S5"
     fig.savefig(f"{stem}.pdf", bbox_inches="tight", pad_inches=0.03)

@@ -5,6 +5,16 @@ and outputs exclusively to staging/Supplementary_Figures/.
 """
 from __future__ import annotations
 
+import os as _os
+from pathlib import Path as _Path
+_THIS_DIR = _Path(__file__).resolve().parent
+_SUB = _THIS_DIR.parent
+_FIG_IN = _SUB / "figure_inputs"
+_OUT_BASE = _Path(_os.environ.get("BDBV_FIG_OUT", str(_SUB / "_reproduced_figures")))
+_OUT_MAIN = _OUT_BASE / "Figures"
+_OUT_SI = _OUT_BASE / "Supplementary_Figures"
+_OUT_META = _OUT_BASE / "meta"
+
 import json
 import sys
 from pathlib import Path
@@ -16,15 +26,16 @@ import matplotlib as mpl
 import matplotlib.pyplot as plt
 from matplotlib.patches import Patch
 
-COORD = Path(r"<WORKSPACE>\_coord\round_SCIREP_20261220")
-WORK = COORD / "figpolish_v2_20261227"
+COORD = _SUB
+WORK = _SUB
 if str(COORD) not in sys.path:
-    sys.path.insert(0, str(COORD))
+    if str(_THIS_DIR) not in sys.path:
+        sys.path.insert(0, str(_THIS_DIR))
 import scirep_figstyle as S
 
 ROOT = S.ROOT
-DATA = ROOT / "analysis" / "flagship_v2_20261219" / "wp2_hierarchical_benchmark"
-STAGE_SI = Path(r"<WORKSPACE>\_coord\round_SCIREP_20261220\polish_fix_20261227\staging_chg0062\Supplementary_Figures")
+DATA = _SUB / "wp2_hierarchical_benchmark"
+STAGE_SI = _OUT_SI
 
 GENES = ["IFNAR1", "IFNAR2", "IFNLR1", "IL10RB", "ISG15", "MX1"]
 SUBSET = [("All_26_atlases", "All 26"), ("Unique_pools_dedup", "Unique pools"),

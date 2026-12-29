@@ -1,20 +1,20 @@
 # Analysis data — Bundibugyo virus VP24 four-position configuration and cell-type interferon restriction
 
-> **v2.0.0 Update (2026-12-28) — *Scientific Reports* Tier-B Cross-Scale Flagship Archive**
+> **v2.0.1 Update (2026-12-29) — *Scientific Reports* Tier-B Cross-Scale Flagship Archive**
 >
 > All Tier-B cross-scale modelling, 26-atlas hierarchical empirical-Bayes calibration, 11-scorer benchmarking,
 > preregistered `m = 9` multi-virus validation (`WP3_PREREGISTRATION_FROZEN_v1_0.json` and
 > `WP3_PREREGISTRATION_AMENDMENT_v1_1.json`), December 2026 live sequence census (`MAFFT 7.526` + `IQ-TREE 2.4.0`
 > AU/ASR `CHG-0044`; aggregate-only Pathoplexus LAPIS `dataVersion 1798103657` `CHG-0057`), corrected Bayesian
 > optimal experimental design (`CHG-0074` Option A), publication tables (`Table_1.xlsx`,
-> `Supplementary_Data_1.{csv,xlsx}`), and all 18 authoritative final figure scripts have been added under
-> **`09_flagship_v2_202612/`** (372 files, ~24.7 MB; see
+> `Supplementary_Data_1.{csv,xlsx}`), publication-ready `figure_inputs/`, and all 18 corrected standalone-runnable final figure scripts (plus 5 portable helpers) are archived under
+> **`09_flagship_v2_202612/`** (401 files, ~27.4 MB; see
 > [`09_flagship_v2_202612/README_flagship_v2.md`](09_flagship_v2_202612/README_flagship_v2.md) and
 > `09_flagship_v2_202612/CHECKSUMS_flagship_v2.sha256`).
 >
 > - **Current manuscript (*Scientific Reports*, Article v2)**: *Cross-scale modelling of host interferon tone predicts cell-type-specific Bundibugyo virus VP24 antagonism costs*
 > - **Companion software**: [`antagcost` v2.0.1](https://github.com/Penicillinw/antagcost/releases/tag/v2.0.1) · Zenodo version DOI [`10.5281/zenodo.25706314`](https://doi.org/10.5281/zenodo.25706314) · Concept DOI [`10.5281/zenodo.25439193`](https://doi.org/10.5281/zenodo.25439193)
-> - **Backward compatibility**: All 523 v1.1.0 files (`00_index_and_metadata/`–`08_out_of_scope_and_superseded/`, archived at [`10.5281/zenodo.23125404`](https://doi.org/10.5281/zenodo.23125404)) are preserved untouched below.
+> - **Backward compatibility**: All 523 v1.1.0 files (`00_index_and_metadata/`–`08_out_of_scope_and_superseded/`, snapshot archived at [`10.5281/zenodo.23125404`](https://doi.org/10.5281/zenodo.23125404)) are preserved untouched below. Note: `10.5281/zenodo.23125404` holds the v1.1.0 baseline snapshot; all v2.0.1 Tier-B files live in GitHub release `v2.0.1`.
 > - **Data governance**: Third-party raw data are not redistributed; restricted Pathoplexus records (`S83L`/`A141V`, embargoed until **21 May 2027**) remain strictly aggregate-only.
 
 
@@ -27,8 +27,8 @@ It is intended to serve as the core pillar of the manuscript's Data availability
 
 - **Manuscript**: *Bundibugyo virus carries a genus-exclusive four-position VP24 configuration that orders cell-type interferon restriction*
 - **Author**: Wenhao Huang, Nanning No.3 High School, Nanning, Guangxi, China
-- **Repository version**: 2.0.0 (2026-12-28; v1.1.0 baseline preserved untouched)
-- **Contents**: 523 v1.1.0 files (~49 MB) + 372 v2.0.0 Tier-B flagship files under `09_flagship_v2_202612/` (~24.7 MB)
+- **Repository version**: 2.0.1 (2026-12-29; v1.1.0 baseline preserved untouched)
+- **Contents**: 523 v1.1.0 files (~49 MB) + 401 v2.0.1 Tier-B flagship files under `09_flagship_v2_202612/` (~27.4 MB)
 
 ## What this repository contains
 
@@ -43,7 +43,7 @@ It is intended to serve as the core pillar of the manuscript's Data availability
 | 06 | `06_analysis_data/` | derived tables for the IFN-tone score, the importin-α axis, the proxy tests, the tissue extension and the coverage audit |
 | 07 | `07_analysis_code_and_environment/` | the analysis scripts that generate the tables, and the environment/seed record |
 | 08 | `08_out_of_scope_and_superseded/` | ledger of everything deliberately **not** included, with the reason |
-| 09 | `09_flagship_v2_202612/` | **v2.0.0 Tier-B flagship upgrade**: WP0–WP5 derived tables, frozen `WP3_PREREGISTRATION_*.json`, `CHG-0044` MAFFT/IQ-TREE/ASR, `CHG-0057` LAPIS `1798103657` aggregate-only surveillance, `CHG-0074` R01 Option A BOED, `Table_1.xlsx`, `Supplementary_Data_1.{csv,xlsx}`, and all 18 final figure scripts |
+| 09 | `09_flagship_v2_202612/` | **v2.0.0 Tier-B flagship upgrade**: WP0–WP5 derived tables, frozen `WP3_PREREGISTRATION_*.json`, `CHG-0044` MAFFT/IQ-TREE/ASR, `CHG-0057` LAPIS `1798103657` aggregate-only surveillance, `CHG-0074` R01 Option A BOED, `Table_1.xlsx`, `Supplementary_Data_1.{csv,xlsx}`, `figure_inputs/`, and all 18 standalone-runnable final figure scripts + 5 helpers |
 
 
 

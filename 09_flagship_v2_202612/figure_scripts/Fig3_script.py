@@ -6,6 +6,16 @@ Outputs exclusively to polish_fix_20261227/staging_chg0058/Figures/.
 """
 from __future__ import annotations
 
+import os as _os
+from pathlib import Path as _Path
+_THIS_DIR = _Path(__file__).resolve().parent
+_SUB = _THIS_DIR.parent
+_FIG_IN = _SUB / "figure_inputs"
+_OUT_BASE = _Path(_os.environ.get("BDBV_FIG_OUT", str(_SUB / "_reproduced_figures")))
+_OUT_MAIN = _OUT_BASE / "Figures"
+_OUT_SI = _OUT_BASE / "Supplementary_Figures"
+_OUT_META = _OUT_BASE / "meta"
+
 import json
 import sys
 from pathlib import Path
@@ -20,15 +30,16 @@ from matplotlib.font_manager import FontProperties
 from matplotlib.lines import Line2D
 from matplotlib.textpath import TextPath
 
-COORD = Path(r"<WORKSPACE>\_coord\round_SCIREP_20261220")
+COORD = _SUB
 if str(COORD) not in sys.path:
-    sys.path.insert(0, str(COORD))
+    if str(_THIS_DIR) not in sys.path:
+        sys.path.insert(0, str(_THIS_DIR))
 import scirep_figstyle as S
 
 ROOT = S.ROOT
-DATA = ROOT / "analysis" / "flagship_v2_20261219" / "wp2_hierarchical_benchmark"
-HERE = COORD / "polish_fix_20261227" / "staging_chg0058"
-FIGDIR = Path(r"<WORKSPACE>\_coord\round_SCIREP_20261220\post_chg0067_fix_20261227\staging_chg0077\Figures")
+DATA = _SUB / "wp2_hierarchical_benchmark"
+HERE = _OUT_META
+FIGDIR = _OUT_MAIN
 EMBED = FIGDIR / "embed"
 
 BRITISH_OVERRIDES = {

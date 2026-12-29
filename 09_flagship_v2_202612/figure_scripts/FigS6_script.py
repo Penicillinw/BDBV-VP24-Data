@@ -5,6 +5,16 @@ Outputs exclusively to polish_fix_20261227/staging_chg0063/Supplementary_Figures
 """
 from __future__ import annotations
 
+import os as _os
+from pathlib import Path as _Path
+_THIS_DIR = _Path(__file__).resolve().parent
+_SUB = _THIS_DIR.parent
+_FIG_IN = _SUB / "figure_inputs"
+_OUT_BASE = _Path(_os.environ.get("BDBV_FIG_OUT", str(_SUB / "_reproduced_figures")))
+_OUT_MAIN = _OUT_BASE / "Figures"
+_OUT_SI = _OUT_BASE / "Supplementary_Figures"
+_OUT_META = _OUT_BASE / "meta"
+
 import csv
 import json
 import sys
@@ -14,13 +24,15 @@ from pathlib import Path
 import numpy as np
 from scipy.stats import spearmanr
 
-ROOT = Path(r"<WORKSPACE>")
-WORK = ROOT / "_coord" / "round_SCIREP_20261220" / "polish_fix_20261227"
-OUT_STG = Path(r"<WORKSPACE>\_coord\round_SCIREP_20261220\post_chg0078_fix_20261228\staging_chg0086\Supplementary_Figures")
+ROOT = _SUB
+WORK = _SUB
+OUT_STG = _OUT_SI
 
-sys.path.insert(0, str(ROOT / "_coord" / "round_SCIREP_20261220" / "figs" / "figures-4" / "figS4_work"))
-sys.path.insert(0, str(ROOT / "_coord" / "round_CBAC_EPSFIX_20261206"))
+if str(_THIS_DIR) not in sys.path:
 
+    sys.path.insert(0, str(_THIS_DIR))
+if str(_THIS_DIR) not in sys.path:
+    sys.path.insert(0, str(_THIS_DIR))
 import mpl_ps_type42_fix  # noqa: E402
 mpl_ps_type42_fix.install()
 
@@ -51,10 +63,10 @@ INK_WARM = "#A63F2E"
 INK_COOL = "#3F4E8C"
 NEUTRAL_GREY = "#BDBDBD"
 
-G6E = ROOT / "analysis" / "g6e_gse46599_20260926" / "g6e_results.json"
-G327 = ROOT / "analysis" / "g6c_primary_immune_20260926" / "gse327707" / "sample_scores.tsv"
-G327R = ROOT / "analysis" / "g6c_primary_immune_20260926" / "gse327707" / "g6c_gse327707_results.json"
-G306 = ROOT / "analysis" / "g6c_primary_immune_20260926" / "gse306664" / "g6c_gse306664_results.json"
+G6E = _FIG_IN / "g6e_results.json"
+G327 = _FIG_IN / "gse327707_sample_scores.tsv"
+G327R = _FIG_IN / "g6c_gse327707_results.json"
+G306 = _FIG_IN / "g6c_gse306664_results.json"
 
 
 def load_g6e():
@@ -159,6 +171,7 @@ def main() -> int:
     fs.no_top_right(ax)
     fs.panel_label(ax, "d")
 
+    OUT_STG.mkdir(parents=True, exist_ok=True)
     OUT_STG.mkdir(parents=True, exist_ok=True)
     stem = OUT_STG / "Figure_S6"
     fig.savefig(f"{stem}.pdf", bbox_inches="tight", pad_inches=0.03)

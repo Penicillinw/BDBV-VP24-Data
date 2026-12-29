@@ -15,6 +15,16 @@ Outputs exclusively to _coord/round_SCIREP_20261220/polish_fix_20261227/staging/
 """
 from __future__ import annotations
 
+import os as _os
+from pathlib import Path as _Path
+_THIS_DIR = _Path(__file__).resolve().parent
+_SUB = _THIS_DIR.parent
+_FIG_IN = _SUB / "figure_inputs"
+_OUT_BASE = _Path(_os.environ.get("BDBV_FIG_OUT", str(_SUB / "_reproduced_figures")))
+_OUT_MAIN = _OUT_BASE / "Figures"
+_OUT_SI = _OUT_BASE / "Supplementary_Figures"
+_OUT_META = _OUT_BASE / "meta"
+
 import csv
 import json
 import sys
@@ -23,12 +33,12 @@ from pathlib import Path
 import numpy as np
 from scipy import stats as sp_stats
 
-ROOT = Path(r"<WORKSPACE>")
-ROUND = ROOT / "_coord" / "round_SCIREP_20261220"
-WORK = ROUND / "polish_fix_20261227"
+ROOT = _SUB
+ROUND = _SUB
+WORK = _SUB
 if str(ROUND) not in sys.path:
-    sys.path.insert(0, str(ROUND))
-
+    if str(_THIS_DIR) not in sys.path:
+        sys.path.insert(0, str(_THIS_DIR))
 import matplotlib.pyplot as plt
 from matplotlib.colors import Normalize
 from matplotlib.lines import Line2D
@@ -38,10 +48,10 @@ import scirep_figstyle as S
 
 S.apply_style()
 
-DELTA = ROOT / "analysis" / "t4_ifn_landscape_20260925" / "restriction_gradient.tsv"
-COMP = ROOT / "analysis" / "b6_coverage_20260926" / "compartment_coverage.tsv"
-PAIRS = ROOT / "analysis" / "b5b_obo_fix_20260926" / "b5_matched_pairs.tsv"
-OUT_DIR = Path(r"<WORKSPACE>\_coord\round_SCIREP_20261220\post_chg0067_fix_20261227\staging_chg0077\Supplementary_Figures")
+DELTA = _FIG_IN / "restriction_gradient.tsv"
+COMP = _FIG_IN / "compartment_coverage.tsv"
+PAIRS = _FIG_IN / "b5_matched_pairs.tsv"
+OUT_DIR = _OUT_SI
 
 HIGH = [
     "enterocytes", "urothelial cells", "kupffer cells", "monocytes",
@@ -244,7 +254,7 @@ def main() -> int:
         "spearman_rho": round(rho_val, 4),
         "outputs": out,
     }
-    (Path(r"<WORKSPACE>\_coord\round_SCIREP_20261220\post_chg0067_fix_20261227\staging_chg0077") / "Figure_S10_meta.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
+    (_OUT_META.mkdir(parents=True, exist_ok=True) or (_OUT_META / "Figure_S10_meta.json")).write_text(json.dumps(meta, indent=2), encoding="utf-8")
     print("[S1_v2]", json.dumps(meta, ensure_ascii=False))
     return 0
 

@@ -10,6 +10,16 @@ Outputs exclusively to polish_fix_20261227/staging_chg0063/Figures/.
 """
 from __future__ import annotations
 
+import os as _os
+from pathlib import Path as _Path
+_THIS_DIR = _Path(__file__).resolve().parent
+_SUB = _THIS_DIR.parent
+_FIG_IN = _SUB / "figure_inputs"
+_OUT_BASE = _Path(_os.environ.get("BDBV_FIG_OUT", str(_SUB / "_reproduced_figures")))
+_OUT_MAIN = _OUT_BASE / "Figures"
+_OUT_SI = _OUT_BASE / "Supplementary_Figures"
+_OUT_META = _OUT_BASE / "meta"
+
 import json
 import sys
 from pathlib import Path
@@ -18,12 +28,12 @@ import numpy as np
 import pandas as pd
 from scipy.stats import spearmanr
 
-ROOT = Path(r"<WORKSPACE>")
-ROUND = ROOT / "_coord" / "round_SCIREP_20261220"
-WORK = ROUND / "polish_fix_20261227"
+ROOT = _SUB
+ROUND = _SUB
+WORK = _SUB
 if str(ROUND) not in sys.path:
-    sys.path.insert(0, str(ROUND))
-
+    if str(_THIS_DIR) not in sys.path:
+        sys.path.insert(0, str(_THIS_DIR))
 import matplotlib as mpl
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
@@ -33,8 +43,8 @@ S.apply_style()
 mpl.rcParams["savefig.bbox"] = None
 mpl.rcParams["savefig.pad_inches"] = 0.0
 
-L1 = ROOT / "analysis/flagship_v2_20261219/wp3_multivirus_validation/layer1_ifn_multiomics"
-STAGE_DIR = Path(r"<WORKSPACE>\_coord\round_SCIREP_20261220\post_chg0078_fix_20261228\staging_chg0085\Figures")
+L1 = _SUB / "wp3_multivirus_validation/layer1_ifn_multiomics"
+STAGE_DIR = _OUT_MAIN
 EMBED_DIR = STAGE_DIR / "embed"
 
 ISG17 = [

@@ -6,6 +6,16 @@ Outputs exclusively to polish_fix_20261227/staging_chg0058/Figures/.
 """
 from __future__ import annotations
 
+import os as _os
+from pathlib import Path as _Path
+_THIS_DIR = _Path(__file__).resolve().parent
+_SUB = _THIS_DIR.parent
+_FIG_IN = _SUB / "figure_inputs"
+_OUT_BASE = _Path(_os.environ.get("BDBV_FIG_OUT", str(_SUB / "_reproduced_figures")))
+_OUT_MAIN = _OUT_BASE / "Figures"
+_OUT_SI = _OUT_BASE / "Supplementary_Figures"
+_OUT_META = _OUT_BASE / "meta"
+
 import json
 import sys
 from pathlib import Path
@@ -20,16 +30,17 @@ from matplotlib.colors import Normalize
 from matplotlib.lines import Line2D
 from matplotlib.patches import Circle, Rectangle
 
-COORD = Path(r"<WORKSPACE>\_coord\round_SCIREP_20261220")
-WORK = COORD / "polish_fix_20261227"
+COORD = _SUB
+WORK = _SUB
 if str(COORD) not in sys.path:
-    sys.path.insert(0, str(COORD))
+    if str(_THIS_DIR) not in sys.path:
+        sys.path.insert(0, str(_THIS_DIR))
 import scirep_figstyle as S
 
 ROOT = S.ROOT
-DATA = ROOT / "analysis" / "flagship_v2_20261219" / "wp2_hierarchical_benchmark"
-STAGE_ROOT = WORK / "staging_chg0058"
-STAGE_DIR = Path(r"<WORKSPACE>\_coord\round_SCIREP_20261220\post_chg0067_fix_20261227\staging_chg0077\Figures")
+DATA = _SUB / "wp2_hierarchical_benchmark"
+STAGE_ROOT = _FIG_IN
+STAGE_DIR = _OUT_MAIN
 EMBED_DIR = STAGE_DIR / "embed"
 BOOT_JSON = STAGE_ROOT / "fig4c_cluster_boot_20261227.json"
 

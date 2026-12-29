@@ -1,0 +1,27 @@
+display_rank	compartment	n_members	n_Q1_highD_highK	n_Q2_highD_lowK	n_Q3_lowD_highK	n_Q4_lowD_lowK	mean_delta	p_exact_multinomial	q_bh	marker	source_axis	source_coverage
+1	plasma cells	1	1	0	0	0	1.370670	0.3896103896	0.5729564553		analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+2	urothelium	1	1	0	0	0	1.130935	0.3896103896	0.5729564553		analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+3	myeloid	11	5	3	2	1	0.701784	0.2324867851	0.4806346475		analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+4	trophoblast	4	0	3	0	1	0.674880	0.2499300167	0.4806346475		analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+5	epididymis	5	0	5	0	0	0.486551	0.01745256001	0.1090785001		analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+6	endothelium	2	2	0	0	0	0.456124	0.07589812785	0.3162421994		analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+7	enteric epithelium	12	0	10	0	2	0.372286	0.0002902001113	0.007255002783	**	analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+8	ocular surface epithelium	2	1	1	0	0	0.333409	0.8137122618	0.8476169393		analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+9	hepatobiliary	4	0	3	0	1	0.245696	0.2499300167	0.4806346475		analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+10	thymus	2	1	0	0	1	0.162895	0.1517962557	0.474363299		analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+11	skin	5	0	3	1	1	0.124533	0.6865114165	0.8476169393		analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+12	airway epithelium	8	3	1	1	3	0.117806	0.2285988529	0.4806346475		analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+13	ventricular system	2	1	0	1	0	0.055133	0.8137122618	0.8476169393		analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+14	interstitial cells of the testis	2	0	0	1	1	-0.212746	0.8137122618	0.8476169393		analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+15	pituitary	7	0	0	7	0	-0.234838	0.001577768922	0.01314807435	*	analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+16	kidney tubule	7	0	0	7	0	-0.420046	0.001577768922	0.01314807435	*	analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+17	Muller glia	2	0	0	1	1	-0.423215	0.8137122618	0.8476169393		analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+18	skeletal muscle	3	0	0	3	0	-0.727414	0.1159954483	0.4142694582		analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+19	seminiferous epithelium	7	0	0	5	2	-0.841163	0.03855295876	0.1927647938		analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+20	cardiac muscle	2	0	0	1	1	-0.848823	0.8137122618	0.8476169393		analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+21	retinal neurons	4	0	0	3	1	-0.900308	0.2499300167	0.4806346475		analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+22	adrenal gland	2	0	0	1	1	-0.968971	0.8137122618	0.8476169393		analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+23	retinal pigment epithelium	1	0	0	0	1	-1.024566	0.3896103896	0.5729564553		analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+24	photoreceptors	2	0	0	2	0	-1.104745	0.3380839939	0.5729564553		analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+25	adipose	1	0	0	1	0	-1.131160	1	1		analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv
+26	spleen	0	0	0	0	0					analysis\g7_kpna_axis_20260926\kpna_axis.tsv	analysis\b6_coverage_20260926\compartment_coverage.tsv

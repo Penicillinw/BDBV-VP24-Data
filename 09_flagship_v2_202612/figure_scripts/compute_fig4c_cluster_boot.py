@@ -6,21 +6,22 @@ Writes strictly to polish_fix_20261227/staging_chg0058/fig4c_cluster_boot_202612
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 import numpy as np
 import pandas as pd
 from scipy.stats import spearmanr
 
-ROOT = Path(r"<WORKSPACE>")
-W2 = ROOT / "analysis" / "flagship_v2_20261219" / "wp2_hierarchical_benchmark"
-CACHE = W2 / "full_pb_cache"
-OUT = ROOT / "_coord" / "round_SCIREP_20261220" / "polish_fix_20261227" / "staging_chg0058" / "fig4c_cluster_boot_20261227.json"
+ROOT = Path(__file__).resolve().parents[1]
+W2 = ROOT / "wp2_hierarchical_benchmark"
+CACHE = Path(os.environ.get("BDBV_FULL_PB_CACHE", str(W2 / "full_pb_cache")))
+OUT = ROOT / "figure_inputs" / "fig4c_cluster_boot_20261227.json"
 
 def main() -> int:
     ovj = json.loads((W2 / "wp2_3_overlap_and_disjoint.json").read_text(encoding="utf-8"))
     ifng_only = ovj["disjoint_genes"]
     ev = pd.read_csv(W2 / "wp2_3_benchmark_pairs.tsv", sep="\t")
-    b5_pb = pd.read_csv(ROOT / "analysis/b5_harmonised_atlas_20260926/raw/atlas_pseudobulk.tsv", sep="\t")[["atlas", "cl_id", "lib_sum"]]
+    b5_pb = pd.read_csv(Path(os.environ.get("BDBV_B5_PSEUDOBULK", str(ROOT / "figure_inputs/atlas_pseudobulk.tsv"))), sep="\t")[["atlas", "cl_id", "lib_sum"]]
     w2_pb = pd.read_csv(W2 / "wp2_2_new_atlas_pseudobulk.tsv", sep="\t")[["atlas", "cl_id", "lib_sum"]]
     lib = pd.concat([b5_pb, w2_pb]).set_index(["atlas", "cl_id"])["lib_sum"].to_dict()
 

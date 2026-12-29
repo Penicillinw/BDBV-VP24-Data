@@ -7,7 +7,7 @@ abstract: >-
   December 2026 live sequence census and phylogenetic/ASR outputs (MAFFT 7.526,
   IQ-TREE 2.4.0), aggregate-only Pathoplexus LAPIS surveillance tables
   (dataVersion 1798103657), corrected Bayesian optimal experimental design outputs,
-  and figure-generation scripts accompanying the Scientific Reports manuscript,
+  derived figure inputs, and 18 standalone-runnable figure-generation scripts accompanying the Scientific Reports manuscript,
   together with the preserved v1.1.0 baseline archive. Third-party raw data are
   not redistributed; restricted Pathoplexus singletons (S83L, A141V, embargoed
   until 21 May 2027) remain strictly aggregate-only.
@@ -17,8 +17,8 @@ authors:
     given-names: Wenhao
     affiliation: "Nanning No.3 High School, Nanning, Guangxi, China"
     orcid: "https://orcid.org/0009-0005-7064-2038"
-version: 2.0.0
-date-released: 2026-12-28
+version: 2.0.1
+date-released: 2026-12-29
 license: CC-BY-4.0
 repository-code: "https://github.com/Penicillinw/BDBV-VP24-Data"
 url: "https://github.com/Penicillinw/BDBV-VP24-Data"

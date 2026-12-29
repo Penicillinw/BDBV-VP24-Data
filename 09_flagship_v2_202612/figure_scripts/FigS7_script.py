@@ -5,20 +5,32 @@ Outputs exclusively to polish_fix_20261227/staging_chg0063/Supplementary_Figures
 """
 from __future__ import annotations
 
+import os as _os
+from pathlib import Path as _Path
+_THIS_DIR = _Path(__file__).resolve().parent
+_SUB = _THIS_DIR.parent
+_FIG_IN = _SUB / "figure_inputs"
+_OUT_BASE = _Path(_os.environ.get("BDBV_FIG_OUT", str(_SUB / "_reproduced_figures")))
+_OUT_MAIN = _OUT_BASE / "Figures"
+_OUT_SI = _OUT_BASE / "Supplementary_Figures"
+_OUT_META = _OUT_BASE / "meta"
+
 import sys
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
-ROOT = Path(r"<WORKSPACE>")
-WORK = ROOT / "_coord" / "round_SCIREP_20261220" / "polish_fix_20261227"
-OUT_STG = Path(r"<WORKSPACE>\_coord\round_SCIREP_20261220\post_chg0067_fix_20261227\staging_chg0077\Supplementary_Figures")
-DATA = ROOT / "analysis" / "gse342661_matrix_20260926"
+ROOT = _SUB
+WORK = _SUB
+OUT_STG = _OUT_SI
+DATA = _FIG_IN
 
-sys.path.insert(0, str(ROOT / "_coord" / "round_SCIREP_20261220" / "figs" / "figures-4" / "figS4_work"))
-sys.path.insert(0, str(ROOT / "_coord" / "round_CBAC_EPSFIX_20261206"))
+if str(_THIS_DIR) not in sys.path:
 
+    sys.path.insert(0, str(_THIS_DIR))
+if str(_THIS_DIR) not in sys.path:
+    sys.path.insert(0, str(_THIS_DIR))
 import mpl_ps_type42_fix  # noqa: E402
 mpl_ps_type42_fix.install()
 
@@ -79,8 +91,8 @@ def tint(hex_col: str, alpha: float) -> str:
 
 
 def main() -> int:
-    s = pd.read_csv(DATA / "sample_scores.tsv", sep="\t")
-    tests = pd.read_csv(DATA / "paired_tests.tsv", sep="\t")
+    s = pd.read_csv(DATA / "gse342661_sample_scores.tsv", sep="\t")
+    tests = pd.read_csv(DATA / "gse342661_paired_tests.tsv", sep="\t")
 
     fig = plt.figure(figsize=fs.figsize(170, 168))
     gs = fig.add_gridspec(2, 2, height_ratios=[1.05, 1.0], hspace=0.45,
@@ -210,6 +222,7 @@ def main() -> int:
     ax.set_axisbelow(True)
     fs.panel_label(ax, "d")
 
+    OUT_STG.mkdir(parents=True, exist_ok=True)
     OUT_STG.mkdir(parents=True, exist_ok=True)
     stem = OUT_STG / "Figure_S7"
     fig.savefig(f"{stem}.pdf", bbox_inches="tight", pad_inches=0.03)

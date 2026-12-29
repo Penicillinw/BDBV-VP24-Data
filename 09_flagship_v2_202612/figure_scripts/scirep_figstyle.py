@@ -25,8 +25,8 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
-ROOT = Path(r"<WORKSPACE>")
-EPSFIX_DIR = ROOT / "_coord" / "round_CBAC_EPSFIX_20261206"
+ROOT = Path(__file__).resolve().parents[1]
+EPSFIX_DIR = Path(__file__).resolve().parent
 if str(EPSFIX_DIR) not in sys.path:
     sys.path.insert(0, str(EPSFIX_DIR))
 

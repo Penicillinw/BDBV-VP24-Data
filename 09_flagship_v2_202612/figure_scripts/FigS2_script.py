@@ -5,28 +5,38 @@ Outputs exclusively to figpolish_v2_20261227/staging/Supplementary_Figures/.
 """
 from __future__ import annotations
 
+import os as _os
+from pathlib import Path as _Path
+_THIS_DIR = _Path(__file__).resolve().parent
+_SUB = _THIS_DIR.parent
+_FIG_IN = _SUB / "figure_inputs"
+_OUT_BASE = _Path(_os.environ.get("BDBV_FIG_OUT", str(_SUB / "_reproduced_figures")))
+_OUT_MAIN = _OUT_BASE / "Figures"
+_OUT_SI = _OUT_BASE / "Supplementary_Figures"
+_OUT_META = _OUT_BASE / "meta"
+
 import json
 import sys
 from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(r"<WORKSPACE>")
-ROUND = ROOT / "_coord" / "round_SCIREP_20261220"
-WORK = ROUND / "figpolish_v2_20261227"
+ROOT = _SUB
+ROUND = _SUB
+WORK = _SUB
 if str(ROUND) not in sys.path:
-    sys.path.insert(0, str(ROUND))
-
+    if str(_THIS_DIR) not in sys.path:
+        sys.path.insert(0, str(_THIS_DIR))
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle
 import scirep_figstyle as S
 
 S.apply_style()
 
-PAN = ROOT / "analysis" / "vp24_pan_species_20260925" / "coordinator_crosscheck"
-IFACE = ROOT / "analysis" / "t4_vp24_struct_seqmap_20260925" / "interface_species.tsv"
-CROSSDB = ROOT / "analysis" / "g1b_crossdb_screen_20260926" / "g1b_summary.json"
-STAGE_SI = Path(r"<WORKSPACE>\_coord\round_SCIREP_20261220\post_chg0067_fix_20261227\staging_chg0077\Supplementary_Figures")
+PAN = _FIG_IN
+IFACE = _FIG_IN / "interface_species.tsv"
+CROSSDB = _FIG_IN / "g1b_summary.json"
+STAGE_SI = _OUT_SI
 
 PLOTTED = {117, 121, 124, 125, 134, 135, 137, 138, 140, 141, 184, 185, 186, 203, 217}
 P83 = 83

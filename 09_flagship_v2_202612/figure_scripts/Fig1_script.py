@@ -21,6 +21,16 @@ Outputs exclusively to _coord/round_SCIREP_20261220/figpolish_v2_20261227/stagin
 """
 from __future__ import annotations
 
+import os as _os
+from pathlib import Path as _Path
+_THIS_DIR = _Path(__file__).resolve().parent
+_SUB = _THIS_DIR.parent
+_FIG_IN = _SUB / "figure_inputs"
+_OUT_BASE = _Path(_os.environ.get("BDBV_FIG_OUT", str(_SUB / "_reproduced_figures")))
+_OUT_MAIN = _OUT_BASE / "Figures"
+_OUT_SI = _OUT_BASE / "Supplementary_Figures"
+_OUT_META = _OUT_BASE / "meta"
+
 import csv
 import json
 import re
@@ -29,12 +39,12 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(r"<WORKSPACE>")
-ROUND = ROOT / "_coord" / "round_SCIREP_20261220"
-WORK = ROUND / "figpolish_v2_20261227"
+ROOT = _SUB
+ROUND = _SUB
+WORK = _SUB
 if str(ROUND) not in sys.path:
-    sys.path.insert(0, str(ROUND))
-
+    if str(_THIS_DIR) not in sys.path:
+        sys.path.insert(0, str(_THIS_DIR))
 import matplotlib as mpl
 import matplotlib.pyplot as plt
 from matplotlib.colors import to_rgb
@@ -50,9 +60,9 @@ mpl.rcParams["savefig.pad_inches"] = 0.0
 # --------------------------------------------------------------------------
 # Read-only inputs
 # --------------------------------------------------------------------------
-PAN = ROOT / "analysis" / "vp24_pan_species_20260925" / "coordinator_crosscheck"
+PAN = _FIG_IN
 SUMMARY = PAN / "vp24_six_species_summary.json"
-WP4 = ROOT / "analysis" / "flagship_v2_20261219" / "wp4_phylo_interface"
+WP4 = _SUB / "wp4_phylo_interface"
 WP4_1_RERUN_DIR = WP4 / "iqtree_mafft_rerun_20261226"
 WP4_1_RERUN_JSON = WP4_1_RERUN_DIR / "wp4_1_rerun_results.json"
 WP4_1_RERUN_ASR = WP4_1_RERUN_DIR / "asr_focal_comparison.tsv"
@@ -60,18 +70,18 @@ WP4_1_OBS_ASR = WP4 / "wp4_1_marginal_asr_focal_sites.tsv"
 WP4_2_CONTACT = WP4 / "wp4_2_4u2x_kpna156_contact_table.tsv"
 WP4_2_COMBO = WP4 / "wp4_2_16_combo_compatibility.tsv"
 
-AU_JSON = WORK / "stats_audit" / "stats_supplement_20261227.json"
+AU_JSON = _FIG_IN / "stats_supplement_20261227.json"
 
-PYMOL_B_DIR = ROUND / "pymol_fig1b"
+PYMOL_B_DIR = _FIG_IN
 OVERVIEW_PNG = PYMOL_B_DIR / "Fig1b_4U2X_overview.png"
 ZOOM_PNG = PYMOL_B_DIR / "Fig1b_4U2X_zoom.png"
 GEOMETRY_B_JSON = PYMOL_B_DIR / "Fig1b_4U2X_geometry.json"
 
-PYMOL_D_DIR = WORK / "pymol_fig1d"
+PYMOL_D_DIR = _FIG_IN
 CONTACT_PNG = PYMOL_D_DIR / "Fig1d_4U2X_contacts_shell.png"
 GEOMETRY_D_JSON = PYMOL_D_DIR / "Fig1d_4U2X_shell_geometry.json"
 
-STAGE_DIR = Path(r"<WORKSPACE>\_coord\round_SCIREP_20261220\post_chg0067_fix_20261227\staging_chg0077\Figures")
+STAGE_DIR = _OUT_MAIN
 EMBED_DIR = STAGE_DIR / "embed"
 
 CELL_BDBV = (fs.CORAL, fs.INK_CORAL)

@@ -8,6 +8,16 @@ Outputs exclusively to polish_fix_20261227/staging_chg0057/Supplementary_Figures
 """
 from __future__ import annotations
 
+import os as _os
+from pathlib import Path as _Path
+_THIS_DIR = _Path(__file__).resolve().parent
+_SUB = _THIS_DIR.parent
+_FIG_IN = _SUB / "figure_inputs"
+_OUT_BASE = _Path(_os.environ.get("BDBV_FIG_OUT", str(_SUB / "_reproduced_figures")))
+_OUT_MAIN = _OUT_BASE / "Figures"
+_OUT_SI = _OUT_BASE / "Supplementary_Figures"
+_OUT_META = _OUT_BASE / "meta"
+
 import json
 import sys
 from pathlib import Path
@@ -15,20 +25,20 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-ROOT = Path(r"<WORKSPACE>")
-ROUND = ROOT / "_coord" / "round_SCIREP_20261220"
+ROOT = _SUB
+ROUND = _SUB
 if str(ROUND) not in sys.path:
-    sys.path.insert(0, str(ROUND))
-
+    if str(_THIS_DIR) not in sys.path:
+        sys.path.insert(0, str(_THIS_DIR))
 import scirep_figstyle as S  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
 
 S.apply_style()
 
-W4 = ROOT / "analysis/flagship_v2_20261219/wp4_phylo_interface"
+W4 = _SUB / "wp4_phylo_interface"
 LAPIS_NEW = W4 / "lapis_refresh_20261227"
-WORK = ROUND / "polish_fix_20261227"
-SI_DIR = Path(r"<WORKSPACE>\_coord\round_SCIREP_20261220\post_chg0078_fix_20261228\staging_chg0086\Supplementary_Figures")
+WORK = _SUB
+SI_DIR = _OUT_SI
 
 FS_ANN = 8.0
 FS_LAB = 8.5
@@ -222,7 +232,7 @@ def main() -> int:
 
     paths = S.save_figure(fig, "Figure_S1", SI_DIR, embed_dir=None)
     numbers["outputs"] = {k: {"path": v, "bytes": Path(v).stat().st_size} for k, v in paths.items()}
-    (Path(r"<WORKSPACE>\_coord\round_SCIREP_20261220\post_chg0078_fix_20261228\staging_chg0086") / "Figure_S1_numbers_20261227.json").write_text(
+    (_OUT_META.mkdir(parents=True, exist_ok=True) or (_OUT_META / "Figure_S1_numbers_20261227.json")).write_text(
         json.dumps(numbers, ensure_ascii=False, indent=2), encoding="utf-8"
     )
     print("[figS1_20261227]", json.dumps(numbers["panel_c"], ensure_ascii=False))

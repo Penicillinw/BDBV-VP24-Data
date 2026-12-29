@@ -1,168 +1,118 @@
 #!/usr/bin/env python3
-"""Supplementary Fig. S9 (SciRep v2 polish) —
-  * fixes (c) labels −0.28/−0.27 colliding with the WT = 6.86 dashed line;
-  * adds Welch-t 95% CI error bars + BH-adjusted q (m = 6 KOs vs WT) stars in (c)
-    from the replicate-level wp3_2_gse312753_a549_samples.tsv;
-  * adds slightly more breathing room between (a1) and (a2).
+"""Supplementary Fig. S10 (SciRep v2 polish) —
+  * fixes (b) dot clipping on both spines by widening xlim from (0.38, 0.70) to (0.18, 0.86);
+  * relaxes (c) 90°-rotated gene tick spacing slightly so IRF7..IFIT3 breathe cleanly.
 Outputs exclusively to staging/Supplementary_Figures/.
 """
 from __future__ import annotations
 
-import json
+import os as _os
+from pathlib import Path as _Path
+_THIS_DIR = _Path(__file__).resolve().parent
+_SUB = _THIS_DIR.parent
+_FIG_IN = _SUB / "figure_inputs"
+_OUT_BASE = _Path(_os.environ.get("BDBV_FIG_OUT", str(_SUB / "_reproduced_figures")))
+_OUT_MAIN = _OUT_BASE / "Figures"
+_OUT_SI = _OUT_BASE / "Supplementary_Figures"
+_OUT_META = _OUT_BASE / "meta"
+
 import sys
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
-ROOT = Path(r"<WORKSPACE>")
-ROUND = ROOT / "_coord" / "round_SCIREP_20261220"
-WORK = ROUND / "figpolish_v2_20261227"
+ROOT = _SUB
+ROUND = _SUB
+WORK = _SUB
 if str(ROUND) not in sys.path:
-    sys.path.insert(0, str(ROUND))
-
+    if str(_THIS_DIR) not in sys.path:
+        sys.path.insert(0, str(_THIS_DIR))
 import scirep_figstyle as S
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 
 S.apply_style()
 
-L1 = ROOT / "analysis/flagship_v2_20261219/wp3_multivirus_validation/layer1_ifn_multiomics"
-L2 = ROOT / "analysis/flagship_v2_20261219/wp3_multivirus_validation/layer2_filovirus"
-STATS_JSON = WORK / "stats_audit" / "stats_supplement_20261227.json"
-STAGE_SI = WORK / "staging" / "Supplementary_Figures"
-
-FS_ANN, FS_LAB, FS_PANEL = 7.8, 8.2, 10.0
+L3 = _SUB / "wp3_multivirus_validation/layer3_crossvirus"
+STAGE_SI = _OUT_SI
+FS_ANN, FS_LAB, FS_PANEL = 7.6, 8.2, 10.0
 
 
 def main() -> int:
-    h3s = pd.read_csv(L1 / "wp3_1_h3_gse163949_scores.tsv", sep="\t")
-    h3l = pd.read_csv(L1 / "wp3_1_h3_line_means.tsv", sep="\t")
-    runs = pd.read_csv(L1 / "wp3_1b_pxd022836_full_per_run_isg17.tsv", sep="\t")
-    s4 = pd.read_csv(L2 / "wp3_2_s4_a549_crispr_ko.tsv", sep="\t")
-    st_sup = json.loads(STATS_JSON.read_text(encoding="utf-8"))
+    sc = pd.read_csv(L3 / "s5_screen_level_stats.tsv", sep="\t")
+    mem = pd.read_csv(L3 / "s5_member_summary.tsv", sep="\t")
+    f = sc[sc["gene_set"] == "ISG17_FROZEN"].sort_values("auc", ascending=False).reset_index(drop=True)
+    sets = ["ISG17_FROZEN", "ISG17_ALT", "DELTA6"]
+    mf = mem[mem["gene_set"] == "ISG17_FROZEN"].sort_values("median_rank_pct")
 
-    ko_stats = {r["genotype"]: r for r in st_sup["figS9c_ko_welch_did_bh6"]}
-    wt_stat = st_sup["figS9c_wt"]
-
-    ifn = h3s[h3s["cond"] == "IFN"].set_index(["line", "rep"])
-    mck = h3s[h3s["cond"] == "Mock"].set_index(["line", "rep"])
-    fold = (ifn["ISG17_raw"] - mck["ISG17_raw"]).rename("ISG17_fold_rep")
-    med = runs.groupby(["line", "cond"])["per_run_isg17_median_log2pm"].median().unstack("cond").sort_index()
-    ctrl_lowest = med["K"] < med[["A", "B"]].min(axis=1)
-    s4s = s4.sort_values("delta_VP35m_minus_Mock", ascending=True).reset_index(drop=True)
-    wt = float(s4s.loc[s4s["genotype"] == "WT", "delta_VP35m_minus_Mock"].iloc[0])
-
-    W, H = 180.0, 116.0
-    LAY = {"a1": (14, 68, 39, 39), "a2": (68, 68, 39, 39),
-           "b": (132, 68, 44, 39), "c": (14, 7, 134, 44)}
+    W, H = 180.0, 92.0
+    LAY = {"a": (13, 28, 37, 46), "b": (69, 28, 34, 46), "c": (119, 28, 57, 46)}
     rect = lambda k: [LAY[k][0] / W, LAY[k][1] / H, LAY[k][2] / W, LAY[k][3] / H]
     fig = plt.figure(figsize=S.figsize(W, H))
-    axes = {k: fig.add_axes(rect(k)) for k in LAY}
-    for a_ in axes.values():
+    ax_a, ax_b, ax_c = fig.add_axes(rect("a")), fig.add_axes(rect("b")), fig.add_axes(rect("c"))
+    for a_ in (ax_a, ax_b, ax_c):
         S.style_ax(a_)
     panel_at = lambda ax, l, k, tx, ty: S.panel_label(ax, l, x=(tx - LAY[k][0]) / LAY[k][2], y=(ty - LAY[k][1]) / LAY[k][3], fontsize=FS_PANEL)
 
     # (a)
-    for k, col, lab in (
-        ("a1", "ISG17_IFN_raw", "Post-IFN ISG17\n" r"($\mathrm{log}_2$ CPM + 1)"),
-        ("a2", "ISG17_fold_raw", "ISG17 induction\n(IFN \u2212 Mock)"),
-    ):
-        a_ = axes[k]
-        for _, rr in h3s.iterrows():
-            y = (rr["ISG17_raw"] if k == "a1" else fold.get((rr["line"], rr["rep"]), np.nan)) if rr["cond"] == "IFN" else np.nan
-            if np.isfinite(y):
-                a_.scatter([rr["DELTA6_zmean"]], [y], s=13, color=S.NEUTRAL_LIGHT, lw=0.0, zorder=2)
-        a_.scatter(h3l["DELTA6_Mock_z"], h3l[col], s=28,
-                   color=S.PERI if k == "a1" else S.CYAN,
-                   edgecolor=S.INK_PERI if k == "a1" else S.INK_CYAN, lw=0.55, zorder=5)
-        for _, rr in h3l.iterrows():
-            ln_s = str(rr["line"])
-            dx, dy, ha = (0.14, 0.0, "left")
-            if rr["DELTA6_Mock_z"] > 0.9:
-                dx, dy, ha = (-0.14, 0.0, "right")
-            elif ln_s == "4114":
-                dx, dy, ha = (0.16, -0.14 if k == "a1" else 0.14, "left")
-            elif ln_s == "4446":
-                dx, dy, ha = (-0.14, 0.18 if k == "a1" else -0.18, "right")
-            a_.annotate(ln_s, xy=(rr["DELTA6_Mock_z"], rr[col]),
-                        xytext=(rr["DELTA6_Mock_z"] + dx, rr[col] + dy),
-                        fontsize=FS_ANN, color=S.NEUTRAL_DARK, ha=ha, va="center")
-        a_.set_xlabel("Baseline \u03946 z-score (Mock)", fontsize=FS_LAB)
-        a_.set_ylabel(lab, fontsize=FS_LAB)
-        a_.set_xlim(-1.55, 1.45)
-    axes["a1"].set_ylim(6.0, 9.9)
-    axes["a1"].set_yticks([6.5, 7.5, 8.5, 9.5])
-    axes["a2"].set_ylim(0.2, 5.4)
-    axes["a2"].set_yticks([1, 2, 3, 4, 5])
-    panel_at(axes["a1"], "a", "a1", 4.5, 109.5)
+    ys = np.arange(len(f))[::-1]
+    for y, (_, rr) in zip(ys, f.iterrows()):
+        col, ink = (S.PERI, S.INK_PERI) if rr["paper"].endswith("2011") else (S.CYAN, S.INK_CYAN)
+        ax_a.scatter([rr["auc"]], [y], s=24, color=col, edgecolor=ink, lw=0.5, zorder=4)
+    ax_a.plot([0.5, 0.5], [-1.5, len(f) - 1.0], color=S.NEUTRAL_MID, lw=0.9, ls="--", zorder=1)
+    ax_a.plot([f["auc"].median()] * 2, [-1.5, len(f) - 1.0], color=S.NEUTRAL_DARK, lw=0.9, ls=":", zorder=1)
+    ax_a.set_yticks([])
+    ax_a.set_xlim(0.38, 0.78)
+    ax_a.set_ylim(-1.6, len(f) + 10.8)
+    ax_a.set_xticks([0.40, 0.50, 0.60, 0.70])
+    ax_a.set_xlabel("Screen-level AUC (ISG17 panel)", fontsize=FS_LAB)
+    ax_a.set_ylabel("Screen (ranked by AUC)", fontsize=FS_LAB)
+    ax_a.legend(handles=[
+        Line2D([], [], marker="o", ls="none", color=S.PERI, markeredgecolor=S.INK_PERI, ms=4.4, label="2011 screens"),
+        Line2D([], [], marker="o", ls="none", color=S.CYAN, markeredgecolor=S.INK_CYAN, ms=4.4, label="2014 screens"),
+    ], loc="lower right", bbox_to_anchor=(1.02, 0.01), frameon=True,
+        facecolor="white", edgecolor="none", framealpha=0.95, fontsize=7.4,
+        handletextpad=0.30, borderpad=0.20, labelspacing=0.25, borderaxespad=0.1)
+    panel_at(ax_a, "a", "a", 4.5, 76.5)
 
-    # (b) — keep exact existing non-significance row-flagging markers (*)
-    ax_b = axes["b"]
-    ys = np.arange(len(med))[::-1]
-    for y, (line, row) in zip(ys, med.iterrows()):
-        ax_b.plot([row["K"], row["A"]], [y, y], color=S.NEUTRAL_LIGHT, lw=1.0, zorder=1)
-        ax_b.scatter([row["K"]], [y], s=24, marker="s", color=S.SKY, edgecolor=S.INK_SKY, lw=0.6, zorder=4)
-        ax_b.scatter([row["A"]], [y], s=26, color=S.PERI, edgecolor=S.INK_PERI, lw=0.55, zorder=5)
-        ax_b.scatter([row["B"]], [y], s=26, color=S.CORAL, edgecolor=S.INK_CORAL, lw=0.55, zorder=5)
-    ax_b.set_yticks(ys)
-    ax_b.set_yticklabels([f"GBM {ln}" + ("" if bool(ctrl_lowest.loc[ln]) else "*") for ln in med.index], fontsize=FS_ANN)
-    ax_b.set_xlabel("Median ISG17 per run", fontsize=FS_LAB)
-    ax_b.set_xlim(5.6, 11.4)
-    ax_b.set_ylim(-3.4, len(med) - 0.35)
-    ax_b.set_xticks([6, 7, 8, 9, 10, 11])
-    ax_b.legend(handles=[
-        Line2D([], [], marker="s", ls="none", color=S.SKY, markeredgecolor=S.INK_SKY, ms=4.4, label="Control"),
-        Line2D([], [], marker="o", ls="none", color=S.PERI, markeredgecolor=S.INK_PERI, ms=4.4, label="IFN-\u03b1"),
-        Line2D([], [], marker="o", ls="none", color=S.CORAL, markeredgecolor=S.INK_CORAL, ms=4.4, label="IFN-\u03b2"),
-    ], loc="lower left", frameon=False, fontsize=FS_ANN, handletextpad=0.35, borderpad=0.12,
-        labelspacing=0.25, borderaxespad=0.2)
-    panel_at(ax_b, "b", "b", 125.0, 109.5)
+    # (b) — wide x-limits covering full [0.226, 0.812] data range with zero clipping!
+    for i, s in enumerate(sets):
+        vals = sc.loc[sc["gene_set"] == s, "auc"].to_numpy(float)
+        jit = np.linspace(-0.26, 0.26, len(vals))
+        col, ink = [(S.PERI, S.INK_PERI), (S.LILAC, S.INK_LILAC), (S.PEACH, S.INK_PEACH)][i]
+        ax_b.scatter(vals, np.full(len(vals), i) + jit, s=16, color=col, edgecolor=ink, lw=0.4, zorder=4)
+        med = float(np.median(vals))
+        ax_b.plot([med, med], [i - 0.34, i + 0.34], color=ink, lw=1.4, zorder=6)
+    ax_b.axvline(0.5, color=S.NEUTRAL_MID, lw=0.9, ls="--", zorder=1)
+    ax_b.set_yticks(range(len(sets)))
+    ax_b.set_yticklabels(["ISG17", "ISG17 alt", "\u03946"], fontsize=FS_ANN)
+    ax_b.set_ylim(-0.75, len(sets) - 0.15)
+    ax_b.set_xlim(0.18, 0.86)
+    ax_b.set_xticks([0.2, 0.4, 0.5, 0.6, 0.8])
+    ax_b.set_xlabel("Screen-level AUC", fontsize=FS_LAB)
+    panel_at(ax_b, "b", "b", 60.0, 76.5)
 
-    # (c) — Welch 95% CI error bars + BH q (m = 6 KOs vs WT) badges strictly clear of WT = 6.86!
-    ax_c = axes["c"]
-    xs = np.arange(len(s4s))
-    ax_c.axhline(wt, color=S.INK_PEACH, lw=0.9, ls="--", zorder=1)
-    for x0, (_, rr) in zip(xs, s4s.iterrows()):
-        g = str(rr["genotype"])
-        val = float(rr["delta_VP35m_minus_Mock"])
-        is_wt = g == "WT"
-        fc, ec = (S.PEACH, S.INK_PEACH) if is_wt else (S.SKY, S.INK_SKY)
-        ax_c.bar([x0], [val], width=0.58, color=fc, edgecolor=ec, lw=0.5, zorder=2)
-        if is_wt:
-            lo, hi = wt_stat["delta_ci95"]
-            q_tag = ""
-        else:
-            info = ko_stats[g]
-            lo, hi = info["delta_ci95"]
-            qv = info["q_bh_6"]
-            q_tag = "\n†" if qv < 0.05 else ""
-        # Error bar: Welch 95% CI of VP35m - Mock mean difference
-        ax_c.errorbar([x0], [val], yerr=[[val - lo], [hi - val]],
-                      fmt="none", ecolor=S.NEUTRAL_DARK, elinewidth=0.9, capsize=2.6, capthick=0.85, zorder=5)
-        # Put numeric difference cleanly ABOVE max(hi, wt) with white halo (zero overlap with WT line!)
-        y_txt = max(hi, wt) + 0.30
-        if g == "IDO1":
-            y_txt = hi + 0.20
-        txt_str = f"{rr['diff_vs_WT_delta']:+.2f}".replace("-", "\u2212") + q_tag
-        ax_c.text(x0, y_txt, txt_str, ha="center", va="bottom", fontsize=7.0,
-                  color=S.INK_PEACH if is_wt else (S.INK_PERI if q_tag else S.NEUTRAL_DARK),
-                  fontweight="bold" if q_tag else "normal",
-                  bbox=dict(facecolor="white", edgecolor="none", pad=0.4), zorder=6)
-    ax_c.text(len(s4s) - 0.32, wt + 0.14, f"WT = {wt:.2f}", ha="left", va="bottom",
-              fontsize=7.3, color=S.INK_PEACH,
-              bbox=dict(facecolor="white", edgecolor="none", pad=0.35))
+    # (c) — wider panel + crisp gene tick font
+    xs = np.arange(len(mf))
+    ax_c.bar(xs, mf["median_rank_pct"], width=0.60,
+             color=[S.PERI if v < 0.5 else S.PEACH for v in mf["median_rank_pct"]],
+             edgecolor=[S.INK_PERI if v < 0.5 else S.INK_PEACH for v in mf["median_rank_pct"]],
+             lw=0.45, zorder=2)
+    ax_c.axhline(0.5, color=S.NEUTRAL_MID, lw=0.9, ls="--", zorder=1)
     ax_c.set_xticks(xs)
-    ax_c.set_xticklabels(s4s["genotype"], fontsize=FS_ANN)
-    ax_c.set_xlim(-0.6, len(s4s) + 0.95)
-    ax_c.set_ylim(0, 10.6)
-    ax_c.set_yticks([0, 2, 4, 6, 8, 10])
-    ax_c.set_xlabel("A549 CRISPR\u2013Cas9 knockout panel (24 hpi; † q < 0.05 vs WT)", fontsize=FS_LAB)
-    ax_c.set_ylabel("ISG17 change (VP35m \u2212 mock)", fontsize=FS_LAB)
-    panel_at(ax_c, "c", "c", 4.5, 52.5)
+    ax_c.set_xticklabels(mf["gene"], fontsize=6.6, rotation=90)
+    ax_c.set_xlim(-0.8, len(mf) - 0.15)
+    ax_c.set_ylim(0, 0.75)
+    ax_c.set_yticks([0, 0.25, 0.5])
+    ax_c.set_xlabel("ISG17 panel member", fontsize=FS_LAB, labelpad=3.0)
+    ax_c.set_ylabel("Median rank percentile", fontsize=FS_LAB)
+    ax_c.text(0.02, 0.80, "no enrichment", transform=ax_c.transAxes, fontsize=7.4,
+              ha="left", va="top", color=S.NEUTRAL_MID)
+    panel_at(ax_c, "c", "c", 107.0, 76.5)
 
     paths = S.save_figure(fig, "Figure_S9", STAGE_SI, embed_dir=None)
-    print("[S9_v2] exported:", paths)
+    print("[S10_v2] exported:", paths)
     return 0
 
 
