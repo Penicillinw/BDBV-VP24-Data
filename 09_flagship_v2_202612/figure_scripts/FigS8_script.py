@@ -75,8 +75,8 @@ def main() -> int:
 
     # (a)
     for k, col, lab in (
-        ("a1", "ISG17_IFN_raw", "Post-IFN ISG17\n" r"($\mathrm{log}_2$ CPM + 1)"),
-        ("a2", "ISG17_fold_raw", "ISG17 induction\n(IFN \u2212 Mock)"),
+        ("a1", "ISG17_IFN_raw", "Post-IFN 17-ISG\n" r"($\mathrm{log}_2$ CPM + 1)"),
+        ("a2", "ISG17_fold_raw", "17-ISG induction\n(IFN \u2212 Mock)"),
     ):
         a_ = axes[k]
         for _, rr in h3s.iterrows():
@@ -117,7 +117,7 @@ def main() -> int:
         ax_b.scatter([row["B"]], [y], s=26, color=S.CORAL, edgecolor=S.INK_CORAL, lw=0.55, zorder=5)
     ax_b.set_yticks(ys)
     ax_b.set_yticklabels([f"GBM {ln}" + ("" if bool(ctrl_lowest.loc[ln]) else "*") for ln in med.index], fontsize=FS_ANN)
-    ax_b.set_xlabel("Median ISG17 per run", fontsize=FS_LAB)
+    ax_b.set_xlabel("Median 17-ISG per run", fontsize=FS_LAB)
     ax_b.set_xlim(5.6, 11.4)
     ax_b.set_ylim(-3.4, len(med) - 0.35)
     ax_b.set_xticks([6, 7, 8, 9, 10, 11])
@@ -168,7 +168,7 @@ def main() -> int:
     ax_c.set_ylim(0, 10.6)
     ax_c.set_yticks([0, 2, 4, 6, 8, 10])
     ax_c.set_xlabel("A549 CRISPR\u2013Cas9 knockout panel (24 hpi; † q < 0.05 vs WT)", fontsize=FS_LAB)
-    ax_c.set_ylabel("ISG17 change (VP35m \u2212 mock)", fontsize=FS_LAB)
+    ax_c.set_ylabel("17-ISG change (VP35m \u2212 mock)", fontsize=FS_LAB)
     panel_at(ax_c, "c", "c", 4.5, 52.5)
 
     paths = S.save_figure(fig, "Figure_S8", STAGE_SI, embed_dir=None)

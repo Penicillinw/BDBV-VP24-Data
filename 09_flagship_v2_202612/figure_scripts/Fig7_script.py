@@ -136,7 +136,7 @@ def main() -> int:
     ax_a.set_xlim(-3.7, 3.2)
     ax_a.set_ylim(-6.2, 4.82)
     ax_a.set_xlabel(r"Latent interferon-tone $\hat{\theta}$", fontsize=FS_LAB)
-    ax_a.set_ylabel("KPNA3 axis (\u03ba-weighted z)", fontsize=FS_LAB)
+    ax_a.set_ylabel("KPNA-NPI1 axis (\u03ba-weighted z)", fontsize=FS_LAB)
     ax_a.set_xticks([-3, -2, -1, 0, 1, 2, 3])
     ax_a.set_yticks([-4, -2, 0, 2, 4])
     cb = fig.colorbar(sc, cax=ax_cb)

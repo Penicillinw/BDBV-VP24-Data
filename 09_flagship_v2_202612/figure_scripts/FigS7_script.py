@@ -119,7 +119,7 @@ def main() -> int:
     ax.set_xticks(xs)
     ax.set_xticklabels([t.replace("h", " h") for t in TIMES], fontsize=6.5)
     ax.set_xlim(-0.75, len(TIMES) - 0.25)
-    ax.set_ylabel("ISG17 module\n" + r"$\mathrm{log}_2$(TPM + 1)", fontsize=7.5)
+    ax.set_ylabel("17-ISG panel\n" + r"$\mathrm{log}_2$(TPM + 1)", fontsize=7.5)
     ax.legend(fontsize=6.0, ncol=5, frameon=False, loc="upper center",
               bbox_to_anchor=(0.5, -0.20), handletextpad=0.2, columnspacing=0.55)
     ax.set_ylim(3, 12)

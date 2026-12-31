@@ -3,10 +3,10 @@
 - **Companion manuscript (*Scientific Reports*, Article v2, December 2026)**:
   *Cross-scale modelling of host interferon tone predicts cell-type-specific Bundibugyo virus VP24 antagonism costs*
 - **Author**: Wenhao Huang (ORCID `0009-0005-7064-2038`), Nanning No.3 High School, Nanning, Guangxi, China
-- **Release**: `v2.0.1` (2026-12-29) — fixes figure-script mapping (`Fig. S3`, `Fig. S8`, `Fig. S9`), adds missing derived `figure_inputs/` and helper modules, and makes all 18 figure scripts standalone-runnable from relative repository paths (all 523 v1.1.0 files remain preserved untouched)
-- **Companion software**: [`antagcost` v2.0.1](https://github.com/Penicillinw/antagcost/releases/tag/v2.0.1) · Zenodo version DOI [`10.5281/zenodo.25706314`](https://doi.org/10.5281/zenodo.25706314) · Concept DOI [`10.5281/zenodo.25439193`](https://doi.org/10.5281/zenodo.25439193)
-- **Zenodo note**: `10.5281/zenodo.23125404` archives the `v1.1.0` baseline snapshot; all `v2.0.1` Tier-B flagship outputs, preregistration JSON files, and runnable figure scripts are hosted in this GitHub release (`releases/tag/v2.0.1`).
-- **Contents of this directory**: 401 derived tables, preregistration files, phylogenetic/surveillance/BOED outputs, figure inputs, and scripts (~27.39 MB)
+- **Release**: `v2.0.2` (2026-12-31) — syncs all 12 nomenclature-unified and layout-polished figure scripts (`Fig. 2–7`, `Fig. S4`, `Fig. S7–S11`: `Static Δ6`, `KPNA-NPI1`, `17-ISG`, `15-ISG`, clean `Fig. 2b`/`6c`/`6d`/`S4` layout) and the redesigned 18-row `Table_1.xlsx` (tied zero rank `0.00* (146=)`) with the final *Scientific Reports* v2 manuscript (all 523 v1.1.0 files remain preserved untouched)
+- **Companion software**: [`antagcost` v2.0.1](https://github.com/Penicillinw/antagcost/releases/tag/v2.0.2) · Zenodo version DOI [`10.5281/zenodo.25706314`](https://doi.org/10.5281/zenodo.25706314) · Concept DOI [`10.5281/zenodo.25439193`](https://doi.org/10.5281/zenodo.25439193)
+- **Zenodo note**: `10.5281/zenodo.23125404` archives the `v1.1.0` baseline snapshot; all `v2.0.2` Tier-B flagship outputs, preregistration JSON files, and runnable figure scripts are hosted in this GitHub release (`releases/tag/v2.0.2`).
+- **Contents of this directory**: 401 derived tables, preregistration files, phylogenetic/surveillance/BOED outputs, figure inputs, and scripts (~26.17 MB)
 
 ## Directory Map
 

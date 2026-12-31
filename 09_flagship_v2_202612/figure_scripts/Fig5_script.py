@@ -181,7 +181,7 @@ def main() -> int:
         Line2D([], [], marker="o", ls="none", color=S.PERI, markeredgecolor=S.INK_PERI, mew=0.6, ms=4.3,
                label=f"Protein FDR < 0.05 ({stars(h1_pg['primary_20h_prot_FDR_lt005']['p_two'])})"),
         Line2D([], [], marker="o", ls="none", color=S.CORAL, markeredgecolor="white", mew=0.5, ms=4.5,
-               label=f"ISG17 panel ({stars(h1_pg['primary_20h_isg17']['p_two'])})"),
+               label=f"17-ISG panel ({stars(h1_pg['primary_20h_isg17']['p_two'])})"),
         Line2D([], [], marker="o", ls="none", color=S.CORAL, markeredgecolor=S.INK_PERI, mew=1.05, ms=4.5,
                label="Both sets (n = 11)"),
     ], loc="upper left", frameon=False, fontsize=6.6, handletextpad=0.35, borderpad=0.1,
@@ -215,7 +215,7 @@ def main() -> int:
     ax.legend(handles=[
         Line2D([], [], marker="o", ls="none", color=bg_dot, ms=4.5, label="Expressed genes"),
         Line2D([], [], marker="o", ls="none", color=S.CYAN, markeredgecolor=S.INK_CYAN, ms=4.5,
-               label=f"ISG17 panel ({stars(st_isg_b['p_two'])})"),
+               label=f"17-ISG panel ({stars(st_isg_b['p_two'])})"),
     ], loc="lower right", frameon=False, fontsize=7.0, handletextpad=0.35, borderpad=0.12,
         labelspacing=0.28, borderaxespad=0.2)
     panel_at(ax, "b", "b", 93.0, 134.0)
@@ -263,7 +263,7 @@ def main() -> int:
     ax_c.set_xticklabels([SUBTYPE_SHORT[str(c)] for c in ct_ord["cell_type"]],
                          rotation=48, ha="right", rotation_mode="anchor", fontsize=6.0)
     ax_c.tick_params(axis="x", length=2.0, width=0.65, pad=1.2)
-    ax_c.set_ylabel("ISG17 level\n" r"($\mathrm{log}_2$ CPM + 1)", fontsize=FS_LAB)
+    ax_c.set_ylabel("17-ISG level\n" r"($\mathrm{log}_2$ CPM + 1)", fontsize=FS_LAB)
     ax_c.text(0.985, 0.96, f"t6: {stars(st_c1['p_two'])}", transform=ax_c.transAxes,
               ha="right", va="top", fontsize=6.4, color=S.INK_CYAN)
     ax_c.text(0.985, 0.145, f"fold: {stars(st_c2['p_two'])}", transform=ax_c.transAxes,
@@ -297,7 +297,7 @@ def main() -> int:
     ax_d1.set_xlim(-0.32, 1.35)
     ax_d1.set_ylim(2.4, 10.6)
     ax_d1.set_yticks([4, 6, 8, 10])
-    ax_d1.set_ylabel("ISG17 mRNA\n" r"($\mathrm{log}_2$ CPM + 1)", fontsize=FS_LAB)
+    ax_d1.set_ylabel("17-ISG mRNA\n" r"($\mathrm{log}_2$ CPM + 1)", fontsize=FS_LAB)
 
     # ── (d2) Protein vs mRNA log2FC + paired lines ─────────────────────────
     ax_d2 = axes["d2"]
@@ -323,9 +323,9 @@ def main() -> int:
     ax_d2.set_ylabel(r"Protein $\mathrm{log}_2$" "\nfold change", fontsize=FS_LAB)
     ax_d2.legend(handles=[
         Line2D([], [], marker="o", ls="none", color=S.PEACH, markeredgecolor=S.INK_PEACH, ms=4.4,
-               label=f"DBTRG-05MG ISG17 ({stars(lin['DBTRG']['p_isg'])})"),
+               label=f"DBTRG-05MG 17-ISG ({stars(lin['DBTRG']['p_isg'])})"),
         Line2D([], [], marker="o", ls="none", color=S.PERI, markeredgecolor=S.INK_PERI, ms=4.4,
-               label=f"HOS ISG17 ({stars(lin['HOS']['p_isg'])})"),
+               label=f"HOS 17-ISG ({stars(lin['HOS']['p_isg'])})"),
     ], loc="lower left", bbox_to_anchor=(-0.03, 1.03), ncol=2, frameon=False,
         fontsize=6.6, handletextpad=0.30, columnspacing=0.9, borderpad=0.1)
     panel_at(axes["d1"], "d", "d1", 93.0, 84.5)

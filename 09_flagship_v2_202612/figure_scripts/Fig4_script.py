@@ -45,7 +45,7 @@ EMBED_DIR = STAGE_DIR / "embed"
 BOOT_JSON = STAGE_ROOT / "fig4c_cluster_boot_20261227.json"
 
 LABEL = {
-    "DELTA6_frozen": "Frozen Δ6",
+    "DELTA6_frozen": "Static Δ6",
     "theta_EB_LOAO": r"Hierarchical $\hat{\theta}$",
     "DeltaR_ODE_sqrt": "ODE ΔR",
     "ssGSEA_HallIFNA": "ssGSEA IFN-α",
@@ -54,11 +54,11 @@ LABEL = {
     "PROGENy_JAKSTAT": "PROGENy",
     "CytoSig_IFNL1": "OmniPath IFN-λ1",
     "CytoSig_IFNG": "CytoSig IFN-γ",
-    "KPNA3_equal": "KPNA3 axis (equal)",
-    "KPNA3_kappa_wt": "KPNA3 axis (κ-weighted)",
+    "KPNA3_equal": "KPNA-NPI1 (equal)",
+    "KPNA3_kappa_wt": "KPNA-NPI1 (κ-weighted)",
 }
 SHORT = {
-    "DELTA6_frozen": "Frozen Δ6",
+    "DELTA6_frozen": "Static Δ6",
     "theta_EB_LOAO": r"$\hat{\theta}$ (LOAO)",
     "DeltaR_ODE_sqrt": "ODE ΔR",
     "ssGSEA_HallIFNA": "ssGSEA",
@@ -67,12 +67,12 @@ SHORT = {
     "PROGENy_JAKSTAT": "PROGENy",
     "CytoSig_IFNL1": "IFN-λ1",
     "CytoSig_IFNG": "IFN-γ",
-    "KPNA3_equal": "KPNA3 (eq.)",
-    "KPNA3_kappa_wt": "KPNA3 (κ)",
+    "KPNA3_equal": "KPNA-NPI1 (eq.)",
+    "KPNA3_kappa_wt": "KPNA-NPI1 (κ)",
 }
 SIG_LABEL = {
-    "DELTA6": "Frozen Δ6",
-    "KPNA3": "KPNA3 axis",
+    "DELTA6": "Static Δ6",
+    "KPNA3": "KPNA-NPI1 axis",
     "HALLMARK_IFNA_97": "Hallmark IFN-α",
     "PROGENY_JAKSTAT_500": "PROGENy JAK–STAT",
     "CytoSig_IFNL1": "OmniPath IFN-λ1",
@@ -151,10 +151,10 @@ def main() -> int:
     S.panel_label(ax_a, "a", x=-0.200, y=1.035)
     h_a = [
         Line2D([0], [0], marker="o", ls="none", ms=4.6, mfc=S.PERI, mec=S.INK_PERI, mew=0.55,
-               label="ISG15 panel (Δ6-free)"),
+               label="15-ISG panel (Δ6-free)"),
         Line2D([0], [0], marker="o", ls="none", ms=4.6, mfc=S.CYAN, mec=S.INK_CYAN, mew=0.55,
                label="Hallmark IFN-α (Δ6-free)"),
-        Line2D([0], [0], ls=":", lw=0.95, color=S.NEUTRAL_DARK, label="Frozen Δ6 ref."),
+        Line2D([0], [0], ls=":", lw=0.95, color=S.NEUTRAL_DARK, label="Static Δ6 ref."),
     ]
     ax_a.legend(handles=h_a, loc="lower left", bbox_to_anchor=(0.002, 1.015), ncol=3,
                 handletextpad=0.4, columnspacing=1.4, borderpad=0.2, fontsize=7.8)
@@ -267,7 +267,7 @@ def main() -> int:
     ax_dl.spines["right"].set_color(S.NEUTRAL_BLACK)
     ax_dl.spines["bottom"].set_linewidth(0.85)
     ax_dl.tick_params(axis="x", labelsize=7.4, width=0.8, length=2.5)
-    ax_dl.set_title("ISG15 panel (Δ6-free, n = 15)", fontsize=7.7, color=S.INK_PERI, fontweight="bold", pad=3.5)
+    ax_dl.set_title("15-ISG panel (Δ6-free, n = 15)", fontsize=7.7, color=S.INK_PERI, fontweight="bold", pad=3.5)
     ax_dl.set_xlabel("Target overlap (%)", fontsize=7.6)
 
     ax_dr.set_xlim(0.0, 112.0)

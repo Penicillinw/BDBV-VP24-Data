@@ -68,10 +68,10 @@ INK_C = {"delta": "#A63F2E", "meanZ": "#8F6B2B", "zMean": "#3F4E8C"}
 MARKER_COLOR = "#1A1A1A"
 MARKER_PT = 5.3
 QUADS = ["Q1_highD_highK", "Q2_highD_lowK", "Q3_lowD_highK", "Q4_lowD_lowK"]
-QLAB = {"Q1_highD_highK": "High \u0394 / high importin-\u03b1",
-        "Q2_highD_lowK": "High \u0394 / low importin-\u03b1",
-        "Q3_lowD_highK": "Low \u0394 / high importin-\u03b1",
-        "Q4_lowD_lowK": "Low \u0394 / low importin-\u03b1"}
+QLAB = {"Q1_highD_highK": "High \u03946 / high importin-\u03b1",
+        "Q2_highD_lowK": "High \u03946 / low importin-\u03b1",
+        "Q3_lowD_highK": "Low \u03946 / high importin-\u03b1",
+        "Q4_lowD_lowK": "Low \u03946 / low importin-\u03b1"}
 OUTLIER_PT = 5.0
 ARROW_LABELS = {"plasma cells", "pdcs"}
 ARROW_INK = "#1A1A1A"
@@ -239,13 +239,13 @@ def main() -> int:
     ax_a.axhline(s["medians"]["kpna_axis"], color=fs.PALETTE["neutral_mid"], lw=0.6, ls=(0, (3, 2)), zorder=1)
     ax_a.margins(x=0.08, y=0.10)
     ax_a.set_xlim(right=max(ax_a.get_xlim()[1], 2.34))
-    ax_a.set_xlabel("\u0394, baseline IFN tone (z)", fontsize=5.8)
+    ax_a.set_xlabel("\u03946, baseline IFN tone (z)", fontsize=5.8)
     ax_a.set_ylabel("Importin-\u03b1 axis (z)")
     fs.no_top_right(ax_a)
 
     # (c) AUC capped at theoretical max 1.0 (xlim 0..1.05, ticks 0.0..1.0)
     wanted = {
-        ("def2_partial_neg_n11", "first_probe", "C0_delta"): ("\u0394 (three components)", T_HIGH_HIGH, INK_C["delta"]),
+        ("def2_partial_neg_n11", "first_probe", "C0_delta"): ("\u03946 (three components)", T_HIGH_HIGH, INK_C["delta"]),
         ("def2_partial_neg_n11", "first_probe", "C1_kpna_meanZ"): ("importin-\u03b1, mean(z)", T_HIGH_LOW, INK_C["meanZ"]),
         ("def2_partial_neg_n11", "first_probe", "C1_kpna_zMean"): ("importin-\u03b1, z(mean)", T_LOW_LOW, INK_C["zMean"]),
     }

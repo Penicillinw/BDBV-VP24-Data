@@ -66,7 +66,7 @@ def main() -> int:
     ax_a.set_xlim(0.38, 0.78)
     ax_a.set_ylim(-1.6, len(f) + 10.8)
     ax_a.set_xticks([0.40, 0.50, 0.60, 0.70])
-    ax_a.set_xlabel("Screen-level AUC (ISG17 panel)", fontsize=FS_LAB)
+    ax_a.set_xlabel("Screen-level AUC (17-ISG panel)", fontsize=FS_LAB)
     ax_a.set_ylabel("Screen (ranked by AUC)", fontsize=FS_LAB)
     ax_a.legend(handles=[
         Line2D([], [], marker="o", ls="none", color=S.PERI, markeredgecolor=S.INK_PERI, ms=4.4, label="2011 screens"),
@@ -86,7 +86,7 @@ def main() -> int:
         ax_b.plot([med, med], [i - 0.34, i + 0.34], color=ink, lw=1.4, zorder=6)
     ax_b.axvline(0.5, color=S.NEUTRAL_MID, lw=0.9, ls="--", zorder=1)
     ax_b.set_yticks(range(len(sets)))
-    ax_b.set_yticklabels(["ISG17", "ISG17 alt", "\u03946"], fontsize=FS_ANN)
+    ax_b.set_yticklabels(["17-ISG", "17-ISG alt", "\u03946"], fontsize=FS_ANN)
     ax_b.set_ylim(-0.75, len(sets) - 0.15)
     ax_b.set_xlim(0.18, 0.86)
     ax_b.set_xticks([0.2, 0.4, 0.5, 0.6, 0.8])
@@ -105,7 +105,7 @@ def main() -> int:
     ax_c.set_xlim(-0.8, len(mf) - 0.15)
     ax_c.set_ylim(0, 0.75)
     ax_c.set_yticks([0, 0.25, 0.5])
-    ax_c.set_xlabel("ISG17 panel member", fontsize=FS_LAB, labelpad=3.0)
+    ax_c.set_xlabel("17-ISG panel member", fontsize=FS_LAB, labelpad=3.0)
     ax_c.set_ylabel("Median rank percentile", fontsize=FS_LAB)
     ax_c.text(0.02, 0.80, "no enrichment", transform=ax_c.transAxes, fontsize=7.4,
               ha="left", va="top", color=S.NEUTRAL_MID)

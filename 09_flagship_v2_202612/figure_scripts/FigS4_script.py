@@ -41,11 +41,11 @@ GENES = ["IFNAR1", "IFNAR2", "IFNLR1", "IL10RB", "ISG15", "MX1"]
 SUBSET = [("All_26_atlases", "All 26"), ("Unique_pools_dedup", "Unique pools"),
           ("B5_18_atlases", "Established 18"), ("New_8_atlases", "New 8")]
 LABEL = {
-    "DELTA6_frozen": "Frozen Δ6", "theta_EB_LOAO": r"Hierarchical $\hat{\theta}$", "DeltaR_ODE_sqrt": "ODE ΔR",
+    "DELTA6_frozen": "Static Δ6", "theta_EB_LOAO": r"Hierarchical $\hat{\theta}$", "DeltaR_ODE_sqrt": "ODE ΔR",
     "ssGSEA_HallIFNA": "ssGSEA IFN-α", "GSVA_HallIFNA": "GSVA IFN-α",
     "AUCell_HallIFNA": "AUCell IFN-α", "PROGENy_JAKSTAT": "PROGENy",
     "CytoSig_IFNL1": "OmniPath IFN-λ1", "CytoSig_IFNG": "CytoSig IFN-γ",
-    "KPNA3_equal": "KPNA3 axis (equal)", "KPNA3_kappa_wt": "KPNA3 axis (κ-weighted)",
+    "KPNA3_equal": "KPNA-NPI1 (equal)", "KPNA3_kappa_wt": "KPNA-NPI1 (κ-weighted)",
 }
 I2_DEFS = [("no_d2", "No δ²"), ("d2_only", "δ² only"), ("d2_plus_o2", "δ² + ω²")]
 
@@ -76,8 +76,8 @@ def main() -> int:
     ax_a = fig.add_axes(rect(18.0, 91.0, 56.0, 40.0))
     ax_b = fig.add_axes(rect(91.0, 91.0, 36.0, 40.0))
     ax_c = fig.add_axes(rect(142.0, 91.0, 34.0, 40.0))
-    ax_d = fig.add_axes(rect(18.0, 16.0, 46.0, 46.0))
-    ax_e = fig.add_axes(rect(88.0, 16.0, 88.0, 46.0))
+    ax_d = fig.add_axes(rect(16.0, 16.0, 41.0, 46.0))
+    ax_e = fig.add_axes(rect(94.0, 16.0, 82.0, 46.0))
 
     # (a) posterior SD ratio — clean gap between bars & labels strictly centered over each bar!
     metrics = [("sd_ratio_all_median", "All cells"),
@@ -192,7 +192,7 @@ def main() -> int:
     ax_e.tick_params(axis="y", length=0)
     ax_e.legend(loc="lower left", bbox_to_anchor=(-0.005, 1.015), ncol=2,
                 handletextpad=0.4, columnspacing=1.2, labelspacing=0.25, borderpad=0.2, fontsize=7.6)
-    S.panel_label(ax_e, "e", x=-0.18, y=1.135)
+    S.panel_label(ax_e, "e", x=-0.34, y=1.135)
     ax_e.text(0.512, n_m + 0.12, "AUC = 0.50", ha="left", va="center", fontsize=7.6, color=S.NEUTRAL_MID, zorder=6)
 
     written = S.save_figure(fig, "Figure_S4", STAGE_SI, embed_dir=None, save_eps=True)

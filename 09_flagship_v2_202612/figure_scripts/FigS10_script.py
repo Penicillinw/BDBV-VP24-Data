@@ -11,7 +11,7 @@
      Spearman rho = 0.5191; OLS slope corrects from 1.9976 to 0.5934.)
   3. Preserves exact 180 x 150 mm 2x2 layout and panels (b)-(c) unchanged.
 
-Outputs exclusively to _coord/round_SCIREP_20261220/polish_fix_20261227/staging/Supplementary_Figures/.
+Outputs to BDBV_FIG_OUT (default: 09_flagship_v2_202612/_reproduced_figures/Supplementary_Figures/).
 """
 from __future__ import annotations
 
@@ -132,8 +132,8 @@ def main() -> int:
 
     ax_a.set_xlim(0, 158)
     ax_a.set_ylim(-2.25, 2.25)
-    ax_a.set_xlabel("Cell types, ranked by Δ (1–154)")
-    ax_a.set_ylabel("Δ (z units)")
+    ax_a.set_xlabel("Cell types, ranked by Δ6 (1–154)")
+    ax_a.set_ylabel("Δ6 (z units)")
     ax_a.legend(handles=[
         Patch(facecolor=S.CORAL, edgecolor=S.INK_CORAL, linewidth=0.45,
               label="Amplification set (12)"),
@@ -207,7 +207,7 @@ def main() -> int:
 
     ax_c.set_yticklabels([_comp_disp(name) for name, *_ in comp_data], fontsize=7.8)
     ax_c.set_xlim(-1.6, 2.0)
-    ax_c.set_xlabel("Compartment median Δ")
+    ax_c.set_xlabel("Compartment median Δ6")
     ax_c.tick_params(axis="y", length=0)
     S.style_ax(ax_c)
     S.panel_label(ax_c, "c", x=-0.52, y=1.03)
@@ -235,8 +235,8 @@ def main() -> int:
               bbox=dict(facecolor="white", edgecolor="none", pad=1.8))
     ax_d.set_xlim(lo_d, hi_d)
     ax_d.set_ylim(lo_d, hi_d)
-    ax_d.set_xlabel("Δ in the reference atlas (z units)")
-    ax_d.set_ylabel("Δ in an independent atlas (z units)")
+    ax_d.set_xlabel("Δ6 in the reference atlas (z units)")
+    ax_d.set_ylabel("Δ6 in an independent atlas (z units)")
     S.style_ax(ax_d)
     S.panel_label(ax_d, "d", x=-0.20, y=1.03)
 

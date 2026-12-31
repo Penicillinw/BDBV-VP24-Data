@@ -178,15 +178,15 @@ def panel_b(ax) -> dict:
     q2_m1 = (ph == "M1") & q2
     ax.scatter(dr[q2_m1], drr[q2_m1], s=23.0, facecolors="none", marker="D",
                edgecolors=fs.INK_CORAL, linewidths=0.75, zorder=4,
-               label=f"High-Δ / low-KPNA ({int(q2_m1.sum())}; M1)")
-    ax.set_xlim(-0.04 * float(dr.max()), float(dr.max()) * 1.12)
+               label=f"High-Δ6 / low-KPNA ({int(q2_m1.sum())}; M1)")
+    ax.set_xlim(-0.04 * float(dr.max()), float(dr.max()) * 1.18)
     ax.set_ylim(-0.03 * float(drr.max()), float(drr.max()) * 1.12)
     ax.set_xlabel(f"{RD} (nominal)")
     ax.set_ylabel(f"{RDR} (nominal)")
     fs.style_ax(ax)
-    ax.legend(loc="lower right", bbox_to_anchor=(1.02, 0.01), frameon=False,
-              fontsize=7.8, handletextpad=0.30, borderaxespad=0.15,
-              labelspacing=0.30, scatterpoints=1)
+    ax.legend(loc="lower right", bbox_to_anchor=(1.045, 0.005), frameon=False,
+              fontsize=7.1, handletextpad=0.22, borderaxespad=0.10,
+              labelspacing=0.26, scatterpoints=1)
     return {k: int((ph == k).sum()) for k in ("M1", "M2", "M3")}
 
 

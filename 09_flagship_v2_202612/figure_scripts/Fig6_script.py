@@ -77,11 +77,11 @@ def fmt_p_sci(p: float) -> str:
     if mant >= 9.95:
         mant /= 10.0
         exp += 1
-    return f"{mant:.1f} \u00d7 10{str(exp).translate(SUP_TRANS)}"
+    return rf"${mant:.1f} \times 10^{{{exp}}}$"
 
 
 OUTCOME_DISPLAY = {
-    "ACCESS_BLOCKED_PROT (mRNA PASS)": "Protein arm access-blocked (frozen)",
+    "ACCESS_BLOCKED_PROT (mRNA PASS)": "Protein arm blocked (prespecified)",
     "DIRECTION_MATCH_LEVEL (fold -0.27)": "Direction match (level only)",
     "NULL (underpowered n=4)": "Null (underpowered)",
     "CONFIRMED_M1_PREMISE": "Confirmed (M1 premise)",
@@ -95,7 +95,7 @@ OUTCOME_DISPLAY = {
 
 def effect_text(effect: str) -> str:
     s = effect.split(";")[0].strip()
-    s = s.replace("rho", "\u03c1").replace("_lvl", " (level)").replace("z_DID", "z")
+    s = s.replace("ISG17", "17-ISG").replace("Δlevel", "Level diff.").replace("Δ=", "diff.=").replace("Δ =", "diff. =").replace("rho", "\u03c1").replace("_lvl", " (level)").replace("z_DID", "z")
     s = s.replace("=", " = ").replace(",", ", ").replace("  ", " ")
     s = re.sub(r"\+0\.5033\s+n\s*=\s*14\s*\(p\s*=\s*0\.066560\)", "+0.503 (n = 14, P = 0.0666)", s)
     s = re.sub(r"p\s*=\s*0\.066560", "P = 0.0666", s)
@@ -157,7 +157,7 @@ def main() -> int:
     t_a = float(t_dist.ppf(0.975, df_a))
     ci_a = (pen_a549 - t_a * se_a, pen_a549 + t_a * se_a)
 
-    h6_groups = [("Mock", "Mock"), ("IAV HD", "IAV WT"), ("30T", "NS1-30T"), ("dNS1 HD", "dNS1")]
+    h6_groups = [("Mock", "Mock"), ("IAV HD", "IAV\nWT"), ("30T", "NS1-\n30T"), ("dNS1 HD", "dNS1")]
     h6_vals = {lab: h6[h6["sample"].str.startswith(pref)]["ISG17_raw"].to_numpy(float)
                for pref, lab in h6_groups}
     h8_groups = [
@@ -242,7 +242,7 @@ def main() -> int:
     ax_a1.set_xlim(-0.56, 1.56)
     ax_a1.set_ylim(3.2, 16.0)
     ax_a1.set_yticks([4, 6, 8, 10, 12, 14])
-    ax_a1.set_ylabel(r"ISG17 ($\mathrm{log}_2$ CPM + 1)", fontsize=FS_LAB)
+    ax_a1.set_ylabel(r"17-ISG ($\mathrm{log}_2$ CPM + 1)", fontsize=FS_LAB)
     ax_a1.legend(handles=[
         Line2D([], [], marker="o", ls="none", color=S.LILAC, markeredgecolor=S.INK_LILAC, ms=4.0, label="Mock"),
         Line2D([], [], marker="o", ls="none", color=S.PERI, markeredgecolor=S.INK_PERI, ms=4.0, label="EBOV WT"),
@@ -276,7 +276,7 @@ def main() -> int:
     ax_a2.set_xlim(-0.52, 1.52)
     ax_a2.set_ylim(-1.6, 8.8)
     ax_a2.set_yticks([0, 2, 4, 6, 8])
-    ax_a2.set_ylabel("\u0394 ISG17 (VP35m \u2212 WT)", fontsize=FS_LAB)
+    ax_a2.set_ylabel("17-ISG diff. (VP35m \u2212 WT)", fontsize=FS_LAB)
     ci8 = r32["H4"]["8hpi"]["ci95_t"]
     ci24 = r32["H4"]["24hpi"]["ci95_t"]
     ax_a2.text(0.0, ci8[1] + 0.45, "n.s.", ha="center", va="bottom",
@@ -310,7 +310,7 @@ def main() -> int:
     ax_b1.set_xlim(-0.55, 1.55)
     ax_b1.set_ylim(-0.5, 10.6)
     ax_b1.set_yticks([0, 2, 4, 6, 8, 10])
-    ax_b1.set_ylabel("\u0394 ISG17 (VP35m \u2212 WT)", fontsize=FS_LAB)
+    ax_b1.set_ylabel("17-ISG diff. (VP35m \u2212 WT)", fontsize=FS_LAB)
     q_h5 = q_of["H5"]
     _draw_bracket(ax_b1, 0.0, 1.0, 7.65, 0.35, f"{_q_stars(q_h5)} (rev.)", fs=7.0, color=S.INK_PEACH)
 
@@ -335,7 +335,7 @@ def main() -> int:
     ax_b2.set_xlim(-0.36, 1.36)
     ax_b2.set_ylim(0.3, 12.2)
     ax_b2.set_yticks([2, 4, 6, 8, 10, 12])
-    ax_b2.set_ylabel(r"ISG17, 24 h ($\mathrm{log}_2$ CPM + 1)", fontsize=FS_LAB)
+    ax_b2.set_ylabel(r"17-ISG, 24 h ($\mathrm{log}_2$ CPM + 1)", fontsize=FS_LAB)
     ax_b2.legend(handles=[
         Line2D([], [], color=S.INK_PERI, lw=1.6, marker="o", ms=3.8, markerfacecolor=S.PERI, label="MDDC"),
         Line2D([], [], color=S.INK_PEACH, lw=1.6, marker="s", ms=3.6, markerfacecolor=S.PEACH, label="A549 WT"),
@@ -347,8 +347,8 @@ def main() -> int:
     ax_c1, ax_c2, ax_c3 = axes["c1"], axes["c2"], axes["c3"]
     H6_PAL = {
         "Mock": (S.LILAC, S.INK_LILAC),
-        "IAV WT": (S.SKY, S.INK_SKY),
-        "NS1-30T": (S.CYAN, S.INK_CYAN),
+        "IAV\nWT": (S.SKY, S.INK_SKY),
+        "NS1-\n30T": (S.CYAN, S.INK_CYAN),
         "dNS1": (S.PERI, S.INK_PERI),
     }
     h6_means = []
@@ -368,10 +368,10 @@ def main() -> int:
     ax_c1.set_xlim(-0.62, 3.62)
     ax_c1.set_ylim(0, 14.5)
     ax_c1.set_yticks([0, 4, 8, 12])
-    ax_c1.set_ylabel(r"ISG17 ($\mathrm{log}_2$ CPM + 1)", fontsize=FS_LAB)
+    ax_c1.set_ylabel(r"17-ISG ($\mathrm{log}_2$ CPM + 1)", fontsize=FS_LAB)
     q_h6 = q_of["H6"]
     _draw_bracket(ax_c1, 1.0, 3.0,
-                  float(max(h6_vals["IAV WT"].max(), h6_vals["NS1-30T"].max(), h6_vals["dNS1"].max())) + 0.85,
+                  float(max(h6_vals["IAV\nWT"].max(), h6_vals["NS1-\n30T"].max(), h6_vals["dNS1"].max())) + 0.85,
                   0.45, _q_stars(q_h6), fs=8.0)
 
     # ── (c2) H7 NHBE basal subclusters (C0–C7 explicitly contextualised!) ──
@@ -439,7 +439,7 @@ def main() -> int:
     ax_c3.set_ylim(0, 14.2)
     ax_c3.set_yticks([0, 4, 8, 12])
     ax_c3.set_xlim(-0.66, 5.66)
-    ax_c3.set_ylabel(r"ISG17 ($\mathrm{log}_2$ CPM + 1)", fontsize=FS_LAB)
+    ax_c3.set_ylabel(r"17-ISG ($\mathrm{log}_2$ CPM + 1)", fontsize=FS_LAB)
     q_h8 = q_of["H8"]
     y_h8 = float(max(h8_vals["Alpha\nWT"].max(), h8_vals["ORF6\nKO"].max())) + 0.72
     _draw_bracket(ax_c3, 1.0, 2.0, y_h8, 0.38, _q_stars(q_h8), fs=7.8)

@@ -201,7 +201,7 @@ def main() -> int:
     ax_b.scatter(dl[bot_b], y[bot_b], s=17, facecolor=S.PERI, edgecolor=S.INK_PERI, linewidth=0.5, zorder=3)
     ax_b.set_xlim(float(dl.min()) - 0.22, float(dl.max()) + 0.42)
     ax_b.set_ylim(float(lo.min()) - 0.30, float(hi.max()) + 0.58)
-    ax_b.set_xlabel("Frozen $\\Delta$ (six-gene HPA z-mean)")
+    ax_b.set_xlabel("Static Δ6 (six-gene HPA z-mean)")
     ax_b.set_ylabel("$\\hat{\\theta}$ (posterior mean)")
     S.style_ax(ax_b)
     S.panel_label(ax_b, "b", x=-0.128, y=1.055)
@@ -275,7 +275,7 @@ def main() -> int:
     sz = zs["s_obs"].to_numpy(float)
     for ax, pcol, ccol, sub, kind in (
         (ax_dl, "theta_pred", "covered_theta", r"Hierarchical $\hat{\theta}$", "theta"),
-        (ax_dr, "delta_pred", "covered_delta_fixed", r"Frozen $\Delta$", "delta"),
+        (ax_dr, "delta_pred", "covered_delta_fixed", "Static Δ6", "delta"),
     ):
         p = zs[pcol].to_numpy(float)
         cov = zs[ccol].to_numpy(int) == 1
@@ -303,7 +303,7 @@ def main() -> int:
         ax.set_xlim(*xl2)
         ax.set_ylim(*yl2)
         ax.set_title(f"{sub} ({int(cov.sum())}/{n_zs_pairs})", fontsize=7.8, pad=2.2)
-        ax.set_xlabel(r"Predicted $\hat{\theta}$" if kind == "theta" else r"Predicted $\Delta$")
+        ax.set_xlabel(r"Predicted $\hat{\theta}$" if kind == "theta" else "Predicted Δ6")
         S.style_ax(ax)
         ax.locator_params(axis="x", nbins=4)
         ax.locator_params(axis="y", nbins=4)
@@ -316,7 +316,7 @@ def main() -> int:
     counts = [int((ct_th & ct_dl).sum()), int((ct_th & ~ct_dl).sum()),
               int((~ct_th & ct_dl).sum()), int((~ct_th & ~ct_dl).sum())]
     assert counts == [58, 7, 4, 4]
-    cats = ["Both", r"$\hat{\theta}$ only", r"$\Delta$ only", "Neither"]
+    cats = ["Both", r"$\hat{\theta}$ only", "Δ6 only", "Neither"]
     fcs = [S.SKY, S.CYAN, S.PEACH, S.CORAL]
     ecs = [S.INK_SKY, S.INK_CYAN, S.INK_PEACH, S.INK_CORAL]
     xs_m = np.arange(4)
